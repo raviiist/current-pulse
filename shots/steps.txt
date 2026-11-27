@@ -1,0 +1,72 @@
+== 1. first start: onboarding
+== shot 01-onboarding
+== NOT FOUND: 'I understand and will check the official source'
+== tap 'Next' at 938 1753
+== shot 02-onboarding-language
+== tap 'Next' at 938 1753
+== NOT FOUND: 'Banking & Insurance'
+== NOT FOUND: 'SSC (CGL, CHSL, MTS…)'
+== shot 03-onboarding-exams
+== tap 'Next' at 938 1753
+== tap 'Next' at 938 1753
+== shot 04-onboarding-reminder
+== NOT FOUND: 'Start learning'
+== shot 05-after-onboarding
+== 2. with test data
+== shot 10-today
+== shot 11-today-scrolled
+== tap 'Start' at 920 1285
+== shot 12-reader-1
+== shot 13-reader-2
+== NOT FOUND: 'हि'
+== shot 14-reader-hindi
+== NOT FOUND: 'EN'
+== tap 'Next' at 972 1711
+== NOT FOUND: 'Next'
+== NOT FOUND: 'Next'
+== NOT FOUND: 'Next'
+== NOT FOUND: 'Next'
+== NOT FOUND: 'Next'
+== shot 15-session-end
+== tap 'Start the quiz' at 540 1007
+== shot 16-quiz
+== tap 'A' at 121 757
+== shot 17-quiz-answered
+== NOT FOUND: 'Next question'
+== tap 'B' at 121 950
+== NOT FOUND: 'Next question'
+== tap 'B' at 121 950
+== NOT FOUND: 'Next question'
+== tap 'B' at 121 950
+== NOT FOUND: 'Next question'
+== tap 'B' at 121 950
+== NOT FOUND: 'Next question'
+== tap 'B' at 121 950
+== tap 'See result' at 540 1699
+== shot 18-quiz-result
+== tap 'Done' at 757 842
+== shot 19-today-done
+== tap 'Practice' at 403 1794
+== shot 20-practice
+== tap 'Weekly test' at 347 920
+== shot 21-weekly-test
+== tap 'Archive' at 677 1794
+== shot 22-archive
+== tap 'Search all news' at 540 336
+== shot 23-search
+== tap 'Progress' at 953 1794
+== shot 24-progress
+== tap 'Today' at 127 1794
+== NOT FOUND: 'Settings'
+== shot 25-settings
+== shot 26-settings-2
+== NOT FOUND: 'Today'
+== 3. dark theme
+== shot 30-today-dark
+== tap 'Practice' at 403 1794
+== shot 31-practice-dark
+== 4. process death while reading (spec lost) must not crash
+== tap 'Today' at 127 1794
+== tap 'Start' at 540 1007
+== shot 40-after-process-death
+== no crash
