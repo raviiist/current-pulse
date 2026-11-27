@@ -54,6 +54,13 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             if (project.findProperty("cp.storeFile") != null) signingConfig = signingConfigs.getByName("release")
         }
+        // Same code as release (R8-minified) but installable for the emulator UI test.
+        create("qa") {
+            initWith(getByName("release"))
+            isDebuggable = true
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += listOf("release")
+        }
         debug {
             // Same key as release when available, so Google sign-in (Admin) also works on debug builds.
             if (project.findProperty("cp.storeFile") != null) signingConfig = signingConfigs.getByName("release")

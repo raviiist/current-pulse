@@ -3,7 +3,7 @@
 # and any crash to ui-shots/. Run by .github/workflows/ui-test.yml inside the Android emulator.
 set -u
 PKG=com.dhruvaxtechnologies.currentpulse
-APK=android/app/build/outputs/apk/debug/app-debug.apk
+APK=android/app/build/outputs/apk/qa/app-qa.apk
 OUT=ui-shots
 T=android/ui-test
 mkdir -p "$OUT"
