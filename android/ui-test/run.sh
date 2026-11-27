@@ -88,6 +88,7 @@ log "5. widget + notification action paths"
 adb shell am broadcast -n $PKG/.sync.ActionReceiver -a com.dhruvaxtechnologies.currentpulse.SNOOZE >/dev/null; sleep 1
 adb shell am start -W -n $PKG/.ui.MainActivity --es open weekly >/dev/null; shot 41-open-weekly 4
 
+cp "$APK" "$OUT/CurrentPulse-test.apk"   # the tested (minified, debug-signed) build, for installing by hand
 adb logcat -d > "$OUT/logcat.txt"
 adb logcat -d -b crash > "$OUT/crash.txt"
 if grep -q "FATAL EXCEPTION" "$OUT/logcat.txt" "$OUT/crash.txt"; then log "CRASH FOUND"; else log "no crash"; fi
