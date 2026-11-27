@@ -1,0 +1,42 @@
+run: https://github.com/raviiist/current-pulse/actions/runs/46065506962
+time: Fri Nov 27 20:43:19 UTC 2026
+status: success
+.......                                                                  [100%]
+7 passed in 0.12s
+
+=== pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
+
+=== rbi (Reserve Bank of India): 10 items, 8 noise
+   languages: {'en': 10}
+   - [en] RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’
+   - [en] RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026
+   - [en] Auction of State Government Securities
+   - [en] Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector 
+   text rbi-60ddd54971a1: 1704 chars, published=2026-11-28, ministry=None
+     | RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’ / The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback
+   text rbi-5e9db5424282: 1726 chars, published=2026-11-27, ministry=None
+     | Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026 / The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium ente
+
+=== un (UN News): 11 items, 0 noise
+   languages: {'en': 11}
+   - [en] 16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work
+   - [en] Putting survivors at the centre of gender-based violence services
+   - [en] ‘Come right now’: How a crisis centre in Samarkand helps women escape violence
+   - [en] Maritime trade stagnates amid geopolitical uncertainty
+   text un-2117cc9140c3: 3466 chars, published=2026-11-27, ministry=None
+     | 16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work / Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a dec
+   text un-ed44740c0a37: 3872 chars, published=2026-11-27, ministry=None
+     | Putting survivors at the centre of gender-based violence services / Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recov
+
+=== wiki (Wikipedia – Current events (CC BY-SA)): 23 items, 0 noise
+   languages: {'en': 23}
+   - [en] Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for 
+   - [en] Indonesia 's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at a
+   - [en] The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set u
+   - [en] The counting of special votes results in the National Party losing two electorate seats, including one overhan
+   text wiki-1aafa618f0b6: 239 chars, published=2026-11-27, ministry=None
+     | Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.
+   text wiki-4308a821efca: 236 chars, published=2026-11-27, ministry=None
+     | Indonesia 's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at an unauthorized gold mine in Bogor Regency , West Java , killed 13 people, citing risks of landslides and mine shaft collapses.
+
+Sources with problems: 1
