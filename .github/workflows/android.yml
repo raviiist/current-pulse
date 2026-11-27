@@ -1,0 +1,66 @@
+name: android
+
+# Builds the app on every change in android/. Always: debug APK. With the secret CP_SIGNING_PASSWORD:
+# also the signed release APK + AAB (for Play). The upload key is stored ENCRYPTED in
+# android/signing/upload.jks.enc and only this secret can open it.
+# Download from the run's "Artifacts" section (CurrentPulse-builds).
+on:
+  push:
+    paths: ["android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build
+        env:
+          CP_SIGNING_PASSWORD: ${{ secrets.CP_SIGNING_PASSWORD }}
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          export PASS=$(printf %s "$CP_SIGNING_PASSWORD" | tr -d ' \r\n')
+          if [ -z "$PASS" ]; then
+            echo "No CP_SIGNING_PASSWORD secret - building the debug APK only"
+            ./gradlew --no-daemon assembleDebug 2>&1 | tee ../build.log
+            exit 0
+          fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in signing/upload.jks.enc -out "$RUNNER_TEMP/upload.jks" -pass env:PASS 2>/dev/null \
+            || { echo "::error::CP_SIGNING_PASSWORD is wrong (cannot open signing/upload.jks.enc)" | tee ../build.log; exit 1; }
+          ./gradlew --no-daemon assembleDebug assembleRelease bundleRelease \
+            -Pcp.storeFile="$RUNNER_TEMP/upload.jks" -Pcp.storePassword="$PASS" \
+            -Pcp.keyAlias=currentpulse -Pcp.keyPassword="$PASS" 2>&1 | tee ../build.log
+        shell: bash
+      - name: Name the files
+        if: success()
+        run: |
+          V=$(grep -m1 'versionName' app/build.gradle.kts | sed 's/.*"\(.*\)".*/\1/')
+          mkdir -p ../out
+          for f in app/build/outputs/apk/debug/*.apk; do cp "$f" "../out/CurrentPulse-v$V-debug.apk"; done
+          for f in app/build/outputs/apk/release/*.apk; do [ -f "$f" ] && cp "$f" "../out/CurrentPulse-v$V-release.apk"; done
+          for f in app/build/outputs/bundle/release/*.aab; do [ -f "$f" ] && cp "$f" "../out/CurrentPulse-v$V.aab"; done
+          ls -la ../out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CurrentPulse-builds
+          path: out/*
+          if-no-files-found: warn
+      - name: Keep log (branch ci-logs)
+        if: always()
+        working-directory: .
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: bash .github/save-log.sh android build.log

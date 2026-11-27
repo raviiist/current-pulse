@@ -1,0 +1,64 @@
+# Current Pulse — where the nightly job reads news.
+#
+# HOW TO ADD A SOURCE (on GitHub: open this file > pencil icon > edit > Commit):
+#   - id:    short unique name, lower case, no spaces (e.g. isro)
+#     name:  what users see as the source (e.g. "ISRO")
+#     kind:  rss            (any RSS/Atom feed of an OFFICIAL body)
+#            pib            (Press Information Bureau feeds — already set up)
+#            wiki_current   (Wikipedia "Current events" — already set up)
+#     url:   the feed address
+#     max_age_days: 2      (optional; ignore older feed items)
+# Only add official / public-domain sources (government, RBI, UN, ISRO…). Do NOT add private
+# newspapers: their text is copyrighted.
+# After you commit, the next nightly run uses it. Problems appear in Admin › Errors.
+
+sources:
+  - id: pib
+    name: Press Information Bureau (PIB)
+    kind: pib
+    urls:
+      - https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3
+      - https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3
+    html_list: https://www.pib.gov.in/allRel.aspx
+
+  - id: rbi
+    name: Reserve Bank of India
+    kind: rss
+    url: https://www.rbi.org.in/pressreleases_rss.xml
+    max_age_days: 2
+
+  - id: un
+    name: UN News
+    kind: rss
+    url: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+    max_age_days: 2
+
+  - id: wiki
+    name: Wikipedia – Current events (CC BY-SA)
+    kind: wiki_current
+
+# Titles matching any of these are routine and never sent to the AI (case-insensitive regex).
+noise_title_patterns:
+  - "auction"
+  - "money market operations"
+  - "treasury bill"
+  - "variable rate (reverse )?repo"
+  - "standing deposit facility"
+  - "marginal standing facility"
+  - "lending facility"
+  - "liquidity adjustment"
+  - "cut-?off yield"
+  - "underwriting"
+  - "state government securities"
+  - "\\bsdl\\b"
+  - "penalty on .*(bank|nbfc|co-operative)"
+  - "imposes (monetary )?penalty"
+  - "cancels? (the )?certificate of registration"
+  - "directions under section 35a"
+  - "condol"
+  - "obituary"
+  - "tender"
+  - "e-?auction"
+  - "weekly statistical supplement"
+  - "reserve money"
+  - "sectoral deployment"

@@ -1,0 +1,201 @@
+"""Self-tests run before every nightly job (no network, no real AI)."""
+import json
+import sys
+from datetime import date
+from pathlib import Path
+
+HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE.parent))
+
+from cp.pipeline import Nightly  # noqa: E402
+from cp.publish import build_days, publish  # noqa: E402
+from cp.sources import is_noise, load_config, pib_prid  # noqa: E402
+from cp.store import LocalStore  # noqa: E402
+from cp.util import evidence_found, numbers_in, pack_date  # noqa: E402
+from cp.verify import check_item, check_question  # noqa: E402
+
+DAY = date(2026, 11, 27)
+
+PIB_TEXT = """Prime Minister's Office
+PM meets Foreign Ministers of IORA member states in New Delhi
+Posted On: 27 NOV 2026 8:03PM by PIB Delhi
+The Prime Minister met the Foreign Ministers and heads of delegations of the 23 member states of the
+Indian Ocean Rim Association (IORA) in New Delhi today. India is the Chair of IORA for 2025-27.
+The Prime Minister said that the Indian Ocean connects 2.7 billion people.
+(Release ID: 2342836)"""
+
+RSS = f"""<?xml version="1.0"?><rss><channel><title>PIB</title>
+<item><title>PM meets Foreign Ministers of IORA member states in New Delhi</title>
+<link>https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342836</link></item>
+<item><title>Money Market Operations as on November 26, 2026</title>
+<link>https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342999</link></item>
+</channel></rss>"""
+
+
+class Resp:
+    def __init__(self, text, status=200):
+        self.text, self.status_code = text, status
+        self.content = text.encode()
+
+    def json(self):
+        return json.loads(self.text)
+
+
+class FakeFetcher:
+    def get(self, url, tries=3):
+        if "RssMain" in url and "Lang=1" in url:
+            return Resp(RSS)
+        if "PressReleaseIframePage" in url and "2342836" in url:
+            return Resp("<html><body>" + PIB_TEXT.replace("\n", "<br>\n") + "</body></html>")
+        raise IOError(f"{url} -> HTTP 404")
+
+
+GOOD_WRITE = {
+    "id": "pib-2342836", "keep": True, "category": "international", "tags": ["IORA", "Indian Ocean"],
+    "en": {"title": "PM meets IORA Foreign Ministers in New Delhi",
+           "bullets": ["PM met Foreign Ministers of the 23 IORA member states in New Delhi.",
+                       "India is the Chair of IORA for 2025-27.",
+                       "The Indian Ocean connects 2.7 billion people, the PM said."],
+           "angle": "GS-II: regional groupings.",
+           "facts": [{"k": "IORA members", "v": "23",
+                      "evidence": "heads of delegations of the 23 member states of the Indian Ocean Rim Association"},
+                     {"k": "Made up", "v": "x", "evidence": "This sentence is not in the source at all"}],
+           "background": "IORA was set up in 1997."},
+    "hi": {"title": "प्रधानमंत्री ने आईओआरए विदेश मंत्रियों से मुलाकात की",
+           "bullets": ["प्रधानमंत्री ने 23 सदस्य देशों के विदेश मंत्रियों से मुलाकात की।",
+                       "भारत 2025-27 के लिए आईओआरए का अध्यक्ष है।"],
+           "angle": "जीएस-II", "facts": [{"k": "सदस्य", "v": "23"}, {"k": "x", "v": "y"}], "background": None},
+    "questions": [
+        {"en": {"q": "In November 2026, India hosted Foreign Ministers of how many IORA member states?",
+                "options": ["21", "23", "25", "27"], "explain": "IORA has 23 member states."},
+         "hi": {"q": "नवंबर 2026 में भारत ने आईओआरए के कितने सदस्य देशों के विदेश मंत्रियों की मेजबानी की?",
+                "options": ["21", "23", "25", "27"], "explain": "23"},
+         "answer": 1, "difficulty": "easy",
+         "evidence": "the 23 member states of the Indian Ocean Rim Association (IORA)"},
+        {"en": {"q": "Which country is the Chair of IORA for 2025-27?",
+                "options": ["India", "Australia", "None of the above", "South Africa"], "explain": "-"},
+         "answer": 0, "evidence": "India is the Chair of IORA for 2025-27."},
+    ],
+    "confidence": 0.9,
+}
+
+
+class FakeGemini:
+    calls = 0
+    available = True
+    calls_by_model = {}
+
+    def __init__(self, verify_answer=1):
+        self.verify_answer = verify_answer
+
+    def triage(self, briefs, recent, n):
+        assert all("Money Market" not in b["title"] for b in briefs), "noise must be filtered before AI"
+        return [{"id": b["id"], "category": "international", "exams": ["upsc"], "importance": 0.8} for b in briefs]
+
+    def write(self, docs, q_per_item="1 or 2"):
+        assert "23 member states" in docs[0]["text"]
+        return [json.loads(json.dumps(GOOD_WRITE))]
+
+    def verify(self, docs, items, questions):
+        return {"answers": [{"qid": q["id"], "answer": self.verify_answer} for q in questions],
+                "items": [{"id": it["id"], "summary_ok": True, "background_ok": True} for it in items]}
+
+
+def cfg():
+    c = load_config(HERE.parent / "config" / "sources.yaml")
+    c["sources"] = [s for s in c["sources"] if s["id"] == "pib"]
+    c["sources"][0]["urls"] = c["sources"][0]["urls"][:1]
+    return c
+
+
+def test_config_loads():
+    c = load_config(HERE.parent / "config" / "sources.yaml")
+    assert {s["id"] for s in c["sources"]} >= {"pib", "rbi"}
+    assert is_noise("Result of the 3-day Variable Rate Repo (VRR) auction", c["noise_title_patterns"])
+    assert not is_noise("Cabinet approves National Critical Mineral Mission", c["noise_title_patterns"])
+
+
+def test_helpers():
+    assert pib_prid("https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342918") == "2342918"
+    assert evidence_found("India is the Chair of IORA for 2025–27", PIB_TEXT)   # en-dash vs hyphen
+    assert not evidence_found("India is the Chair of SAARC for 2025-27", PIB_TEXT)
+    assert numbers_in("₹1,200 crore and 2.7 billion, 5 items") == {"1200", "2.7"}
+    assert str(pack_date()) <= str(date.today())
+
+
+def test_check_item_and_questions():
+    cand = {"id": "pib-2342836", "source": "PIB", "url": "u", "text": PIB_TEXT, "importance": 0.8}
+    item, qs, probs = check_item(json.loads(json.dumps(GOOD_WRITE)), cand)
+    assert item and item["en"]["facts"] == [{"k": "IORA members", "v": "23"}]
+    assert len(item["hi"]["facts"]) == 1
+    assert [q["answer"] for q in qs] == [1]          # 2nd question uses "None of the above"
+    assert any("fact(s) removed" in p for p in probs)
+    bad = dict(GOOD_WRITE["questions"][0], answer=0)  # "21" is not in the source
+    q, why = check_question(bad, "x", 0, PIB_TEXT)
+    assert q is None and "numbers" in why
+    w = json.loads(json.dumps(GOOD_WRITE))
+    w["en"]["bullets"][0] = "PM met ministers of 31 states."
+    _, _, probs = check_item(w, cand)
+    assert any(p.startswith("REVIEW: numbers") for p in probs)
+
+
+def test_nightly_and_publish(tmp_path):
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+    st = Nightly(store, cfg(), FakeGemini(), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert st.noise == 1 and st.published_items == 1 and st.published_questions == 1, st
+    pack = json.loads((data / "days" / "2026-11-27.json").read_text())
+    assert pack["items"][0]["source"]["published"] == "2026-11-27"
+    assert pack["items"][0]["source"]["name"].endswith("Prime Minister's Office")
+    # A second run the same night adds nothing (already seen).
+    st2 = Nightly(store, cfg(), FakeGemini(), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert st2.new == 0
+    # Admin hides the question -> publish drops it, item stays.
+    store.overrides["pib-2342836-q1"] = {"hidden": True}
+    out = tmp_path / "site"
+    site = tmp_path / "pages"
+    site.mkdir()
+    (site / "index.html").write_text("hi")
+    import cp.publish as pub
+    pub.previous_index = lambda base: None
+    meta = publish(store, data, out, site, "https://example.invalid")
+    assert meta["latest"] == "2026-11-27" and meta["items"] == 1 and meta["questions"] == 0
+    day = json.loads((out / "feed/v1/days/2026-11-27.json").read_text())
+    assert "evidence" not in json.dumps(day) and day["items"][0]["rank"] == 1
+    assert (out / "index.html").exists()
+
+
+def test_blind_check_drops_wrong_question(tmp_path):
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+    st = Nightly(store, cfg(), FakeGemini(verify_answer=2), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert st.published_items == 1 and st.published_questions == 0
+
+
+def test_source_failure_flagged(tmp_path):
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+
+    class Dead:
+        def get(self, url, tries=3):
+            raise IOError("down")
+    for _ in range(2):
+        Nightly(store, cfg(), FakeGemini(), data, fetcher=Dead()).run(day=DAY)
+    codes = {e["code"] for e in store.errors.values()}
+    assert {"SOURCE_FAILED", "ALL_SOURCES_FAILED"} <= codes
+
+
+def test_review_and_approve(tmp_path):
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+
+    class LowConf(FakeGemini):
+        def write(self, docs, q_per_item="1 or 2"):
+            w = json.loads(json.dumps(GOOD_WRITE))
+            w["confidence"] = 0.3
+            return [w]
+    st = Nightly(store, cfg(), LowConf(), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert st.held_for_review == 1 and st.published_items == 0
+    store.review["pib-2342836"]["status"] = "approved"
+    days = build_days(data, {}, store.review_docs("approved"), set())
+    assert days["2026-11-27"]["items"][0]["id"] == "pib-2342836"

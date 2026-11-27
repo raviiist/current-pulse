@@ -1,0 +1,71 @@
+name: nightly
+
+# Every night ~23:11 IST: read today's official press releases, write the digest + questions with AI,
+# check everything, save data/days/<date>.json and publish. Problems go to Admin › Errors in the app.
+# The Oracle server's cron starts this on time; GitHub's own schedule below is only a late backup.
+on:
+  schedule:
+    - cron: "11 18 * * *"        # 18:11 UTC = 23:41 IST (backup; the Oracle cron fires at 23:11 IST)
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Optional day YYYY-MM-DD (blank = today)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    # Default: GitHub's own servers (PIB/RBI answer them). Set repository variable RUNNER to
+    # "self-hosted" to use the India server instead.
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 60
+    env:
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      AI_MAX_CALLS: ${{ vars.AI_MAX_CALLS || '60' }}
+      RUN_EVENT: ${{ github.event_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          python3 -m venv "$HOME/.cp-venv"
+          "$HOME/.cp-venv/bin/pip" install -q --upgrade pip
+          "$HOME/.cp-venv/bin/pip" install -q -r server/requirements.txt pytest
+          echo "$HOME/.cp-venv/bin" >> "$GITHUB_PATH"
+      - name: Self-test
+        run: python -m pytest -q server/tests
+      - name: Digest
+        run: |
+          set -o pipefail
+          python server/run_nightly.py ${{ inputs.day && format('--day {0}', inputs.day) || '' }} 2>&1 | tee nightly.log
+      - name: Save data to the repo
+        run: |
+          git config user.name "current-pulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no data change"; exit 0; fi
+          git commit -qm "data: nightly $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          echo "::error::could not push data"; exit 1
+      - name: Report failure to Admin tab
+        if: failure()
+        run: python server/report_failure.py nightly || true
+      - name: Keep log (branch ci-logs)
+        if: always()
+        run: bash .github/save-log.sh nightly nightly.log
+
+  publish:
+    needs: digest
+    if: always()
+    uses: ./.github/workflows/publish.yml
+    secrets: inherit
