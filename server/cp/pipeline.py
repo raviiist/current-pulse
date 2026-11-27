@@ -265,6 +265,8 @@ class Nightly:
                     new_items.append(item)
                     new_qs += good_qs
 
+        if not quota_hit and self.gem.available:
+            self.store.resolve("AI_QUOTA")
         # don't mark retry items as seen, so they're tried again tomorrow
         for c in fresh:
             if not c.extra.get("retry"):
@@ -305,6 +307,13 @@ class Nightly:
         elif ai_ok and n < mins:
             self.store.flag("LOW_CONTENT", f"Only {n} item(s) for {st.day}.", severity="warning", ref=st.day,
                             run_url=self.run_url, hint="Normal on holidays. If frequent, check Review.")
+        elif ai_ok:
+            # A good day closes the content warnings of the past week (they were about quiet days).
+            for i in range(0, 8):
+                ref = (day - timedelta(days=i)).isoformat()
+                if i or n >= mins:
+                    self.store.resolve("LOW_CONTENT", ref=ref)
+                    self.store.resolve("NO_CONTENT", ref=ref)
         self.store.set_status("nightly", {
             "last_run": iso(now_utc()), "state": "ok" if ai_ok else "ai_failed", "day": st.day,
             "items": n, "questions": len(pack["questions"]), "stats": {k: v for k, v in st.__dict__.items()

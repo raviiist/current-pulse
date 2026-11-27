@@ -269,6 +269,7 @@ private fun SessionCard(app: CurrentPulseApp, nav: NavController, pack: DayPack)
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(MaterialTheme.colorScheme.surface).padding(20.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 ProgressRing(if (items.isEmpty()) 0f else if (dp?.sessionDone == true) 1f else read / items.size.toFloat(),
+                             color = if (dp?.sessionDone == true) MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.secondary,
                              track = MaterialTheme.colorScheme.surfaceVariant) {
                     if (dp?.sessionDone == true) Icon(Icons.Outlined.CheckCircle, null, tint = MaterialTheme.colorScheme.tertiary)
                     else Text("$read/${items.size}", style = MaterialTheme.typography.labelLarge)

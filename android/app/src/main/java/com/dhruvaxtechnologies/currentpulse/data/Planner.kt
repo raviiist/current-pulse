@@ -50,8 +50,9 @@ object Planner {
         val qs = lib.days.filter { !it.localDate.isBefore(from) && !it.localDate.isAfter(to) }.flatMap { it.questions }
         if (qs.size < 5) return null
         val pick = qs.shuffled(Random(from.toEpochDay())).take(20)
-        val title = "Weekly test · ${from.dayOfMonth} ${from.month.name.take(3).lowercase().replaceFirstChar { it.uppercase() }}" +
-            " – ${to.dayOfMonth} ${to.month.name.take(3).lowercase().replaceFirstChar { it.uppercase() }}"
+        val mon = { d: LocalDate -> d.month.name.take(3).lowercase().replaceFirstChar { it.uppercase() } }
+        val title = if (from.month == to.month) "Week ${from.dayOfMonth}–${to.dayOfMonth} ${mon(to)}"
+                    else "Week ${from.dayOfMonth} ${mon(from)}–${to.dayOfMonth} ${mon(to)}"
         return TestSpec("weekly", title, pick, minutes = pick.size)
     }
 
@@ -59,7 +60,7 @@ object Planner {
         val qs = lib.days.filter { YearMonth.from(it.localDate) == ym }.flatMap { it.questions }
         if (qs.size < 10) return null
         val pick = qs.shuffled(Random(ym.year * 100L + ym.monthValue)).take(50)
-        val title = "Monthly test · ${ym.month.name.lowercase().replaceFirstChar { it.uppercase() }} ${ym.year}"
+        val title = "${ym.month.name.lowercase().replaceFirstChar { it.uppercase() }} ${ym.year} test"
         return TestSpec("monthly", title, pick, minutes = (pick.size * 0.8).toInt().coerceAtLeast(5))
     }
 
