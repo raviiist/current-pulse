@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "date": "2026-11-26",
+ "items": [
+  {
+   "id": "pib-2342918",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "Press Information Bureau (PIB) · Ministry of Women and Child Development",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342918",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "'Navya 2.0' to be launched jointly in Haridwar",
+    "bullets": [
+     "The Ministries of Women and Child Development and Skill Development and Entrepreneurship will launch 'Navya 2.0'.",
+     "The launch is planned in Haridwar on November 28, 2026."
+    ],
+    "angle": "Schemes: skilling for adolescent girls and women.",
+    "facts": [
+     {
+      "k": "Launch place",
+      "v": "Haridwar"
+     }
+    ],
+    "background": null
+   },
+   "rank": 1
+  },
+  {
+   "id": "un-ed44740c0a37",
+   "category": "social",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UN: put survivors at the centre of gender-based violence services",
+    "bullets": [
+     "UN News highlights how support services can shape survivors' recovery from gender-based violence.",
+     "Reaching out for help can be an enormous step for survivors."
+    ],
+    "angle": "GS-I/II: social issues, women.",
+    "facts": [
+     {
+      "k": "Theme",
+      "v": "Survivor-centred GBV services"
+     }
+    ],
+    "background": null
+   },
+   "rank": 2
+  }
+ ],
+ "questions": [
+  {
+   "id": "pib-2342918-q1",
+   "item": "pib-2342918",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "'Navya 2.0' is a joint initiative of the Ministry of Women and Child Development and which other ministry?",
+    "options": [
+     "Ministry of Education",
+     "Ministry of Skill Development and Entrepreneurship",
+     "Ministry of Home Affairs",
+     "Ministry of Culture"
+    ],
+    "explain": "It is a joint initiative with the Ministry of Skill Development and Entrepreneurship."
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="onboarded" value="true" />
+    <boolean name="disclaimer" value="true" />
+    <string name="lang">both</string>
+    <set name="exams"><string>banking</string><string>upsc</string></set>
+    <int name="newsGoal" value="5" />
+    <int name="quizGoal" value="5" />
+    <boolean name="remOn" value="true" />
+</map>

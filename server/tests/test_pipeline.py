@@ -217,3 +217,12 @@ def test_hindi_numbers_checked():
     w["hi"]["bullets"][0] = "प्रधानमंत्री ने 32 सदस्य देशों के विदेश मंत्रियों से मुलाकात की।"
     item, _, probs = check_item(w, cand)
     assert "hi" not in item and any("Hindi version has numbers" in p for p in probs)
+
+
+def test_pib_text_when_title_differs():
+    from cp.sources import Candidate, read_full_text
+    c = Candidate(uid="pib-2342836", source_id="pib", source_name="PIB", title="PM meets IORA ministers (different wording)",
+                  url="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342836")
+    read_full_text(c, FakeFetcher())
+    assert c.published == "2026-11-27" and c.ministry == "Prime Minister's Office"
+    assert c.text.startswith("Prime Minister's Office") and "Release ID" not in c.text

@@ -254,14 +254,23 @@ def read_full_text(c: Candidate, f: Fetcher, max_chars: int = 9000) -> None:
             except ValueError:
                 pass
         # Ministry = the line just above the title (PIB layout), when we can find the title.
-        key = c.title[:40]
-        start = 0
+        key = norm_space(c.title)[:40]
+        start = None
         for i, ln in enumerate(lines):
             if key and key in ln:
                 start = i
                 if i > 0 and len(lines[i - 1]) < 90:
                     c.ministry = lines[i - 1]
                 break
+        if start is None:
+            # Title written differently on the page: start just above the "Posted On" line instead.
+            start = 0
+            for i, ln in enumerate(lines):
+                if _DATE_LINE.search(ln):
+                    start = max(0, i - 2)
+                    if i >= 2 and len(lines[i - 2]) < 90:
+                        c.ministry = lines[i - 2]
+                    break
         body = "\n".join(lines[start:])
         for mk in _END_MARKERS:
             j = body.find(mk)

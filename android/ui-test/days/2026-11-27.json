@@ -1,0 +1,361 @@
+{
+ "schema": 1,
+ "date": "2026-11-27",
+ "items": [
+  {
+   "id": "pib-2342836",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "Press Information Bureau (PIB) · Prime Minister's Office",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342836",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "PM meets Foreign Ministers of IORA member states in New Delhi",
+    "bullets": [
+     "The Prime Minister met Foreign Ministers and heads of delegations of IORA member states in New Delhi.",
+     "IORA is the Indian Ocean Rim Association, a regional grouping of countries on the Indian Ocean."
+    ],
+    "angle": "GS-II: regional groupings and India's maritime diplomacy.",
+    "facts": [
+     {
+      "k": "Grouping",
+      "v": "Indian Ocean Rim Association (IORA)"
+     },
+     {
+      "k": "Venue",
+      "v": "New Delhi"
+     }
+    ],
+    "background": null
+   },
+   "hi": {
+    "title": "प्रधानमंत्री ने नई दिल्ली में आईओआरए सदस्य देशों के विदेश मंत्रियों से मुलाकात की",
+    "bullets": [
+     "प्रधानमंत्री ने नई दिल्ली में आईओआरए सदस्य देशों के विदेश मंत्रियों और प्रतिनिधिमंडल प्रमुखों से मुलाकात की।",
+     "आईओआरए हिंद महासागर रिम एसोसिएशन है।"
+    ],
+    "angle": "परीक्षा: GS-II: regional groupings and India's maritime diplomacy.",
+    "facts": [
+     {
+      "k": "Grouping",
+      "v": "Indian Ocean Rim Association (IORA)"
+     },
+     {
+      "k": "Venue",
+      "v": "New Delhi"
+     }
+    ],
+    "background": null
+   },
+   "rank": 1
+  },
+  {
+   "id": "rbi-60ddd54971a1",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "ssc",
+    "upsc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "RBI issues amendment directions on 'suspected money mule accounts'",
+    "bullets": [
+     "RBI issued amendment directions on 'Suspected Money Mule Accounts' to prevent cyber-enabled financial frauds.",
+     "The draft KYC Amendment Directions, 2026 had been issued on September 11, 2026 for feedback."
+    ],
+    "angle": "Banking awareness: KYC rules and cyber fraud.",
+    "facts": [
+     {
+      "k": "Issued by",
+      "v": "Reserve Bank of India"
+     },
+     {
+      "k": "Draft issued",
+      "v": "11 Sep 2026"
+     }
+    ],
+    "background": null
+   },
+   "hi": {
+    "title": "आरबीआई ने 'संदिग्ध मनी म्यूल खातों' पर संशोधन निर्देश जारी किए",
+    "bullets": [
+     "आरबीआई ने साइबर वित्तीय धोखाधड़ी रोकने के लिए 'संदिग्ध मनी म्यूल खातों' पर संशोधन निर्देश जारी किए।",
+     "केवाईसी संशोधन निर्देश, 2026 का मसौदा 11 सितंबर 2026 को जारी हुआ था।"
+    ],
+    "angle": "परीक्षा: Banking awareness: KYC rules and cyber fraud.",
+    "facts": [
+     {
+      "k": "Issued by",
+      "v": "Reserve Bank of India"
+     },
+     {
+      "k": "Draft issued",
+      "v": "11 Sep 2026"
+     }
+    ],
+    "background": null
+   },
+   "rank": 2
+  },
+  {
+   "id": "rbi-5e9db5424282",
+   "category": "economy",
+   "exams": [
+    "banking"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "31st meeting of RBI's Standing Advisory Committee on MSME credit held in Kolkata",
+    "bullets": [
+     "The 31st meeting of the Standing Advisory Committee (SAC) reviewed the flow of credit to the MSME sector.",
+     "The meeting was held in Kolkata on November 27, 2026."
+    ],
+    "angle": "Economy: MSME credit and RBI committees.",
+    "facts": [
+     {
+      "k": "Meeting",
+      "v": "31st SAC meeting"
+     },
+     {
+      "k": "Place",
+      "v": "Kolkata"
+     }
+    ],
+    "background": "MSME stands for Micro, Small and Medium Enterprises."
+   },
+   "rank": 3
+  },
+  {
+   "id": "pib-2342839",
+   "category": "social",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "Press Information Bureau (PIB) · Ministry of Health and Family Welfare",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342839",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "Union Health Secretary inaugurates advanced spectral CT facility at NIMHANS, Bengaluru",
+    "bullets": [
+     "An advanced spectral CT facility was inaugurated at NIMHANS, Bengaluru.",
+     "Mental health and brain health initiatives were also reviewed."
+    ],
+    "angle": "GS-II: health infrastructure.",
+    "facts": [
+     {
+      "k": "Institute",
+      "v": "NIMHANS, Bengaluru"
+     }
+    ],
+    "background": null
+   },
+   "rank": 4
+  },
+  {
+   "id": "un-2117cc9140c3",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UNHCR warns deep funding cuts are weakening protection work",
+    "bullets": [
+     "UNHCR warned that serious funding cuts are weakening protection for refugee and stateless women and girls.",
+     "The warning came during the 16 Days of Activism against gender-based violence."
+    ],
+    "angle": "GS-II: international organisations (UNHCR).",
+    "facts": [
+     {
+      "k": "Agency",
+      "v": "UNHCR"
+     },
+     {
+      "k": "Campaign",
+      "v": "16 Days of Activism"
+     }
+    ],
+    "background": null
+   },
+   "rank": 5
+  },
+  {
+   "id": "wiki-4308a821efca",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Indonesia ends search for 14 missing miners in Bogor Regency, West Java",
+    "bullets": [
+     "Indonesia's National Search and Rescue Agency ended the search for 14 missing miners.",
+     "Flooding at an unauthorised gold mine in Bogor Regency, West Java killed 13 people."
+    ],
+    "angle": "Disaster management: mining safety.",
+    "facts": [
+     {
+      "k": "Place",
+      "v": "Bogor Regency, West Java"
+     }
+    ],
+    "background": null
+   },
+   "rank": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "pib-2342836-q1",
+   "item": "pib-2342836",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In November 2026, the Prime Minister met Foreign Ministers of which grouping's member states in New Delhi?",
+    "options": [
+     "IORA",
+     "SAARC",
+     "BIMSTEC",
+     "ASEAN"
+    ],
+    "explain": "They were Foreign Ministers of IORA (Indian Ocean Rim Association) member states."
+   },
+   "hi": {
+    "q": "नवंबर 2026 में प्रधानमंत्री ने नई दिल्ली में किस समूह के सदस्य देशों के विदेश मंत्रियों से मुलाकात की?",
+    "options": [
+     "IORA",
+     "SAARC",
+     "BIMSTEC",
+     "ASEAN"
+    ],
+    "explain": "They were Foreign Ministers of IORA (Indian Ocean Rim Association) member states."
+   }
+  },
+  {
+   "id": "rbi-60ddd54971a1-q1",
+   "item": "rbi-60ddd54971a1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "RBI's November 2026 amendment directions on 'money mule accounts' aim to prevent what?",
+    "options": [
+     "Cyber-enabled financial frauds",
+     "Inflation",
+     "Currency counterfeiting",
+     "Gold smuggling"
+    ],
+    "explain": "The directions are meant to prevent cyber-enabled financial frauds."
+   }
+  },
+  {
+   "id": "rbi-5e9db5424282-q1",
+   "item": "rbi-5e9db5424282",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the 31st meeting of RBI's Standing Advisory Committee on MSME credit held?",
+    "options": [
+     "Mumbai",
+     "Kolkata",
+     "Chennai",
+     "New Delhi"
+    ],
+    "explain": "It was held in Kolkata on November 27, 2026."
+   }
+  },
+  {
+   "id": "pib-2342839-q1",
+   "item": "pib-2342839",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "An advanced spectral CT facility was inaugurated in November 2026 at which institute?",
+    "options": [
+     "AIIMS New Delhi",
+     "PGIMER Chandigarh",
+     "NIMHANS Bengaluru",
+     "JIPMER Puducherry"
+    ],
+    "explain": "The facility is at NIMHANS, Bengaluru."
+   }
+  },
+  {
+   "id": "un-2117cc9140c3-q1",
+   "item": "un-2117cc9140c3",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which UN agency warned in November 2026 that funding cuts are weakening protection work for refugee women and girls?",
+    "options": [
+     "UNICEF",
+     "UNHCR",
+     "WHO",
+     "UNDP"
+    ],
+    "explain": "UNHCR is the UN Refugee Agency."
+   }
+  },
+  {
+   "id": "wiki-4308a821efca-q1",
+   "item": "wiki-4308a821efca",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "The November 2026 gold-mine flooding that killed 13 people happened in which country?",
+    "options": [
+     "Philippines",
+     "Malaysia",
+     "Indonesia",
+     "Vietnam"
+    ],
+    "explain": "It happened in Bogor Regency, West Java, Indonesia."
+   }
+  }
+ ]
+}
