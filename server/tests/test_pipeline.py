@@ -199,3 +199,21 @@ def test_review_and_approve(tmp_path):
     store.review["pib-2342836"]["status"] = "approved"
     days = build_days(data, {}, store.review_docs("approved"), set())
     assert days["2026-11-27"]["items"][0]["id"] == "pib-2342836"
+
+
+def test_hindi_option_order_checked():
+    q = json.loads(json.dumps(GOOD_WRITE["questions"][0]))
+    q["hi"]["options"] = ["23", "21", "25", "27"]          # swapped -> Hindi dropped, English kept
+    out, why = check_question(q, "x", 0, PIB_TEXT)
+    assert out and "hi" not in out
+    q["hi"]["options"] = ["21", "23", "25", "27"]
+    out, _ = check_question(q, "x", 0, PIB_TEXT)
+    assert out["hi"]["options"][1] == "23"
+
+
+def test_hindi_numbers_checked():
+    cand = {"id": "pib-2342836", "source": "PIB", "url": "u", "text": PIB_TEXT}
+    w = json.loads(json.dumps(GOOD_WRITE))
+    w["hi"]["bullets"][0] = "प्रधानमंत्री ने 32 सदस्य देशों के विदेश मंत्रियों से मुलाकात की।"
+    item, _, probs = check_item(w, cand)
+    assert "hi" not in item and any("Hindi version has numbers" in p for p in probs)

@@ -26,24 +26,36 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      has_days: ${{ steps.days.outputs.has_days }}
     env:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main          # always the newest data (also when called right after the nightly push)
+      - id: days
+        # Nothing to publish before the first nightly digest exists (also avoids hourly failures before
+        # GitHub Pages is switched on).
+        run: |
+          if ls data/days/*.json >/dev/null 2>&1; then echo "has_days=true" >> "$GITHUB_OUTPUT"
+          else echo "has_days=false" >> "$GITHUB_OUTPUT"; echo "::notice::No digest yet - nothing to publish"; fi
       - uses: actions/setup-python@v5
+        if: steps.days.outputs.has_days == 'true'
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: server/requirements.txt
       - run: pip install -r server/requirements.txt
+        if: steps.days.outputs.has_days == 'true'
       - name: Build feed
+        if: steps.days.outputs.has_days == 'true'
         run: >
           python server/run_publish.py --out _site
           --feed-base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
           ${{ inputs.force && '--force' || '' }}
       - uses: actions/upload-pages-artifact@v3
+        if: steps.days.outputs.has_days == 'true'
         with:
           path: _site
       - name: Report failure to Admin tab
@@ -52,6 +64,7 @@ jobs:
 
   deploy:
     needs: build
+    if: needs.build.outputs.has_days == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

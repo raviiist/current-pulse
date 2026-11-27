@@ -97,7 +97,10 @@ def check_question(q: dict, item_id: str, idx: int, source: str) -> tuple[dict |
     }
     hopts = [_s(o, MAX["option"]) for o in (hi.get("options") or [])]
     if hi.get("q") and len(hopts) == 4 and all(hopts) and devanagari_ratio(hi.get("q")) > 0.4:
-        out["hi"] = {"q": _s(hi.get("q"), MAX["q"]), "options": hopts, "explain": _s(hi.get("explain"), MAX["explain"])}
+        # The Hindi options must be in the SAME order as English: numbers in each pair must match.
+        same_order = all(numbers_in(e) == numbers_in(h) for e, h in zip(opts, hopts))
+        if same_order and len({norm_for_match(o) for o in hopts}) == 4:
+            out["hi"] = {"q": _s(hi.get("q"), MAX["q"]), "options": hopts, "explain": _s(hi.get("explain"), MAX["explain"])}
     return out, None
 
 
@@ -113,6 +116,9 @@ def check_item(ai: dict, cand: dict) -> tuple[dict | None, list[dict], list[str]
     hi = _lang_block(ai.get("hi"), hindi=True)
     if not hi:
         problems.append("Hindi version missing (shown in English only)")
+    elif _numbers_ok(" ".join([hi["title"]] + hi["bullets"] + [x["v"] for x in hi["facts"]]), source):
+        problems.append("Hindi version has numbers not in the source (shown in English only)")
+        hi = None
     cat = ai.get("category") if ai.get("category") in CATEGORIES else None
     if not cat:
         problems.append(f"unknown category {ai.get('category')!r} (set to 'polity')")

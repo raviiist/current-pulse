@@ -12,7 +12,27 @@ from cp.sources import Fetcher, collect, is_noise, load_config, read_full_text  
 from cp.util import pack_date  # noqa: E402
 
 
+def probe_pib():
+    """Which address / identification does PIB answer from this runner? (diagnostics)"""
+    import requests
+    uas = {
+        "bot": "Mozilla/5.0 (compatible; CurrentPulseBot/1.0; +https://github.com/raviiist/current-pulse)",
+        "browser+bot": ("Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile "
+                        "Safari/537.36 CurrentPulseBot/1.0 (+https://github.com/raviiist/current-pulse)"),
+    }
+    for host in ("https://www.pib.gov.in", "https://pib.gov.in"):
+        for name, ua in uas.items():
+            url = f"{host}/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+            try:
+                r = requests.get(url, headers={"User-Agent": ua, "Accept-Language": "en-IN,en;q=0.8"}, timeout=30)
+                print(f"   probe {host} [{name}] -> {r.status_code} {len(r.content)} bytes {r.text[:80]!r}")
+            except Exception as e:  # noqa: BLE001
+                print(f"   probe {host} [{name}] -> {type(e).__name__}")
+
+
 def main():
+    print("PIB probe:")
+    probe_pib()
     cfg = load_config(HERE / "config" / "sources.yaml")
     f = Fetcher(sleep=0.5)
     day = pack_date()
