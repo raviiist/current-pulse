@@ -56,11 +56,11 @@ object Scheduler {
     }
 
     /** (Re)plans the next daily reminder at the user's time. Call after settings change and after each reminder. */
-    fun scheduleReminder(context: Context, hour: Int, minute: Int) {
+    fun scheduleReminder(context: Context, hour: Int, minute: Int, policy: ExistingWorkPolicy = ExistingWorkPolicy.REPLACE) {
         val req = OneTimeWorkRequestBuilder<ReminderWorker>()
             .setInitialDelay(delayUntil(LocalTime.of(hour, minute)))
             .build()
-        WorkManager.getInstance(context).enqueueUniqueWork(REMIND, ExistingWorkPolicy.REPLACE, req)
+        WorkManager.getInstance(context).enqueueUniqueWork(REMIND, policy, req)
     }
 
     fun cancelReminder(context: Context) = WorkManager.getInstance(context).cancelUniqueWork(REMIND)
@@ -105,13 +105,22 @@ class ReminderWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(c
         val app = applicationContext as CurrentPulseApp
         val s = app.prefs.settings.value
         val isSnooze = inputData.getBoolean("snooze", false)
-        if (!isSnooze) Scheduler.scheduleReminder(applicationContext, s.reminderHour, s.reminderMinute)   // plan tomorrow first
-        if (!s.onboarded || !s.remindersOn) return Result.success()
+        try {
+            remind(app, s, isSnooze)
+        } finally {
+            // Plan tomorrow's reminder last: replacing this unique work while it runs would cancel it.
+            if (!isSnooze && s.remindersOn) Scheduler.scheduleReminder(applicationContext, s.reminderHour, s.reminderMinute)
+        }
+        return Result.success()
+    }
+
+    private suspend fun remind(app: CurrentPulseApp, s: com.dhruvaxtechnologies.currentpulse.data.Settings, isSnooze: Boolean) {
+        if (!s.onboarded || !s.remindersOn) return
         if (app.repo.library.value.days.isEmpty()) app.repo.loadLocal()
         // Try a quick refresh so the reminder talks about the newest day.
         if (System.currentTimeMillis() - app.prefs.lastSyncOk > 6 * 3_600_000L) app.repo.refresh()
         val lib = app.repo.library.value
-        val latest = lib.latest ?: return Result.success()
+        val latest = lib.latest ?: return
         val today = LocalDate.now().toString()
         val dp = app.progress.day(latest.date)
         val snoozed = !isSnooze && System.currentTimeMillis() < app.prefs.snoozeUntil
@@ -137,6 +146,5 @@ class ReminderWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(c
                 app.prefs.lastWeeklyNotice = wk
             }
         }
-        return Result.success()
     }
 }

@@ -95,7 +95,8 @@ class CurrentPulseApp : Application() {
             Scheduler.scheduleSync(this@CurrentPulseApp, s.wifiOnly)
             reporter.report("APP_WORK_MISSING", "Background download job was '$state'; re-scheduled.", "info", minGapHours = 72)
         }
-        if (s.remindersOn) Scheduler.scheduleReminder(this@CurrentPulseApp, s.reminderHour, s.reminderMinute)
+        if (s.remindersOn) Scheduler.scheduleReminder(this@CurrentPulseApp, s.reminderHour, s.reminderMinute,
+            androidx.work.ExistingWorkPolicy.KEEP)
         val ok = prefs.lastSyncOk
         if (ok > 0 && now - ok > 72 * 3_600_000L) {
             reporter.report("APP_SYNC_STALE", "No successful download for ${(now - ok) / 3_600_000L} h " +
