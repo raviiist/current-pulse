@@ -58,10 +58,10 @@
 == tap 'Progress' at 953 1794
 == shot 24-progress
 == tap 'Today' at 127 1794
-== tap 'Settings' at 996 147
+== NOT FOUND: 'Settings'
 == shot 25-settings
 == shot 26-settings-2
-== tap 'Today' at 127 1794
+== NOT FOUND: 'Today'
 == 3. dark theme
 == shot 30-today-dark
 == tap 'Practice' at 403 1794
