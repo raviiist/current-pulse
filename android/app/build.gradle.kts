@@ -102,6 +102,7 @@ dependencies {
     implementation("com.google.firebase:firebase-firestore")
 
     implementation("com.android.billingclient:billing-ktx:8.0.0")
+    implementation("com.google.android.play:review-ktx:2.0.2")
     implementation("androidx.credentials:credentials:1.5.0")
     implementation("androidx.credentials:credentials-play-services-auth:1.5.0")
     implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")

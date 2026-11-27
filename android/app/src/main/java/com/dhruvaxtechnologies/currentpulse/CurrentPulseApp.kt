@@ -18,6 +18,9 @@ import com.dhruvaxtechnologies.currentpulse.sync.Scheduler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.FlowPreview
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.launch
 
 /** What the reader / quiz screens should show next (set just before navigating). */
@@ -43,6 +46,7 @@ class CurrentPulseApp : Application() {
     /** Trial running, app bought, or the developer signed in. Today's news is always free. */
     fun fullAccess(): Boolean = billing.unlocked.value || billing.trialActive || admin.isAdmin()
 
+    @OptIn(FlowPreview::class)
     override fun onCreate() {
         super.onCreate()
         prefs = Prefs(this)
@@ -62,6 +66,12 @@ class CurrentPulseApp : Application() {
             repo.loadLocal()
             reporter.sendPendingCrash()
             reporter.flush()
+        }
+        // Keep the home-screen widget in step with new content and progress.
+        scope.launch {
+            combine(repo.library, progress.data, prefs.settings) { _, _, _ -> }.debounce(800).collect {
+                runCatching { com.dhruvaxtechnologies.currentpulse.ui.PulseWidget.updateAll(this@CurrentPulseApp) }
+            }
         }
     }
 

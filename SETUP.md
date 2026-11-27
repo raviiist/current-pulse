@@ -28,7 +28,7 @@ Repo **raviiist/current-pulse** → **Settings → Pages → Build and deploymen
 | `FIREBASE_SERVICE_ACCOUNT` | Firebase console → project **govjob-radar-bc884** → ⚙ Project settings → Service accounts → *Generate new private key* → open the file, copy **everything**, paste. Delete the file afterwards. | Admin tab, error flags (optional until step 3) |
 
 Optional *variables* (same page, **Variables** tab): `GEMINI_MODEL` (only if Admin shows AI_MODEL_NOT_FOUND),
-`AI_MAX_CALLS` (default 60), `RUNNER` = `self-hosted` (only if PIB ever blocks GitHub's servers).
+`AI_MAX_CALLS` (default 60), `RUNNER` = `self-hosted` (makes GitHub's late backup run use the India server too).
 
 ## 3. Firebase (same project as GovJob Radar)
 
@@ -45,21 +45,29 @@ Optional *variables* (same page, **Variables** tab): `GEMINI_MODEL` (only if Adm
 5. After the first Play upload: Play Console → *Test and release → App integrity* → copy the **App signing key SHA-1**
    and add it to this Firebase Android app too (otherwise Developer sign-in fails on the Play version).
 
-## 4. On-time schedule (Oracle server, 2 minutes)
+## 4. India server (the GovJob Oracle server, 5 minutes) — needed for PIB news
 
-GitHub's own timer is often hours late, so the GovJob Oracle server also starts Current Pulse on time.
+The Press Information Bureau (pib.gov.in, the main source) refuses servers outside India — tested: GitHub's own
+servers get "Access Denied". So the nightly digest runs on the Oracle server in Mumbai you already have, as a
+second, separate runner (GovJob Radar's runner is not touched). The same script makes the server start the jobs
+on time (23:11 IST digest, hourly publish).
 1. GitHub → your photo → Settings → Developer settings → Fine-grained tokens → open **govjob-scheduler** → *Edit* →
    Repository access → add **current-pulse** → Save. (Or create a new token with *Actions: Read and write* on current-pulse.)
-2. On the server (Oracle Cloud Shell → `ssh -i ssh-key-*.key ubuntu@PUBLIC_IP`):
+2. GitHub → **raviiist/current-pulse** → Settings → Actions → Runners → **New self-hosted runner** → Linux →
+   copy the value after `--token` (valid for 1 hour).
+3. Oracle Cloud Shell → `ssh -i ssh-key-*.key ubuntu@PUBLIC_IP`, then:
    ```
-   curl -fsSLO https://raw.githubusercontent.com/raviiist/current-pulse/main/server/oracle-schedule-setup.sh
-   sudo bash oracle-schedule-setup.sh          # or: sudo bash oracle-schedule-setup.sh NEW_TOKEN
+   curl -fsSLO https://raw.githubusercontent.com/raviiist/current-pulse/main/server/oracle-setup.sh
+   sudo bash oracle-setup.sh RUNNER_TOKEN            # add NEW_TOKEN at the end if you made a new token in 1.
    ```
-   It must print `HTTP 204`.
+   It must end with `HTTP 204`, and the Runners page must show **oracle-india-cp — Idle**.
+
+Until this is done the app still gets news from RBI, UN News and Wikipedia (GitHub's backup run), just not PIB.
 
 ## 5. First run
 
-1. Actions → **nightly** → *Run workflow* (5–15 minutes). Then **publish** runs automatically.
+1. Actions → **nightly** → *Run workflow* (leave "Run on the India server" ticked; 5–15 minutes). Then **publish**
+   runs automatically.
    Feed: https://raviiist.github.io/current-pulse/feed/v1/meta.json
 2. Actions → **android** → latest run → *Artifacts* → `CurrentPulse-builds.zip` → install the APK.
 3. In the app: Settings → **Developer sign-in** → your Gmail → the Admin (shield) icon appears on Today.

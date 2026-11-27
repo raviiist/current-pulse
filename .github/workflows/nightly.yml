@@ -12,6 +12,10 @@ on:
         description: "Optional day YYYY-MM-DD (blank = today)"
         required: false
         default: ""
+      on_india:
+        description: "Run on the India server (needed for PIB; the Oracle cron always ticks this)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -24,9 +28,10 @@ concurrency:
 
 jobs:
   digest:
-    # Default: GitHub's own servers (PIB/RBI answer them). Set repository variable RUNNER to
-    # "self-hosted" to use the India server instead.
-    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    # PIB refuses servers outside India, so the digest runs on our Oracle server in Mumbai (runner
+    # "oracle-india-cp", see server/oracle-setup.sh). GitHub's own scheduled backup run uses GitHub's servers
+    # (no PIB that night, other sources still work) unless the repository variable RUNNER is "self-hosted".
+    runs-on: ${{ (inputs.on_india || vars.RUNNER == 'self-hosted') && 'self-hosted' || 'ubuntu-latest' }}
     timeout-minutes: 60
     env:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}

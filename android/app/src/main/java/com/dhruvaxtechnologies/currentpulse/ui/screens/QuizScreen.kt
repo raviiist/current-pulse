@@ -251,6 +251,10 @@ private fun Result(app: CurrentPulseApp, nav: NavController, spec: QuizSpec, cho
     val score = qs.indices.count { chosen[it] == qs[it].answer }
     val pct = if (qs.isEmpty()) 0 else score * 100 / qs.size
     val wrong = qs.filterIndexed { i, q -> chosen[i] != null && chosen[i] != q.answer }
+    val ctx = LocalContext.current
+    if (spec.sessionDate != null) LaunchedEffect(Unit) {
+        ctx.findActivity()?.let { com.dhruvaxtechnologies.currentpulse.ui.Review.maybeAsk(it, app) }
+    }
     LazyColumn(Modifier.fillMaxSize().padding(horizontal = 16.dp)) {
         item {
             Column(Modifier.fillMaxWidth().padding(vertical = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {

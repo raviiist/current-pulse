@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Current Pulse</string>
+    <string name="widget_desc">Today\'s top headline, your goal and streak</string>
 </resources>

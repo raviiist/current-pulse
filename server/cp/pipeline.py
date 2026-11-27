@@ -96,10 +96,13 @@ class Nightly:
                 s["last_error"] = err or "no items"
                 st.sources_failed.append(src["id"])
                 if s["fail"] >= 2:
+                    blocked = "403" in (err or "")
                     self.store.flag("SOURCE_FAILED", f"{src['name']}: {err or 'feed returned no items'} "
-                                    f"({s['fail']} nights in a row)", severity="error", ref=src["id"],
-                                    run_url=self.run_url,
-                                    hint="If the feed address changed, fix it in server/config/sources.yaml.")
+                                    f"({s['fail']} nights in a row)", severity="critical" if src["id"] == "pib" else "error",
+                                    ref=src["id"], run_url=self.run_url,
+                                    hint=("The site refuses this server (403). PIB only answers servers in India: check that "
+                                          "the Oracle runner 'oracle-india-cp' is Idle on GitHub and the nightly ran on it."
+                                          if blocked else "If the feed address changed, fix it in server/config/sources.yaml."))
             else:
                 s.update(fail=0, last_ok=iso(now_utc()), last_count=len(items), last_error=None)
                 self.store.resolve("SOURCE_FAILED", ref=src["id"])

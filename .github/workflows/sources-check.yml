@@ -6,13 +6,18 @@ on:
   push:
     paths: ["server/config/sources.yaml", "server/cp/**", "server/check_sources.py", ".github/workflows/sources-check.yml"]
   workflow_dispatch:
+    inputs:
+      on_india:
+        description: "Run on the India server"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
 
 jobs:
   check:
-    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    runs-on: ${{ (inputs.on_india || vars.RUNNER == 'self-hosted') && 'self-hosted' || 'ubuntu-latest' }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
