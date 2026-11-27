@@ -1,0 +1,32 @@
+name: sources-check
+
+# Runs the self-tests and a live read of every news source (no AI, nothing saved) whenever the
+# source list or the reader code changes. Result: this run's log (and branch ci-logs › logs/sources-check.txt).
+on:
+  push:
+    paths: ["server/config/sources.yaml", "server/cp/**", "server/check_sources.py", ".github/workflows/sources-check.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          python3 -m venv "$HOME/.cp-venv"
+          "$HOME/.cp-venv/bin/pip" install -q -r server/requirements.txt pytest
+          echo "$HOME/.cp-venv/bin" >> "$GITHUB_PATH"
+      - name: Self-test and live source check
+        run: |
+          set -o pipefail
+          { python -m pytest -q server/tests && python server/check_sources.py; } 2>&1 | tee check.log
+      - name: Keep log (branch ci-logs)
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: bash .github/save-log.sh sources-check check.log
