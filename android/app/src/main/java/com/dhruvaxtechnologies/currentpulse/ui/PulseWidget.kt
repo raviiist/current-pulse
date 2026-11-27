@@ -34,7 +34,7 @@ class PulseWidget : AppWidgetProvider() {
                 val items = Planner.sessionItems(latest, s)
                 val dp = app.progress.day(latest.date)
                 val top = items.firstOrNull()
-                v.setTextViewText(R.id.w_label, "Current Pulse · ${relativeDay(latest.date)}")
+                v.setTextViewText(R.id.w_label, "${pulseName(latest.date, true)} Pulse")
                 v.setTextViewText(R.id.w_title, top?.block(lang)?.title ?: "Open the app")
                 val read = items.count { it.id in dp.read }
                 v.setTextViewText(R.id.w_status, when {

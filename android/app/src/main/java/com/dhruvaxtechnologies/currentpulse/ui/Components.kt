@@ -107,6 +107,20 @@ fun relativeDay(iso: String): String {
     }
 }
 
+/**
+ * Name of a day's digest. The newest digest is published late at night, so in the morning it is
+ * still "Today's Pulse" (the latest news), not "Yesterday's"; older days use their date.
+ */
+fun pulseName(iso: String, latest: Boolean): String {
+    val d = runCatching { LocalDate.parse(iso) }.getOrNull() ?: return iso
+    val t = LocalDate.now()
+    return when {
+        latest && !d.isBefore(t.minusDays(1)) -> "Today's"
+        d == t.minusDays(1) -> "Yesterday's"
+        else -> shortDate(iso) + "'s"
+    }
+}
+
 @Composable
 fun CategoryChip(cat: String, lang: String, modifier: Modifier = Modifier) {
     val c = Color(Catalog.cat(cat).color)

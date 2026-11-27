@@ -78,6 +78,8 @@ import com.dhruvaxtechnologies.currentpulse.ui.Texts
 import com.dhruvaxtechnologies.currentpulse.ui.niceDate
 import com.dhruvaxtechnologies.currentpulse.ui.openUrl
 import com.dhruvaxtechnologies.currentpulse.ui.relativeDay
+import com.dhruvaxtechnologies.currentpulse.ui.pulseName
+import com.dhruvaxtechnologies.currentpulse.ui.shortDate
 import com.dhruvaxtechnologies.currentpulse.ui.theme.Navy
 import com.dhruvaxtechnologies.currentpulse.ui.theme.NavyDeep
 import com.dhruvaxtechnologies.currentpulse.ui.theme.Saffron
@@ -91,7 +93,8 @@ fun startSession(app: CurrentPulseApp, nav: NavController, pack: DayPack) {
     val s = app.prefs.settings.value
     val items = Planner.sessionItems(pack, s)
     app.progress.unskip(pack.date)
-    app.reader = ReaderSpec("${relativeDay(pack.date)}'s Pulse", pack.date, items, 0, session = true)
+    val latest = app.repo.library.value.latest?.date == pack.date
+    app.reader = ReaderSpec("${pulseName(pack.date, latest)} Pulse", pack.date, items, 0, session = true)
     nav.navigate("reader")
 }
 
@@ -156,18 +159,18 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
             item { SessionCard(app, nav, latest) }
 
             val session = Planner.sessionItems(latest, s)
-            item { SectionTitle("${relativeDay(latest.date)}'s headlines", Modifier.padding(horizontal = 16.dp)) }
+            item { SectionTitle("Headlines · news of ${shortDate(latest.date)}", Modifier.padding(horizontal = 16.dp)) }
             items(session, key = { "s" + it.id }) { it ->
                 HeadlineRow(it, lang, read = it.id in (progress.days[latest.date]?.read ?: emptySet())) {
-                    openItems(app, nav, "${relativeDay(latest.date)}'s Pulse", latest.date, session, session.indexOf(it))
+                    openItems(app, nav, "Today's Pulse", latest.date, session, session.indexOf(it))
                 }
             }
             val more = latest.items.sortedBy { it.rank }.filter { it !in session }
             if (more.isNotEmpty()) {
-                item { SectionTitle("More from ${relativeDay(latest.date).lowercase()} (${more.size})", Modifier.padding(horizontal = 16.dp)) }
+                item { SectionTitle("More news of ${shortDate(latest.date)} (${more.size})", Modifier.padding(horizontal = 16.dp)) }
                 items(more, key = { "m" + it.id }) { it ->
                     HeadlineRow(it, lang, read = it.id in (progress.days[latest.date]?.read ?: emptySet())) {
-                        openItems(app, nav, "More from ${relativeDay(latest.date)}", latest.date, more, more.indexOf(it))
+                        openItems(app, nav, "More news", latest.date, more, more.indexOf(it))
                     }
                 }
             }
@@ -258,6 +261,7 @@ private fun SessionCard(app: CurrentPulseApp, nav: NavController, pack: DayPack)
     val qs = if (full) Planner.sessionQuestions(pack, items, s.quizGoal) else emptyList()
     val read = items.count { it.id in (dp?.read ?: emptySet()) }
     val mins = (items.size * 50 + qs.size * 25) / 60 + 1
+    val name = pulseName(pack.date, app.repo.library.value.latest?.date == pack.date)
     var menu by remember { mutableStateOf(false) }
     var snoozeText by remember { mutableStateOf(snoozeLabel(app.prefs.snoozeUntil)) }
 
@@ -273,17 +277,17 @@ private fun SessionCard(app: CurrentPulseApp, nav: NavController, pack: DayPack)
                 Column(Modifier.weight(1f)) {
                     when {
                         dp?.sessionDone == true -> {
-                            Text("Done for ${relativeDay(pack.date).lowercase()}!", style = MaterialTheme.typography.titleLarge)
+                            Text("$name Pulse: done!", style = MaterialTheme.typography.titleLarge)
                             Text(if (dp.quizTotal > 0) "Quiz score ${dp.quizScore}/${dp.quizTotal}. See you tomorrow." else "See you tomorrow.",
                                  style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         dp?.skipped == true -> {
-                            Text("Skipped for ${relativeDay(pack.date).lowercase()}", style = MaterialTheme.typography.titleLarge)
+                            Text("$name Pulse skipped", style = MaterialTheme.typography.titleLarge)
                             Text("No problem — it waits in Catch up. Have a few minutes now?",
                                  style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         else -> {
-                            Text(if (read > 0) "Continue ${relativeDay(pack.date).lowercase()}'s Pulse" else "Ready for ${relativeDay(pack.date).lowercase()}'s Pulse?",
+                            Text(if (read > 0) "Continue $name Pulse" else "Ready for ${name.replaceFirstChar { it.lowercase() }} Pulse?",
                                  style = MaterialTheme.typography.titleLarge)
                             Text("${items.size} news" + (if (qs.isNotEmpty()) " · ${qs.size} questions" else "") + " · about $mins min",
                                  style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -296,7 +300,7 @@ private fun SessionCard(app: CurrentPulseApp, nav: NavController, pack: DayPack)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton({ startSession(app, nav, pack) }, Modifier.weight(1f)) { Text("Read again") }
                     if (full && qs.isNotEmpty()) OutlinedButton({
-                        app.quiz = QuizSpec("daily", "${relativeDay(pack.date)}'s quiz", qs, sessionDate = pack.date)
+                        app.quiz = QuizSpec("daily", "$name quiz", qs, sessionDate = pack.date)
                         nav.navigate("quiz")
                     }, Modifier.weight(1f)) { Text("Retake quiz") }
                 }
