@@ -1,30 +1,29 @@
 == 1. first start: onboarding
 == shot 01-onboarding
-== NOT FOUND: 'I understand and will check the official source'
+== tap 'I understand and will check the official source' at 556 1348
 == tap 'Next' at 938 1753
 == shot 02-onboarding-language
 == tap 'Next' at 938 1753
-== NOT FOUND: 'Banking & Insurance'
-== NOT FOUND: 'SSC (CGL, CHSL, MTS…)'
+== tap 'Banking & Insurance' at 378 978
+== tap 'SSC (CGL, CHSL, MTS…)' at 414 830
 == shot 03-onboarding-exams
 == tap 'Next' at 938 1753
 == tap 'Next' at 938 1753
 == shot 04-onboarding-reminder
-== NOT FOUND: 'Start learning'
+== tap 'Start learning' at 866 1753
 == shot 05-after-onboarding
 == 2. with test data
 == shot 10-today
-== shot 11-today-scrolled
-== tap 'Start' at 920 1285
+== tap 'Start' at 540 742
 == shot 12-reader-1
 == shot 13-reader-2
-== NOT FOUND: 'हि'
+== tap 'हि' at 985 147
 == shot 14-reader-hindi
-== NOT FOUND: 'EN'
+== tap 'EN' at 846 147
 == tap 'Next' at 972 1711
-== NOT FOUND: 'Next'
-== NOT FOUND: 'Next'
-== NOT FOUND: 'Next'
+== tap 'Next' at 972 1711
+== tap 'Next' at 972 1711
+== tap 'Next' at 972 1711
 == NOT FOUND: 'Next'
 == NOT FOUND: 'Next'
 == shot 15-session-end
@@ -32,27 +31,29 @@
 == shot 16-quiz
 == tap 'A' at 121 757
 == shot 17-quiz-answered
+== tap 'Next question' at 540 1699
+== tap 'B' at 121 931
+== tap 'Next question' at 540 1699
+== tap 'B' at 121 931
+== tap 'Next question' at 540 1699
+== tap 'B' at 121 931
+== tap 'Next question' at 540 1699
+== tap 'B' at 121 1000
 == NOT FOUND: 'Next question'
-== tap 'B' at 121 950
-== NOT FOUND: 'Next question'
-== tap 'B' at 121 950
-== NOT FOUND: 'Next question'
-== tap 'B' at 121 950
-== NOT FOUND: 'Next question'
-== tap 'B' at 121 950
-== NOT FOUND: 'Next question'
-== tap 'B' at 121 950
+== tap 'B' at 121 1000
 == tap 'See result' at 540 1699
 == shot 18-quiz-result
 == tap 'Done' at 757 842
 == shot 19-today-done
+== shot 11-today-scrolled
+== shot 11b-today-bottom
 == tap 'Practice' at 403 1794
 == shot 20-practice
 == tap 'Weekly test' at 347 920
 == shot 21-weekly-test
 == tap 'Archive' at 677 1794
 == shot 22-archive
-== tap 'Search all news' at 540 336
+== NOT FOUND: 'Search all news'
 == shot 23-search
 == tap 'Progress' at 953 1794
 == shot 24-progress
@@ -65,8 +66,10 @@
 == shot 30-today-dark
 == tap 'Practice' at 403 1794
 == shot 31-practice-dark
-== 4. process death while reading (spec lost) must not crash
+== 4. process death while reading (reader spec lost) must not crash
 == tap 'Today' at 127 1794
-== tap 'Start' at 540 1007
+== tap 'Read again' at 312 1005
 == shot 40-after-process-death
+== 5. widget + notification action paths
+== shot 41-open-weekly
 == no crash
