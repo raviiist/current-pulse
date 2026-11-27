@@ -6,6 +6,9 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -70,6 +73,7 @@ import com.dhruvaxtechnologies.currentpulse.ui.LockedCard
 import com.dhruvaxtechnologies.currentpulse.ui.ProgressRing
 import com.dhruvaxtechnologies.currentpulse.ui.SectionTitle
 import com.dhruvaxtechnologies.currentpulse.ui.SoftCard
+import com.dhruvaxtechnologies.currentpulse.ui.StatusBarOnDark
 import com.dhruvaxtechnologies.currentpulse.ui.Texts
 import com.dhruvaxtechnologies.currentpulse.ui.niceDate
 import com.dhruvaxtechnologies.currentpulse.ui.openUrl
@@ -111,6 +115,7 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
     val latest = lib.latest
     val lang = if (s.lang == "hi") "hi" else "en"
 
+    StatusBarOnDark()
     PullToRefreshBox(isRefreshing = syncing, onRefresh = { scope.launch { app.repo.refresh() } }, modifier = Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
             item { Header(app, nav, latest, progress.days[latest?.date]?.sessionDone == true) }
@@ -206,6 +211,8 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
                 }
             }
         }
+        // Keeps the status bar readable when the list scrolls under it.
+        Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(NavyDeep))
     }
 }
 

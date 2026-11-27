@@ -58,6 +58,7 @@ fun OnboardingScreen(app: CurrentPulseApp) {
     val ctx = LocalContext.current
     var step by rememberSaveable { mutableIntStateOf(0) }
     var accepted by rememberSaveable { mutableStateOf(false) }
+    var showFull by rememberSaveable { mutableStateOf(false) }
     var lang by rememberSaveable { mutableStateOf("en") }
     var exams by remember { mutableStateOf(setOf<String>()) }
     var newsGoal by rememberSaveable { mutableIntStateOf(5) }
@@ -92,9 +93,16 @@ fun OnboardingScreen(app: CurrentPulseApp) {
                         "🗓️  Busy day? Skip — it waits for you in Catch up",
                         "📴  Works offline after the night's download",
                     ).forEach { Text(it, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(vertical = 6.dp)) }
-                    Spacer(Modifier.height(16.dp))
+                    Spacer(Modifier.height(12.dp))
                     SoftCard(Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.surfaceVariant) {
-                        Text(Texts.DISCLAIMER_FULL, style = MaterialTheme.typography.bodyMedium)
+                        Column {
+                            Text("Not a government app. " + Texts.DISCLAIMER_SHORT, style = MaterialTheme.typography.bodyMedium)
+                            Text(if (showFull) "Hide details" else "Read full disclaimer", style = MaterialTheme.typography.labelLarge,
+                                 color = MaterialTheme.colorScheme.primary,
+                                 modifier = Modifier.padding(top = 6.dp).clickable { showFull = !showFull })
+                            if (showFull) Text(Texts.DISCLAIMER_FULL, style = MaterialTheme.typography.bodySmall,
+                                               modifier = Modifier.padding(top = 6.dp))
+                        }
                     }
                     Row(Modifier.fillMaxWidth().clickable { accepted = !accepted }.padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(accepted, { accepted = it })

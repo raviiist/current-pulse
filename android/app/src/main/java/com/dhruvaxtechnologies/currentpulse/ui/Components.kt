@@ -226,3 +226,17 @@ fun Bar(fraction: Float, color: Color, modifier: Modifier = Modifier) {
 
 @Composable
 fun Spaced(content: @Composable () -> Unit) = Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { content() }
+
+/** White status-bar icons while this screen shows (for screens with a dark header); restored on leave. */
+@Composable
+fun StatusBarOnDark() {
+    val view = androidx.compose.ui.platform.LocalView.current
+    val darkTheme = com.dhruvaxtechnologies.currentpulse.ui.theme.isDark()
+    if (view.isInEditMode) return
+    androidx.compose.runtime.DisposableEffect(darkTheme) {
+        val window = (view.context as? android.app.Activity)?.window
+        val ctrl = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, view) }
+        ctrl?.isAppearanceLightStatusBars = false
+        onDispose { ctrl?.isAppearanceLightStatusBars = !darkTheme }
+    }
+}

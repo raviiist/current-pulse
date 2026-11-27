@@ -49,8 +49,6 @@ tap "Start learning"; shot 05-after-onboarding 4
 log "2. with test data"
 seed
 adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; shot 10-today 5
-scroll_down; shot 11-today-scrolled
-adb shell input keyevent KEYCODE_MOVE_HOME; adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; sleep 2
 tap "Start"; shot 12-reader-1
 swipe_left; shot 13-reader-2
 tap "हि"; shot 14-reader-hindi
@@ -62,6 +60,8 @@ tap "A"; shot 17-quiz-answered
 for i in 1 2 3 4 5; do tap "Next question"; tap "B"; done
 tap "See result"; shot 18-quiz-result
 tap "Done"; shot 19-today-done 3
+scroll_down; shot 11-today-scrolled
+scroll_down; shot 11b-today-bottom
 
 tap "Practice"; shot 20-practice
 tap "Weekly test"; shot 21-weekly-test
@@ -69,7 +69,7 @@ adb shell input keyevent KEYCODE_BACK; sleep 1
 tap "Archive"; shot 22-archive
 tap "Search all news"; adb shell input text "RBI"; sleep 1; adb shell input keyevent KEYCODE_BACK; shot 23-search
 tap "Progress"; shot 24-progress
-tap "Today"; tap "Settings"; shot 25-settings
+tap "Today"; sleep 1; adb shell input swipe 540 600 540 1700 300; sleep 1; tap "Settings"; shot 25-settings
 scroll_down; scroll_down; shot 26-settings-2
 adb shell input keyevent KEYCODE_BACK
 tap "Today"; adb shell input keyevent KEYCODE_HOME; sleep 1
@@ -79,10 +79,14 @@ adb shell "cmd uimode night yes"; adb shell am start -W -n $PKG/.ui.MainActivity
 tap "Practice"; shot 31-practice-dark
 adb shell "cmd uimode night no"
 
-log "4. process death while reading (spec lost) must not crash"
-adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; sleep 2; tap "Today"; tap "Start"; sleep 1
-adb shell am kill $PKG; adb shell input keyevent KEYCODE_HOME; sleep 1
+log "4. process death while reading (reader spec lost) must not crash"
+adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; sleep 2; tap "Today"; tap "Read again"; sleep 1
+adb shell input keyevent KEYCODE_HOME; sleep 2; adb shell am kill $PKG; sleep 1
 adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; shot 40-after-process-death 4
+
+log "5. widget + notification action paths"
+adb shell am broadcast -n $PKG/.sync.ActionReceiver -a com.dhruvaxtechnologies.currentpulse.SNOOZE >/dev/null; sleep 1
+adb shell am start -W -n $PKG/.ui.MainActivity --es open weekly >/dev/null; shot 41-open-weekly 4
 
 adb logcat -d > "$OUT/logcat.txt"
 adb logcat -d -b crash > "$OUT/crash.txt"

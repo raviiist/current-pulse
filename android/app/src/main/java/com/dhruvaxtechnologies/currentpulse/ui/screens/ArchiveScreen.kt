@@ -101,7 +101,7 @@ fun ArchiveScreen(app: CurrentPulseApp, nav: NavController) {
         LazyColumn(Modifier.fillMaxSize().padding(pad)) {
             item {
                 OutlinedTextField(query, { query = it }, Modifier.fillMaxWidth().padding(horizontal = 16.dp),
-                    placeholder = { Text("Search all news (e.g. RBI, Mission, award)") }, singleLine = true,
+                    placeholder = { Text("Search news: RBI, scheme, award…") }, singleLine = true,
                     leadingIcon = { Icon(Icons.Outlined.Search, null) },
                     trailingIcon = { if (query.isNotEmpty()) IconButton({ query = "" }) { Icon(Icons.Outlined.Close, "Clear") } })
             }
@@ -206,7 +206,7 @@ private fun Calendar(month: YearMonth, packs: Map<String, com.dhruvaxtechnologie
                 Row {
                     for (col in 0 until 7) {
                         val dayNum = row * 7 + col - offset + 1
-                        Box(Modifier.weight(1f).aspectRatio(1f).padding(3.dp), contentAlignment = Alignment.Center) {
+                        Box(Modifier.weight(1f).height(44.dp).padding(3.dp), contentAlignment = Alignment.Center) {
                             if (dayNum in 1..month.lengthOfMonth()) {
                                 val date = month.atDay(dayNum)
                                 val key = date.toString()
@@ -217,7 +217,7 @@ private fun Calendar(month: YearMonth, packs: Map<String, com.dhruvaxtechnologie
                                     has && (p?.read?.isNotEmpty() == true) -> Saffron
                                     else -> Color.Transparent
                                 }
-                                Box(Modifier.fillMaxSize().clip(CircleShape).background(bg.copy(alpha = if (bg == Color.Transparent) 0f else 0.22f))
+                                Box(Modifier.size(38.dp).clip(CircleShape).background(bg.copy(alpha = if (bg == Color.Transparent) 0f else 0.22f))
                                     .then(if (date == today) Modifier.border(1.5.dp, MaterialTheme.colorScheme.primary, CircleShape) else Modifier)
                                     .clickable(enabled = has) { onDay(key) }, contentAlignment = Alignment.Center) {
                                     Text("$dayNum", style = MaterialTheme.typography.bodyMedium,
