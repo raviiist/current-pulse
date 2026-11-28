@@ -71,7 +71,7 @@ fun TablesScreen(app: CurrentPulseApp, nav: NavController) {
                 }
             }
             item {
-                Text("${rows.size} entries · ${Catalog.catName(cat, lang)}${month?.let { " · " + monthName(it) } ?: ""}",
+                Text("${rows.size} entr${if (rows.size == 1) "y" else "ies"} · ${Catalog.catName(cat, lang)}${month?.let { " · " + monthName(it) } ?: ""}",
                      Modifier.padding(horizontal = 16.dp, vertical = 8.dp), style = MaterialTheme.typography.labelLarge,
                      color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

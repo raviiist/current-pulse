@@ -175,7 +175,6 @@ object HeaderColors {
 @Composable
 fun TabPage(title: String, subtitle: String, icon: ImageVector, colors: List<Color>,
             content: @Composable (androidx.compose.foundation.layout.PaddingValues) -> Unit) {
-    StatusBarOnDark()
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         TabHeader(title, subtitle, icon, colors)
         Box(Modifier.weight(1f).fillMaxWidth()) { content(androidx.compose.foundation.layout.PaddingValues(0.dp)) }

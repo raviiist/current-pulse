@@ -127,7 +127,6 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
     val latest = lib.latest
     val lang = if (s.lang == "hi") "hi" else "en"
 
-    StatusBarOnDark()
     PullToRefreshBox(isRefreshing = syncing, onRefresh = { scope.launch { app.repo.refresh() } }, modifier = Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
             item { Header(app, nav, latest, progress.days[latest?.date]?.sessionDone == true) }

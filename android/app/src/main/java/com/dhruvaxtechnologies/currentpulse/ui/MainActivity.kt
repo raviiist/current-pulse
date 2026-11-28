@@ -103,6 +103,14 @@ fun AppNav(app: CurrentPulseApp, openRequest: String?, consumed: () -> Unit) {
     val nav = rememberNavController()
     val entry by nav.currentBackStackEntryAsState()
     val route = entry?.destination?.route
+    // The four tabs have dark colourful headers → white status-bar icons; other screens follow the theme.
+    val view = androidx.compose.ui.platform.LocalView.current
+    val darkTheme = com.dhruvaxtechnologies.currentpulse.ui.theme.isDark()
+    LaunchedEffect(route, darkTheme) {
+        val window = (view.context as? android.app.Activity)?.window ?: return@LaunchedEffect
+        androidx.core.view.WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars =
+            !(route in tabs.map { it.route } || darkTheme)
+    }
     LaunchedEffect(openRequest) {
         when (openRequest) {
             "today" -> nav.goTab("today")
