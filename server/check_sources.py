@@ -60,6 +60,15 @@ def main():
                 ok += len(c.text) > 200 or src["kind"] == "wiki_current"
             except Exception as e:  # noqa: BLE001
                 print(f"   text {c.uid}: FAILED {type(e).__name__}: {e}")
+        if src["kind"] == "wiki_current":
+            from cp.sources import wiki_image
+            for c in items[:4]:
+                arts = c.extra.get("articles")
+                try:
+                    img = wiki_image(arts or [], f)
+                except Exception as e:  # noqa: BLE001
+                    img = f"ERROR {type(e).__name__}: {e}"
+                print(f"   photo for {arts}: {img}")
         if not ok:
             bad += 1
     print(f"\nSources with problems: {bad}")

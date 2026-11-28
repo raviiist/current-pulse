@@ -330,8 +330,9 @@ def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
         api = ("https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=pageimages"
                f"&piprop=thumbnail&pithumbsize=640&pilicense=free&titles={title}")
         try:
-            pages = f.get(api, tries=1).json().get("query", {}).get("pages", [])
-        except Exception:  # noqa: BLE001
+            pages = f.get(api, tries=2).json().get("query", {}).get("pages", [])
+        except Exception as e:  # noqa: BLE001
+            print(f"wiki image lookup failed for {title}: {type(e).__name__} {str(e)[:120]}", flush=True)
             continue
         for p in pages:
             src = (p.get("thumbnail") or {}).get("source")
