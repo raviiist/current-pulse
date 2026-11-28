@@ -1,20 +1,20 @@
-== 1. first start: onboarding
+== 1. first start: onboarding (then the app downloads the LIVE feed from GitHub Pages)
 == shot 01-onboarding
 == tap 'I understand and will check the official source' at 556 1348
 == tap 'Next' at 938 1753
 == shot 02-onboarding-language
+== tap 'Both — switch any time (EN / हि)' at 486 635
 == tap 'Next' at 938 1753
 == tap 'Banking & Insurance' at 378 978
-== tap 'SSC (CGL, CHSL, MTS…)' at 414 830
+== tap 'UPSC (Civil Services)' at 384 534
 == shot 03-onboarding-exams
 == tap 'Next' at 938 1753
 == tap 'Next' at 938 1753
 == shot 04-onboarding-reminder
 == tap 'Start learning' at 866 1753
-== shot 05-after-onboarding
-== 2. with test data
 == shot 10-today
-== tap 'Start' at 540 742
+== 2. daily session on live content
+== tap 'Start' at 540 782
 == shot 12-reader-1
 == shot 13-reader-2
 == tap 'हि' at 985 147
@@ -29,7 +29,7 @@
 == shot 15-session-end
 == tap 'Start the quiz' at 540 1007
 == shot 16-quiz
-== tap 'A' at 121 757
+== tap 'A' at 121 826
 == shot 17-quiz-answered
 == tap 'Next question' at 540 1699
 == tap 'B' at 121 931
@@ -49,7 +49,9 @@
 == shot 11b-today-bottom
 == tap 'Practice' at 403 1794
 == shot 20-practice
-== tap 'Weekly test' at 347 920
+== tap 'Revision tables' at 381 867
+== shot 20b-tables
+== tap 'Weekly test' at 347 1304
 == shot 21-weekly-test
 == tap 'Archive' at 677 1794
 == shot 22-archive
@@ -58,7 +60,7 @@
 == tap 'Progress' at 953 1794
 == shot 24-progress
 == tap 'Today' at 127 1794
-== tap 'Settings' at 996 147
+== tap 'Settings' at 996 153
 == shot 25-settings
 == shot 26-settings-2
 == tap 'Today' at 127 1794
@@ -68,7 +70,7 @@
 == shot 31-practice-dark
 == 4. process death while reading (reader spec lost) must not crash
 == tap 'Today' at 127 1794
-== tap 'Read again' at 312 1005
+== tap 'Read again' at 312 780
 == shot 40-after-process-death
 == 5. widget + notification action paths
 == shot 41-open-weekly
