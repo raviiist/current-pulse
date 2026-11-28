@@ -142,7 +142,9 @@ fun NewsImage(app: CurrentPulseApp, item: Item, modifier: Modifier = Modifier, i
         if (img != null && img.url.isNotBlank() && allowed) {
             AsyncImage(model = img.url, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
             if (showCredit && img.credit.isNotBlank()) {
-                Text("Photo: ${img.credit}", color = Color.White, style = MaterialTheme.typography.labelSmall,
+                // PIB photos are of the event itself; Wikimedia ones only illustrate the topic — say so.
+                val label = if (img.credit.contains("Wikimedia", true)) "Illustrative photo · Wikimedia Commons" else "Photo: ${img.credit}"
+                Text(label, color = Color.White, style = MaterialTheme.typography.labelSmall,
                      modifier = Modifier.align(Alignment.BottomEnd).padding(8.dp).clip(RoundedCornerShape(6.dp))
                          .background(Color.Black.copy(alpha = 0.45f)).padding(horizontal = 6.dp, vertical = 2.dp))
             }
