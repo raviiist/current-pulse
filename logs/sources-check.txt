@@ -1,15 +1,17 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46069819925
-time: Fri Nov 27 21:22:20 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46179378736
+time: Sat Nov 28 19:08:20 UTC 2026
 status: success
-..........                                                               [100%]
-10 passed in 0.17s
+...........                                                              [100%]
+11 passed in 0.20s
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
+
+=== air (All India Radio News (newsonair.gov.in)): 0 items, 0 noise  ERROR: OSError: https://newsonair.gov.in/feed/ -> HTTP 500
 
 === rbi (Reserve Bank of India): 10 items, 8 noise
    languages: {'en': 10}
@@ -22,26 +24,26 @@ PIB probe:
    text rbi-5e9db5424282: 1726 chars, published=2026-11-27, ministry=None
      | Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026 / The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium ente
 
-=== un (UN News): 11 items, 0 noise
-   languages: {'en': 11}
-   - [en] 16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work
-   - [en] Putting survivors at the centre of gender-based violence services
-   - [en] ‘Come right now’: How a crisis centre in Samarkand helps women escape violence
-   - [en] Maritime trade stagnates amid geopolitical uncertainty
-   text un-2117cc9140c3: 3466 chars, published=2026-11-27, ministry=None
-     | 16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work / Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a dec
-   text un-ed44740c0a37: 3872 chars, published=2026-11-27, ministry=None
-     | Putting survivors at the centre of gender-based violence services / Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recov
+=== un (UN News): 9 items, 0 noise
+   languages: {'en': 9}
+   - [en] Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)
+   - [en] Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll
+   - [en] Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status
+   - [en] World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese 
+   text un-0717633d8f4b: 2679 chars, published=2026-11-28, ministry=None
+     | Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas) / The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying t
+   text un-66683e41449f: 6000 chars, published=2026-11-28, ministry=None
+     | Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll / Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environme
 
-=== wiki (Wikipedia – Current events (CC BY-SA)): 23 items, 0 noise
-   languages: {'en': 23}
-   - [en] Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for 
-   - [en] Indonesia 's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at a
-   - [en] The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set u
-   - [en] The counting of special votes results in the National Party losing two electorate seats, including one overhan
-   text wiki-1aafa618f0b6: 239 chars, published=2026-11-27, ministry=None
-     | Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.
-   text wiki-4308a821efca: 236 chars, published=2026-11-27, ministry=None
-     | Indonesia 's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at an unauthorized gold mine in Bogor Regency , West Java , killed 13 people, citing risks of landslides and mine shaft collapses.
+=== wiki (Wikipedia – Current events (CC BY-SA)): 14 items, 0 noise
+   languages: {'en': 14}
+   - [en] Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan S
+   - [en] Explosives belonging to mining companies explode at a depot in Asadabad , Afghanistan , killing ten students a
+   - [en] The International Tribunal for the Law of the Sea rejects Argentina 's request to suspend a British - Israeli 
+   - [en] Thousands of protesters demanding Albanian prime minister Edi Rama 's resignation clash with police in Tirana 
+   text wiki-76d0a6813ef1: 222 chars, published=2026-11-28, ministry=None
+     | Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .
+   text wiki-ab64edb19a60: 157 chars, published=2026-11-28, ministry=None
+     | Explosives belonging to mining companies explode at a depot in Asadabad , Afghanistan , killing ten students and wounding 110 more people at a nearby school.
 
-Sources with problems: 1
+Sources with problems: 2
