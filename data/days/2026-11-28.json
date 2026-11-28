@@ -1,0 +1,1397 @@
+{
+ "schema": 1,
+ "date": "2026-11-28",
+ "items": [
+  {
+   "id": "rbi-60ddd54971a1",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "RBI",
+    "KYC",
+    "Cyber Fraud",
+    "Money Mule"
+   ],
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "RBI Issues KYC Amendment Directions on Suspected Money Mule Accounts",
+    "bullets": [
+     "The Reserve Bank issued final Amendment Directions regarding suspected money mule accounts and cyber-enabled financial frauds.",
+     "It incorporates an SOP allowing banks to suo moto place temporary debit holds on suspicious accounts.",
+     "The directions shall come into effect from July 1, 2027, or an earlier date decided by banks."
+    ],
+    "angle": "Important for UPSC Prelims and Banking exams under Economy and Reserve Bank of India regulatory framework.",
+    "facts": [
+     {
+      "k": "Implementation Date",
+      "v": "July 1, 2027"
+     },
+     {
+      "k": "Draft Issue Date",
+      "v": "September 11, 2026"
+     }
+    ],
+    "background": "The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act, 1934, and is headquartered in Mumbai."
+   },
+   "hi": {
+    "title": "RBI ने संदिग्ध मनी म्यूल खातों पर KYC संशोधन निर्देश जारी किए",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने संदिग्ध मनी म्यूल खातों और साइबर-सक्षम वित्तीय धोखाधड़ी पर अंतिम संशोधन निर्देश जारी किए हैं।",
+     "इसमें एक मानक संचालन प्रक्रिया (SOP) शामिल है जो बैंकों को संदिग्ध खातों पर स्वेच्छा से अस्थायी डेबिट होल्ड लगाने की अनुमति देती है।",
+     "ये निर्देश 1 जुलाई, 2027 से या बैंकों द्वारा तय की गई किसी भी पूर्व तिथि से प्रभावी होंगे।"
+    ],
+    "angle": "भारतीय अर्थव्यवस्था और बैंकिंग परीक्षाओं के दृष्टिकोण से महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "लागू होने की तिथि",
+      "v": "1 जुलाई, 2027"
+     },
+     {
+      "k": "ड्राफ्ट जारी करने की तिथि",
+      "v": "11 सितंबर, 2026"
+     }
+    ],
+    "background": "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत हुई थी और इसका मुख्यालय मुंबई में है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-b33ea9f735a0",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "WHO",
+    "Measles",
+    "Health",
+    "Vaccines"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "Measles Deaths Hit Historic Low Despite Elimination Status Losses in US and Bolivia",
+    "bullets": [
+     "Global measles deaths reached a historic low with an estimated 72,000 deaths in 2025.",
+     "Bolivia, Mexico, and the United States lost their measles elimination status.",
+     "WHO data shows 92 countries are verified as having eliminated measles, down from 95."
+    ],
+    "angle": "Important for UPSC Prelims and international health issues under current affairs.",
+    "facts": [
+     {
+      "k": "2025 Deaths",
+      "v": "72,000"
+     },
+     {
+      "k": "Eliminated Countries",
+      "v": "92"
+     }
+    ],
+    "background": "The World Health Organization (WHO) is a specialized agency of the United Nations responsible for international public health, headquartered in Geneva, Switzerland."
+   },
+   "hi": {
+    "title": "अमेरिका और बोलीविया में उन्मूलन का दर्जा खोने के बावजूद खसरे से होने वाली मौतें ऐतिहासिक न्यूनतम स्तर पर",
+    "bullets": [
+     "2025 में अनुमानित 72,000 मौतों के साथ वैश्विक खसरे से होने वाली मौतें ऐतिहासिक निचले स्तर पर पहुंच गईं।",
+     "बोलीविया, मैक्सिको और संयुक्त राज्य अमेरिका ने अपना खसरा उन्मूलन का दर्जा खो दिया है।",
+     "डब्ल्यूएचओ के आंकड़ों से पता चलता है कि 95 से घटकर अब 92 देशों को खसरा-मुक्त प्रमाणित किया गया है।"
+    ],
+    "angle": "अंतरराष्ट्रीय स्वास्थ्य और करेंट अफेयर्स के दृष्टिकोण से महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "2025 में मौतें",
+      "v": "72,000"
+     },
+     {
+      "k": "उन्मूलन करने वाले देश",
+      "v": "92"
+     }
+    ],
+    "background": "विश्व स्वास्थ्य संगठन (WHO) संयुक्त राष्ट्र की एक विशेष एजेंसी है जो अंतरराष्ट्रीय सार्वजनिक स्वास्थ्य के लिए जिम्मेदार है, जिसका मुख्यालय जिनेवा, स्विट्जरलैंड में है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-b2544d7db8be",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Figure Skating",
+    "Ilia Malinin",
+    "World Record",
+    "NHK Trophy"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Ilia Malinin Sets Figure Skating Men's Short Programme World Record",
+    "bullets": [
+     "Ilia Malinin of the United States set a men's short programme world record with 114.81 points.",
+     "The record was achieved at the NHK Trophy held in Tokyo, Japan.",
+     "He surpassed Nathan Chen's previous record of 113.97 points set at the 2022 Winter Olympics."
+    ],
+    "angle": "Important for sports current affairs in competitive exams.",
+    "facts": [
+     {
+      "k": "Score",
+      "v": "114.81 points"
+     },
+     {
+      "k": "Venue",
+      "v": "Tokyo, Japan"
+     }
+    ],
+    "background": null
+   },
+   "hi": {
+    "title": "इलिया मालिनिन ने फिगर स्केटिंग पुरुष शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया",
+    "bullets": [
+     "संयुक्त राज्य अमेरिका के इलिया मालिनिन ने 114.81 अंकों के साथ पुरुषों के शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया।",
+     "यह रिकॉर्ड टोक्यो, जापान में आयोजित एनएचके ट्रॉफी में बनाया गया।",
+     "उन्होंने 2022 शीतकालीन ओलंपिक में नाथन चेन के 113.97 अंकों के पिछले रिकॉर्ड को पीछे छोड़ दिया।"
+    ],
+    "angle": "प्रतियोगिता परीक्षाओं में खेल करंट अफेयर्स के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्कोर",
+      "v": "114.81 अंक"
+     },
+     {
+      "k": "स्थान",
+      "v": "टोक्यो, जापान"
+     }
+    ],
+    "background": null
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-2761e7963eac",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "France",
+    "Economy",
+    "Recession"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "France's Economy Enters Recession After Consecutive Quarters of Contraction",
+    "bullets": [
+     "France's economy contracted for two consecutive quarters.",
+     "As a result of the consecutive contractions, the country entered into a recession."
+    ],
+    "angle": "Important for international economic affairs in competitive examinations.",
+    "facts": [
+     {
+      "k": "Country",
+      "v": "France"
+     },
+     {
+      "k": "Condition",
+      "v": "Recession"
+     }
+    ],
+    "background": "France is a major European economy and a permanent member of the United Nations Security Council, with its capital in Paris."
+   },
+   "hi": {
+    "title": "लगातार दो तिमाहियों में संकुचन के बाद फ्रांस की अर्थव्यवस्था मंदी की चपेट में",
+    "bullets": [
+     "फ्रांस की अर्थव्यवस्था में लगातार दो तिमाहियों तक संकुचन दर्ज किया गया।",
+     "लगातार संकुचन के परिणामस्वरूप देश मंदी में प्रवेश कर गया है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में अंतरराष्ट्रीय आर्थिक मामलों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "देश",
+      "v": "फ्रांस"
+     },
+     {
+      "k": "स्थिति",
+      "v": "मंदी"
+     }
+    ],
+    "background": "फ्रांस एक प्रमुख यूरोपीय अर्थव्यवस्था है और संयुक्त राष्ट्र सुरक्षा परिषद का स्थायी सदस्य है, जिसकी राजधानी पेरिस है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "rbi-5e9db5424282",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "RBI",
+    "MSME",
+    "credit",
+    "Kolkata"
+   ],
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64059",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "31st Meeting of Standing Advisory Committee on MSME Credit Held in Kolkata",
+    "bullets": [
+     "The 31st meeting of the Standing Advisory Committee (SAC) to review MSME credit flow was held in Kolkata on November 27, 2026.",
+     "RBI Deputy Governor Shri Swaminathan J chaired the meeting, which included key ministry officials and financial institution heads.",
+     "The Deputy Governor urged banks to expedite credit sanctions and use cash-flow-based lending via ULI and other digital channels.",
+     "Discussions covered working capital, investment credit, first-time borrowers, and higher limits for collateral-free lending."
+    ],
+    "angle": "Important for UPSC Economy and Banking awareness (GS Paper III - Indian Economy).",
+    "facts": [
+     {
+      "k": "Meeting",
+      "v": "31st SAC Meeting"
+     },
+     {
+      "k": "Chaired By",
+      "v": "Shri Swaminathan J"
+     },
+     {
+      "k": "Location",
+      "v": "Kolkata"
+     }
+    ],
+    "background": "The Reserve Bank of India (RBI) was established on April 1, 1935, in accordance with the provisions of the Reserve Bank of India Act, 1934, and was nationalized in 1949."
+   },
+   "hi": {
+    "title": "MSME ऋण पर स्थायी सलाहकार समिति की 31वीं बैठक कोलकाता में आयोजित",
+    "bullets": [
+     "सूक्ष्म, लघु और मध्यम उद्यमों (MSME) को ऋण प्रवाह की समीक्षा करने के लिए स्थायी सलाहकार समिति (SAC) की 31वीं बैठक 27 नवंबर 2026 को कोलकाता में आयोजित की गई।",
+     "इस बैठक की अध्यक्षता भारतीय रिजर्व बैंक (RBI) के डिप्टी गवर्नर श्री स्वामीनाथन जे ने की, जिसमें प्रमुख मंत्रालयों और वित्तीय संस्थानों के प्रमुख शामिल हुए।",
+     "डिप्टी गवर्नर ने बैंकों से ऋण स्वीकृतियों में तेजी लाने और ULI तथा अन्य डिजिटल चैनलों के माध्यम से नकदी प्रवाह-आधारित ऋण देने का आग्रह किया।",
+     "बैठक में कार्यशील पूंजी, निवेश ऋण, पहली बार ऋण लेने वालों और संपार्श्विक-मुक्त ऋण (collateral-free lending) के लिए उच्च सीमा पर चर्चा की गई।"
+    ],
+    "angle": "यूपीएससी अर्थव्यवस्था और बैंकिंग जागरूकता (जीएस पेपर III - भारतीय अर्थव्यवस्था) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बैठक",
+      "v": "31वीं SAC बैठक"
+     },
+     {
+      "k": "अध्यक्षता",
+      "v": "श्री स्वामीनाथन जे"
+     },
+     {
+      "k": "स्थान",
+      "v": "कोलकाता"
+     }
+    ],
+    "background": "भारतीय रिजर्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के प्रावधानों के अनुसार की गई थी और इसका राष्ट्रीयकरण 1949 में हुआ था।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-0717633d8f4b",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "ITLOS",
+    "Argentina",
+    "UK",
+    "Falkland Islands"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+    "published": "2026-11-28"
+   },
+   "en": {
+    "title": "Tribunal Rejects Argentina’s Bid to Halt Oil Drilling off Falkland Islands",
+    "bullets": [
+     "The International Tribunal for the Law of the Sea rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands.",
+     "The Hamburg-based tribunal ruled by 18 votes to three that territorial sovereignty disputes do not count as UNCLOS interpretation issues.",
+     "Argentina launched arbitration proceedings under UNCLOS on September 28.",
+     "The tribunal noted UK assurances that drilling will not begin before March 21, 2027, and extraction before March 2028."
+    ],
+    "angle": "Relevant for International Relations and International Law bodies like ITLOS under GS Paper II.",
+    "facts": [
+     {
+      "k": "Tribunal Location",
+      "v": "Hamburg"
+     },
+     {
+      "k": "Voting Result",
+      "v": "18 to 3"
+     },
+     {
+      "k": "Arbitration Launch",
+      "v": "28 September"
+     }
+    ],
+    "background": "The International Tribunal for the Law of the Sea (ITLOS) is an independent judicial body established by the 1982 United Nations Convention on the Law of the Sea, headquartered in Hamburg, Germany."
+   },
+   "hi": {
+    "title": "ट्रिब्यूनल ने फ़ॉकलैंड द्वीप समूह के पास तेल की ड्रिलिंग रोकने की अर्जेंटीना की मांग ठुकराई",
+    "bullets": [
+     "अंतर्राष्ट्रीय समुद्र कानून न्यायाधिकरण (ITLOS) ने फ़ॉकलैंड द्वीप समूह के उत्तर में सी लायन तेल परियोजना को रोकने के अर्जेंटीना के अनुरोध को खारिज कर दिया।",
+     "हैम्बर्ग स्थित न्यायाधिकरण ने 18 के मुकाबले 3 वोटों से फैसला सुनाया कि क्षेत्रीय संप्रभुता के विवाद UNCLOS की व्याख्या के मुद्दे नहीं हैं।",
+     "अर्जेंटीना ने 28 सितंबर को UNCLOS के तहत मध्यस्थता की कार्यवाही शुरू की थी।",
+     "ट्रिब्यूनल ने ब्रिटेन के इस आश्वासन का संज्ञान लिया कि 21 मार्च 2027 से पहले ड्रिलिंग शुरू नहीं होगी और मार्च 2028 से पहले तेल निष्कर्षण शुरू नहीं होगा।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और अंतर्राष्ट्रीय कानून निकायों (जैसे ITLOS) से संबंधित, जीएस पेपर II के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "मुख्यालय",
+      "v": "हैम्बर्ग"
+     },
+     {
+      "k": "मतदान परिणाम",
+      "v": "18 के मुकाबले 3"
+     },
+     {
+      "k": "मध्यस्थता की शुरुआत",
+      "v": "28 सितंबर"
+     }
+    ],
+    "background": "अंतर्राष्ट्रीय समुद्र कानून न्यायाधिकरण (ITLOS) 1982 के संयुक्त राष्ट्र समुद्र कानून सम्मेलन द्वारा स्थापित एक स्वतंत्र न्यायिक निकाय है, जिसका मुख्यालय हैम्बर्ग, जर्मनी में है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-2117cc9140c3",
+   "category": "social",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "UNHCR",
+    "GBV",
+    "funding",
+    "women"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UNHCR Warns Over Severe Funding Cuts to Gender-Based Violence Services",
+    "bullets": [
+     "UNHCR warned that serious funding cuts are severely weakening protection for refugee and stateless women and girls at risk of gender-based violence.",
+     "Last year, 171 UNHCR-supported safe spaces for women and girls closed, leaving 203 still open.",
+     "In 2025, UNHCR’s programmes to counter gender-based violence were left less than one-third funded.",
+     "Despite underfunding, specialized GBV programmes reached 2.2 million people in 77 countries in 2025 and early 2026."
+    ],
+    "angle": "Relevant for Social Issues and International Organizations under GS Paper I and II.",
+    "facts": [
+     {
+      "k": "Closed Spaces",
+      "v": "171 safe spaces"
+     },
+     {
+      "k": "Beneficiaries Reached",
+      "v": "2.2 million people"
+     },
+     {
+      "k": "Countries Covered",
+      "v": "77 countries"
+     }
+    ],
+    "background": "The United Nations High Commissioner for Refugees (UNHCR) was established in 1950 by the United Nations General Assembly, with its headquarters in Geneva, Switzerland."
+   },
+   "hi": {
+    "title": "यूएनएचसीआर ने लिंग आधारित हिंसा सेवाओं के लिए भारी बजट कटौती पर चेतावनी दी",
+    "bullets": [
+     "यूएनएचसीआर ने चेतावनी दी है कि गंभीर फंडिंग कटौती से लिंग आधारित हिंसा (GBV) के जोखिम का सामना कर रही शरणार्थी महिलाओं और लड़कियों की सुरक्षा कमजोर हो रही है।",
+     "पिछले साल, महिलाओं और लड़कियों के लिए यूएनएचसीआर-समर्थित 171 'सुरक्षित स्थान' बंद होने के लिए मजबूर हुए, और आज 203 खुले हैं।",
+     "वर्ष 2025 में, लिंग आधारित हिंसा का मुकाबला करने वाले यूएनएचसीआर के कार्यक्रम एक-तिहाई से भी कम वित्तपोषित रह गए।",
+     "कम फंडिंग के बावजूद, एजेंसी के विशेष GBV कार्यक्रमों ने 2025 और 2026 की पहली छमाही में 77 देशों में 2.2 मिलियन लोगों तक पहुंच बनाई।"
+    ],
+    "angle": "जीएस पेपर I और II के तहत सामाजिक मुद्दों और अंतर्राष्ट्रीय संगठनों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "बंद सुरक्षित स्थान",
+      "v": "171 सुरक्षित स्थान"
+     },
+     {
+      "k": "लाभान्वित लोग",
+      "v": "2.2 मिलियन लोग"
+     },
+     {
+      "k": "शामिल देश",
+      "v": "77 देश"
+     }
+    ],
+    "background": "संयुक्त राष्ट्र शरणार्थी उच्च आयोग (UNHCR) की स्थापना 1950 में संयुक्त राष्ट्र महासभा द्वारा की गई थी, इसका मुख्यालय जिनेवा, स्विट्जरलैंड में है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-b3393ebcc0c2",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.68,
+   "tags": [
+    "UNCTAD",
+    "maritime trade",
+    "shipping",
+    "global economy"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
+    "published": "2026-11-26"
+   },
+   "en": {
+    "title": "UNCTAD Reports Stagnation in Global Maritime Trade Amid Disruptions",
+    "bullets": [
+     "Global seaborne trade volumes reached 12.3 billion tonnes in 2025, but growth slowed down to 1.9 per cent.",
+     "UN Trade and Development projects zero growth for maritime trade in 2026 due to pressure on four critical chokepoints.",
+     "The four critical chokepoints facing pressure are the Strait of Hormuz, the Red Sea, the Black Sea, and the Panama Canal.",
+     "Least developed countries and small island nations are hit hardest by rising fuel, transport, and production costs."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (International Relations, Global Economy, and Trade corridors).",
+    "facts": [
+     {
+      "k": "2025 Trade Volume",
+      "v": "12.3 billion tonnes"
+     },
+     {
+      "k": "2026 Growth Projection",
+      "v": "Zero growth"
+     },
+     {
+      "k": "Global Seaborne Trade Share",
+      "v": "Over 80 percent"
+     }
+    ],
+    "background": "UNCTAD (United Nations Conference on Trade and Development) was established in 1964 and is headquartered in Geneva, Switzerland."
+   },
+   "hi": {
+    "title": "अकंटैड ने व्यवधानों کے बीच वैश्विक समुद्री व्यापार में ठहराव की रिपोर्ट दी",
+    "bullets": [
+     "वर्ष 2025 में वैश्विक समुद्री व्यापार की मात्रा 12.3 अरब टन तक पहुँच गई, लेकिन वृद्धि दर धीमी होकर 1.9 प्रतिशत रह गई।",
+     "यूएन ट्रेड एंड डेवलपमेंट ने चार महत्वपूर्ण चोकपॉइंट्स पर दबाव के कारण 2026 में समुद्री व्यापार में शून्य वृद्धि का अनुमान लगाया है।",
+     "दबाव का सामना करने वाले चार महत्वपूर्ण चोकपॉइंट्स होर्मुज जलडमरूमध्य, लाल सागर, काला सागर और पनामा नहर हैं।",
+     "बढ़ते ईंधन, परिवहन और उत्पादन लागत से कम विकसित देश और छोटे द्वीप राष्ट्र सबसे अधिक प्रभावित हो रहे हैं।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (अंतर्राष्ट्रीय संबंध, वैश्विक अर्थव्यवस्था और व्यापार गलियारे) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "2025 व्यापार मात्रा",
+      "v": "12.3 अरब टन"
+     },
+     {
+      "k": "2026 वृद्धि अनुमान",
+      "v": "शून्य वृद्धि"
+     },
+     {
+      "k": "वैश्विक समुद्री व्यापार हिस्सा",
+      "v": "80 प्रतिशत से अधिक"
+     }
+    ],
+    "background": "अकंटैड (UNCTAD) की स्थापना 1964 में हुई थी और इसका मुख्यालय जिनेवा, स्विट्जरलैंड में है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-1aafa618f0b6",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Norse Atlantic Airways",
+    "bankruptcy",
+    "aviation",
+    "Norwegian"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Norse Atlantic Airways Subsidiary Files for Bankruptcy",
+    "bullets": [
+     "Norwegian low-cost carrier Norse Atlantic Airways announced that its Norwegian operating subsidiary filed for bankruptcy.",
+     "The filing followed a failure to secure short-term funding amid rising fuel costs.",
+     "The subsidiary has cancelled all flights and suspended ticket sales following the bankruptcy filing."
+    ],
+    "angle": "Relevant for general awareness regarding global corporate developments and aviation sector economics.",
+    "facts": [
+     {
+      "k": "Airline",
+      "v": "Norse Atlantic Airways"
+     },
+     {
+      "k": "Action Taken",
+      "v": "Filed for bankruptcy"
+     }
+    ],
+    "background": null
+   },
+   "hi": {
+    "title": "नर्स अटलांटिक एयरवेज की सहायक कंपनी ने दिवालियापन के लिए आवेदन किया",
+    "bullets": [
+     "नॉर्वेजियन कम लागत वाली एयरलाइन नर्स अटलांटिक एयरवेज ने घोषणा की कि उसकी नॉर्वेजियन परिचालन सहायक कंपनी ने दिवालियापन के लिए आवेदन किया है।",
+     "यह कदम बढ़ती ईंधन लागत के बीच अल्पावधि वित्तपोषण सुरक्षित करने में विफल रहने के बाद उठाया गया।",
+     "दिवालियापन के आवेदन के बाद सहायक कंपनी ने सभी उड़ानें रद्द कर दी हैं और टिकटों की बिक्री स्थगित कर दी है।"
+    ],
+    "angle": "वैश्विक कॉर्पोरेट विकास और विमानन क्षेत्र से जुड़े सामान्य ज्ञान के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "एयरलाइन",
+      "v": "नर्स अटलांटिक एयरवेज"
+     },
+     {
+      "k": "की गई कार्रवाई",
+      "v": "दिवालियापन के लिए आवेदन"
+     }
+    ],
+    "background": null
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-94f2c1e9c378",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.62,
+   "tags": [
+    "Mexico",
+    "United States",
+    "DEA",
+    "formal complaint"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Mexico Files Formal Complaint Against US Over DEA Tip Lines",
+    "bullets": [
+     "The Mexican government filed a formal complaint with the United States.",
+     "The complaint targets anonymous tip lines set up by the Drug Enforcement Administration (DEA).",
+     "The tip lines were established to receive information about organized crime members and officials allegedly linked to them."
+    ],
+    "angle": "Useful for International Relations and bilateral diplomatic issues between Mexico and the United States.",
+    "facts": [
+     {
+      "k": "Complainant Government",
+      "v": "Mexican government"
+     },
+     {
+      "k": "Target Agency",
+      "v": "Drug Enforcement Administration (DEA)"
+     }
+    ],
+    "background": "The Drug Enforcement Administration (DEA) is a United States federal law enforcement agency under the Department of Justice, tasked with combating drug smuggling and use within the US."
+   },
+   "hi": {
+    "title": "मेक्सिको ने DEA टिप लाइनों को लेकर अमेरिका के खिलाफ औपचारिक शिकायत दर्ज कराई",
+    "bullets": [
+     "मेक्सिको सरकार ने संयुक्त राज्य अमेरिका के साथ एक औपचारिक शिकायत दर्ज की है।",
+     "यह शिकायत ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन (DEA) द्वारा स्थापित अज्ञात टिप लाइनों को लेकर है।",
+     "इन टिप लाइनों को संगठित अपराध के सदस्यों और उनसे कथित तौर पर जुड़े अधिकारियों के बारे में जानकारी प्राप्त करने के लिए स्थापित किया गया था।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और मेक्सिको तथा संयुक्त राज्य अमेरिका के बीच द्विपक्षीय कूटनीतिक मुद्दों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "शिकायतकर्ता सरकार",
+      "v": "मेक्सिको सरकार"
+     },
+     {
+      "k": "लक्ष्य एजेंसी",
+      "v": "ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन (DEA)"
+     }
+    ],
+    "background": "ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन (DEA) न्याय विभाग के तहत एक संयुक्त राज्य अमेरिका की संघीय कानून प्रवर्तन एजेंसी है, जिसे अमेरिका के भीतर नशीली दवाओं की तस्करी और उपयोग का मुकाबला करने का काम सौंपा गया है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-107de9e66267",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "New Zealand",
+    "National Party",
+    "coalition government",
+    "election"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "New Zealand Coalition Government Loses Majority After Special Votes Count",
+    "bullets": [
+     "The counting of special votes in New Zealand resulted in the National Party losing two electorate seats.",
+     "The losses include one overhang seat, reducing the National–ACT–NZ First coalition government's tally to 65 seats.",
+     "The coalition government has fallen below a majority, placing The Opportunity Party into a kingmaker position."
+    ],
+    "angle": "Relevant for world polity and comparative government systems (parliamentary majorities and coalition politics).",
+    "facts": [
+     {
+      "k": "Party Losing Seats",
+      "v": "National Party"
+     },
+     {
+      "k": "New Coalition Seat Total",
+      "v": "65 seats"
+     },
+     {
+      "k": "Kingmaker Party",
+      "v": "The Opportunity Party"
+     }
+    ],
+    "background": "New Zealand operates under a constitutional monarchy with a parliamentary system of government, utilizing the Mixed Member Proportional (MMP) voting system."
+   },
+   "hi": {
+    "title": "विशेष वोटों की गिनती के बाद न्यूजीलैंड की गठबंधन सरकार ने बहुमत खोया",
+    "bullets": [
+     "न्यूजीलैंड में विशेष वोटों की गिनती के परिणामस्वरूप नेशनल पार्टी को दो electorate सीटें गंवानी पड़ीं।",
+     "इन नुकसानों में एक ओवरहैंग सीट भी शामिल है, जिससे नेशनल-एसीटी-एनजेड फर्स्ट गठबंधन सरकार की संख्या घटकर 65 सीटों पर आ गई है।",
+     "गठबंधन सरकार बहुमत से नीचे आ गई है, जिससे द अपॉर्चुनिटी पार्टी 'किंगमेकर' की स्थिति में आ गई है।"
+    ],
+    "angle": "विश्व राजनीति और तुलनात्मक शासन प्रणालियों (संसदीय बहुमत और गठबंधन की राजनीति) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "सीटें खोने वाली पार्टी",
+      "v": "नेशनल पार्टी"
+     },
+     {
+      "k": "नया गठबंधन सीट कुल",
+      "v": "65 सीटें"
+     },
+     {
+      "k": "किंगमेकर पार्टी",
+      "v": "द अपॉर्चुनिटी पार्टी"
+     }
+    ],
+    "background": "न्यूजीलैंड सरकार की एक संसदीय प्रणाली के साथ संवैधानिक राजतंत्र के तहत काम करता है, जिसमें मिश्रित सदस्य आनुपातिक (MMP) मतदान प्रणाली का उपयोग किया जाता है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-66683e41449f",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.58,
+   "tags": [
+    "Strait of Hormuz",
+    "Lewis Pugh",
+    "marine pollution",
+    "conflict"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+    "published": "2026-11-28"
+   },
+   "en": {
+    "title": "Lewis Pugh Swims Strait of Hormuz to Highlight Environmental Toll of War",
+    "bullets": [
+     "Endurance swimmer Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days.",
+     "The swim aimed to draw attention to the environmental destruction and oil pollution caused by conflicts in the Middle East.",
+     "UNEP's Patron of the Oceans warned that warfare causes heavy metal, chemical, and oil pollution that will outlive humans and devastate marine life."
+    ],
+    "angle": "Important for Geography and Environment sections, focusing on strategic choke points like the Strait of Hormuz and marine pollution impacts.",
+    "facts": [
+     {
+      "k": "Swimmer",
+      "v": "Lewis Pugh"
+     },
+     {
+      "k": "Distance",
+      "v": "15 km"
+     },
+     {
+      "k": "Duration",
+      "v": "3 days"
+     }
+    ],
+    "background": "The Strait of Hormuz is a crucial geopolitical and economic oil transit chokepoint connecting the Persian Gulf with the Gulf of Oman."
+   },
+   "hi": {
+    "title": "लेविस पग ने युद्ध के पर्यावरणीय प्रभाव को उजागर करने के लिए होर्मुज जलडमरूमध्य में तैराकी की",
+    "bullets": [
+     "धीरज तैराक लेविस पग ने मध्य पूर्व में संघर्ष के पर्यावरणीय प्रभाव को उजागर करने के लिए तीन दिनों में होर्मुज जलडमरूमध्य में 15 किलोमीटर की तैराकी पूरी की।",
+     "इस तैराकी का उद्देश्य संघर्षों के कारण होने वाले समुद्री प्रदूषण और वन्यजीवों को नुकसान पर ध्यान आकर्षित करना था।",
+     "यूएनईपी के महासागरों के संरक्षक (Patron of the Oceans) ने चेतावनी दी कि युद्ध से होने वाला प्रदूषण दशकों तक समुद्री जीवन को प्रभावित करेगा।"
+    ],
+    "angle": "यह भूगोल और पर्यावरण खंड के लिए महत्वपूर्ण है, जो होर्मुज जलडमरूमध्य जैसे रणनीतिक जलमार्गों और समुद्री प्रदूषण पर केंद्रित है।",
+    "facts": [
+     {
+      "k": "तैराक",
+      "v": "लेविस पग"
+     },
+     {
+      "k": "दूरी",
+      "v": "15 किलोमीटर"
+     },
+     {
+      "k": "अवधि",
+      "v": "3 दिन"
+     }
+    ],
+    "background": "होर्मुज जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ने वाला एक महत्वपूर्ण भू-राजनीतिक और आर्थिक तेल पारगमन मार्ग है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-c1c9d14ac2b9",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.55,
+   "tags": [
+    "Sudan",
+    "IOM",
+    "Famine",
+    "Hunger Hotspots",
+    "UN"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UN Warns of Rising Hunger Hotspots and Massive Displacement in Sudan",
+    "bullets": [
+     "UN agencies warned that acute food insecurity will worsen across 16 hunger hotspots worldwide over the next six months.",
+     "Sudan and South Sudan face the gravest situations, with famine risks identified in up to 13 areas in North Darfur and South Kordofan by January 2027.",
+     "The IOM reported that over 383,000 people have fled Sudan's Kordofan region in the past year amid ongoing conflict."
+    ],
+    "angle": "Relevant for International Relations and Social Issues, highlighting global food security crises, migration, and humanitarian challenges.",
+    "facts": [
+     {
+      "k": "Hunger Hotspots",
+      "v": "16 worldwide"
+     },
+     {
+      "k": "Displaced in Kordofan",
+      "v": "Over 383,000 people"
+     },
+     {
+      "k": "Sudan War Start",
+      "v": "April 2023"
+     }
+    ],
+    "background": "The International Organization for Migration (IOM) is a related organization of the United Nations that provides services and advice concerning migration."
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र ने बढ़ते भुखमरी संकट और सूडान में भारी विस्थापन की चेतावनी दी",
+    "bullets": [
+     "संयुक्त राष्ट्र एजेंसियों ने चेतावनी दी है कि अगले छह महीनों में दुनिया भर के 16 भुखमरी हॉटस्पॉट में तीव्र खाद्य असुरक्षा बदतर हो जाएगी।",
+     "सूडान और दक्षिण सूडान सबसे गंभीर स्थिति का सामना कर रहे हैं, जहाँ जनवरी 2027 तक उत्तर दारफुर और दक्षिण कोर्डोफन के 13 क्षेत्रों में अकाल का खतरा है।",
+     "IOM ने बताया कि चल रहे संघर्ष के बीच पिछले एक वर्ष में 383,000 से अधिक लोग सूडान के कोर्डोफन क्षेत्र से पलायन कर चुके हैं।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय संबंध और सामाजिक मुद्दों के लिए प्रासंगिक है, जो वैश्विक खाद्य सुरक्षा संकट और मानवीय चुनौतियों को उजागर करता है।",
+    "facts": [
+     {
+      "k": "भुखमरी हॉटस्पॉट",
+      "v": "दुनिया भर में 16"
+     },
+     {
+      "k": "कोर्डोफन में विस्थापित",
+      "v": "383,000 से अधिक लोग"
+     },
+     {
+      "k": "सूडान युद्ध की शुरुआत",
+      "v": "अप्रैल 2023"
+     }
+    ],
+    "background": "अंतर्राष्ट्रीय प्रवासन संगठन (IOM) संयुक्त राष्ट्र से जुड़ा एक संगठन है जो प्रवासन से संबंधित सेवाएँ और सलाह प्रदान करता है।"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-ed44740c0a37",
+   "category": "schemes",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.52,
+   "tags": [
+    "UNFPA",
+    "Women at the Centre",
+    "Gender-based violence",
+    "Social services"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168885",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UNFPA's 'Women at the Centre' Programme Strengthens GBV Support Services",
+    "bullets": [
+     "UNFPA's global gender-based violence (GBV) case management programme, 'Women at the Centre', focuses on putting survivors at the center of recovery.",
+     "The programme is currently implemented in five countries: Azerbaijan, El Salvador, Indonesia, Madagascar, and Zimbabwe.",
+     "It addresses historical discrimination against seven marginalized groups and professionalizes the social service workforce."
+    ],
+    "angle": "Important for Social Issues, women empowerment, and international welfare schemes under GS Paper I and II.",
+    "facts": [
+     {
+      "k": "Programme Name",
+      "v": "Women at the Centre"
+     },
+     {
+      "k": "Implementing Agency",
+      "v": "UNFPA"
+     },
+     {
+      "k": "Number of Countries",
+      "v": "5 countries"
+     }
+    ],
+    "background": "UNFPA is the United Nations sexual and reproductive health agency, established in 1969."
+   },
+   "hi": {
+    "title": "यूएनएफपीए का 'वुमन एट द सेंटर' कार्यक्रम लैंगिक हिंसा सहायता सेवाओं को मजबूत कर रहा है",
+    "bullets": [
+     "यूएनएफपीए का वैश्विक लैंगिक हिंसा (GBV) केस प्रबंधन कार्यक्रम, 'वुमन एट द सेंटर', बचे हुए लोगों को सहायता और सुरक्षा देने पर केंद्रित है।",
+     "यह कार्यक्रम वर्तमान में पांच देशों में कार्यान्वित किया जा रहा है: अज़रबैजान, अल सल्वाडोर, इंडोनेशिया, मेडागास्कर और जिम्बाब्वे।",
+     "यह सात हाशिए के समूहों के खिलाफ ऐतिहासिक भेदभाव को संबोधित करता है और सामाजिक सेवा कार्यबल को पेशेवर बनाता है।"
+    ],
+    "angle": "यह सामाजिक मुद्दों, महिला सशक्तिकरण और अंतरराष्ट्रीय कल्याण योजनाओं के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "कार्यक्रम का नाम",
+      "v": "वुमन एट द सेंटर"
+     },
+     {
+      "k": "कार्यान्वयन एजेंसी",
+      "v": "UNFPA"
+     },
+     {
+      "k": "देशों की संख्या",
+      "v": "5 देश"
+     }
+    ],
+    "background": "UNFPA संयुक्त राष्ट्र की यौन और प्रजनन स्वास्थ्य एजेंसी है, जिसकी स्थापना 1969 में हुई थी।"
+   },
+   "checks": [
+    "question 1 dropped: correct option '5 countries' not supported by the source text"
+   ]
+  },
+  {
+   "id": "un-271723a138c7",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.5,
+   "tags": [
+    "MONUSCO",
+    "DR Congo",
+    "Ituri",
+    "Ebola response",
+    "UN Peacekeeping"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168883",
+    "published": "2026-11-26"
+   },
+   "en": {
+    "title": "MONUSCO Steps Up Civilian Protection and Evacuates Health Workers in DR Congo",
+    "bullets": [
+     "UN peacekeepers in the Democratic Republic of the Congo (MONUSCO) stepped up protection efforts in Ebola-hit Ituri province after renewed clashes in Djugu territory.",
+     "Heavy fighting between Congolese forces and the CRP armed group displaced thousands and trapped health workers near Bule and the Savo Plain site.",
+     "MONUSCO's Bangladeshi Rapid Deployment Battalion safely evacuated 10 health workers involved in the Ebola response from Akwe General Referral Hospital."
+    ],
+    "angle": "Relevant for International Relations, UN peacekeeping missions, and conflict zones under GS Paper II.",
+    "facts": [
+     {
+      "k": "Mission Name",
+      "v": "MONUSCO"
+     },
+     {
+      "k": "Location",
+      "v": "Ituri province, DR Congo"
+     },
+     {
+      "k": "Evacuated Personnel",
+      "v": "10 health workers"
+     }
+    ],
+    "background": "MONUSCO (United Nations Organization Stabilization Mission in the Democratic Republic of the Congo) is a UN peacekeeping force operating in the DRC."
+   },
+   "hi": {
+    "title": "MONUSCO ने डीआर कांगो में नागरिकों की सुरक्षा बढ़ाई और स्वास्थ्य कर्मियों को निकाला",
+    "bullets": [
+     "कांगो लोकतांत्रिक गणराज्य (DRC) में संयुक्त राष्ट्र शांति सैनिकों (MONUSCO) ने डिगु क्षेत्र में संघर्ष के बाद इतुरी प्रांत में नागरिक सुरक्षा तेज कर दी है।",
+     "कांगो बलों और CRP सशस्त्र समूह के बीच भारी लड़ाई के कारण हजारों लोग विस्थापित हुए और स्वास्थ्य कर्मी फंस गए।",
+     "MONUSCO की बांग्लादेशी रैपिड डिप्लॉयमेंट बटालियन ने इबोला प्रतिक्रिया में शामिल 10 स्वास्थ्य कर्मियों को सुरक्षित बाहर निकाला।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय संबंधों, संयुक्त राष्ट्र शांति मिशनों और संघर्ष क्षेत्रों के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "मिशन का नाम",
+      "v": "MONUSCO"
+     },
+     {
+      "k": "स्थान",
+      "v": "इतुरी प्रांत, डीआर कांगो"
+     },
+     {
+      "k": "निकाले गए कर्मी",
+      "v": "10 स्वास्थ्य कर्मी"
+     }
+    ],
+    "background": "MONUSCO (कांगो लोकतांत्रिक गणराज्य में संयुक्त राष्ट्र संगठन स्थिरीकरण मिशन) डीआरसी में काम करने वाला एक संयुक्त राष्ट्र शांति रक्षा बल है।"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "rbi-60ddd54971a1-q1",
+   "item": "rbi-60ddd54971a1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "When do the Reserve Bank of India's Amendment Directions on suspected money mule accounts officially come into effect?",
+    "options": [
+     "July 1, 2027",
+     "January 1, 2027",
+     "September 11, 2026",
+     "April 1, 2028"
+    ],
+    "explain": "The directions come into effect from July 1, 2027, or from an earlier date decided by the bank."
+   },
+   "evidence": "Accordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from July 1, 2027, or from such earlier date as a bank may decide to implement the SOP.",
+   "hi": {
+    "q": "संदिग्ध मनी म्यूल खातों पर भारतीय रिजर्व बैंक के संशोधन निर्देश आधिकारिक तौर पर कब से प्रभावी होंगे?",
+    "options": [
+     "1 जुलाई, 2027",
+     "1 जनवरी, 2027",
+     "11 सितंबर, 2026",
+     "1 अप्रैल, 2028"
+    ],
+    "explain": "ये निर्देश 1 जुलाई, 2027 से या बैंक द्वारा तय की गई किसी पूर्व तिथि से प्रभावी होंगे।"
+   }
+  },
+  {
+   "id": "un-b33ea9f735a0-q1",
+   "item": "un-b33ea9f735a0",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "How many countries are verified as having eliminated measles according to WHO data mentioned in November 2026?",
+    "options": [
+     "92",
+     "95",
+     "72",
+     "59"
+    ],
+    "explain": "WHO data show 92 countries are now verified as having eliminated measles, down from 95 at the end of 2025."
+   },
+   "evidence": "WHO data show 92 countries are now verified as having eliminated measles, down from 95 at the end of 2025.",
+   "hi": {
+    "q": "नवंबर 2026 में उल्लिखित डब्ल्यूएचओ के आंकड़ों के अनुसार कितने देशों को खसरा-मुक्त प्रमाणित किया गया है?",
+    "options": [
+     "92",
+     "95",
+     "72",
+     "59"
+    ],
+    "explain": "डब्ल्यूएचओ के आंकड़ों से पता चलता है कि 95 से घटकर अब 92 देशों को खसरा-मुक्त प्रमाणित किया गया है।"
+   }
+  },
+  {
+   "id": "wiki-b2544d7db8be-q1",
+   "item": "wiki-b2544d7db8be",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "At which event did Ilia Malinin set the men's short programme world record in figure skating?",
+    "options": [
+     "NHK Trophy",
+     "Winter Olympics",
+     "World Figure Skating Championships",
+     "Skate America"
+    ],
+    "explain": "Ilia Malinin set the world record at the NHK Trophy in Tokyo, Japan."
+   },
+   "evidence": "In figure skating , Ilia Malinin of the United States sets a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo , Japan , surpassing compatriot Nathan Chen 's previous record of 113.97 points set at the 2022 Winter Olympics .",
+   "hi": {
+    "q": "इलिया मालिनिन ने किस प्रतियोगिता में फिगर स्केटिंग पुरुष शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया?",
+    "options": [
+     "एनएचके ट्रॉफी",
+     "शीतकालीन ओलंपिक",
+     "विश्व फिगर स्केटिंग चैंपियनशिप",
+     "स्केट अमेरिका"
+    ],
+    "explain": "इलिया मालिनिन ने टोक्यो, जापान में एनएचके ट्रॉफी में विश्व रिकॉर्ड बनाया।"
+   }
+  },
+  {
+   "id": "wiki-2761e7963eac-q1",
+   "item": "wiki-2761e7963eac",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country's economy entered into a recession after contracting for two consecutive quarters?",
+    "options": [
+     "France",
+     "Germany",
+     "United Kingdom",
+     "Japan"
+    ],
+    "explain": "France's economy contracted for two consecutive quarters and entered into a recession."
+   },
+   "evidence": "France 's economy is contracted for two consecutive quarters and enters into a recession .",
+   "hi": {
+    "q": "लगातार दो तिमाहियों तक संकुचन के बाद किस देश की अर्थव्यवस्था मंदी में प्रवेश कर गई?",
+    "options": [
+     "फ्रांस",
+     "जर्मनी",
+     "ब्रिटेन",
+     "जापान"
+    ],
+    "explain": "फ्रांस की अर्थव्यवस्था लगातार दो तिमाहियों तक संकुचित हुई और मंदी में प्रवेश कर गई।"
+   }
+  },
+  {
+   "id": "rbi-5e9db5424282-q1",
+   "item": "rbi-5e9db5424282",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In November 2026, who chaired the 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to MSMEs in Kolkata?",
+    "options": [
+     "Shri Swaminathan J",
+     "Shaktikanta Das",
+     "Additional Secretary of MSME",
+     "Chief Executive Officer of IBA"
+    ],
+    "explain": "The 31st meeting of the Standing Advisory Committee to review MSME credit flow was chaired by Shri Swaminathan J, Deputy Governor, RBI."
+   },
+   "evidence": "Shri Swaminathan J, Deputy Governor, Reserve Bank of India (RBI), chaired the meeting.",
+   "hi": {
+    "q": "नवंबर 2026 में, कोलकाता में MSME को ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति (SAC) की 31वीं बैठक की अध्यक्षता किसने की?",
+    "options": [
+     "Shri Swaminathan J",
+     "Shaktikanta Das",
+     "Additional Secretary of MSME",
+     "Chief Executive Officer of IBA"
+    ],
+    "explain": "MSME ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति की 31वीं बैठक की अध्यक्षता RBI के डिप्टी गवर्नर श्री स्वामीनाथन जे ने की थी।"
+   }
+  },
+  {
+   "id": "un-0717633d8f4b-q1",
+   "item": "un-0717633d8f4b",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "By what vote margin did the International Tribunal for the Law of the Sea reject Argentina's request regarding the Sea Lion oil project?",
+    "options": [
+     "18 votes to three",
+     "15 votes to six",
+     "21 votes to zero",
+     "12 votes to nine"
+    ],
+    "explain": "The tribunal ruled by 18 votes to three that a territorial sovereignty dispute does not count as a Convention interpretation issue."
+   },
+   "evidence": "It ruled by 18 votes to three that a dispute “which requires the determination of a question of territorial sovereignty” does not count as one about how the Convention is interpreted or applied.",
+   "hi": {
+    "q": "अंतर्राष्ट्रीय समुद्र कानून न्यायाधिकरण ने सी लायन तेल परियोजना के संबंध में अर्जेंटीना के अनुरोध को कितने मतों के अंतर से खारिज कर दिया?",
+    "options": [
+     "18 votes to three",
+     "15 votes to six",
+     "21 votes to zero",
+     "12 votes to nine"
+    ],
+    "explain": "ट्रिब्यूनल ने 18 के मुकाबले 3 वोटों से फैसला दिया कि संप्रभुता का विवाद कन्वेंशन की व्याख्या का मुद्दा नहीं है।"
+   }
+  },
+  {
+   "id": "un-2117cc9140c3-q1",
+   "item": "un-2117cc9140c3",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many UNHCR-supported safe spaces for women and girls were forced to close last year due to funding constraints?",
+    "options": [
+     "171",
+     "203",
+     "77",
+     "2.2 million"
+    ],
+    "explain": "Last year, 171 UNHCR-supported safe spaces for women and girls were forced to close, while 203 remain open."
+   },
+   "evidence": "Last year, 171 UNHCR-supported “safe spaces” for women and girls were forced to close and today, 203 remain open.",
+   "hi": {
+    "q": "फंडिंग की कमी के कारण पिछले वर्ष महिलाओं और लड़कियों के लिए यूएनएचसीआर-समर्थित कितने सुरक्षित स्थान बंद होने के लिए मजबूर हुए थे?",
+    "options": [
+     "171",
+     "203",
+     "77",
+     "2.2 million"
+    ],
+    "explain": "पिछले वर्ष महिलाओं और लड़कियों के लिए 171 सुरक्षित स्थान बंद हो गए थे, जबकि 203 अभी भी खुले हैं।"
+   }
+  },
+  {
+   "id": "un-b3393ebcc0c2-q1",
+   "item": "un-b3393ebcc0c2",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to UNCTAD, what is the projected growth rate for global maritime trade in the year 2026?",
+    "options": [
+     "Zero growth",
+     "1.9 per cent",
+     "3.2 per cent",
+     "12.1 per cent"
+    ],
+    "explain": "UNCTAD projected no growth (zero growth) for 2026 due to pressure on four critical maritime chokepoints."
+   },
+   "evidence": "This year, with no less than four critical maritime chokepoints under pressure at the same time – the Strait of Hormuz, the Red Sea, the Black Sea and the Panama Canal – the agency projects no growth for 2026 , followed by a recovery of 3.2 per cent in 2027.",
+   "hi": {
+    "q": "UNCTAD के अनुसार, वर्ष 2026 में वैश्विक समुद्री व्यापार के लिए अनुमानित वृद्धि दर क्या है?",
+    "options": [
+     "शून्य वृद्धि",
+     "1.9 प्रतिशत",
+     "3.2 प्रतिशत",
+     "12.1 प्रतिशत"
+    ],
+    "explain": "UNCTAD ने चार महत्वपूर्ण समुद्री चोकपॉइंट्स पर दबाव के कारण 2026 के लिए शून्य वृद्धि का अनुमान लगाया है।"
+   }
+  },
+  {
+   "id": "wiki-1aafa618f0b6-q1",
+   "item": "wiki-1aafa618f0b6",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which low-cost carrier announced that its Norwegian operating subsidiary filed for bankruptcy?",
+    "options": [
+     "Norse Atlantic Airways",
+     "Norwegian Air Shuttle",
+     "SAS Scandinavian Airlines",
+     "Flyr"
+    ],
+    "explain": "Norse Atlantic Airways announced that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding."
+   },
+   "evidence": "Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.",
+   "hi": {
+    "q": "किस कम लागत वाली एयरलाइन ने घोषणा की कि उसकी नॉर्वेजियन परिचालन सहायक कंपनी ने दिवालियापन के लिए आवेदन किया है?",
+    "options": [
+     "नर्स अटलांटिक एयरवेज",
+     "नॉर्वेजियन एयर शटल",
+     "एसएएस स्कैंडिनेवियन एयरलाइंस",
+     "फ्लाईर"
+    ],
+    "explain": "नर्स अटलांटिक एयरवेज ने घोषणा की कि उसकी नॉर्वेजियन परिचालन सहायक कंपनी ने अल्पावधि वित्तपोषण सुरक्षित करने में विफल रहने के बाद दिवालियापन के लिए आवेदन किया है।"
+   }
+  },
+  {
+   "id": "wiki-94f2c1e9c378-q1",
+   "item": "wiki-94f2c1e9c378",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which government filed a formal complaint with the United States regarding the DEA's anonymous tip lines?",
+    "options": [
+     "Mexican government",
+     "Canadian government",
+     "Colombian government",
+     "Brazilian government"
+    ],
+    "explain": "The Mexican government filed a formal complaint with the US regarding the anonymous tip lines set up by the Drug Enforcement Administration."
+   },
+   "evidence": "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
+   "hi": {
+    "q": "किस सरकार ने DEA की अज्ञात टिप लाइनों के संबंध में संयुक्त राज्य अमेरिका के साथ एक औपचारिक शिकायत दर्ज की?",
+    "options": [
+     "मेक्सिको सरकार",
+     "कनाडा सरकार",
+     "कोलंबियाई सरकार",
+     "ब्राजीलियाई सरकार"
+    ],
+    "explain": "मेक्सिको सरकार ने ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन द्वारा स्थापित अज्ञात टिप लाइनों के संबंध में अमेरिका के पास औपचारिक शिकायत दर्ज कराई।"
+   }
+  },
+  {
+   "id": "wiki-107de9e66267-q1",
+   "item": "wiki-107de9e66267",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Following the counting of special votes, to how many seats did the New Zealand National–ACT–NZ First coalition government fall?",
+    "options": [
+     "65 seats",
+     "67 seats",
+     "70 seats",
+     "62 seats"
+    ],
+    "explain": "The coalition government fell below a majority to 65 seats after the National Party lost two electorate seats."
+   },
+   "evidence": "The National– ACT – NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
+   "hi": {
+    "q": "विशेष वोटों की गिनती के बाद, न्यूजीलैंड की नेशनल-एसीटी-एनजेड फर्स्ट गठबंधन सरकार की सीटें घटकर कितनी रह गईं?",
+    "options": [
+     "65 सीटें",
+     "67 सीटें",
+     "70 सीटें",
+     "62 सीटें"
+    ],
+    "explain": "नेशनल पार्टी द्वारा दो सीटें हारने के बाद गठबंधन सरकार बहुमत से नीचे गिरकर 65 सीटों पर आ गई।"
+   }
+  },
+  {
+   "id": "un-66683e41449f-q1",
+   "item": "un-66683e41449f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What distance did endurance swimmer Lewis Pugh swim across the Strait of Hormuz over three days?",
+    "options": [
+     "10 kilometres",
+     "15 kilometres",
+     "20 kilometres",
+     "25 kilometres"
+    ],
+    "explain": "Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days."
+   },
+   "evidence": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+   "hi": {
+    "q": "धीरज तैराक लेविस पग ने तीन दिनों में होर्मुज जलडमरूमध्य में कितनी दूरी की तैराकी पूरी की?",
+    "options": [
+     "10 किलोमीटर",
+     "15 किलोमीटर",
+     "20 किलोमीटर",
+     "25 किलोमीटर"
+    ],
+    "explain": "लेविस पग ने तीन दिनों में होर्मुज जलडमरूमध्य में 15 किलोमीटर की तैराकी पूरी की।"
+   }
+  },
+  {
+   "id": "un-c1c9d14ac2b9-q1",
+   "item": "un-c1c9d14ac2b9",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to UN agencies, how many hunger hotspots worldwide are expected to experience worsening acute food insecurity over the next six months?",
+    "options": [
+     "10 hotspots",
+     "12 hotspots",
+     "16 hotspots",
+     "20 hotspots"
+    ],
+    "explain": "The latest Hunger Hotspots report identifies 16 hunger hotspots worldwide where acute food insecurity is expected to worsen."
+   },
+   "evidence": "Acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots worldwide, UN agencies warned on Friday .",
+   "hi": {
+    "q": "संयुक्त राष्ट्र एजेंसियों के अनुसार, अगले छह महीनों में दुनिया भर के कितने भुखमरी हॉटस्पॉट में तीव्र खाद्य असुरक्षा के बदतर होने की आशंका है?",
+    "options": [
+     "10 हॉटस्पॉट",
+     "12 हॉटस्पॉट",
+     "16 हॉटस्पॉट",
+     "20 हॉटस्पॉट"
+    ],
+    "explain": "नवीनतम हंगर हॉटस्पॉट रिपोर्ट के अनुसार दुनिया भर में 16 ऐसे हॉटस्पॉट हैं।"
+   }
+  },
+  {
+   "id": "un-271723a138c7-q1",
+   "item": "un-271723a138c7",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which UN peacekeeping mission stepped up efforts to protect civilians and evacuate health workers in the Ebola-hit Ituri province of DR Congo?",
+    "options": [
+     "UNIFIL",
+     "MONUSCO",
+     "UNMISS",
+     "MINUSMA"
+    ],
+    "explain": "MONUSCO is the UN mission in the Democratic Republic of the Congo that stepped up civilian protection."
+   },
+   "evidence": "United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.",
+   "hi": {
+    "q": "DRC के इतुरी प्रांत में नागरिकों की सुरक्षा और स्वास्थ्य कर्मियों को निकालने के लिए किस संयुक्त राष्ट्र शांति मिशन ने कदम उठाए?",
+    "options": [
+     "UNIFIL",
+     "MONUSCO",
+     "UNMISS",
+     "MINUSMA"
+    ],
+    "explain": "MONUSCO कांगो लोकतांत्रिक गणराज्य में संयुक्त राष्ट्र का मिशन है।"
+   }
+  }
+ ],
+ "generated_at": "2026-11-28T18:15:42+00:00"
+}

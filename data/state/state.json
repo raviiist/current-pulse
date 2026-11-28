@@ -1,0 +1,76 @@
+{
+ "seen": {
+  "rbi-39ae9112d82f": "2026-11-28",
+  "rbi-f4807b3eccc1": "2026-11-28",
+  "rbi-094de567219e": "2026-11-28",
+  "rbi-27b9973a0589": "2026-11-28",
+  "rbi-7aa0d3773f73": "2026-11-28",
+  "rbi-9472e14ba760": "2026-11-28",
+  "rbi-b38bcb9643fa": "2026-11-28",
+  "rbi-32c8b0bcb072": "2026-11-28",
+  "wiki-08ec37104325": "2026-11-28",
+  "un-647dcfd47559": "2026-11-28",
+  "wiki-471fbca9b07a": "2026-11-28",
+  "rbi-60ddd54971a1": "2026-11-28",
+  "rbi-5e9db5424282": "2026-11-28",
+  "un-0717633d8f4b": "2026-11-28",
+  "un-66683e41449f": "2026-11-28",
+  "un-b33ea9f735a0": "2026-11-28",
+  "un-c1c9d14ac2b9": "2026-11-28",
+  "un-2117cc9140c3": "2026-11-28",
+  "un-ed44740c0a37": "2026-11-28",
+  "un-b3393ebcc0c2": "2026-11-28",
+  "un-271723a138c7": "2026-11-28",
+  "wiki-c92ca088c9b6": "2026-11-28",
+  "wiki-1aafa618f0b6": "2026-11-28",
+  "wiki-2761e7963eac": "2026-11-28",
+  "wiki-94f2c1e9c378": "2026-11-28",
+  "wiki-107de9e66267": "2026-11-28",
+  "wiki-b2544d7db8be": "2026-11-28"
+ },
+ "sources": {
+  "pib": {
+   "fail": 1,
+   "last_error": "OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError"
+  },
+  "rbi": {
+   "fail": 0,
+   "last_ok": "2026-11-28T18:08:16+00:00",
+   "last_count": 10,
+   "last_error": null
+  },
+  "un": {
+   "fail": 0,
+   "last_ok": "2026-11-28T18:08:17+00:00",
+   "last_count": 9,
+   "last_error": null
+  },
+  "wiki": {
+   "fail": 0,
+   "last_ok": "2026-11-28T18:08:19+00:00",
+   "last_count": 11,
+   "last_error": null
+  }
+ },
+ "last_run": {
+  "day": "2026-11-28",
+  "collected": 30,
+  "new": 22,
+  "noise": 8,
+  "picked": 19,
+  "written": 16,
+  "published_items": 15,
+  "published_questions": 14,
+  "held_for_review": 0,
+  "dropped": 1,
+  "questions_dropped": 1,
+  "duplicates": 0,
+  "ai_calls": 12,
+  "sources_failed": [
+   "pib"
+  ],
+  "notes": [
+   "write batch failed: AI returned broken JSON: {\n  \"items\": [\n    {\n      \"id\": \"wiki-ab64edb19a60\",\n      \"keep\": true,\n      \"category\": \"international\",\n      \"tags\": [\n        \"Afghanistan\",\n        \"Asadabad\",\n        \"Explosion\",\n        \"Mi"
+  ]
+ }
+}
