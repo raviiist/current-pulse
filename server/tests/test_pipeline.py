@@ -246,3 +246,19 @@ def test_broken_batch_retried_one_by_one(tmp_path):
             return super().write(docs)
     st = Nightly(store, cfg(), Flaky(), data, fetcher=FakeFetcher()).run(day=DAY)
     assert st.published_items == 1
+
+
+def test_rewrite_day(tmp_path):
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+    Nightly(store, cfg(), FakeGemini(), data, fetcher=FakeFetcher()).run(day=DAY)
+    st = Nightly(store, cfg(), FakeGemini(), data, fetcher=FakeFetcher()).run(day=DAY, rewrite=True)
+    assert st.published_items == 1          # written again, not skipped as "seen"
+    pack = json.loads((data / "days" / "2026-11-27.json").read_text())
+    assert len(pack["items"]) == 1
+
+    class Dead:
+        def get(self, url, tries=3):
+            raise IOError("down")
+    Nightly(store, cfg(), FakeGemini(), data, fetcher=Dead()).run(day=DAY, rewrite=True)
+    assert len(json.loads((data / "days" / "2026-11-27.json").read_text())["items"]) == 1   # old kept

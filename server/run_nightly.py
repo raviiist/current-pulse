@@ -31,10 +31,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-ai", action="store_true")
     ap.add_argument("--day", help="YYYY-MM-DD (default: today IST; before 04:00 = yesterday)")
+    ap.add_argument("--rewrite", action="store_true", help="write the day again with the current format")
     a = ap.parse_args()
     cfg = load_config(HERE / "config" / "sources.yaml")
     store = open_store(DATA / "state" / "admin.json")
     day = date.fromisoformat(a.day) if a.day else pack_date()
+    rewrite = a.rewrite
+    # A push that changes server/rerun.txt asks for a re-write: lines "day=YYYY-MM-DD" (optional) and "rewrite=yes".
+    if os.environ.get("RUN_EVENT") == "push":
+        req = dict(l.split("=", 1) for l in (HERE / "rerun.txt").read_text().split() if "=" in l)
+        if req.get("day"):
+            day = date.fromisoformat(req["day"])
+        rewrite = rewrite or req.get("rewrite", "").lower() in ("yes", "true", "1")
     # GitHub's own timer is only a late backup for the Oracle cron: skip if tonight's run already happened.
     if os.environ.get("RUN_EVENT") == "schedule":
         last = store.get_status("nightly").get("last_success")
@@ -46,7 +54,7 @@ def main():
             print(f"Already ran {hours:.1f} h ago - skipping this late scheduled run.")
             return
     gem = None if a.no_ai else Gemini(max_calls=int(os.environ.get("AI_MAX_CALLS") or "60"))
-    st = safe_run(Nightly(store, cfg, gem, DATA, run_url=run_url()), day=day)
+    st = safe_run(Nightly(store, cfg, gem, DATA, run_url=run_url()), day=day, rewrite=rewrite)
     print({k: v for k, v in st.__dict__.items()})
     if gem:
         print("AI calls by model:", gem.calls_by_model)

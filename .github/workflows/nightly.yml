@@ -6,6 +6,9 @@ name: nightly
 on:
   schedule:
     - cron: "11 18 * * *"        # 18:11 UTC = 23:41 IST (backup; the Oracle cron fires at 23:11 IST)
+  push:
+    # Editing server/rerun.txt (e.g. "rewrite=yes") writes that day again with the current format.
+    paths: ["server/rerun.txt"]
   workflow_dispatch:
     inputs:
       day:

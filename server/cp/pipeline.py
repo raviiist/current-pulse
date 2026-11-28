@@ -73,7 +73,7 @@ class Nightly:
                         run_url=self.run_url, hint=hints.get(code, "See the run log."))
 
     # ------------------------------------------------------------------ main
-    def run(self, day: date | None = None, force: bool = False) -> Stats:
+    def run(self, day: date | None = None, force: bool = False, rewrite: bool = False) -> Stats:
         day = day or pack_date()
         st = self.stats
         st.day = day.isoformat()
@@ -82,6 +82,17 @@ class Nightly:
         seen: dict = state.setdefault("seen", {})
         src_state: dict = state.setdefault("sources", {})
         existing = read_json(self.day_path(day)) or {"schema": SCHEMA, "date": st.day, "items": [], "questions": []}
+        self._previous = None
+        if rewrite and existing["items"]:
+            # Write the day again with the current prompts (e.g. after adding photos / timelines). The old
+            # version is kept and restored if the new run produces nothing.
+            self._previous = existing
+            for it in existing["items"]:
+                seen.pop(it["id"], None)
+            for k in [k for k, v in seen.items() if v == st.day]:
+                seen.pop(k)
+            existing = {"schema": SCHEMA, "date": st.day, "items": [], "questions": []}
+            st.notes.append("rewrite: day written again with the current format")
         already = {it["id"] for it in existing["items"]}
 
         # 1. collect -----------------------------------------------------------
@@ -325,6 +336,9 @@ class Nightly:
         state["seen"] = {k: v for k, v in state.get("seen", {}).items() if v >= cutoff}
         state["last_run"] = {k: v for k, v in st.__dict__.items()}
         write_json(self.data / "state" / "state.json", state)
+        if not pack["items"] and getattr(self, "_previous", None):
+            pack = self._previous            # rewrite produced nothing: keep the old version
+            st.notes.append("rewrite produced nothing; previous version kept")
         if pack["items"]:
             pack["schema"] = SCHEMA
             pack["generated_at"] = iso(now_utc())
