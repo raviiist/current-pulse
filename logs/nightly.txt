@@ -1,0 +1,6 @@
+run: https://github.com/raviiist/current-pulse/actions/runs/46174128446
+time: Sat Nov 28 18:15:46 UTC 2026
+status: unknown
+collected 30, new 22, noise 8
+{'day': '2026-11-28', 'collected': 30, 'new': 22, 'noise': 8, 'picked': 19, 'written': 16, 'published_items': 15, 'published_questions': 14, 'held_for_review': 0, 'dropped': 1, 'questions_dropped': 1, 'duplicates': 0, 'ai_calls': 12, 'sources_failed': ['pib'], 'notes': ['write batch failed: AI returned broken JSON: {\n  "items": [\n    {\n      "id": "wiki-ab64edb19a60",\n      "keep": true,\n      "category": "international",\n      "tags": [\n        "Afghanistan",\n        "Asadabad",\n        "Explosion",\n        "Mi']}
+AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 10}
