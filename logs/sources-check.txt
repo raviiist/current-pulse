@@ -1,13 +1,13 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46187268319
-time: Sat Nov 28 20:38:28 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46188566211
+time: Sat Nov 28 20:53:48 UTC 2026
 status: success
 ............                                                             [100%]
-12 passed in 0.21s
+12 passed in 0.22s
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
 
@@ -45,5 +45,9 @@ PIB probe:
      | Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a clinic in Gaza City . Israel identified the men as Hamas members, while MSF described them as unarmed employees.
    text wiki-76d0a6813ef1: 222 chars, published=2026-11-28, ministry=None
      | Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .
+   photo for ['M%C3%A9decins_Sans_Fronti%C3%A8res', 'Israel', 'Drone_warfare']: None
+   photo for ['Myanmar', 'Tatmadaw', 'Airstrike']: None
+   photo for ['Mining', 'Asadabad,_Afghanistan', 'Afghanistan']: None
+   photo for ['International_Tribunal_for_the_Law_of_the_Sea', 'Argentina', 'United_Kingdom']: None
 
 Sources with problems: 2
