@@ -262,3 +262,18 @@ def test_rewrite_day(tmp_path):
             raise IOError("down")
     Nightly(store, cfg(), FakeGemini(), data, fetcher=Dead()).run(day=DAY, rewrite=True)
     assert len(json.loads((data / "days" / "2026-11-27.json").read_text())["items"]) == 1   # old kept
+
+
+def test_wiki_image_choice():
+    from cp.sources import image_ok, wiki_image
+
+    class W:
+        def get(self, url, tries=3):
+            t = url.rsplit("/", 1)[1]
+            thumbs = {"Israel": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/330px-Flag_of_Israel.svg.png?utm_source=x",
+                      "MSF": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/MSF.webm/3",
+                      "Drone_warfare": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/SBU_Alpha.jpg/330px-SBU_Alpha.jpg?utm_source=x"}
+            return Resp(json.dumps({"type": "standard", "thumbnail": {"source": thumbs.get(t, "")}}))
+    img = wiki_image(["MSF", "Israel", "Drone_warfare"], W())
+    assert img["url"] == "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/SBU_Alpha.jpg/500px-SBU_Alpha.jpg"
+    assert image_ok(img)

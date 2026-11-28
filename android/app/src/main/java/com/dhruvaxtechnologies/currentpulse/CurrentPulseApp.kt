@@ -5,6 +5,7 @@ import coil3.ImageLoader
 import coil3.PlatformContext
 import coil3.SingletonImageLoader
 import coil3.disk.DiskCache
+import coil3.network.okhttp.OkHttpNetworkFetcherFactory
 import coil3.request.crossfade
 import okio.Path.Companion.toOkioPath
 import androidx.work.ExistingPeriodicWorkPolicy
@@ -51,6 +52,15 @@ class CurrentPulseApp : Application(), SingletonImageLoader.Factory {
 
     /** News photos are loaded from the source when shown; kept only in a small phone cache (max 60 MB). */
     override fun newImageLoader(context: PlatformContext): ImageLoader = ImageLoader.Builder(context)
+        .components {
+            // Wikimedia asks apps to identify themselves; a generic HTTP client name can be refused.
+            add(OkHttpNetworkFetcherFactory(callFactory = {
+                okhttp3.OkHttpClient.Builder().addInterceptor { chain ->
+                    chain.proceed(chain.request().newBuilder()
+                        .header("User-Agent", "CurrentPulse/${BuildConfig.VERSION_NAME} (Android; ${BuildConfig.SUPPORT_EMAIL})").build())
+                }.build()
+            }))
+        }
         .diskCache { DiskCache.Builder().directory(context.cacheDir.resolve("images").toOkioPath()).maxSizeBytes(60L * 1024 * 1024).build() }
         .crossfade(true)
         .build()

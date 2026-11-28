@@ -304,7 +304,7 @@ def is_noise(title: str, patterns: list[str]) -> bool:
 
 
 # ---------------------------------------------------------------- images (links only, nothing stored)
-IMAGE_HOSTS = ("static.pib.gov.in", "pib.gov.in", "www.pib.gov.in", "upload.wikimedia.org")
+IMAGE_HOSTS = ("static.pib.gov.in", "pib.gov.in", "www.pib.gov.in", "upload.wikimedia.org", "thumb.wikimedia.org")
 
 
 def pib_image(soup) -> str | None:
@@ -339,12 +339,15 @@ def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
         low = src.lower()
         if os.environ.get("CP_DEBUG"):
             print(f"   wiki summary {title}: type={data.get('type')} thumb={src[:140]!r}", flush=True)
-        if not src.startswith("https://upload.wikimedia.org/"):
+        src = src.split("?", 1)[0]            # drop tracking parameters
+        low = src.lower()
+        if not (src.startswith("https://upload.wikimedia.org/") or src.startswith("https://thumb.wikimedia.org/")):
             continue
-        if any(x in low for x in ("flag_of", "map", "locator", "logo", "coat_of_arms", "emblem", "seal_of", ".svg")):
+        if not re.search(r"\.(jpe?g|png|webp)$", low) or ".svg" in low:
+            continue                           # photos only (no videos, no drawn maps/flags)
+        if any(x in low for x in ("flag_of", "map_of", "_map", "locator", "logo", "coat_of_arms", "emblem", "seal_of")):
             continue
-        # ask for a ~640 px wide version (thumbnail URLs end with /<width>px-<name>)
-        src = re.sub(r"/(\d+)px-", "/640px-", src)
+        src = re.sub(r"/(\d+)px-", "/500px-", src)   # 500 = one of Wikimedia's standard thumbnail widths
         return {"url": src, "credit": "Wikimedia Commons", "page": f"https://en.wikipedia.org/wiki/{title}"}
     return None
 

@@ -1,3 +1,4 @@
 day=2026-11-28
 rewrite=yes
+run=2
 # Edit and commit this file to write a day again with the current format (photos, timelines).
