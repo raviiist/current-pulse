@@ -39,12 +39,14 @@ adb logcat -c
 adb install -r "$APK" || { log "INSTALL FAILED"; exit 1; }
 adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS 2>/dev/null
 
-log "1. first start: onboarding (then the app downloads the LIVE feed from GitHub Pages)"
+log "1. first start in DARK theme: onboarding (then the app downloads the LIVE feed from GitHub Pages)"
+adb shell "cmd uimode night yes"; sleep 1
 adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; shot 01-onboarding 5
 tap "I understand and will check the official source"; tap "Next"; shot 02-onboarding-language
 tap "Both — switch any time (EN / हि)"; tap "Next"; tap "Banking & Insurance"; tap "UPSC (Civil Services)"; shot 03-onboarding-exams
 tap "Next"; tap "Next"; shot 04-onboarding-reminder
-tap "Start learning"; sleep 12; shot 10-today 3
+tap "Start learning"; sleep 12; shot 09-today-dark-first 3
+adb shell "cmd uimode night no"; sleep 3; shot 10-today 3
 
 log "2. daily session on live content"
 tap "Start"; shot 12-reader-1

@@ -4,6 +4,7 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
@@ -66,7 +67,12 @@ fun PulseTheme(theme: String = "system", textScale: Float = 1f, content: @Compos
     val dark = when (theme) { "dark" -> true; "light" -> false; else -> isSystemInDarkTheme() }
     val d = LocalDensity.current
     CompositionLocalProvider(LocalDensity provides Density(d.density, d.fontScale * textScale)) {
-        MaterialTheme(colorScheme = if (dark) Dark else Light, typography = Type, shapes = AppShapes, content = content)
+        MaterialTheme(colorScheme = if (dark) Dark else Light, typography = Type, shapes = AppShapes) {
+            // A Surface at the root gives every screen the right default text colour (white-ish in dark theme,
+            // dark in light theme). Without it, plain Text outside a card stays black and vanishes on dark backgrounds.
+            Surface(color = MaterialTheme.colorScheme.background, contentColor = MaterialTheme.colorScheme.onBackground,
+                    content = content)
+        }
     }
 }
 
