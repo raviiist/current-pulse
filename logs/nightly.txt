@@ -1,6 +1,7 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46174128446
-time: Sat Nov 28 18:15:46 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46187268322
+time: Sat Nov 28 20:48:37 UTC 2026
 status: unknown
-collected 30, new 22, noise 8
-{'day': '2026-11-28', 'collected': 30, 'new': 22, 'noise': 8, 'picked': 19, 'written': 16, 'published_items': 15, 'published_questions': 14, 'held_for_review': 0, 'dropped': 1, 'questions_dropped': 1, 'duplicates': 0, 'ai_calls': 12, 'sources_failed': ['pib'], 'notes': ['write batch failed: AI returned broken JSON: {\n  "items": [\n    {\n      "id": "wiki-ab64edb19a60",\n      "keep": true,\n      "category": "international",\n      "tags": [\n        "Afghanistan",\n        "Asadabad",\n        "Explosion",\n        "Mi']}
-AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 10}
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (2 nights in a row)
+collected 37, new 29, noise 8
+{'day': '2026-11-28', 'collected': 37, 'new': 29, 'noise': 8, 'picked': 20, 'written': 20, 'published_items': 17, 'published_questions': 16, 'held_for_review': 2, 'dropped': 1, 'questions_dropped': 2, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': ['pib', 'air'], 'notes': ['rewrite: day written again with the current format']}
+AI calls by model: {'gemini-flash-latest': 3, 'gemini-flash-lite-latest': 10}
