@@ -27,6 +27,8 @@ jobs:
           "$HOME/.cp-venv/bin/pip" install -q -r server/requirements.txt pytest
           echo "$HOME/.cp-venv/bin" >> "$GITHUB_PATH"
       - name: Self-test and live source check
+        env:
+          CP_DEBUG: "1"
         run: |
           set -o pipefail
           { python -m pytest -q server/tests && python server/check_sources.py; } 2>&1 | tee check.log

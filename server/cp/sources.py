@@ -6,6 +6,7 @@ Collectors never raise for a single bad source: they return (items, error_text).
 """
 from __future__ import annotations
 
+import os
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -336,6 +337,8 @@ def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
             continue
         src = (data.get("thumbnail") or {}).get("source") or ""
         low = src.lower()
+        if os.environ.get("CP_DEBUG"):
+            print(f"   wiki summary {title}: type={data.get('type')} thumb={src[:140]!r}", flush=True)
         if not src.startswith("https://upload.wikimedia.org/"):
             continue
         if any(x in low for x in ("flag_of", "map", "locator", "logo", "coat_of_arms", "emblem", "seal_of", ".svg")):
