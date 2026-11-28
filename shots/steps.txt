@@ -30,18 +30,18 @@
 == shot 15-session-end
 == tap 'Start the quiz' at 540 1007
 == shot 16-quiz
-== tap 'A' at 121 895
+== tap 'A' at 121 826
 == shot 17-quiz-answered
 == tap 'Next question' at 540 1699
 == tap 'B' at 121 1000
 == tap 'Next question' at 540 1699
 == tap 'B' at 121 1000
 == tap 'Next question' at 540 1699
-== tap 'B' at 121 1069
+== tap 'B' at 121 931
 == tap 'Next question' at 540 1699
-== tap 'B' at 121 1000
+== tap 'B' at 121 950
 == NOT FOUND: 'Next question'
-== tap 'B' at 121 1000
+== tap 'B' at 121 950
 == tap 'See result' at 540 1699
 == shot 18-quiz-result
 == tap 'Done' at 757 842
