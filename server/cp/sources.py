@@ -325,19 +325,24 @@ def pib_image(soup) -> str | None:
 
 
 def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
-    """Lead image of the first linked Wikipedia article (free-licence images only, via Wikimedia Commons)."""
-    for title in articles[:2]:
-        api = ("https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=pageimages"
-               f"&piprop=thumbnail&pithumbsize=640&pilicense=free&titles={title}")
+    """Lead photo of the first linked Wikipedia article that has one (Wikipedia's page summary uses the
+    article's free 'page image' from Wikimedia Commons). Maps, flags and logos are skipped (not photos)."""
+    for title in articles[:3]:
+        api = f"https://en.wikipedia.org/api/rest_v1/page/summary/{title}"
         try:
-            pages = f.get(api, tries=2).json().get("query", {}).get("pages", [])
+            data = f.get(api, tries=2).json()
         except Exception as e:  # noqa: BLE001
             print(f"wiki image lookup failed for {title}: {type(e).__name__} {str(e)[:120]}", flush=True)
             continue
-        for p in pages:
-            src = (p.get("thumbnail") or {}).get("source")
-            if src and src.startswith("https://upload.wikimedia.org/"):
-                return {"url": src, "credit": "Wikimedia Commons", "page": f"https://en.wikipedia.org/wiki/{title}"}
+        src = (data.get("thumbnail") or {}).get("source") or ""
+        low = src.lower()
+        if not src.startswith("https://upload.wikimedia.org/"):
+            continue
+        if any(x in low for x in ("flag_of", "map", "locator", "logo", "coat_of_arms", "emblem", "seal_of", ".svg")):
+            continue
+        # ask for a ~640 px wide version (thumbnail URLs end with /<width>px-<name>)
+        src = re.sub(r"/(\d+)px-", "/640px-", src)
+        return {"url": src, "credit": "Wikimedia Commons", "page": f"https://en.wikipedia.org/wiki/{title}"}
     return None
 
 
