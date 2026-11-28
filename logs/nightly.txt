@@ -1,7 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46187268322
-time: Sat Nov 28 20:48:37 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46189899906
+time: Sat Nov 28 21:16:39 UTC 2026
 status: unknown
-[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (2 nights in a row)
-collected 37, new 29, noise 8
-{'day': '2026-11-28', 'collected': 37, 'new': 29, 'noise': 8, 'picked': 20, 'written': 20, 'published_items': 17, 'published_questions': 16, 'held_for_review': 2, 'dropped': 1, 'questions_dropped': 2, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': ['pib', 'air'], 'notes': ['rewrite: day written again with the current format']}
-AI calls by model: {'gemini-flash-latest': 3, 'gemini-flash-lite-latest': 10}
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (3 nights in a row)
+[ERROR] SOURCE_FAILED (air): All India Radio News (newsonair.gov.in): OSError: https://newsonair.gov.in/feed/ -> HTTP 500 (2 nights in a row)
+collected 38, new 30, noise 8
+{'day': '2026-11-28', 'collected': 38, 'new': 30, 'noise': 8, 'picked': 20, 'written': 20, 'published_items': 19, 'published_questions': 17, 'held_for_review': 1, 'dropped': 0, 'questions_dropped': 4, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': ['pib', 'air'], 'notes': ['rewrite: day written again with the current format']}
+AI calls by model: {'gemini-flash-latest': 4, 'gemini-flash-lite-latest': 9}
