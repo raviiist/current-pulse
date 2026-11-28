@@ -1,13 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46171796086
-time: Sat Nov 28 17:44:24 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46179378673
+time: Sat Nov 28 19:10:23 UTC 2026
 status: success
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
-
-> Configure project :app
-WARNING: BuildType 'qa' is both debuggable and has 'isMinifyEnabled' set to true.
-All code optimizations and obfuscation are disabled for debuggable builds.
-
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
@@ -32,23 +27,23 @@ All code optimizations and obfuscation are disabled for debuggable builds.
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :app:mergeDebugAssets
 > Task :app:compressDebugAssets
-> Task :app:desugarDebugFileDependencies
 > Task :app:processDebugManifestForPackage
-> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
 > Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugNativeLibs
+> Task :app:processDebugResources
 > Task :app:mergeLibDexDebug
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
-> Task :app:mergeDebugNativeLibs
-> Task :app:writeDebugSigningConfigVersions
-> Task :app:preReleaseBuild UP-TO-DATE
-> Task :app:mergeReleaseJniLibFolders
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
 
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders
 > Task :app:mergeReleaseNativeLibs
-> Task :app:processDebugResources
 > Task :app:buildKotlinToolingMetadata
 
 > Task :app:stripReleaseDebugSymbols
@@ -83,13 +78,13 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :app:compressReleaseAssets
 > Task :app:extractReleaseVersionControlInfo
 > Task :app:collectReleaseDependencies
-> Task :app:processReleaseResources
 > Task :app:sdkReleaseDependencyData
 > Task :app:validateSigningRelease
 > Task :app:writeReleaseAppMetadata
 > Task :app:writeReleaseSigningConfigVersions
 > Task :app:configureReleaseDependencies
 > Task :app:parseReleaseIntegrityConfig
+> Task :app:processReleaseResources
 > Task :app:mergeExtDexDebug
 > Task :app:compileDebugKotlin
 > Task :app:compileReleaseKotlin
@@ -97,34 +92,34 @@ w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/jav
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/Speaker.kt:47:41 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/Speaker.kt:47:65 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/ui/admin/AdminScreen.kt:105:30 Unchecked cast of 'T? (of fun <T> Loader)' to 'T (of fun <T> Loader)'.
-w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/ui/screens/PracticeScreen.kt:112:97 'val Icons.Outlined.EventNote: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.EventNote.
+w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/ui/screens/PracticeScreen.kt:120:97 'val Icons.Outlined.EventNote: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.EventNote.
 
 > Task :app:compileDebugKotlin
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/Speaker.kt:30:30 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/Speaker.kt:47:41 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/Speaker.kt:47:65 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/ui/admin/AdminScreen.kt:105:30 Unchecked cast of 'T? (of fun <T> Loader)' to 'T (of fun <T> Loader)'.
-w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/ui/screens/PracticeScreen.kt:112:97 'val Icons.Outlined.EventNote: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.EventNote.
+w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/java/com/dhruvaxtechnologies/currentpulse/ui/screens/PracticeScreen.kt:120:97 'val Icons.Outlined.EventNote: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.EventNote.
 
+> Task :app:compileReleaseJavaWithJavac
 > Task :app:compileDebugJavaWithJavac
 > Task :app:dexBuilderDebug
 > Task :app:mergeDebugGlobalSynthetics
 > Task :app:processDebugJavaRes
-> Task :app:mergeProjectDexDebug
-> Task :app:compileReleaseJavaWithJavac
 > Task :app:mergeReleaseGeneratedProguardFiles
 > Task :app:processReleaseJavaRes
+> Task :app:mergeProjectDexDebug
+> Task :app:expandReleaseArtProfileWildcards
 > Task :app:mergeDebugJavaResource
 > Task :app:mergeReleaseJavaResource
-> Task :app:expandReleaseArtProfileWildcards
 > Task :app:packageDebug
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
 > Task :app:minifyReleaseWithR8
 > Task :app:buildReleasePreBundle
 > Task :app:convertShrunkResourcesToBinaryRelease
-> Task :app:compileReleaseArtProfile
 > Task :app:optimizeReleaseResources
+> Task :app:compileReleaseArtProfile
 > Task :app:packageRelease
 > Task :app:createReleaseApkListingFileRedirect
 > Task :app:assembleRelease
@@ -133,7 +128,7 @@ w: file:///home/runner/work/current-pulse/current-pulse/android/app/src/main/jav
 > Task :app:produceReleaseBundleIdeListingFile
 > Task :app:createReleaseBundleListingFileRedirect
 > Task :app:bundleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1795887688812.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1795892781377.json
 
-BUILD SUCCESSFUL in 2m 56s
+BUILD SUCCESSFUL in 4m 1s
 93 actionable tasks: 93 executed
