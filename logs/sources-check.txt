@@ -1,13 +1,13 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46179378736
-time: Sat Nov 28 19:08:20 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46187268319
+time: Sat Nov 28 20:38:28 UTC 2026
 status: success
-...........                                                              [100%]
-11 passed in 0.20s
+............                                                             [100%]
+12 passed in 0.21s
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
 
@@ -35,15 +35,15 @@ PIB probe:
    text un-66683e41449f: 6000 chars, published=2026-11-28, ministry=None
      | Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll / Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environme
 
-=== wiki (Wikipedia – Current events (CC BY-SA)): 14 items, 0 noise
-   languages: {'en': 14}
+=== wiki (Wikipedia – Current events (CC BY-SA)): 18 items, 0 noise
+   languages: {'en': 18}
+   - [en] Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a
    - [en] Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan S
    - [en] Explosives belonging to mining companies explode at a depot in Asadabad , Afghanistan , killing ten students a
    - [en] The International Tribunal for the Law of the Sea rejects Argentina 's request to suspend a British - Israeli 
-   - [en] Thousands of protesters demanding Albanian prime minister Edi Rama 's resignation clash with police in Tirana 
+   text wiki-b620d71fb58e: 223 chars, published=2026-11-28, ministry=None
+     | Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a clinic in Gaza City . Israel identified the men as Hamas members, while MSF described them as unarmed employees.
    text wiki-76d0a6813ef1: 222 chars, published=2026-11-28, ministry=None
      | Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .
-   text wiki-ab64edb19a60: 157 chars, published=2026-11-28, ministry=None
-     | Explosives belonging to mining companies explode at a depot in Asadabad , Afghanistan , killing ten students and wounding 110 more people at a nearby school.
 
 Sources with problems: 2
