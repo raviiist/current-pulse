@@ -1,8 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46188566211
-time: Sat Nov 28 20:53:48 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46189090660
+time: Sat Nov 28 21:00:06 UTC 2026
 status: success
 ............                                                             [100%]
-12 passed in 0.22s
+12 passed in 0.18s
 PIB probe:
    probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
@@ -35,19 +35,19 @@ PIB probe:
    text un-66683e41449f: 6000 chars, published=2026-11-28, ministry=None
      | Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll / Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environme
 
-=== wiki (Wikipedia – Current events (CC BY-SA)): 18 items, 0 noise
-   languages: {'en': 18}
+=== wiki (Wikipedia – Current events (CC BY-SA)): 19 items, 0 noise
+   languages: {'en': 19}
    - [en] Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a
    - [en] Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan S
+   - [en] United Fidelity Bank is shut down by the Office of the Comptroller of the Currency , after regulators found th
    - [en] Explosives belonging to mining companies explode at a depot in Asadabad , Afghanistan , killing ten students a
-   - [en] The International Tribunal for the Law of the Sea rejects Argentina 's request to suspend a British - Israeli 
    text wiki-b620d71fb58e: 223 chars, published=2026-11-28, ministry=None
      | Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a clinic in Gaza City . Israel identified the men as Hamas members, while MSF described them as unarmed employees.
    text wiki-76d0a6813ef1: 222 chars, published=2026-11-28, ministry=None
      | Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .
    photo for ['M%C3%A9decins_Sans_Fronti%C3%A8res', 'Israel', 'Drone_warfare']: None
    photo for ['Myanmar', 'Tatmadaw', 'Airstrike']: None
+   photo for ['Office_of_the_Comptroller_of_the_Currency', 'United_States', 'Republic_First_Bancorp']: None
    photo for ['Mining', 'Asadabad,_Afghanistan', 'Afghanistan']: None
-   photo for ['International_Tribunal_for_the_Law_of_the_Sea', 'Argentina', 'United_Kingdom']: None
 
 Sources with problems: 2
