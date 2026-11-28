@@ -60,7 +60,7 @@
 == tap 'Progress' at 953 1794
 == shot 24-progress
 == tap 'Today' at 127 1794
-== tap 'Settings' at 996 153
+== NOT FOUND: 'Settings'
 == shot 25-settings
 == shot 26-settings-2
 == tap 'Today' at 127 1794
