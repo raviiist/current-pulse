@@ -1,4 +1,4 @@
-== 1. first start: onboarding (then the app downloads the LIVE feed from GitHub Pages)
+== 1. first start in DARK theme: onboarding (then the app downloads the LIVE feed from GitHub Pages)
 == shot 01-onboarding
 == tap 'I understand and will check the official source' at 556 1348
 == tap 'Next' at 938 1753
@@ -12,6 +12,7 @@
 == tap 'Next' at 938 1753
 == shot 04-onboarding-reminder
 == tap 'Start learning' at 866 1753
+== shot 09-today-dark-first
 == shot 10-today
 == 2. daily session on live content
 == tap 'Start' at 540 782
@@ -63,7 +64,7 @@
 == NOT FOUND: 'Settings'
 == shot 25-settings
 == shot 26-settings-2
-== tap 'Today' at 127 1794
+== NOT FOUND: 'Today'
 == 3. dark theme
 == shot 30-today-dark
 == tap 'Practice' at 403 1794
