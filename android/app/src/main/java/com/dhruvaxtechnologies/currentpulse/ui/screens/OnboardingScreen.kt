@@ -84,7 +84,7 @@ fun OnboardingScreen(app: CurrentPulseApp) {
             when (step) {
                 0 -> {
                     Text("Current Pulse", style = MaterialTheme.typography.labelLarge, color = Saffron)
-                    Text("Daily current affairs in 5 minutes", style = MaterialTheme.typography.headlineSmall, color = Navy)
+                    Text("Daily current affairs in 5 minutes", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.primary)
                     Spacer(Modifier.height(16.dp))
                     listOf(
                         "📰  Only exam-relevant news, from official sources (PIB, RBI, UN…)",
