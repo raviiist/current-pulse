@@ -1,8 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46189551924
-time: Sat Nov 28 21:05:27 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46189899836
+time: Sat Nov 28 21:09:21 UTC 2026
 status: success
-............                                                             [100%]
-12 passed in 0.19s
+.............                                                            [100%]
+13 passed in 0.22s
 PIB probe:
    probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
@@ -46,20 +46,16 @@ PIB probe:
    text wiki-76d0a6813ef1: 222 chars, published=2026-11-28, ministry=None
      | Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .
    wiki summary M%C3%A9decins_Sans_Fronti%C3%A8res: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/3'
-   wiki summary Israel: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/330px-Flag_of_Israel.svg.png?utm_source=en.wikipedia.org&utm_cam'
-   wiki summary Drone_warfare: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/SBU_Alpha.jpg/330px-SBU_Alpha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_'
-   photo for ['M%C3%A9decins_Sans_Fronti%C3%A8res', 'Israel', 'Drone_warfare']: None
+   photo for ['M%C3%A9decins_Sans_Fronti%C3%A8res', 'Israel', 'Drone_warfare']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/500px-This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res'}
    wiki summary Myanmar: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/330px-Flag_of_Myanmar.svg.png?utm_source=en.wikipedia.org&utm_c'
    wiki summary Tatmadaw: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Full_Emblem_of_the_Myanmar_Armed_Forces.svg/330px-Full_Emblem_of_the_Myanmar_Armed_'
    wiki summary Airstrike: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9r'
-   photo for ['Myanmar', 'Tatmadaw', 'Airstrike']: None
+   photo for ['Myanmar', 'Tatmadaw', 'Airstrike']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg/500px-Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Airstrike'}
    wiki summary Office_of_the_Comptroller_of_the_Currency: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg/330px-Seal_of_the_Office_'
    wiki summary United_States: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/330px-Flag_of_the_Uni'
    wiki summary Republic_First_Bancorp: type=standard thumb=''
    photo for ['Office_of_the_Comptroller_of_the_Currency', 'United_States', 'Republic_First_Bancorp']: None
    wiki summary Mining: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sulphur_Mining_at_Kawah_Ijen_3.jpg/330px-Sulphur_Mining_at_Kawah_Ijen_3.jpg?utm_sou'
-   wiki summary Asadabad,_Afghanistan: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/US_soldiers_patrolling_the_streets_of_Asadabad-6.jpg/330px-US_soldiers_patrolling_t'
-   wiki summary Afghanistan: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/330px-Flag_of_the_Taliban.svg.png?utm_source=en.wikipedia.o'
-   photo for ['Mining', 'Asadabad,_Afghanistan', 'Afghanistan']: None
+   photo for ['Mining', 'Asadabad,_Afghanistan', 'Afghanistan']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sulphur_Mining_at_Kawah_Ijen_3.jpg/500px-Sulphur_Mining_at_Kawah_Ijen_3.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Mining'}
 
 Sources with problems: 2
