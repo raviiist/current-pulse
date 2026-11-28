@@ -21,6 +21,12 @@ sources:
       - https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3
     html_list: https://www.pib.gov.in/allRel.aspx
 
+  - id: air
+    name: All India Radio News (newsonair.gov.in)
+    kind: rss
+    url: https://newsonair.gov.in/feed/
+    max_age_days: 2
+
   - id: rbi
     name: Reserve Bank of India
     kind: rss
@@ -62,3 +68,8 @@ noise_title_patterns:
   - "weekly statistical supplement"
   - "reserve money"
   - "sectoral deployment"
+  - "prices? (up|down|rise|fall)"
+  - "\\b(sensex|nifty)\\b"
+  - "markets? (up|down|open|close)"
+  - "weather (update|forecast)"
+  - "rupee (gains|falls|opens|closes)"

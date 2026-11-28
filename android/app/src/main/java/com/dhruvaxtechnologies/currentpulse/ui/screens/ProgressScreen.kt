@@ -12,6 +12,10 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Insights
+import com.dhruvaxtechnologies.currentpulse.ui.HeaderColors
+import com.dhruvaxtechnologies.currentpulse.ui.TabPage
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -39,7 +43,7 @@ fun ProgressScreen(app: CurrentPulseApp, nav: NavController) {
     val st = app.progress.stats(lib)
     val streak = app.progress.streak(lib)
     val acc = if (st.answered > 0) st.right * 100 / st.answered else 0
-    Page("Progress", nav, back = false) { pad ->
+    TabPage("Progress", "Streaks, accuracy and badges", Icons.Outlined.Insights, HeaderColors.progress) { pad ->
         Column(Modifier.fillMaxSize().padding(pad).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Stat("🔥 $streak", "day streak", Modifier.weight(1f))

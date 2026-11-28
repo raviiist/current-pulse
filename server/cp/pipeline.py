@@ -12,7 +12,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .ai import AIError, KeyInvalid, ModelMissing, QuotaExhausted
-from .sources import Candidate, Fetcher, collect, is_noise, read_full_text
+from .sources import Candidate, Fetcher, collect, image_ok, is_noise, read_full_text, wiki_image
 from .util import iso, jaccard, now_utc, pack_date, read_json, write_json
 from .verify import check_item, needs_review
 
@@ -170,7 +170,12 @@ class Nightly:
             if len(c.text) < min_len:
                 st.notes.append(f"{c.uid}: text too short")
                 continue
+            if c.source_id == "wiki" and c.extra.get("articles") and "image" not in c.extra:
+                img = wiki_image(c.extra["articles"], self.f)
+                if img:
+                    c.extra["image"] = img
             docs.append({"id": c.uid, "source": c.source_name, "ministry": c.ministry, "url": c.url,
+                         "image": c.extra.get("image") if image_ok(c.extra.get("image")) else None,
                          "published": c.published or st.day, "text": c.text, "category": p.get("category"),
                          "exams": p.get("exams"), "importance": p.get("importance", 0.5),
                          "license": "CC BY-SA 4.0" if c.source_id == "wiki" else None})
@@ -199,10 +204,26 @@ class Nightly:
                     by_id[d["id"]].extra["retry"] = True
                 break
             except AIError as e:
-                st.notes.append(f"write batch failed: {e}")
+                # Usually a too-long or cut-off answer: try the documents one by one.
+                written = []
                 for d in batch:
-                    by_id[d["id"]].extra["retry"] = True
-                continue
+                    try:
+                        written += self.gem.write([d])
+                    except QuotaExhausted as e2:
+                        self._ai_failed(e2)
+                        quota_hit = True
+                        by_id[d["id"]].extra["retry"] = True
+                        break
+                    except AIError as e2:
+                        st.notes.append(f"{d['id']}: write failed ({str(e2)[:80]})")
+                        by_id[d["id"]].extra["retry"] = True
+                got = {str(w.get("id")) for w in written if isinstance(w, dict)}
+                for d in batch:
+                    if d["id"] not in got:
+                        by_id[d["id"]].extra["retry"] = True
+                if not written:
+                    st.notes.append(f"write batch failed: {str(e)[:120]}")
+                    continue
             wmap = {str(w.get("id")): w for w in written if isinstance(w, dict)}
             checked = []
             for d in batch:
@@ -248,10 +269,21 @@ class Nightly:
                     probs.append(f"REVIEW: fact-check: {ic.get('problem') or 'summary not supported by source'}")
                 elif not ic:
                     probs.append("REVIEW: fact-check returned nothing for this item")
-                if ic.get("background_ok") is False or v is None:
-                    item["en"]["background"] = None
+                # "How we got here" bullets: keep only those the fact-check did not doubt (same positions in Hindi).
+                bad = set()
+                for x in ic.get("context_bad") or []:
+                    try:
+                        bad.add(int(x))
+                    except (TypeError, ValueError):
+                        pass
+                if v is None or not ic:
+                    bad = set(range(len(item["en"]["context"])))
+                if bad:
+                    item["en"]["context"] = [c for i, c in enumerate(item["en"]["context"]) if i not in bad]
                     if "hi" in item:
-                        item["hi"]["background"] = None
+                        item["hi"]["context"] = [c for i, c in enumerate(item["hi"]["context"]) if i not in bad]
+                if "hi" in item and len(item["hi"]["context"]) != len(item["en"]["context"]):
+                    item["hi"]["context"] = []          # Hindi out of step with English: show none rather than wrong ones
                 if self._is_duplicate(item, recent + existing["items"] + new_items):
                     st.duplicates += 1
                     seen[item["id"]] = st.day

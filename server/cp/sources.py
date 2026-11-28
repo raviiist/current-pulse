@@ -221,10 +221,12 @@ def _collect_wiki(src: dict, f: Fetcher, day: date) -> list[Candidate]:
             if len(text) < 60:
                 continue
             ext = [a.get("href") for a in li.select("a.external") if a.get("href")]
+            arts = [a.get("href")[6:] for a in li.select("a[href^='/wiki/']")
+                    if a.get("href") and ":" not in a.get("href")[6:]]
             out.append(Candidate(uid=f"wiki-{sha(text, 12)}", source_id=src["id"], source_name=src["name"],
                                  title=text[:200], url=f"https://en.wikipedia.org/wiki/{page}",
                                  published=d.isoformat(), lang="en", summary=text, text=text,
-                                 extra={"refs": ext[:3]}))
+                                 extra={"refs": ext[:3], "articles": arts[:3]}))
     return out
 
 
@@ -241,6 +243,9 @@ def read_full_text(c: Candidate, f: Fetcher, max_chars: int = 9000) -> None:
         prid = c.uid.split("-", 1)[1]
         r = f.get(f"https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID={prid}")
         soup = BeautifulSoup(r.text, "html.parser")
+        img = pib_image(soup)
+        if img:
+            c.extra["image"] = {"url": img, "credit": "PIB"}
         for t in soup(["script", "style", "noscript"]):
             t.decompose()
         raw = soup.get_text("\n")
@@ -295,3 +300,48 @@ def read_full_text(c: Candidate, f: Fetcher, max_chars: int = 9000) -> None:
 def is_noise(title: str, patterns: list[str]) -> bool:
     t = title.lower()
     return any(re.search(p, t, re.I) for p in patterns)
+
+
+# ---------------------------------------------------------------- images (links only, nothing stored)
+IMAGE_HOSTS = ("static.pib.gov.in", "pib.gov.in", "www.pib.gov.in", "upload.wikimedia.org")
+
+
+def pib_image(soup) -> str | None:
+    """First real photo of a PIB release (photos are public government content, credited 'PIB')."""
+    for im in soup.find_all("img"):
+        src = (im.get("src") or "").strip()
+        low = src.lower()
+        if not src or "writereaddata" not in low or any(x in low for x in ("logo", "icon", ".gif", "emblem", "banner")):
+            continue
+        try:
+            w = int(str(im.get("width") or "0").replace("px", "") or 0)
+        except ValueError:
+            w = 0
+        if 0 < w < 200:
+            continue
+        url = urljoin("https://static.pib.gov.in/", src)
+        return url.replace("http://", "https://", 1)
+    return None
+
+
+def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
+    """Lead image of the first linked Wikipedia article (free-licence images only, via Wikimedia Commons)."""
+    for title in articles[:2]:
+        api = ("https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=pageimages"
+               f"&piprop=thumbnail&pithumbsize=640&pilicense=free&titles={title}")
+        try:
+            pages = f.get(api, tries=1).json().get("query", {}).get("pages", [])
+        except Exception:  # noqa: BLE001
+            continue
+        for p in pages:
+            src = (p.get("thumbnail") or {}).get("source")
+            if src and src.startswith("https://upload.wikimedia.org/"):
+                return {"url": src, "credit": "Wikimedia Commons", "page": f"https://en.wikipedia.org/wiki/{title}"}
+    return None
+
+
+def image_ok(img) -> bool:
+    if not isinstance(img, dict) or not isinstance(img.get("url"), str):
+        return False
+    u = urlparse(img["url"])
+    return u.scheme == "https" and u.hostname in IMAGE_HOSTS and len(img["url"]) < 400

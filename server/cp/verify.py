@@ -12,7 +12,7 @@ from .ai import CATEGORIES, EXAMS
 from .util import devanagari_ratio, evidence_found, norm_for_match, norm_space, numbers_in
 
 BANNED_OPTIONS = re.compile(r"\b(all|none|both|neither) (of )?(the )?(above|these)\b|^both\b|^all of\b", re.I)
-MAX = {"title": 110, "bullet": 220, "angle": 260, "background": 260, "q": 320, "option": 120, "explain": 420}
+MAX = {"title": 110, "bullet": 220, "angle": 260, "background": 260, "context": 200, "q": 320, "option": 120, "explain": 420}
 
 
 def _s(x, n: int) -> str:
@@ -28,7 +28,7 @@ def _lang_block(b: dict | None, hindi: bool) -> dict | None:
         "angle": _s(b.get("angle"), MAX["angle"]),
         "facts": [{"k": _s(f.get("k"), 40), "v": _s(f.get("v"), 120)}
                   for f in (b.get("facts") or []) if isinstance(f, dict) and f.get("k") and f.get("v")][:4],
-        "background": _s(b.get("background"), MAX["background"]) or None,
+        "context": [_s(x, MAX["context"]) for x in (b.get("context") or []) if norm_space(str(x or ""))][:4],
     }
     if not out["title"] or len(out["bullets"]) < 2:
         return None
@@ -175,6 +175,8 @@ def check_item(ai: dict, cand: dict) -> tuple[dict | None, list[dict], list[str]
         item["hi"] = hi
     if cand.get("license"):
         item["source"]["license"] = cand["license"]
+    if cand.get("image"):
+        item["image"] = cand["image"]
     return item, questions, problems
 
 

@@ -46,9 +46,14 @@ data class Item(
     val source: Source = Source(),
     val en: Block,
     val hi: Block? = null,
+    val image: ImageRef? = null,
 ) {
     fun block(lang: String): Block = if (lang == "hi" && hi != null) hi else en
 }
+
+/** A photo linked from the official source (PIB) or Wikimedia Commons — loaded on the phone, never stored on our server. */
+@Serializable
+data class ImageRef(val url: String = "", val credit: String = "", val page: String? = null)
 
 @Serializable
 data class Source(val name: String = "", val url: String = "", val published: String? = null,
@@ -60,7 +65,8 @@ data class Block(
     val bullets: List<String> = emptyList(),
     val angle: String = "",
     val facts: List<Fact> = emptyList(),
-    val background: String? = null,
+    val background: String? = null,       // older digests: one general-knowledge line
+    val context: List<String> = emptyList(), // "How we got here": 2–4 bullets in time order
 )
 
 @Serializable

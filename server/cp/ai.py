@@ -56,11 +56,17 @@ TRIAGE_PROMPT = """You are the editor of a daily current-affairs digest for Indi
 headlines (id | source | ministry | title). Some are in Hindi; some stories appear twice (English and Hindi,
 or from two sources).
 
-Pick the {n} MOST exam-relevant DIFFERENT stories. Good: new schemes/policies, bills/acts, appointments to
-important posts, MoUs/agreements with countries, summits, reports & indices with ranks, awards, sports
-wins, defence exercises, space/science milestones, environment, RBI policy decisions, first-ever/largest
-records, important days, state-level firsts. Bad: routine meetings, greetings, speeches with no new
-fact, minor inaugurations, district events, statistics bulletins, repeated stories.
+Pick the {n} MOST exam-relevant DIFFERENT stories. Indian exams ask mostly about INDIA, so:
+- At least two thirds of the picks must be about India: Union/State government decisions, new schemes and
+  missions, bills/acts/ordinances, Cabinet approvals, appointments to constitutional/important posts, India's
+  MoUs/agreements/visits/summits, defence exercises, ISRO/DRDO/science milestones, RBI/SEBI policy decisions,
+  reports & indices with India's rank, awards to Indians, national sports achievements, GI tags, heritage,
+  environment & wildlife, important days and their themes, first-ever / largest records.
+- Foreign stories only if exam-worthy worldwide: major summits and treaties, UN/WHO/IMF/World Bank reports,
+  global indices, elections or leadership changes in major countries, big disasters, Nobel-level awards,
+  Olympics/World Cups. Skip foreign domestic news, companies, crimes and celebrity/minor sports results.
+- Skip routine items: meetings with no decision, greetings, speeches without a new fact, minor inaugurations,
+  district events, statistics bulletins, auctions, penalties on banks, repeated stories.
 
 Already covered in the last days (do NOT pick the same story again unless there is a NEW decision):
 {recent}
@@ -87,11 +93,14 @@ For every item return:
   "angle": one sentence "why it matters for exams" (which subject / paper it links to),
   "facts": 2-4 objects {{"k": short label, "v": short value, "evidence": the EXACT sentence copied from the
            document (in the document's own language) that states it}},
-  "background": one sentence of well-known static general knowledge linked to this news (e.g. when an
-           organisation was founded, where its headquarters is, which Article of the Constitution) or null
-           if you are not completely sure
+  "context": 2 to 4 short bullets (each max 160 characters) titled "How we got here": the earlier steps and
+           background that LED TO this news, in time order — e.g. when the scheme/law/mission started and what it
+           does, earlier phases or decisions, the problem it addresses, India's earlier rank or target. Prefer facts
+           stated in the document; otherwise only well-established facts you are completely sure of. Generic facts
+           about an organisation (founding year, headquarters) only if they help understand THIS news. Use [] if
+           you are not sure of anything.
 }}
-"hi": the same "title", "bullets", "angle", "facts" (k and v only) and "background" in simple, correct Hindi
+"hi": the same "title", "bullets", "angle", "facts" (k and v only) and "context" in simple, correct Hindi
       (Devanagari). Keep names of schemes, organisations and places recognisable.
 "questions": {q_per_item} multiple-choice questions that test a fact of THIS document, each:
   {{"en": {{"q": question, "options": [4 options], "explain": one or two sentences}},
@@ -115,11 +124,12 @@ VERIFY_PROMPT = """You are a strict fact-checker. Use ONLY the source documents 
 Part A — answer each question using only the document it refers to. If the document does not clearly
 support exactly one option, answer null.
 Part B — for each digest item, check its English bullets: "summary_ok" is false if any bullet states
-something the document does not say (wrong number, wrong name, wrong ministry, invented claim). Also judge
-"background_ok": true only if the background sentence is a correct, well-known fact (or it is empty).
+something the document does not say (wrong number, wrong name, wrong ministry, invented claim). Also check
+each "context" bullet (numbered from 0): list in "context_bad" the numbers of bullets that are wrong, doubtful,
+or unrelated to this news. Context bullets may use well-known facts not in the document.
 
 Return ONLY JSON: {{"answers": [{{"qid": str, "answer": 0-3 | null}}],
-                   "items": [{{"id": str, "summary_ok": bool, "background_ok": bool, "problem": str|null}}]}}
+                   "items": [{{"id": str, "summary_ok": bool, "context_bad": [int], "problem": str|null}}]}}
 
 Questions:
 {questions}
@@ -176,7 +186,8 @@ class Gemini:
         if self.exhausted or self.calls >= self.max_calls:
             raise QuotaExhausted("nightly AI call budget used up")
         body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}
+                "generationConfig": {"temperature": temperature, "responseMimeType": "application/json",
+                                     "maxOutputTokens": 32768}}
         busy = 0
         missing = []
         for _ in range(3 * len(self.models) + 2):
@@ -271,7 +282,8 @@ class Gemini:
             f"qid={q['id']} (document {q['item']}): {q['en']['q']} | options: "
             + " | ".join(f"{i}) {o}" for i, o in enumerate(q["en"]["options"])) for q in questions) or "(none)"
         itext = "\n".join(
-            f"id={it['id']}: " + " / ".join(it["en"]["bullets"]) + f" || background: {it['en'].get('background') or ''}"
+            f"id={it['id']}: " + " / ".join(it["en"]["bullets"]) + " || context: "
+            + " ".join(f"[{i}] {c}" for i, c in enumerate(it["en"].get("context") or []))
             for it in items)
         dtext = "\n\n".join(f"=== DOCUMENT {d['id']}\n{d['text']}" for d in docs)
         # The verifier starts on a different model than the writer when possible (independence).

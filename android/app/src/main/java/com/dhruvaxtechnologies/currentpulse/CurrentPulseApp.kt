@@ -1,6 +1,12 @@
 package com.dhruvaxtechnologies.currentpulse
 
 import android.app.Application
+import coil3.ImageLoader
+import coil3.PlatformContext
+import coil3.SingletonImageLoader
+import coil3.disk.DiskCache
+import coil3.request.crossfade
+import okio.Path.Companion.toOkioPath
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.WorkInfo
 import com.dhruvaxtechnologies.currentpulse.admin.AdminRepo
@@ -30,7 +36,7 @@ data class ReaderSpec(val title: String, val date: String?, val items: List<Item
 data class QuizSpec(val kind: String, val title: String, val questions: List<Question>, val timedMinutes: Int = 0,
                     val sessionDate: String? = null)
 
-class CurrentPulseApp : Application() {
+class CurrentPulseApp : Application(), SingletonImageLoader.Factory {
     lateinit var prefs: Prefs
     lateinit var repo: Repository
     lateinit var progress: ProgressStore
@@ -42,6 +48,12 @@ class CurrentPulseApp : Application() {
 
     @Volatile var reader: ReaderSpec? = null
     @Volatile var quiz: QuizSpec? = null
+
+    /** News photos are loaded from the source when shown; kept only in a small phone cache (max 60 MB). */
+    override fun newImageLoader(context: PlatformContext): ImageLoader = ImageLoader.Builder(context)
+        .diskCache { DiskCache.Builder().directory(context.cacheDir.resolve("images").toOkioPath()).maxSizeBytes(60L * 1024 * 1024).build() }
+        .crossfade(true)
+        .build()
 
     /** Trial running, app bought, or the developer signed in. Today's news is always free. */
     fun fullAccess(): Boolean = billing.unlocked.value || billing.trialActive || admin.isAdmin()

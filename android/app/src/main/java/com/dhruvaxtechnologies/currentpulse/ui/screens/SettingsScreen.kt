@@ -76,6 +76,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
     var showDisclaimer by remember { mutableStateOf(false) }
     var adminMsg by remember { mutableStateOf<String?>(null) }
     var isAdmin by remember { mutableStateOf(app.admin.isAdmin()) }
+    var devTaps by remember { mutableStateOf(0) }
 
     val exportLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
         if (uri != null) scope.launch {
@@ -141,6 +142,28 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
                 listOf(5, 10, 15).forEach { n -> FilterChip(s.quizGoal == n, { app.prefs.update { it.copy(quizGoal = n) } }, { Text("$n") }) }
             }
 
+            SectionTitle("My exam countdown")
+            Text(if (s.examDay > 0) "${s.examName.ifBlank { "Exam" }} on " +
+                 java.time.LocalDate.ofEpochDay(s.examDay).format(DateTimeFormatter.ofPattern("d MMM yyyy")) +
+                 " — shown on the Today screen" else "Set your exam date to see the days left on the Today screen.",
+                 style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("UPSC Prelims", "State PSC", "SSC", "Bank exam", "RRB", "Defence exam").forEach { n ->
+                    FilterChip(s.examName == n, { app.prefs.update { it.copy(examName = n) } }, { Text(n) })
+                }
+            }
+            Row {
+                TextButton({
+                    val start = if (s.examDay > 0) java.time.LocalDate.ofEpochDay(s.examDay) else LocalDate.now().plusMonths(3)
+                    android.app.DatePickerDialog(ctx, { _, y, m, d ->
+                        app.prefs.update { it.copy(examDay = LocalDate.of(y, m + 1, d).toEpochDay()) }
+                    }, start.year, start.monthValue - 1, start.dayOfMonth).apply {
+                        datePicker.minDate = System.currentTimeMillis()
+                    }.show()
+                }) { Text(if (s.examDay > 0) "Change date" else "Set exam date") }
+                if (s.examDay > 0) TextButton({ app.prefs.update { it.copy(examDay = 0, examName = "") } }) { Text("Remove") }
+            }
+
             SectionTitle("Reminders")
             ToggleRow("Daily reminder", "Only if the day's Pulse isn't done", s.remindersOn) {
                 if (it && !Notifier.allowed(ctx)) {
@@ -164,6 +187,15 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
                     FilterChip(s.theme == k, { app.prefs.update { it.copy(theme = k) } }, { Text(v) })
                 }
             }
+            Text("News photos", style = MaterialTheme.typography.labelLarge)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("always" to "Always", "wifi" to "Wi-Fi only", "off" to "Off").forEach { (k, v) ->
+                    FilterChip(s.images == k, { app.prefs.update { it.copy(images = k) } }, { Text(v) })
+                }
+            }
+            Text("Photos come from PIB and Wikimedia when you open a news item (about 50–150 KB each, kept only in a small cache).",
+                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Spacer(Modifier.height(10.dp))
             Text("Text size: ${(s.textScale * 100).toInt()}%", style = MaterialTheme.typography.labelLarge)
             Slider(s.textScale, { v -> app.prefs.update { it.copy(textScale = (v * 20).toInt() / 20f) } }, valueRange = 0.85f..1.4f, steps = 10)
             ToggleRow("Download on Wi-Fi only", "Saves mobile data (each day is about 30–60 KB)", s.wifiOnly) { v ->
@@ -196,23 +228,32 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
                 }
             }) { Text("Contact / feedback") }
             if (BuildConfig.PLAY_URL.isNotBlank()) TextButton({ ctx.openUrl(BuildConfig.PLAY_URL) }) { Text("Rate the app") }
+            // Tap the version line 7 times to show the developer sign-in (hidden from students).
             Text("Current Pulse ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) · DhruvaX Technologies",
-                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                 modifier = Modifier.padding(vertical = 8.dp).clickable(
+                     interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() },
+                     indication = null) {
+                     devTaps++
+                     if (devTaps in 4..6) Toast.makeText(ctx, "${7 - devTaps} more", Toast.LENGTH_SHORT).show()
+                 })
 
-            SectionTitle("Developer")
-            if (isAdmin) {
-                Text("Signed in as ${app.admin.signedInEmail()}", style = MaterialTheme.typography.bodyMedium)
-                Row {
-                    TextButton({ nav.navigate("admin") }) { Text("Open Admin") }
-                    TextButton({ scope.launch { app.admin.signOut(); isAdmin = false } }) { Text("Sign out") }
-                }
-            } else TextButton({
-                scope.launch {
-                    val r = app.admin.signIn(ctx.findActivity() ?: ctx)
-                    isAdmin = app.admin.isAdmin()
-                    adminMsg = r.exceptionOrNull()?.let { "Sign-in failed: ${it.message}" }
-                }
-            }) { Text("Developer sign-in") }
+            if (isAdmin || devTaps >= 7) {
+                SectionTitle("Developer")
+                if (isAdmin) {
+                    Text("Signed in as ${app.admin.signedInEmail()}", style = MaterialTheme.typography.bodyMedium)
+                    Row {
+                        TextButton({ nav.navigate("admin") }) { Text("Open Admin") }
+                        TextButton({ scope.launch { app.admin.signOut(); isAdmin = false; devTaps = 0 } }) { Text("Sign out") }
+                    }
+                } else TextButton({
+                    scope.launch {
+                        val r = app.admin.signIn(ctx.findActivity() ?: ctx)
+                        isAdmin = app.admin.isAdmin()
+                        adminMsg = r.exceptionOrNull()?.let { "Sign-in failed: ${it.message}" }
+                    }
+                }) { Text("Developer sign-in") }
+            }
             adminMsg?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
             Spacer(Modifier.height(32.dp))
         }

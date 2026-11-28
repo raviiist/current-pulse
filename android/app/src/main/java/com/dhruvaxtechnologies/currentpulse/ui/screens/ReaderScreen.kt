@@ -8,6 +8,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
@@ -26,6 +28,7 @@ import androidx.compose.material.icons.outlined.Bookmark
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material.icons.outlined.Flag
 import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.Lightbulb
 import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.StopCircle
@@ -61,6 +64,7 @@ import com.dhruvaxtechnologies.currentpulse.data.Item
 import com.dhruvaxtechnologies.currentpulse.data.Planner
 import com.dhruvaxtechnologies.currentpulse.ui.CategoryChip
 import com.dhruvaxtechnologies.currentpulse.ui.LockedCard
+import com.dhruvaxtechnologies.currentpulse.ui.NewsImage
 import com.dhruvaxtechnologies.currentpulse.ui.Page
 import com.dhruvaxtechnologies.currentpulse.ui.ReportDialog
 import com.dhruvaxtechnologies.currentpulse.ui.niceDate
@@ -135,6 +139,8 @@ fun ItemCard(app: CurrentPulseApp, item: Item, lang: String, date: String?) {
     val bookmarked = item.id in progress.bookmarks
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 18.dp, vertical = 8.dp)) {
+        NewsImage(app, item, Modifier.fillMaxWidth().height(190.dp).clip(RoundedCornerShape(20.dp)), iconSize = 72.dp, showCredit = true)
+        Spacer(Modifier.height(14.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
             CategoryChip(item.category, lang)
             Spacer(Modifier.width(8.dp))
@@ -173,7 +179,11 @@ fun ItemCard(app: CurrentPulseApp, item: Item, lang: String, date: String?) {
                 }
             }
         }
-        if (!b.background.isNullOrBlank()) {
+        if (b.context.isNotEmpty()) {
+            Spacer(Modifier.height(12.dp))
+            Timeline(if (lang == "hi") "पृष्ठभूमि: यहाँ तक कैसे पहुँचे" else "Background: how we got here", b.context,
+                     if (lang == "hi") "सामान्य ज्ञान से, रिलीज़ से नहीं — परीक्षा से पहले जाँच लें" else "From general knowledge, not the release — verify before your exam")
+        } else if (!b.background.isNullOrBlank()) {
             Spacer(Modifier.height(12.dp))
             InfoBox(Icons.Outlined.Lightbulb, if (lang == "hi") "सामान्य ज्ञान (पृष्ठभूमि)" else "General knowledge (background)",
                     b.background, MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
@@ -229,6 +239,31 @@ fun ItemCard(app: CurrentPulseApp, item: Item, lang: String, date: String?) {
                                 "warning", ref = item.id)
         }
         Toast.makeText(ctx, "Thank you! We'll check it.", Toast.LENGTH_SHORT).show()
+    }
+}
+
+/** "How we got here": events in time order, drawn as a small vertical timeline. */
+@Composable
+private fun Timeline(title: String, steps: List<String>, note: String) {
+    val fg = MaterialTheme.colorScheme.onSecondaryContainer
+    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.secondaryContainer).padding(14.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Outlined.History, null, tint = fg, modifier = Modifier.size(20.dp))
+            Spacer(Modifier.width(10.dp))
+            Text(title, style = MaterialTheme.typography.labelLarge, color = fg)
+        }
+        Spacer(Modifier.height(8.dp))
+        steps.forEachIndexed { i, step ->
+            Row(Modifier.height(IntrinsicSize.Min)) {
+                Column(Modifier.width(22.dp).fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Box(Modifier.padding(top = 5.dp).size(10.dp).clip(CircleShape)
+                        .background(if (i == steps.lastIndex) MaterialTheme.colorScheme.primary else Saffron))
+                    if (i < steps.lastIndex) Box(Modifier.width(2.dp).weight(1f).background(fg.copy(alpha = 0.25f)))
+                }
+                Text(step, style = MaterialTheme.typography.bodyMedium, color = fg, modifier = Modifier.padding(start = 8.dp, bottom = 10.dp))
+            }
+        }
+        Text(note, style = MaterialTheme.typography.labelSmall, color = fg.copy(alpha = 0.7f))
     }
 }
 

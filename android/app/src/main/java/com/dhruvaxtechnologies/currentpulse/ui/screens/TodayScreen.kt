@@ -48,6 +48,15 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.material.icons.outlined.Flag
+import androidx.compose.material.icons.outlined.Today
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.withStyle
+import com.dhruvaxtechnologies.currentpulse.ui.CategoryArt
+import com.dhruvaxtechnologies.currentpulse.ui.HeaderColors
+import com.dhruvaxtechnologies.currentpulse.ui.NewsImage
+import com.dhruvaxtechnologies.currentpulse.ui.PulseMotif
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -161,7 +170,7 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
             val session = Planner.sessionItems(latest, s)
             item { SectionTitle("Headlines · news of ${shortDate(latest.date)}", Modifier.padding(horizontal = 16.dp)) }
             items(session, key = { "s" + it.id }) { it ->
-                HeadlineRow(it, lang, read = it.id in (progress.days[latest.date]?.read ?: emptySet())) {
+                HeadlineRow(it, lang, read = it.id in (progress.days[latest.date]?.read ?: emptySet()), app = app) {
                     openItems(app, nav, "Today's Pulse", latest.date, session, session.indexOf(it))
                 }
             }
@@ -169,7 +178,7 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
             if (more.isNotEmpty()) {
                 item { SectionTitle("More news of ${shortDate(latest.date)} (${more.size})", Modifier.padding(horizontal = 16.dp)) }
                 items(more, key = { "m" + it.id }) { it ->
-                    HeadlineRow(it, lang, read = it.id in (progress.days[latest.date]?.read ?: emptySet())) {
+                    HeadlineRow(it, lang, read = it.id in (progress.days[latest.date]?.read ?: emptySet()), app = app) {
                         openItems(app, nav, "More news", latest.date, more, more.indexOf(it))
                     }
                 }
@@ -200,14 +209,6 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
 
             item {
                 Column(Modifier.padding(16.dp)) {
-                    if (!unlocked && !app.admin.isAdmin()) {
-                        val left = app.billing.trialDaysLeft()
-                        Text(if (left > 0) "Free trial: $left day${if (left == 1) "" else "s"} left" else "Free version · today's news only",
-                             style = MaterialTheme.typography.labelSmall,
-                             color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f),
-                             modifier = Modifier.clickable { nav.navigate("unlock") })
-                        Spacer(Modifier.height(6.dp))
-                    }
                     Text(Texts.DISCLAIMER_SHORT, style = MaterialTheme.typography.labelSmall,
                          color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f))
                     Spacer(Modifier.height(24.dp))
@@ -222,32 +223,46 @@ fun TodayScreen(app: CurrentPulseApp, nav: NavController) {
 @Composable
 private fun Header(app: CurrentPulseApp, nav: NavController, latest: DayPack?, doneToday: Boolean) {
     val streak = app.progress.streak(app.repo.library.value)
+    val s by app.prefs.settings.collectAsStateWithLifecycle()
     val hour = LocalTime.now().hour
     val hello = when (hour) { in 4..11 -> "Good morning"; in 12..16 -> "Good afternoon"; else -> "Good evening" }
-    Box(Modifier.fillMaxWidth().background(Brush.verticalGradient(listOf(NavyDeep, Navy)))
-            .statusBarsPadding().padding(start = 20.dp, end = 8.dp, top = 8.dp, bottom = 20.dp)) {
-        Column {
+    Box(Modifier.fillMaxWidth().background(Brush.linearGradient(HeaderColors.today))) {
+        PulseMotif(Modifier.matchParentSize())
+        Column(Modifier.statusBarsPadding().padding(start = 20.dp, end = 8.dp, top = 6.dp, bottom = 26.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text("Current Pulse", style = MaterialTheme.typography.labelLarge, color = Saffron)
-                    Text(hello, style = MaterialTheme.typography.headlineSmall, color = Color.White)
+                    Text(buildAnnotatedString {
+                        withStyle(SpanStyle(color = Color.White)) { append("Current ") }
+                        withStyle(SpanStyle(color = Saffron)) { append("Pulse") }
+                    }, style = MaterialTheme.typography.displaySmall)
+                    Text("$hello! Your daily current affairs", style = MaterialTheme.typography.bodyMedium,
+                         color = Color.White.copy(alpha = 0.85f))
                 }
                 if (app.admin.isAdmin()) IconButton({ nav.navigate("admin") }) {
                     Icon(Icons.Outlined.AdminPanelSettings, "Admin", tint = Color.White)
                 }
                 IconButton({ nav.navigate("settings") }) { Icon(Icons.Outlined.Settings, "Settings", tint = Color.White) }
             }
-            Spacer(Modifier.height(8.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Outlined.LocalFireDepartment, null, tint = if (streak > 0) Saffron else Color.White.copy(alpha = 0.5f),
-                     modifier = Modifier.size(20.dp))
-                Spacer(Modifier.width(4.dp))
-                Text(if (streak > 0) "$streak-day streak" + (if (!doneToday) " · keep it going today" else "") else "Start your streak today",
-                     color = Color.White.copy(alpha = 0.9f), style = MaterialTheme.typography.bodyMedium)
+            Spacer(Modifier.height(14.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                HeaderChip(Icons.Outlined.LocalFireDepartment, if (streak > 0) "$streak-day streak" else "Start a streak",
+                           if (streak > 0) Saffron else Color.White.copy(alpha = 0.7f))
+                val days = if (s.examDay > 0) s.examDay - java.time.LocalDate.now().toEpochDay() else -1
+                if (days >= 0) HeaderChip(Icons.Outlined.Flag,
+                    "${s.examName.ifBlank { "Exam" }}: " + if (days == 0L) "today!" else "$days days", Color(0xFF8FE3B0))
+                else if (latest != null) HeaderChip(Icons.Outlined.Today, niceDate(latest.date), Color.White.copy(alpha = 0.85f))
             }
-            if (latest != null) Text("Latest digest: ${niceDate(latest.date)}", color = Color.White.copy(alpha = 0.65f),
-                                     style = MaterialTheme.typography.labelSmall)
         }
+    }
+}
+
+@Composable
+private fun HeaderChip(icon: androidx.compose.ui.graphics.vector.ImageVector, text: String, tint: Color) {
+    Row(Modifier.clip(RoundedCornerShape(50)).background(Color.White.copy(alpha = 0.14f)).padding(horizontal = 12.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically) {
+        Icon(icon, null, tint = tint, modifier = Modifier.size(18.dp))
+        Spacer(Modifier.width(6.dp))
+        Text(text, color = Color.White, style = MaterialTheme.typography.labelLarge)
     }
 }
 
@@ -342,10 +357,11 @@ private fun snoozeLabel(until: Long): String? {
 }
 
 @Composable
-fun HeadlineRow(item: Item, lang: String, read: Boolean, date: String? = null, onClick: () -> Unit) {
+fun HeadlineRow(item: Item, lang: String, read: Boolean, date: String? = null, app: CurrentPulseApp? = null, onClick: () -> Unit) {
     Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.size(10.dp).clip(CircleShape).background(if (read) MaterialTheme.colorScheme.outlineVariant else Saffron))
+        val thumb = Modifier.size(72.dp).clip(RoundedCornerShape(14.dp))
+        if (app != null) NewsImage(app, item, thumb, iconSize = 30.dp) else CategoryArt(item.category, thumb, 30.dp)
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -354,9 +370,13 @@ fun HeadlineRow(item: Item, lang: String, read: Boolean, date: String? = null, o
                     Spacer(Modifier.width(8.dp))
                     Text(relativeDay(date), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+                if (!read) {
+                    Spacer(Modifier.width(8.dp))
+                    Box(Modifier.size(8.dp).clip(CircleShape).background(Saffron))
+                }
             }
             Spacer(Modifier.height(4.dp))
-            Text(item.block(lang).title, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis,
+            Text(item.block(lang).title, style = MaterialTheme.typography.titleMedium, maxLines = 3, overflow = TextOverflow.Ellipsis,
                  color = if (read) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface)
         }
     }

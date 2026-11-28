@@ -39,16 +39,14 @@ adb logcat -c
 adb install -r "$APK" || { log "INSTALL FAILED"; exit 1; }
 adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS 2>/dev/null
 
-log "1. first start: onboarding"
+log "1. first start: onboarding (then the app downloads the LIVE feed from GitHub Pages)"
 adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; shot 01-onboarding 5
 tap "I understand and will check the official source"; tap "Next"; shot 02-onboarding-language
-tap "Next"; tap "Banking & Insurance"; tap "SSC (CGL, CHSL, MTS…)"; shot 03-onboarding-exams
+tap "Both — switch any time (EN / हि)"; tap "Next"; tap "Banking & Insurance"; tap "UPSC (Civil Services)"; shot 03-onboarding-exams
 tap "Next"; tap "Next"; shot 04-onboarding-reminder
-tap "Start learning"; shot 05-after-onboarding 4
+tap "Start learning"; sleep 12; shot 10-today 3
 
-log "2. with test data"
-seed
-adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; shot 10-today 5
+log "2. daily session on live content"
 tap "Start"; shot 12-reader-1
 swipe_left; shot 13-reader-2
 tap "हि"; shot 14-reader-hindi
@@ -64,6 +62,8 @@ scroll_down; shot 11-today-scrolled
 scroll_down; shot 11b-today-bottom
 
 tap "Practice"; shot 20-practice
+tap "Revision tables"; shot 20b-tables
+adb shell input keyevent KEYCODE_BACK; sleep 1
 tap "Weekly test"; shot 21-weekly-test
 adb shell input keyevent KEYCODE_BACK; sleep 1
 tap "Archive"; shot 22-archive

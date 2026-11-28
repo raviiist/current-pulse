@@ -44,6 +44,7 @@ import com.dhruvaxtechnologies.currentpulse.ui.screens.ProgressScreen
 import com.dhruvaxtechnologies.currentpulse.ui.screens.QuizScreen
 import com.dhruvaxtechnologies.currentpulse.ui.screens.ReaderScreen
 import com.dhruvaxtechnologies.currentpulse.ui.screens.SettingsScreen
+import com.dhruvaxtechnologies.currentpulse.ui.screens.TablesScreen
 import com.dhruvaxtechnologies.currentpulse.ui.screens.TodayScreen
 import com.dhruvaxtechnologies.currentpulse.ui.screens.UnlockScreen
 import com.dhruvaxtechnologies.currentpulse.ui.theme.PulseTheme
@@ -140,6 +141,7 @@ fun AppNav(app: CurrentPulseApp, openRequest: String?, consumed: () -> Unit) {
             composable("quiz") { QuizScreen(app, nav) }
             composable("day/{date}") { e -> DayScreen(app, nav, e.arguments?.getString("date") ?: "") }
             composable("bookmarks") { BookmarksScreen(app, nav) }
+            composable("tables") { TablesScreen(app, nav) }
             composable("settings") { SettingsScreen(app, nav) }
             composable("unlock") { UnlockScreen(app, nav) }
             composable("admin") { AdminScreen(app, nav) }

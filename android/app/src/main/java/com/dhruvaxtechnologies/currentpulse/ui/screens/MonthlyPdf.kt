@@ -70,6 +70,7 @@ object MonthlyPdf {
                 block("${d.localDate.format(fmt)} — ${b.title}", h3, gapAfter = 3f)
                 b.bullets.forEach { block("•  $it", body, indent = 8, gapAfter = 2f) }
                 if (b.facts.isNotEmpty()) block(b.facts.joinToString("   ") { "${it.k}: ${it.v}" }, body, indent = 8, gapAfter = 2f)
+                if (b.context.isNotEmpty()) block("Background: " + b.context.joinToString(" → "), small, indent = 8, gapAfter = 2f)
                 block("Source: ${item.source.name}", small, indent = 8, gapAfter = 10f)
             }
         }

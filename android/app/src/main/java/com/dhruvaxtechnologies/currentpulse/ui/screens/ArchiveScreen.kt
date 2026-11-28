@@ -28,6 +28,9 @@ import androidx.compose.material.icons.automirrored.outlined.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.outlined.KeyboardArrowRight
 import androidx.compose.material.icons.outlined.Bookmark
 import androidx.compose.material.icons.outlined.Close
+import androidx.compose.material.icons.outlined.CalendarMonth
+import com.dhruvaxtechnologies.currentpulse.ui.HeaderColors
+import com.dhruvaxtechnologies.currentpulse.ui.TabPage
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.PictureAsPdf
 import androidx.compose.material.icons.outlined.Search
@@ -97,7 +100,7 @@ fun ArchiveScreen(app: CurrentPulseApp, nav: NavController) {
         }
     }
 
-    Page("Archive", nav, back = false) { pad ->
+    TabPage("Archive", "Every day's news, search and monthly notes", Icons.Outlined.CalendarMonth, HeaderColors.archive) { pad ->
         LazyColumn(Modifier.fillMaxSize().padding(pad)) {
             item {
                 OutlinedTextField(query, { query = it }, Modifier.fillMaxWidth().padding(horizontal = 16.dp),
@@ -131,7 +134,7 @@ fun ArchiveScreen(app: CurrentPulseApp, nav: NavController) {
                 }
                 val shown = if (full) res.take(300) else res.filter { it.first == lib.latest?.date }
                 items(shown, key = { it.second.id }) { (date, item) ->
-                    HeadlineRow(item, lang, read = item.id in (progress.days[date]?.read ?: emptySet()), date = date) {
+                    HeadlineRow(item, lang, read = item.id in (progress.days[date]?.read ?: emptySet()), date = date, app = app) {
                         openItems(app, nav, "Search", null, shown.map { it.second }, shown.indexOfFirst { it.second.id == item.id })
                     }
                 }
@@ -266,7 +269,7 @@ fun DayScreen(app: CurrentPulseApp, nav: NavController, date: String) {
                 }
             }
             items(items, key = { it.id }) { it ->
-                HeadlineRow(it, lang, read = it.id in (progress.days[date]?.read ?: emptySet())) {
+                HeadlineRow(it, lang, read = it.id in (progress.days[date]?.read ?: emptySet()), app = app) {
                     openItems(app, nav, niceDate(date), date, items, items.indexOf(it))
                 }
             }

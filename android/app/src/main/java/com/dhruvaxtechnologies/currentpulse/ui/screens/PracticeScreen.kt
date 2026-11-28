@@ -24,6 +24,10 @@ import androidx.compose.material.icons.outlined.Bookmarks
 import androidx.compose.material.icons.outlined.DateRange
 import androidx.compose.material.icons.outlined.EventNote
 import androidx.compose.material.icons.outlined.Replay
+import androidx.compose.material.icons.outlined.TableChart
+import androidx.compose.material.icons.outlined.Quiz
+import com.dhruvaxtechnologies.currentpulse.ui.HeaderColors
+import com.dhruvaxtechnologies.currentpulse.ui.TabPage
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -70,7 +74,7 @@ fun PracticeScreen(app: CurrentPulseApp, nav: NavController) {
         nav.navigate("quiz")
     }
 
-    Page("Practice", nav, back = false) { pad ->
+    TabPage("Practice", "Quizzes, tests and smart revision", Icons.Outlined.Quiz, HeaderColors.practice) { pad ->
         Column(Modifier.fillMaxSize().padding(pad).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             if (!full) {
                 LockedCard("Practice, tests and revision unlock with the full version (one-time purchase).") { nav.navigate("unlock") }
@@ -87,6 +91,10 @@ fun PracticeScreen(app: CurrentPulseApp, nav: NavController) {
             BigTile(Icons.Outlined.Bolt, "Quick 10", "10 questions from the last 30 days — fresh ones first.", Color(0xFFF59E0B)) {
                 start(QuizSpec("quick", "Quick 10", Planner.quickMix(lib, progress, 10)))
             }
+
+            BigTile(Icons.Outlined.TableChart, "Revision tables",
+                "Schemes, appointments, awards, reports & indices, sports… one line each with key facts, month-wise.",
+                Color(0xFF0E7466)) { if (full) nav.navigate("tables") else nav.navigate("unlock") }
 
             SectionTitle("Tests")
             val today = LocalDate.now()

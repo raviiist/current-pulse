@@ -46,7 +46,8 @@ class FakeFetcher:
         if "RssMain" in url and "Lang=1" in url:
             return Resp(RSS)
         if "PressReleaseIframePage" in url and "2342836" in url:
-            return Resp("<html><body>" + PIB_TEXT.replace("\n", "<br>\n") + "</body></html>")
+            return Resp('<html><body><img src="/images/pib-logo.png"><img src="https://static.pib.gov.in/WriteReadData/'
+                        'userfiles/image/image001ABCD.jpg" width="600">' + PIB_TEXT.replace("\n", "<br>\n") + "</body></html>")
         raise IOError(f"{url} -> HTTP 404")
 
 
@@ -60,11 +61,12 @@ GOOD_WRITE = {
            "facts": [{"k": "IORA members", "v": "23",
                       "evidence": "heads of delegations of the 23 member states of the Indian Ocean Rim Association"},
                      {"k": "Made up", "v": "x", "evidence": "This sentence is not in the source at all"}],
-           "background": "IORA was set up in 1997."},
+           "context": ["IORA was set up in 1997.", "India took over as IORA Chair for 2025-27.", "Made-up step."]},
     "hi": {"title": "प्रधानमंत्री ने आईओआरए विदेश मंत्रियों से मुलाकात की",
            "bullets": ["प्रधानमंत्री ने 23 सदस्य देशों के विदेश मंत्रियों से मुलाकात की।",
                        "भारत 2025-27 के लिए आईओआरए का अध्यक्ष है।"],
-           "angle": "जीएस-II", "facts": [{"k": "सदस्य", "v": "23"}, {"k": "x", "v": "y"}], "background": None},
+           "angle": "जीएस-II", "facts": [{"k": "सदस्य", "v": "23"}, {"k": "x", "v": "y"}],
+           "context": ["आईओआरए 1997 में बना।", "भारत 2025-27 के लिए अध्यक्ष बना।", "गलत।"]},
     "questions": [
         {"en": {"q": "In November 2026, India hosted Foreign Ministers of how many IORA member states?",
                 "options": ["21", "23", "25", "27"], "explain": "IORA has 23 member states."},
@@ -98,7 +100,7 @@ class FakeGemini:
 
     def verify(self, docs, items, questions):
         return {"answers": [{"qid": q["id"], "answer": self.verify_answer} for q in questions],
-                "items": [{"id": it["id"], "summary_ok": True, "background_ok": True} for it in items]}
+                "items": [{"id": it["id"], "summary_ok": True, "context_bad": [2]} for it in items]}
 
 
 def cfg():
@@ -145,7 +147,11 @@ def test_nightly_and_publish(tmp_path):
     st = Nightly(store, cfg(), FakeGemini(), data, fetcher=FakeFetcher()).run(day=DAY)
     assert st.noise == 1 and st.published_items == 1 and st.published_questions == 1, st
     pack = json.loads((data / "days" / "2026-11-27.json").read_text())
+    assert pack["items"][0]["en"]["context"] == ["IORA was set up in 1997.", "India took over as IORA Chair for 2025-27."]
+    assert len(pack["items"][0]["hi"]["context"]) == 2
     assert pack["items"][0]["source"]["published"] == "2026-11-27"
+    assert pack["items"][0]["image"] == {"url": "https://static.pib.gov.in/WriteReadData/userfiles/image/image001ABCD.jpg",
+                                         "credit": "PIB"}
     assert pack["items"][0]["source"]["name"].endswith("Prime Minister's Office")
     # A second run the same night adds nothing (already seen).
     st2 = Nightly(store, cfg(), FakeGemini(), data, fetcher=FakeFetcher()).run(day=DAY)
@@ -226,3 +232,17 @@ def test_pib_text_when_title_differs():
     read_full_text(c, FakeFetcher())
     assert c.published == "2026-11-27" and c.ministry == "Prime Minister's Office"
     assert c.text.startswith("Prime Minister's Office") and "Release ID" not in c.text
+
+
+def test_broken_batch_retried_one_by_one(tmp_path):
+    from cp.ai import AIError
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+
+    class Flaky(FakeGemini):
+        def write(self, docs, q_per_item="1 or 2"):
+            if len(docs) > 1:
+                raise AIError("AI returned broken JSON")
+            return super().write(docs)
+    st = Nightly(store, cfg(), Flaky(), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert st.published_items == 1

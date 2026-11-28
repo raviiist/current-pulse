@@ -20,6 +20,11 @@ data class Settings(
     val textScale: Float = 1.0f,
     val wifiOnly: Boolean = false,
     val autoListen: Boolean = false,
+    /** always | wifi | off */
+    val images: String = "always",
+    val examName: String = "",
+    /** epoch day of the exam, 0 = not set */
+    val examDay: Long = 0,
 )
 
 class Prefs(context: Context) {
@@ -42,6 +47,9 @@ class Prefs(context: Context) {
         textScale = sp.getFloat("textScale", 1.0f),
         wifiOnly = sp.getBoolean("wifiOnly", false),
         autoListen = sp.getBoolean("autoListen", false),
+        images = sp.getString("images", "always") ?: "always",
+        examName = sp.getString("examName", "") ?: "",
+        examDay = sp.getLong("examDay", 0),
     )
 
     fun update(f: (Settings) -> Settings) {
@@ -54,6 +62,7 @@ class Prefs(context: Context) {
             .putBoolean("remOn", n.remindersOn).putBoolean("weeklyRem", n.weeklyTestReminder)
             .putString("theme", n.theme).putFloat("textScale", n.textScale)
             .putBoolean("wifiOnly", n.wifiOnly).putBoolean("autoListen", n.autoListen)
+            .putString("images", n.images).putString("examName", n.examName).putLong("examDay", n.examDay)
             .apply()
         _s.value = n
     }

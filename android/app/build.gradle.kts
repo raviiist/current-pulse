@@ -21,8 +21,8 @@ android {
         applicationId = "com.dhruvaxtechnologies.currentpulse"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
 
         buildConfigField("String", "FEED_BASE_URL", cfgStr("FEED_BASE_URL"))
         buildConfigField("String", "ADMIN_EMAIL", cfgStr("ADMIN_EMAIL"))
@@ -54,10 +54,10 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             if (project.findProperty("cp.storeFile") != null) signingConfig = signingConfigs.getByName("release")
         }
-        // Same code as release (R8-minified) but installable for the emulator UI test.
+        // Exactly the release code (R8-minified, not debuggable) signed with the debug key, for the emulator test.
         create("qa") {
             initWith(getByName("release"))
-            isDebuggable = true
+            isDebuggable = false
             signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += listOf("release")
         }
@@ -98,6 +98,9 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.9.4")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.9.4")
     implementation("androidx.navigation:navigation-compose:2.9.5")
+    implementation("io.coil-kt.coil3:coil-compose:3.3.0")
+    implementation("io.coil-kt.coil3:coil-network-okhttp:3.3.0")
+    implementation("com.squareup.okio:okio:3.9.1")
     implementation("androidx.work:work-runtime-ktx:2.10.5")
 
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
