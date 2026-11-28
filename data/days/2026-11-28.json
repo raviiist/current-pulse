@@ -7,16 +7,16 @@
    "category": "economy",
    "exams": [
     "upsc",
-    "banking",
+    "state_psc",
     "ssc",
-    "state_psc"
+    "banking"
    ],
-   "importance": 0.95,
+   "importance": 0.9,
    "tags": [
     "RBI",
-    "KYC",
+    "Money Mule Accounts",
     "Cyber Fraud",
-    "Banking"
+    "Banking Regulation"
    ],
    "source": {
     "name": "Reserve Bank of India",
@@ -24,120 +24,51 @@
     "published": "2026-11-28"
    },
    "en": {
-    "title": "RBI Issues Amendment Directions on Suspected Money Mule Accounts",
+    "title": "RBI Issues KYC Directions to Curb Suspected Money Mule Accounts",
     "bullets": [
-     "RBI issued final Amendment Directions for commercial, small finance, payments, local area, rural, and urban co-operative banks.",
-     "The directions introduce a Standard Operating Procedure (SOP) for banks to place temporary debit holds on suspected money mule accounts.",
-     "Temporary holds will be applied suo motu by banks to prevent cyber-enabled financial frauds in coordination with Law Enforcement Agencies.",
-     "The new directions will come into effect from July 1, 2027, or from an earlier date decided by individual banks."
+     "RBI released final Amendment Directions to curb suspected money mule accounts and cyber-enabled financial frauds.",
+     "Banks can suo moto place temporary debit holds on suspect accounts and remove them in coordination with Law Enforcement Agencies.",
+     "The rules apply to Commercial, Small Finance, Payments, Local Area, Regional Rural, and Urban Co-operative Banks.",
+     "The directions take effect on July 1, 2027, or earlier if an individual bank chooses to implement the SOP sooner."
     ],
-    "angle": "Important for UPSC Prelims and Mains (Paper III - Economy and Banking Regulation).",
+    "angle": "Relevant for UPSC GS-III and banking exams under financial regulation, cybersecurity, and internal security.",
     "facts": [
      {
-      "k": "Implementation Date",
+      "k": "Effective Date",
       "v": "July 1, 2027"
      },
      {
-      "k": "Draft Release Date",
+      "k": "Draft Issuance Date",
       "v": "September 11, 2026"
      }
     ],
     "context": [
-     "The Reserve Bank issued draft KYC Amendment Directions on September 11, 2026, to seek stakeholder feedback on tackling cyber frauds.",
-     "The initiative aims to create a uniform, time-bound procedure for handling accounts suspected of money mule activity.",
-     "It balances fraud prevention with protecting genuine customers from unnecessary inconvenience."
+     "RBI released draft KYC Amendment Directions on September 11, 2026, to establish a uniform Standard Operating Procedure.",
+     "The SOP aims to curb cyber-enabled fraud while protecting genuine customers from inconvenience."
     ]
    },
    "hi": {
-    "title": "RBI ने संदिग्ध मनी मयूल खातों पर संशोधन निर्देश जारी किए",
+    "title": "आरबीआई ने संदिग्ध मनी म्यूल खातों पर अंकुश के लिए जारी किए नए निर्देश",
     "bullets": [
-     "RBI ने वाणिज्यिक, लघु वित्त, भुगतान, स्थानीय क्षेत्र, ग्रामीण और शहरी सहकारी बैंकों के लिए संशोधन निर्देश जारी किए हैं।",
-     "निर्देशों में संदिग्ध मनी मयूल खातों पर अस्थायी डेबिट रोक लगाने के लिए एक मानक संचालन प्रक्रिया (SOP) लाई गई है।",
-     "साइबर-सक्षम वित्तीय धोखाधड़ी को रोकने के लिए बैंक कानून प्रवर्तन एजेंसियों के समन्वय से स्वतः अस्थायी रोक लगाएंगे।",
-     "यह नए निर्देश 1 जुलाई 2027 से या बैंकों द्वारा तय किसी पूर्व तिथि से प्रभावी होंगे।"
+     "आरबीआई ने साइबर वित्तीय धोखाधड़ी और संदिग्ध मनी म्यूल खातों से निपटने हेतु अंतिम संशोधन निर्देश जारी किए।",
+     "बैंक संदिग्ध खातों या राशियों पर स्वतः संज्ञान लेकर अस्थायी डेबिट रोक लगा सकेंगे और जांच एजेंसियों से समन्वय कर उसे हटाएंगे।",
+     "यह निर्देश वाणिज्यिक, लघु वित्त, भुगतान, स्थानीय क्षेत्र, क्षेत्रीय ग्रामीण और शहरी सहकारी बैंकों पर लागू होंगे।",
+     "यह निर्देश 1 जुलाई 2027 से प्रभावी होंगे, या उससे पहले यदि कोई बैंक एसओपी लागू करने का निर्णय लेता है।"
     ],
-    "angle": "यह यूपीएससी परीक्षा के अर्थव्यवस्था और बैंकिंग विनियमन खंड के लिए महत्वपूर्ण है।",
+    "angle": "यूपीएससी जीएस-III और बैंकिंग परीक्षाओं के वित्तीय विनियमन, साइबर सुरक्षा व आंतरिक सुरक्षा खंड के लिए प्रासंगिक।",
     "facts": [
      {
       "k": "प्रभावी तिथि",
       "v": "1 जुलाई 2027"
      },
      {
-      "k": "ड्राफ्ट जारी होने की तिथि",
+      "k": "मसौदा जारी होने की तिथि",
       "v": "11 सितंबर 2026"
      }
     ],
-    "context": []
-   },
-   "checks": []
-  },
-  {
-   "id": "un-b33ea9f735a0",
-   "category": "environment",
-   "exams": [
-    "upsc",
-    "state_psc",
-    "ssc",
-    "banking"
-   ],
-   "importance": 0.88,
-   "tags": [
-    "WHO",
-    "Measles",
-    "Vaccination",
-    "Health"
-   ],
-   "source": {
-    "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
-    "published": "2026-11-27"
-   },
-   "en": {
-    "title": "Measles Deaths Hit Historic Low, but Three Nations Lose Elimination Status",
-    "bullets": [
-     "An estimated 72,000 people died from measles in 2025, marking a 91 per cent reduction since 2000 according to a WHO report.",
-     "Bolivia, Mexico, and the United States lost their measles elimination status in November 2026.",
-     "Measles vaccination has saved more than 60 million lives globally between 2000 and 2025.",
-     "Worldwide coverage in 2025 stood at 84 per cent for the first dose and 77 per cent for the second dose."
-    ],
-    "angle": "Relevant for UPSC Prelims and Mains (Paper II - Social Justice and Health Issues).",
-    "facts": [
-     {
-      "k": "2025 Measles Deaths",
-      "v": "72,000"
-     },
-     {
-      "k": "Lives Saved",
-      "v": "Over 60 million"
-     }
-    ],
     "context": [
-     "Global immunization coverage had declined in several regions, notably dropping below 90 percent in the Americas since the COVID-19 pandemic.",
-     "The World Health Organization tracks global immunization data and verifies countries that successfully eliminate the measles virus."
-    ]
-   },
-   "hi": {
-    "title": "खसरे से होने वाली मौतें ऐतिहासिक न्यूनतम स्तर पर, लेकिन तीन देशों ने दर्जा खोया",
-    "bullets": [
-     "डब्ल्यूएचओ की रिपोर्ट के अनुसार 2025 में खसरे से अनुमानित 72,000 लोगों की मौत हुई, जो 2000 के बाद से 91 प्रतिशत की कमी है।",
-     "नवंबर 2026 में बोलीविया, मैक्सिको और संयुक्त राज्य अमेरिका ने अपना खसरा उन्मूलन दर्जा खो दिया।",
-     "2000 से 2025 के बीच खसरे के टीकाकरण से दुनिया भर में 60 मिलियन से अधिक लोगों की जान बचाई गई है।",
-     "2025 में दुनिया भर में टीकाकरण कवरेज पहली खुराक के लिए 84% और दूसरी खुराक के लिए 77% रहा।"
-    ],
-    "angle": "यह यूपीएससी प्रारंभिक और मुख्य परीक्षा (पेपर II - सामाजिक न्याय और स्वास्थ्य मुद्दे) के लिए प्रासंगिक है।",
-    "facts": [
-     {
-      "k": "2025 में खसरे से मौतें",
-      "v": "72,000"
-     },
-     {
-      "k": "बचाई गई जान",
-      "v": "60 मिलियन से अधिक"
-     }
-    ],
-    "context": [
-     "कोविड-19 महामारी के बाद से कई क्षेत्रों में टीकाकरण कवरेज में गिरावट आई थी।",
-     "विश्व स्वास्थ्य संगठन वैश्विक टीकाकरण डेटा पर नज़र रखता है और खसरे को समाप्त करने वाले देशों का सत्यापन करता है।"
+     "आरबीआई ने एक समान मानक संचालन प्रक्रिया बनाने के लिए 11 सितंबर 2026 को मसौदा निर्देश जारी किए थे।",
+     "एसओपी का उद्देश्य वास्तविक ग्राहकों को असुविधा से बचाते हुए साइबर धोखाधड़ी पर रोक लगाना है।"
     ]
    },
    "checks": []
@@ -146,16 +77,16 @@
    "id": "rbi-5e9db5424282",
    "category": "economy",
    "exams": [
-    "banking",
     "upsc",
-    "state_psc"
+    "state_psc",
+    "banking"
    ],
    "importance": 0.85,
    "tags": [
     "RBI",
-    "MSME",
-    "Credit",
-    "Kolkata"
+    "MSME Credit",
+    "ULI",
+    "TReDS"
    ],
    "source": {
     "name": "Reserve Bank of India",
@@ -163,51 +94,129 @@
     "published": "2026-11-27"
    },
    "en": {
-    "title": "31st Meeting of Standing Advisory Committee to Review MSME Credit Flow",
+    "title": "RBI Holds 31st Standing Advisory Committee Meeting on MSME Credit",
     "bullets": [
-     "The 31st meeting of the Standing Advisory Committee (SAC) for MSMEs was held in Kolkata on November 27, 2026.",
-     "The meeting was chaired by Shri Swaminathan J, Deputy Governor of the Reserve Bank of India.",
-     "Discussions focused on working capital, investment credit, first-time borrowers, credit guarantee coverage, and the MSMED (Amendment) Act, 2026.",
-     "The Deputy Governor urged banks to expedite credit sanctions and reduce collateral reliance using cash-flow-based lending via ULI and digital channels."
+     "The 31st Standing Advisory Committee meeting reviewing credit flow to MSMEs was held in Kolkata, chaired by RBI Deputy Governor Swaminathan J.",
+     "RBI urged banks to expedite loan sanctions and shift to cash-flow-based lending using ULI and other digital channels.",
+     "Discussions covered collateral-free lending limits for micro and small units, credit guarantees, and MSMED (Amendment) Act 2026 provisions.",
+     "The Committee reviewed settling CPSE invoices on TReDS and expanding financing to first-time borrowers."
     ],
-    "angle": "Relevant for UPSC Prelims and Mains (Paper III - Inclusive Growth and Banking Sector).",
+    "angle": "Important for UPSC GS-III and RBI Grade B exams covering MSME financing, digital lending innovations, and priority sector credit.",
     "facts": [
      {
-      "k": "Meeting Number",
-      "v": "31st"
+      "k": "Meeting Edition",
+      "v": "31st meeting"
      },
      {
-      "k": "Chairperson",
+      "k": "Meeting Chairperson",
       "v": "Shri Swaminathan J"
      }
     ],
     "context": [
-     "The Standing Advisory Committee periodically reviews the flow of credit to micro, small, and medium enterprises in India.",
-     "RBI promotes digital channels, TReDS for receivables, and collateral-free lending frameworks to support the MSME sector."
+     "The Standing Advisory Committee periodically reviews institutional credit access for the MSME sector.",
+     "RBI has advocated cash-flow-based lending and platforms like TReDS to solve working capital bottlenecks."
     ]
    },
    "hi": {
-    "title": "MSME ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति की 31वीं बैठक",
+    "title": "एमएसएमई ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति की 31वीं बैठक",
     "bullets": [
-     "सूक्ष्म, लघु और मध्यम उद्यमों (MSME) को ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति (SAC) की 31वीं बैठक 27 नवंबर 2026 को कोलकाता में हुई।",
-     "इस बैठक की अध्यक्षता भारतीय रिजर्व बैंक (RBI) के डिप्टी गवर्नर श्री स्वामीनाथन जे ने की।",
-     "बैठक में कार्यशील पूंजी, निवेश ऋण, पहली बार उधार लेने वालों, ऋण गारंटी कवरेज और MSMED (संशोधन) अधिनियम, 2026 पर चर्चा की गई।",
-     "डिप्टी गवर्नर ने बैंकों से ऋण स्वीकृतियों में तेजी लाने और डिजिटल चैनलों का उपयोग करके संपार्श्विक पर निर्भरता कम करने का आग्रह किया।"
+     "एमएसएमई ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति की 31वीं बैठक कोलकाता में आरबीआई डिप्टी गवर्नर स्वामीनाथन जे की अध्यक्षता में हुई।",
+     "आरबीआई ने बैंकों से ऋण मंजूरी तेज करने और यूएलआई के जरिए नकदी-प्रवाह आधारित ऋण देकर संपार्श्विक पर निर्भरता घटाने को कहा।",
+     "बैठक में सूक्ष्म-लघु इकाइयों हेतु संपार्श्विक-मुक्त ऋण सीमा, क्रेडिट गारंटी और एमएसएमईडी (संशोधन) अधिनियम 2026 के प्रावधानों पर चर्चा हुई।",
+     "समिति ने टीआरइडीएस के माध्यम से सीपीएसई चालान निपटाने और पहली बार ऋण लेने वालों के वित्तपोषण की भी समीक्षा की।"
     ],
-    "angle": "यह यूपीएससी प्रारंभिक और मुख्य परीक्षा (पेपर III - समावेशी विकास और बैंकिंग क्षेत्र) के लिए प्रासंगिक है।",
+    "angle": "यूपीएससी जीएस-III और बैंकिंग परीक्षाओं के एमएसएमई वित्तपोषण व डिजिटल ऋण सुधार खंड के लिए उपयोगी।",
     "facts": [
      {
-      "k": "बैठक संख्या",
-      "v": "31वीं"
+      "k": "बैठक का संस्करण",
+      "v": "31वीं बैठक"
      },
      {
-      "k": "अध्यक्षता",
+      "k": "अध्यक्ष",
       "v": "श्री स्वामीनाथन जे"
      }
     ],
     "context": [
-     "स्थायीय सलाहकार समिति भारत में सूक्ष्म, लघु और मध्यम उद्यमों को ऋण प्रवाह की समय-समय पर समीक्षा करती है।",
-     "RBI MSME क्षेत्र का समर्थन करने के लिए डिजिटल चैनलों और संपार्श्विक-मुक्त ऋण ढांचे को बढ़ावा देता है।"
+     "स्थायी सलाहकार समिति नियमित रूप से एमएसएमई क्षेत्र के लिए संस्थागत ऋण की समीक्षा करती है।",
+     "आरबीआई कार्यशील पूंजी संबंधी समस्याओं को दूर करने के लिए यूएलआई और टीआरइडीएस जैसे मंचों पर जोर दे रहा है।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "un-b33ea9f735a0",
+   "category": "reports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "WHO",
+    "Measles",
+    "Global Health",
+    "Immunization"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "Measles Deaths Hit Record Low but US and Mexico Lose Elimination Status",
+    "bullets": [
+     "Global measles deaths dropped to an estimated 72,000 in 2025, a 91% reduction since 2000, saving over 60 million lives.",
+     "Bolivia, Mexico, and the United States lost their measles elimination status in November 2026 due to renewed outbreaks.",
+     "Countries verified as having eliminated measles declined globally from 95 at the end of 2025 to 92.",
+     "Nearly half of all 2025 cases occurred in Southeast Asia, despite a regional first-dose vaccination coverage of 96%."
+    ],
+    "angle": "Important for UPSC GS-II (Public Health and International Organisations) and GS-III (Disease control and Vaccines).",
+    "facts": [
+     {
+      "k": "Estimated 2025 Deaths",
+      "v": "72,000"
+     },
+     {
+      "k": "Verified Free Countries",
+      "v": "92 countries"
+     },
+     {
+      "k": "Lives Saved Since 2000",
+      "v": "More than 60 million"
+     }
+    ],
+    "context": [
+     "Measles is a highly contagious viral illness that can cause blindness, pneumonia, encephalitis, and death.",
+     "The Americas had been the only region to eliminate measles before endemic transmission returned to Canada in October 2025."
+    ]
+   },
+   "hi": {
+    "title": "खसरे से मौतों में रिकॉर्ड गिरावट, पर अमेरिका और मैक्सिको ने उन्मूलन दर्जा गंवाया",
+    "bullets": [
+     "डब्ल्यूएचओ के अनुसार 2025 में वैश्विक खसरा मौतें घटकर 72,000 रह गईं, जो 2000 के बाद 91% की गिरावट है।",
+     "नए प्रकोपों के कारण नवंबर 2026 में बोलीविया, मैक्सिको और संयुक्त राज्य अमेरिका ने खसरा उन्मूलन का दर्जा खो दिया।",
+     "विश्व स्तर पर खसरा मुक्त प्रमाणित देशों की संख्या 2025 के अंत में 95 से घटकर 92 रह गई है।",
+     "2025 के करीब आधे मामले दक्षिण-पूर्व एशिया में दर्ज हुए, हालांकि वहां पहली खुराक का कवरेज 96% था।"
+    ],
+    "angle": "यूपीएससी जीएस-II (सार्वजनिक स्वास्थ्य एवं अंतर्राष्ट्रीय संगठन) और जीएस-III (रोग नियंत्रण) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "2025 में अनुमानित मौतें",
+      "v": "72,000"
+     },
+     {
+      "k": "उन्मूलन प्रमाणित देश",
+      "v": "92 देश"
+     },
+     {
+      "k": "बचाई गई जानें",
+      "v": "6 करोड़ से अधिक"
+     }
+    ],
+    "context": [
+     "खसरा एक अत्यधिक संक्रामक वायरल बीमारी है, जिससे अंधापन, निमोनिया, एन्सेफलाइटिस और मृत्यु हो सकती है।",
+     "अक्टूबर 2025 में कनाडा में दोबारा प्रसार शुरू होने से पहले अमेरिका खसरा खत्म करने वाला एकमात्र क्षेत्र था।"
     ]
    },
    "checks": []
@@ -217,15 +226,15 @@
    "category": "economy",
    "exams": [
     "upsc",
-    "banking",
-    "state_psc"
+    "state_psc",
+    "banking"
    ],
-   "importance": 0.82,
+   "importance": 0.8,
    "tags": [
     "UNCTAD",
     "Maritime Trade",
-    "Shipping",
-    "Global Economy"
+    "Global Economy",
+    "Supply Chain"
    ],
    "source": {
     "name": "UN News",
@@ -233,51 +242,59 @@
     "published": "2026-11-26"
    },
    "en": {
-    "title": "UNCTAD Reports Stagnating Maritime Trade amid Geopolitical Uncertainty",
+    "title": "UNCTAD: Global Maritime Trade Stagnates Amid Chokepoint Disruptions",
     "bullets": [
-     "Global seaborne trade volumes reached 12.3 billion tonnes in 2025, with growth slowing to 1.9 per cent.",
-     "UNCTAD projects zero growth for maritime trade in 2026 due to pressure on four critical maritime chokepoints.",
-     "The four critical chokepoints under pressure are the Strait of Hormuz, the Red Sea, the Black Sea, and the Panama Canal.",
-     "War risk premiums for a $100 million tanker in the Strait of Hormuz jumped from about $200,000 to $1 million per voyage."
+     "UNCTAD reported maritime trade volumes reached 12.3 billion tonnes in 2025 (1.9% growth) but projected 0% growth for 2026.",
+     "Simultaneous pressures hit four key maritime chokepoints: Strait of Hormuz, Red Sea, Black Sea, and Panama Canal.",
+     "War risk premiums for a $100 million tanker surged from $200,000 to $1 million per voyage amid Hormuz tensions.",
+     "South-South container routes connecting Asia, Africa, the Middle East, and Latin America grew 12.1% in 2025."
     ],
-    "angle": "Important for UPSC Prelims and Mains (Paper III - International Trade and Global Economy).",
+    "angle": "Relevant for UPSC GS-III (Global Economy, Infrastructure, Trade) and GS-II (Geopolitics and Supply Chains).",
     "facts": [
      {
-      "k": "2025 Trade Volume",
+      "k": "2025 Seaborne Volume",
       "v": "12.3 billion tonnes"
      },
      {
-      "k": "2026 Growth Projection",
-      "v": "Zero growth"
+      "k": "2026 Trade Growth Projection",
+      "v": "0% (no growth)"
+     },
+     {
+      "k": "Global Trade via Sea",
+      "v": "More than 80 per cent"
      }
     ],
     "context": [
-     "More than 80 percent of globally traded goods travel by sea, making maritime transport vital for food and fuel supplies.",
-     "Geopolitical conflicts and security risks in regions like the Red Sea and Persian Gulf have forced ships to take longer alternative routes."
+     "Over 80% of global goods trade travels by sea, making maritime choke corridors critical to world trade and fuel flows.",
+     "Security risks since late 2023 have forced extensive ship rerouting around southern Africa, raising journey times and costs."
     ]
    },
    "hi": {
-    "title": "भू-राजनीतिक अनिश्चितता के बीच UNCTAD ने समुद्री व्यापार के ठहराव की रिपोर्ट दी",
+    "title": "अंकटाड: भू-राजनीतिक संकटों और चोकपॉइंट्स पर दबाव से वैश्विक समुद्री व्यापार ठहरा",
     "bullets": [
-     "2025 में वैश्विक समुद्री व्यापार की मात्रा 12.3 बिलियन टन तक पहुंच गई, जिसमें वृद्धि धीमी होकर 1.9 प्रतिशत रह गई।",
-     "चार महत्वपूर्ण समुद्री चोकपॉइंट्स पर दबाव के कारण UNCTAD ने 2026 में समुद्री व्यापार में शून्य वृद्धि का अनुमान लगाया है।",
-     "दबाव में मौजूद चार महत्वपूर्ण चोकपॉइंट्स होर्मुज जलडमरूमध्य, लाल सागर, काला सागर और पनामा नहर हैं।",
-     "होर्मुज जलडमरूमध्य में व्यवधान के बाद $100 मिलियन के टैंकर के लिए युद्ध जोखिम प्रीमियम $200,000 से बढ़कर $1 मिलियन प्रति यात्रा हो गया।"
+     "अंकटाड के अनुसार 2025 में समुद्री व्यापार 12.3 अरब टन रहा, लेकिन 2026 में व्यापार वृद्धि शून्य प्रतिशत रहने का अनुमान है।",
+     "एक साथ चार अहम चोकपॉइंट्स संकट में हैं: होर्मुज जलडमरूमध्य, लाल सागर, काला सागर और पनामा नहर।",
+     "होर्मुज में व्यवधान के दौरान $100 मिलियन के टैंकर का युद्ध जोखिम प्रीमियम $2 लाख से बढ़कर $10 लाख प्रति यात्रा हो गया।",
+     "एशिया, अफ्रीका, पश्चिम एशिया और लैटिन अमेरिका को जोड़ने वाले दक्षिण-दक्षिण कंटेनर मार्गों में 2025 में 12.1% की वृद्धि हुई।"
     ],
-    "angle": "यह यूपीएससी प्रारंभिक और मुख्य परीक्षा (पेपर III - अंतर्राष्ट्रीय व्यापार और वैश्विक अर्थव्यवस्था) के लिए महत्वपूर्ण है।",
+    "angle": "यूपीएससी जीएस-III (वैश्विक अर्थव्यवस्था, बुनियादी ढांचा) और जीएस-II (भू-राजनीति व आपूर्ति श्रृंखला) के लिए उपयोगी।",
     "facts": [
      {
-      "k": "2025 व्यापार मात्रा",
-      "v": "12.3 बिलियन टन"
+      "k": "2025 समुद्री व्यापार मात्रा",
+      "v": "12.3 अरब टन"
      },
      {
-      "k": "2026 वृद्धि अनुमान",
-      "v": "शून्य वृद्धि"
+      "k": "2026 अनुमानित वृद्धि",
+      "v": "0% (कोई वृद्धि नहीं)"
+     },
+     {
+      "k": "समुद्र मार्ग से वैश्विक व्यापार",
+      "v": "80 प्रतिशत से अधिक"
      }
     ],
     "context": [
-     "वैश्विक स्तर पर कारोबार होने वाले सामानों का 80 प्रतिशत से अधिक हिस्सा समुद्र के रास्ते जाता है, जो इसे खाद्य और ईंधन आपूर्ति के लिए महत्वपूर्ण बनाता है।",
-     "लाल सागर और फारस की खाड़ी जैसे क्षेत्रों में भू-राजनीतिक संघर्षों और सुरक्षा जोखिमों ने जहाजों को लंबे वैकल्पिक मार्ग अपनाने के लिए मजबूर किया है।"
+     "दुनिया का 80% से अधिक व्यापार समुद्र मार्ग से होता है, जिससे समुद्री गलियारे ईंधन और खाद्य सुरक्षा के लिए अहम हैं।",
+     "2023 के अंत से सुरक्षा खतरों के चलते जहाजों को दक्षिणी अफ्रीका से होकर घूमना पड़ रहा है, जिससे लागत बढ़ गई है।"
     ]
    },
    "checks": []
@@ -287,15 +304,13 @@
    "category": "international",
    "exams": [
     "upsc",
-    "defence",
     "state_psc"
    ],
-   "importance": 0.8,
+   "importance": 0.78,
    "tags": [
     "ITLOS",
-    "Falkland Islands",
     "Argentina",
-    "UK",
+    "Falkland Islands",
     "UNCLOS"
    ],
    "source": {
@@ -304,61 +319,209 @@
     "published": "2026-11-28"
    },
    "en": {
-    "title": "ITLOS rejects Argentina's bid to halt Falkland Islands oil drilling",
+    "title": "Tribunal Rejects Argentina's Bid to Halt Falkland Islands Oil Project",
     "bullets": [
-     "The International Tribunal for the Law of the Sea rejected Argentina's request to halt the Sea Lion oil project.",
-     "The tribunal ruled by 18 votes to three that territorial sovereignty disputes do not fall under the UNCLOS interpretation scope.",
-     "Work on the project north of the Falkland Islands can proceed while a separate arbitration brought by Argentina continues.",
-     "The tribunal noted UK assurances that drilling will not start before March 2027 and extraction before March 2028."
+     "The International Tribunal for the Law of the Sea rejected Argentina's bid to halt the Sea Lion oil project north of the Falkland Islands.",
+     "The tribunal ruled by 18 votes to three that sovereignty disputes cannot be treated as matters of interpreting or applying UNCLOS.",
+     "Argentina had launched arbitration under UNCLOS and asked for a stop to new drilling, production infrastructure, and exploitation licences.",
+     "The tribunal noted UK commitments that drilling will not begin before March 2027 and oil extraction before March 2028."
     ],
-    "angle": "This case is relevant for International Relations and IR-related topics under General Studies Paper II, focusing on international courts and maritime disputes.",
+    "angle": "Important for International Relations and Law of the Sea topics in UPSC Civil Services exams.",
     "facts": [
      {
+      "k": "Tribunal",
+      "v": "ITLOS"
+     },
+     {
       "k": "Voting Outcome",
-      "v": "18 votes to three"
+      "v": "18 to 3"
      },
      {
-      "k": "Project Name",
-      "v": "Sea Lion oil project"
-     },
-     {
-      "k": "Tribunal Location",
-      "v": "Hamburg"
+      "k": "Extraction Target",
+      "v": "Early 2028"
      }
     ],
     "context": [
-     "The Falkland Islands are among the 17 Non-Self-Governing Territories on the UN decolonization list, with the UN General Assembly inviting talks in 1965.",
-     "Argentina and the UK fought a war over the islands in 1982.",
-     "Argentina launched arbitration proceedings under UNCLOS on September 28 and subsequently asked the tribunal to stop new drilling infrastructure."
+     "The Falkland Islands (Malvinas) are listed as one of the 17 Non-Self-Governing Territories on the UN decolonization list.",
+     "In 1965, the UN General Assembly invited Argentina and the UK to negotiate a peaceful solution over the islands.",
+     "The UK and Argentina fought a war over the islands in 1982.",
+     "Argentina launched arbitration proceedings under the UN Convention on the Law of the Sea (UNCLOS) on 28 September."
     ]
    },
    "hi": {
-    "title": "ITLOS ने फ़ॉकलैंड द्वीप समूह में तेल ड्रिलिंग रोकने की अर्जेंटीना की याचिका खारिज की",
+    "title": "ट्रिब्यूनल ने फॉकलैंड द्वीप समूह पर तेल परियोजना रोकने की अर्जेंटीना की मांग ठुकराई",
     "bullets": [
-     "अंतर्राष्ट्रीय समुद्र तल न्यायाधिकरण ने सी लायन तेल परियोजना को रोकने के अर्जेंटीना के अनुरोध को खारिज कर दिया है।",
-     "न्यायाधिकरण ने 18 के मुकाबले तीन मतों से फैसला दिया कि क्षेत्रीय संप्रभुता के विवाद UNCLOS की व्याख्या के दायरे में नहीं आते हैं।",
-     "अर्जेंटीना द्वारा लाई गई अलग मध्यस्थता प्रक्रिया के दौरान फ़ॉकलैंड द्वीप के उत्तर में इस परियोजना का काम जारी रह सकता है।",
-     "न्यायाधिकरण ने यूके के इस आश्वासन का संज्ञान लिया कि मार्च 2027 से पहले ड्रिलिंग और मार्च 2028 से पहले तेल निष्कर्षण शुरू नहीं होगा।"
+     "अंतर्राष्ट्रीय समुद्र कानून न्यायाधिकरण ने फॉकलैंड द्वीप समूह के उत्तर में सी लायन तेल परियोजना को रोकने के अर्जेंटीना के अनुरोध को खारिज कर दिया।",
+     "ट्रिब्यूनल ने 18 के मुकाबले 3 वोटों से फैसला दिया कि संप्रभुता के निर्धारण से जुड़े विवाद को कन्वेंशन के तहत नहीं सुलझाया जा सकता।",
+     "अर्जेंटीना ने यूएनसीएलओएस के तहत मध्यस्थता शुरू की थी और नई ड्रिलिंग तथा उत्पादन बुनियादी ढांचे को रोकने की मांग की थी।",
+     "ट्रिब्यूनल ने यूके की इस प्रतिबद्धता को दर्ज किया कि मार्च 2027 से पहले ड्रिलिंग शुरू नहीं होगी।"
     ],
-    "angle": "यह अंतर्राष्ट्रीय संबंधों और समुद्री विवादों से जुड़े विषयों के अंतर्गत सामान्य अध्ययन प्रश्नपत्र II के लिए महत्वपूर्ण है।",
+    "angle": "यह यूपीएससी सिविल सेवा परीक्षा में अंतर्राष्ट्रीय संबंध और समुद्र के कानून से जुड़े विषयों के लिए महत्वपूर्ण है।",
     "facts": [
      {
+      "k": "ट्रिब्यूनल",
+      "v": "आईटीएलओएस"
+     },
+     {
       "k": "मतदान परिणाम",
-      "v": "18 के मुकाबले तीन"
+      "v": "18 के मुकाबले 3"
      },
      {
-      "k": "परियोजना का नाम",
-      "v": "सी लायन तेल परियोजना"
-     },
-     {
-      "k": "न्यायाधिकरण का मुख्यालय",
-      "v": "हैम्बर्ग"
+      "k": "उत्खनन लक्ष्य",
+      "v": "प्रारंभिक 2028"
      }
     ],
     "context": [
-     "फ़ॉकलैंड द्वीप समूह संयुक्त राष्ट्र की विऔपनिवेशिकरण सूची में 17 गैर-स्वशासित क्षेत्रों में से एक है।",
-     "इन द्वीपों को लेकर दोनों देशों के बीच 1982 में युद्ध हुआ था।",
-     "अर्जेंटीना ने 28 सितंबर को UNCLOS के तहत मध्यस्थता की कार्यवाही शुरू की थी।"
+     "फोकैंड द्वीप समूह संयुक्त राष्ट्र की विऔपमीकरण सूची में 17 गैर-स्वशासित क्षेत्रों में से एक है।",
+     "वर्ष 1965 में संयुक्त राष्ट्र महासभा ने अर्जेंटीना और ब्रिटेन को शांतिपूर्ण समाधान के लिए बातचीत करने का निमंत्रण दिया था।",
+     "दोनों देशों ने वर्ष 1982 में इन द्वीपों को लेकर युद्ध लड़ा था।",
+     "अर्जेंटीना ने 28 सितंबर को यूएनसीएलओएस के तहत मध्यस्थता की कार्यवाही शुरू की थी।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-2761e7963eac",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "France",
+    "Economy",
+    "Recession"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "France's Economy Enters Recession After Two Quarters of Contraction",
+    "bullets": [
+     "France's economy has contracted for two consecutive quarters.",
+     "Following the consecutive quarters of economic contraction, France entered into a recession."
+    ],
+    "angle": "Important for Economy and International Trade topics in competitive examinations.",
+    "facts": [
+     {
+      "k": "Country",
+      "v": "France"
+     },
+     {
+      "k": "Economic Status",
+      "v": "Recession"
+     }
+    ],
+    "context": [
+     "Economic recessions are generally defined by a contraction of a country's gross domestic product for two or more consecutive quarters."
+    ]
+   },
+   "hi": {
+    "title": "लगातार दो तिमाहियों तक संकुचन के बाद फ्रांस की अर्थव्यवस्था मंदी में प्रवेश कर गई",
+    "bullets": [
+     "फ्रांस की अर्थव्यवस्था में लगातार दो तिमाहियों तक संकुचन दर्ज किया गया है।",
+     "आर्थिक संकुचन के इन लगातार तिमाहियों के बाद फ्रांस मंदी की स्थिति में आ गया है।"
+    ],
+    "angle": "यह प्रतियोगी परीक्षाओं में अर्थव्यवस्था और अंतर्राष्ट्रीय व्यापार से जुड़े विषयों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "देश",
+      "v": "फ्रांस"
+     },
+     {
+      "k": "आर्थिक स्थिति",
+      "v": "मंदी"
+     }
+    ],
+    "context": [
+     "आर्थिक मंदी को आमतौर पर किसी देश के सकल घरेलू उत्पाद में लगातार दो या अधिक तिमाहियों तक आने वाली गिरावट के रूप में परिभाषित किया जाता है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/La_D%C3%A9fense_Juin_2025.jpg/500px-La_D%C3%A9fense_Juin_2025.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Economy_of_France"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-2117cc9140c3",
+   "category": "social",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "UNHCR",
+    "Gender-Based Violence",
+    "Refugees",
+    "Activism"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UNHCR Warns of Funding Cuts Threatening Protection Work for Women",
+    "bullets": [
+     "UNHCR warned that serious funding cuts are severely weakening protection for refugee and stateless women and girls.",
+     "Last year, 171 UNHCR-supported safe spaces for women and girls were forced to close, leaving 203 open today.",
+     "UNHCR's specialized gender-based violence programmes reached 2.2 million people in 77 countries worldwide in 2025 and early 2026.",
+     "Nearly 88 percent of gender-based violence incidents occurred in private residential settings, according to UNHCR-led analysis."
+    ],
+    "angle": "Important for Social Issues, Human Rights, and International Organizations in UPSC exams.",
+    "facts": [
+     {
+      "k": "Safe Spaces Closed",
+      "v": "171"
+     },
+     {
+      "k": "People Reached",
+      "v": "2.2 million"
+     },
+     {
+      "k": "Women and Girls Percentage",
+      "v": "98 percent"
+     }
+    ],
+    "context": [
+     "The development aligns with the annual 16 Days of Activism against Gender-Based Violence campaign, which concludes on 10 December.",
+     "UNHCR provides specialized protection, registration, documentation, and support to forcibly displaced and stateless populations globally."
+    ]
+   },
+   "hi": {
+    "title": "यूएनएचसीआर ने महिलाओं के लिए सुरक्षा कार्यों को खतरे में डालने वाली निधि कटौती पर चेतावनी दी",
+    "bullets": [
+     "यूएनएचसीआर ने चेतावनी दी है कि गंभीर निधि कटौती से शरणार्थी और राज्यविहीन महिलाओं और लड़कियों की सुरक्षा कमजोर हो रही है।",
+     "पिछले साल यूएनएचसीआर समर्थित 171 सुरक्षित स्थानों को बंद करना पड़ा था, और आज 203 खुले हैं।",
+     "यूएनएचसीआर के विशेष कार्यक्रमों ने 2025 और 2026 के पहले भाग में 77 देशों में 2.2 मिलियन लोगों तक पहुंच बनाई।",
+     "जीबीवी ट्रेंड्स रिपोर्ट के अनुसार, लगभग 88 प्रतिशत लिंग आधारित हिंसा की घटनाएं निजी आवासीय परिसरों में हुईं।"
+    ],
+    "angle": "यह यूपीएससी परीक्षा में सामाजिक मुद्दों, मानवाधिकारों और अंतर्राष्ट्रीय संगठनों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "बंद सुरक्षित स्थान",
+      "v": "171"
+     },
+     {
+      "k": "पहुंच वाले लोग",
+      "v": "2.2 मिलियन"
+     },
+     {
+      "k": "महिला और बालिका प्रतिशत",
+      "v": "98 प्रतिशत"
+     }
+    ],
+    "context": [
+     "यह घटनाक्रम लिंग आधारित हिंसा के खिलाफ वार्षिक 16 दिवसीय सक्रियता अभियान के साथ मेल खाता है, जो 10 दिसंबर को समाप्त होता है।",
+     "यूएनएचसीआर विश्व स्तर पर विस्थापित और राज्यविहीन आबादी को विशेष सुरक्षा, पंजीकरण, दस्तावेज और सहायता प्रदान करता है।"
     ]
    },
    "checks": []
@@ -368,16 +531,14 @@
    "category": "environment",
    "exams": [
     "upsc",
-    "state_psc",
-    "ssc"
+    "state_psc"
    ],
-   "importance": 0.72,
+   "importance": 0.68,
    "tags": [
-    "Strait of Hormuz",
     "Lewis Pugh",
+    "Strait of Hormuz",
     "UNEP",
-    "Marine Pollution",
-    "Middle East"
+    "Marine Pollution"
    ],
    "source": {
     "name": "UN News",
@@ -385,22 +546,22 @@
     "published": "2026-11-28"
    },
    "en": {
-    "title": "Lewis Pugh swims Strait of Hormuz to highlight war's toll on nature",
+    "title": "Lewis Pugh Swims Strait of Hormuz to Highlight War's Environmental Toll",
     "bullets": [
-     "Endurance swimmer and UN Patron of the Oceans Lewis Pugh swam across the Strait of Hormuz over three days.",
-     "The 15-kilometre swim aimed to highlight the environmental damage caused by ongoing conflict in the Middle East.",
-     "Attacks on shipping tankers have sharply increased oil pollution, threatening marine biodiversity and regional desalination plants.",
-     "The UN Environment Programme noted that the environmental impact from oil spills, heavy metals, and chemicals will last for decades."
+     "Endurance swimmer Lewis Pugh swam 15 kilometres across the Strait of Hormuz over three days.",
+     "The swim aimed to draw attention to the severe environmental toll of Middle East conflicts on fragile marine ecosystems.",
+     "UNEP's Patron of the Oceans highlighted risks from oil spills, heavy metals, and chemical pollution affecting wildlife and local livelihoods.",
+     "The Strait of Hormuz features rich marine biodiversity including coral reefs, mangrove forests, dolphins, sea turtles, and dugongs."
     ],
-    "angle": "This event is important for General Studies Paper III under Environment, Pollution, and Conservation topics.",
+    "angle": "Important for Environmental Conservation, Pollution, and International Ecology topics in UPSC exams.",
     "facts": [
      {
       "k": "Swimmer",
       "v": "Lewis Pugh"
      },
      {
-      "k": "Distance",
-      "v": "15 kilometres"
+      "k": "Distance Swムm",
+      "v": "15-kilometre"
      },
      {
       "k": "Role",
@@ -408,38 +569,36 @@
      }
     ],
     "context": [
-     "The Gulf region's marine ecosystems have faced prior pressure from decades of pollution caused by oil and gas operations, industrial activities, and desalination plants.",
-     "Hostilities and attacks on shipping in the Middle East have caused a sharp rise in oil pollution in the Gulf's shallow and warm waters.",
-     "Lewis Pugh previously undertook extreme swims around the world, including Antarctic waters, Mount Everest, and the Hudson River in New York as UNEP's Patron of the Oceans."
+     "Lewis Pugh serves as the UN Environment Programme's (UNEP) Patron of the Oceans.",
+     "He has previously undertaken extreme swims in various fragile ecosystems, such as Antarctic waters, a glacial lake on Mount Everest, and the Hudson River."
     ]
    },
    "hi": {
-    "title": "लुईस पग ने प्रकृति पर युद्ध के प्रभाव को उजागर करने के लिए होर्मुज जलडमरूमध्य में तैराकी की",
+    "title": "लुईस पुघ ने युद्ध के पर्यावरणीय प्रभाव को उजागर करने के लिए होर्मुज जलडमरूमध्य में तैराकी की",
     "bullets": [
-     "धीरज के तैराक और संयुक्त राष्ट्र महासागर संरक्षक लुईस पग ने तीन दिनों में होर्मुज जलडमरूमध्य को पार किया।",
-     "15 किलोमीटर लंबी इस तैराकी का उद्देश्य मध्य पूर्व में चल रहे संघर्ष से पर्यावरण को होने वाले नुकसान को उजागर करना था।",
-     "शिपिंग टैंकरों पर हमलों से तेल प्रदूषण में भारी वृद्धि हुई है, जिससे समुद्री जैव विविधता और क्षेत्रीय अलवणीकरण संयंत्र खतरे में हैं।",
-     "संयुक्त राष्ट्र पर्यावरण कार्यक्रम ने बताया कि तेल रिसाव, भारी धातुओं और रसायनों से होने वाला पर्यावरणीय प्रभाव दशकों तक रहेगा।"
+     "धीरज के तैराक लुईस पुघ ने तीन दिनों में होर्मुज जलडमरूमध्य में 15 किलोमीटर की तैराकी पूरी की।",
+     "इस तैराकी का उद्देश्य मध्य पूर्व संघर्षों के कारण नाजुक समुद्री पारिस्थितिक तंत्र पर पड़ने वाले गंभीर पर्यावरणीय प्रभावों की ओर ध्यान आकर्षित करना था।",
+     "यूएनईपी के ओशन पैट्रन ने वन्यजीवों और स्थानीय आजीविका को प्रभावित करने वाले तेल रिसाव, भारी धातुओं और रासायनिक प्रदूषण के जोखिमों को उजागर किया।",
+     "होर्मुज जलडमरूमध्य में मूंगा चट्टानें, मैंग्रोव वन, डॉल्फ़िन, समुद्री कछुए और डुगॉन्ग जैसे समृद्ध समुद्री जीव शामिल हैं।"
     ],
-    "angle": "यह घटना सामान्य अध्ययन प्रश्नपत्र III के अंतर्गत पर्यावरण, प्रदूषण और संरक्षण विषयों के लिए महत्वपूर्ण है।",
+    "angle": "यह यूपीएससी परीक्षाओं में पर्यावरण संरक्षण, प्रदूषण और अंतर्राष्ट्रीय पारिस्थितिकी से जुड़े विषयों के लिए महत्वपूर्ण है।",
     "facts": [
      {
       "k": "तैराक",
-      "v": "लुईस पग"
+      "v": "लुईस पुघ"
      },
      {
-      "k": "दूरी",
+      "k": "तैरकर तय की गई दूरी",
       "v": "15 किलोमीटर"
      },
      {
-      "k": "पद",
+      "k": "भूमिका",
       "v": "संयुक्त राष्ट्र महासागर संरक्षक"
      }
     ],
     "context": [
-     "खाड़ी क्षेत्र के समुद्री पारिस्थितिकी तंत्र को तेल और गैस संचालन, औद्योगिक गतिविधियों तथा अलवणीकरण संयंत्रों के प्रदूषण से पहले से ही दबाव का सामना करना पड़ा है।",
-     "मध्य पूर्व में शिपिंग पर हमलों के कारण खाड़ी के उथले और गर्म पानी में तेल प्रदूषण में तेजी से वृद्धि हुई है।",
-     "लुईस पग ने पहले भी अंटार्कटिक जल, माउंट एवरेस्ट और न्यूयॉर्क की हडसन नदी सहित दुनिया भर में अत्यधिक तैराकी की है।"
+     "लुईस पुघ संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) के महासागर संरक्षक के रूप में कार्य करते हैं।",
+     "उन्होंने पहले भी अंटार्कटिक के पानी, माउंट एवरेस्ट की एक हिमनद झील और हडसन नदी जैसे विभिन्न नाजुक पारिस्थितिक तंत्रों में अत्यधिक तैराकी की है।"
     ]
    },
    "checks": []
@@ -452,12 +611,11 @@
     "railways",
     "banking"
    ],
-   "importance": 0.7,
+   "importance": 0.65,
    "tags": [
-    "Ilia Malinin",
     "figure skating",
-    "NHK Trophy",
-    "world record"
+    "world record",
+    "Ilia Malinin"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -469,11 +627,10 @@
     "title": "Ilia Malinin sets men's short programme world record at NHK Trophy",
     "bullets": [
      "American figure skater Ilia Malinin set a men's short programme world record with 114.81 points.",
-     "He achieved the record at the NHK Trophy held in Tokyo, Japan.",
-     "Malinin surpassed the previous record held by compatriot Nathan Chen.",
-     "Nathan Chen's previous record was 113.97 points set at the 2022 Winter Olympics."
+     "The record-breaking performance took place at the NHK Trophy held in Tokyo, Japan.",
+     "He surpassed the previous record of 113.97 points held by compatriot Nathan Chen."
     ],
-    "angle": "This sports news item is useful for current affairs questions in competitive examinations regarding international sports achievements.",
+    "angle": "This sports news item is relevant for general awareness sections in competitive exams covering international sports records.",
     "facts": [
      {
       "k": "Athlete",
@@ -489,24 +646,22 @@
      }
     ],
     "context": [
-     "The previous men's short programme world record of 113.97 points was held by American figure skater Nathan Chen.",
-     "Nathan Chen set his record at the 2022 Winter Olympics.",
-     "The NHK Trophy is an international figure skating competition held annually as part of the ISU Grand Prix of Figure Skating."
+     "Nathan Chen had previously set the world record of 113.97 points at the 2022 Winter Olympics.",
+     "The NHK Trophy is a prominent event in the international figure skating calendar."
     ]
    },
    "hi": {
-    "title": "इलिया मालिनिन ने एनएचके ट्रॉफी में पुरुषों की शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया",
+    "title": "आलिया मलिलीन ने एनएचके ट्रॉफी में पुरुष शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया",
     "bullets": [
-     "संयुक्त राष्ट्र के फिगर स्केटर इलिया मालिनिन ने 114.81 अंकों के साथ पुरुषों की शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया।",
-     "उन्होंने यह रिकॉर्ड जापान के टोक्यो में आयोजित एनएचके ट्रॉफी में हासिल किया।",
-     "मालिनिन ने अपने देश के साथी नेथन चेन के पिछले रिकॉर्ड को पीछे छोड़ दिया।",
-     "नेथन चेन का पिछला रिकॉर्ड 2022 शीतकालीन ओलंपिक में बनाए गए 113.97 अंकों का था।"
+     "अमेरिकी फिगर स्केटर आलिया मलिलीन ने 114.81 अंकों के साथ पुरुष शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया।",
+     "यह रिकॉर्ड-तोड़ प्रदर्शन जापान के टोक्यो में आयोजित एनएचके ट्रॉफी में हुआ।",
+     "उन्होंने हमवतन नाथन चेन के 113.97 अंकों के पिछले रिकॉर्ड को पीछे छोड़ दिया।"
     ],
-    "angle": "यह खेल समाचार प्रतियोगी परीक्षाओं में अंतर्राष्ट्रीय खेल उपलब्धियों से संबंधित सामान्य ज्ञान के लिए उपयोगी है।",
+    "angle": "यह खेल समाचार प्रतियोगी परीक्षाओं में अंतर्राष्ट्रीय खेल रिकॉर्ड से जुड़े सामान्य जागरूकता खंड के लिए उपयोगी है।",
     "facts": [
      {
       "k": "खिलाड़ी",
-      "v": "इलिया मालिनिन"
+      "v": "आलिया मलिलीन"
      },
      {
       "k": "स्कोर",
@@ -518,114 +673,29 @@
      }
     ],
     "context": [
-     "पुरुषों की शॉर्ट प्रोग्राम का पिछला 113.97 अंकों का विश्व रिकॉर्ड अमेरिकी फिगर स्केटर नेथन चेन के नाम था।",
-     "नेथन चेन ने अपना यह रिकॉर्ड 2022 शीतकालीन ओलंपिक में बनाया था।",
-     "एनएचके ट्रॉफी एक अंतरराष्ट्रीय फिगर स्केटिंग प्रतियोगिता है।"
+     "नाथन चेन ने पहले 2022 शीतकालीन ओलंपिक में 113.97 अंकों का विश्व रिकॉर्ड बनाया था।",
+     "एनएचके ट्रॉफी अंतर्राष्ट्रीय फिगर स्केटिंग कैलेंडर में एक प्रमुख आयोजन है।"
     ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg/500px-Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Figure_skating"
    },
    "checks": []
   },
   {
-   "id": "un-2117cc9140c3",
-   "category": "social",
+   "id": "wiki-faf99daa8ecb",
+   "category": "polity",
    "exams": [
     "upsc",
     "state_psc"
    ],
-   "importance": 0.68,
+   "importance": 0.62,
    "tags": [
-    "UNHCR",
-    "Gender-based violence",
-    "Refugees",
-    "Human rights"
-   ],
-   "source": {
-    "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-    "published": "2026-11-27"
-   },
-   "en": {
-    "title": "UNHCR warns severe funding cuts are weakening protection for women and girls",
-    "bullets": [
-     "UNHCR's gender-based violence programmes were left less than one-third funded in 2025 due to funding cuts.",
-     "Last year, 171 UNHCR-supported safe spaces for women and girls closed, leaving 203 open today.",
-     "5.6 million forcibly displaced and stateless people have been left without lifesaving prevention and response services.",
-     "Women and girls accounted for 98 percent of recorded survivors, while nearly 88 percent of incidents occurred in private residential settings."
-    ],
-    "angle": "Important for UPSC Civil Services exam under International Relations and Social Justice (Vulnerable Sections & Global Organisations).",
-    "facts": [
-     {
-      "k": "Funding status",
-      "v": "Less than one-third funded in 2025"
-     },
-     {
-      "k": "Safe spaces closed",
-      "v": "171 spaces"
-     },
-     {
-      "k": "People affected",
-      "v": "5.6 million"
-     },
-     {
-      "k": "Survivor demographics",
-      "v": "98 percent women and girls"
-     }
-    ],
-    "context": [
-     "UNHCR works globally to protect refugees, forcibly displaced communities, and stateless people.",
-     "The agency runs specialized gender-based violence (GBV) prevention, response, and survivor support programmes across multiple countries.",
-     "Rising global conflicts and humanitarian crises have placed immense resource strains on international relief organizations."
-    ]
-   },
-   "hi": {
-    "title": "यूएनएचसीआर ने चेतावनी दी कि भारी फंड कटौती से महिलाओं और लड़कियों की सुरक्षा कमजोर हो रही है",
-    "bullets": [
-     "फंड में भारी कटौती के कारण 2025 में यूएनएचसीआर के लिंग आधारित हिंसा रोधी कार्यक्रम एक-तिहाई से भी कम फंड पर चल रहे थे।",
-     "पिछले साल, महिलाओं और लड़कियों के लिए 171 यूएनएचसीआर-समर्थित 'सुरक्षित स्थान' बंद होने के लिए मजबूर हुए और आज 203 खुले हैं।",
-     "5.6 मिलियन जबरन विस्थापित और राज्यविहीन लोगों को जीवन रक्षक रोकथाम और प्रतिक्रिया सेवाओं से वंचित होना पड़ा है।",
-     "दर्ज किए गए बचे हुए लोगों में 98 प्रतिशत महिलाएं और लड़कियां थीं, जबकि लगभग 88 प्रतिशत घटनाएं निजी आवासीय परिसरों में हुईं।"
-    ],
-    "angle": "यूपीएससी सिविल सेवा परीक्षा के अंतर्राष्ट्रीय संबंध और सामाजिक न्याय (संवेदनशील वर्ग और वैश्विक संगठन) के अंतर्गत महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "फंडिंग स्थिति",
-      "v": "2025 में एक-तिहाई से कम फंड"
-     },
-     {
-      "k": "बंद सुरक्षित स्थान",
-      "v": "171 स्थान"
-     },
-     {
-      "k": "प्रभावित लोग",
-      "v": "5.6 मिलियन"
-     },
-     {
-      "k": "उत्तरजीवी जनसांख्यिकी",
-      "v": "98 प्रतिशत महिलाएं और लड़कियां"
-     }
-    ],
-    "context": [
-     "यूएनएचसीआर विश्व स्तर पर शरणार्थियों, जबरन विस्थापित समुदायों और राज्यविहीन लोगों की रक्षा के लिए काम करता है।",
-     "यह एजेंसी कई देशों में लिंग आधारित हिंसा (GBV) की रोकथाम, प्रतिक्रिया और उत्तरजीवी सहायता कार्यक्रम चलाती है।",
-     "वैश्विक संघर्षों और मानवीय संकटों ने अंतरराष्ट्रीय राहत संगठनों पर संसाधनों का अत्यधिक दबाव डाला है।"
-    ]
-   },
-   "checks": []
-  },
-  {
-   "id": "wiki-76d0a6813ef1",
-   "category": "international",
-   "exams": [
-    "upsc",
-    "defence",
-    "state_psc"
-   ],
-   "importance": 0.65,
-   "tags": [
-    "Myanmar",
-    "Airstrikes",
-    "Conflict",
-    "Shan State"
+    "Taiwan",
+    "local elections",
+    "local government"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -634,61 +704,47 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Myanmar military airstrikes kill over 60 people across multiple regions",
+    "title": "Taiwan holds local elections across 22 cities and counties",
     "bullets": [
-     "Myanmar's military carried out four airstrikes over a span of three days.",
-     "The airstrikes resulted in the deaths of more than 60 people.",
-     "The attacks occurred in Mobye in Shan State, Rakhine State, and Magway Region.",
-     "The information was reported by witnesses and the opposition National Unity Government."
+     "Taiwan held local elections to fill approximately 11,000 positions.",
+     "The elections covered 22 cities and counties.",
+     "Positions contested include city mayors, county magistrates, local councilors, and village chiefs."
     ],
-    "angle": "Relevant for UPSC mains GS Paper II (International Relations - Neighbourhood and Global Conflicts).",
+    "angle": "This helps in understanding global democratic processes and international political geography for civil services exams.",
     "facts": [
      {
-      "k": "Casualties",
-      "v": "More than 60 people"
+      "k": "Positions filled",
+      "v": "Approximately 11,000"
      },
      {
-      "k": "Locations",
-      "v": "Mobye, Rakhine State, Magway Region"
-     },
-     {
-      "k": "Duration of strikes",
-      "v": "Three days"
+      "k": "Coverage",
+      "v": "22 cities and counties"
      }
     ],
     "context": [
-     "Myanmar has experienced severe internal conflict and civil war following the February 2021 military coup.",
-     "The opposition National Unity Government (NUG) operates as a shadow government opposing the military junta.",
-     "Ethnic armed organizations and local resistance forces have been actively engaged in fighting government troops across various regions like Shan State and Rakhine State."
+     "Taiwan regularly conducts local elections to choose municipal and regional leaders and representatives across its administrative divisions."
     ]
    },
    "hi": {
-    "title": "म्याममार की सेना के हवाई हमलों में कई क्षेत्रों में 60 से अधिक लोग मारे गए",
+    "title": "तवान ने 22 शहरों और काउंटियों में स्थानीय चुनाव आयोजित किए",
     "bullets": [
-     "म्यांमार की सेना ने तीन दिनों के भीतर चार हवाई हमले किए।",
-     "इन हवाई हमलों में 60 से अधिक लोगों की मौत हो गई।",
-     "ये हमले शान राज्य के मोब्ये, रखाइन राज्य और माग्वे क्षेत्र में हुए।",
-     "इस बात की जानकारी प्रत्यक्षदर्शियों और विपक्षी नेशनल यूनिटी गवर्नमेंट द्वारा दी गई।"
+     "तवान ने लगभग 11,000 पदों को भरने के लिए स्थानीय चुनाव आयोजित किए।",
+     "इन चुनावों में 22 शहर और काउंटी शामिल थे।",
+     "प्रतियोगी पदों में शहर के मेयर, काउंटी मजिस्ट्रेट, स्थानीय पार्षद और गाँव के प्रमुख शामिल हैं।"
     ],
-    "angle": "यूपीएससी मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र-2 (अंतर्राष्ट्रीय संबंध - पड़ोसी देश और वैश्विक संघर्ष) के लिए प्रासंगिक।",
+    "angle": "यह सिविल सेवा परीक्षाओं के लिए वैश्विक लोकतांत्रिक प्रक्रियाओं और अंतर्राष्ट्रीय राजनीतिक भूगोल को समझने में मदद करता है।",
     "facts": [
      {
-      "k": "हताहत",
-      "v": "60 से अधिक लोग"
+      "k": "भरे गए पद",
+      "v": "लगभग 11,000"
      },
      {
-      "k": "स्थान",
-      "v": "मोब्ये, रखाइन राज्य, माग्वे क्षेत्र"
-     },
-     {
-      "k": "हमले की अवधि",
-      "v": "तीन दिन"
+      "k": "क्षेत्र",
+      "v": "22 शहर और काउंटी"
      }
     ],
     "context": [
-     "फरवरी 2021 के सैन्य तख्तापलट के बाद से म्यांमार गंभीर आंतरिक संघर्ष और गृहयुद्ध का सामना कर रहा है.",
-     "विपक्षी नेशनल यूनिटी गवर्नमेंट (NUG) सैन्य जंता के विरोध में एक समानांतर सरकार के रूप में काम करती है.",
-     "शान राज्य और रखाइन राज्य जैसे विभिन्न क्षेत्रों में जातीय सशस्त्र संगठन और स्थानीय प्रतिरोध बल सरकारी सैनिकों के खिलाफ लड़ाई में सक्रिय रूप से शामिल हैं।"
+     "तवान अपने प्रशासनिक डिवीजनों में नगरपालिका और क्षेत्रीय नेताओं और प्रतिनिधियों को चुनने के लिए नियमित रूप से स्थानीय चुनाव आयोजित करता है।"
     ]
    },
    "checks": []
@@ -700,12 +756,12 @@
     "upsc",
     "defence"
    ],
-   "importance": 0.63,
+   "importance": 0.6,
    "tags": [
     "DR Congo",
     "MONUSCO",
-    "UN Peacekeepers",
-    "Ebola"
+    "Ebola",
+    "UN peacekeepers"
    ],
    "source": {
     "name": "UN News",
@@ -713,197 +769,72 @@
     "published": "2026-11-26"
    },
    "en": {
-    "title": "UN peacekeepers step up civilian protection amid clashes in DR Congo's Ituri",
+    "title": "MONUSCO steps up civilian and health worker protection in DR Congo's Ituri",
     "bullets": [
-     "MONUSCO stepped up civilian protection in Ebola-hit Ituri province following armed clashes in Djugu territory.",
-     "Heavy fighting was reported near Bule locality and the Savo Plain displacement site hosting roughly 70,000 people.",
-     "Peacekeepers evacuated 10 health workers involved in the Ebola response from the Akwe General Referral Hospital.",
-     "Bangladeshi and Nepalese peacekeepers facilitated the safe return of 380 civilians from Fataki locality to the Savo Plain site."
+     "UN peacekeepers increased protection in Ebola-hit Ituri province amid clashes between Congolese forces and the CRP.",
+     "The Bangladeshi Rapid Deployment Battalion evacuated 10 health workers from Akwe General Referral Hospital.",
+     "Violence displaced thousands and threatened access to health services around Bule locality and Savo Plain."
     ],
-    "angle": "Important for UPSC GS Paper II under International Relations and UN Peacekeeping operations.",
+    "angle": "Important for International Relations and UN peacekeeping operations in General Studies Paper II.",
     "facts": [
      {
       "k": "Mission",
       "v": "MONUSCO"
      },
      {
-      "k": "Displacement site population",
-      "v": "Roughly 70,000 people"
+      "k": "Evacuated health workers",
+      "v": "10"
      },
      {
-      "k": "Evacuated personnel",
-      "v": "10 health workers"
+      "k": "Displacement site population",
+      "v": "Roughly 70,000 people"
      }
     ],
     "context": [
-     "The Democratic Republic of the Congo (DRC) has faced prolonged instability and conflicts involving multiple armed groups in its resource-rich eastern region.",
-     "MONUSCO is the United Nations stabilization mission deployed in the DRC to protect civilians and support state authority.",
-     "Ituri province has simultaneously struggled with armed violence and public health challenges like Ebola outbreaks."
+     "The Democratic Republic of the Congo has faced persistent armed conflict involving numerous rebel groups in its eastern region.",
+     "MONUSCO is the United Nations peacekeeping mission operating in the DRC to protect civilians and support state authority."
     ]
    },
    "hi": {
-    "title": "कांगो लोकतांत्रिक गणराज्य के इतुरी में संघर्ष के बीच संयुक्त राष्ट्र शांति सैनिकों ने नागरिक सुरक्षा बढ़ाई",
+    "title": "MONUSCO ने कांगो लोकतांत्रिक गणराज्य के इतुरी में नागरिकों और स्वास्थ्य कर्मियों की सुरक्षा बढ़ाई",
     "bullets": [
-     "जुगु क्षेत्र में सशस्त्र झड़पों के बाद मोनूस्को (MONUSCO) ने इबोला प्रभावित इतुरी प्रांत में नागरिकों की सुरक्षा बढ़ा दी है।",
-     "ब्यूल इलाके और सावो प्लेन विस्थापन स्थल के पास भारी लड़ाई की सूचना मिली थी, जहां लगभग 70,000 लोग रहते हैं।",
-     "शांति सैनिकों ने अकवे जनरल रेफरल अस्पताल से इबोला प्रतिक्रिया में शामिल 10 स्वास्थ्य कार्यकर्ताओं को सुरक्षित बाहर निकाला।",
-     "बांग्लादेशी और नेपाली शांति सैनिकों ने 380 नागरिकों की फाटाकी इलाके से सावो प्लेन विस्थापन स्थल पर सुरक्षित वापसी में सहायता की।"
+     "कांगो सेना और सीआरपी के बीच झड़पों के बीच संयुक्त राष्ट्र शांति सैनिकों ने इतुरी प्रांत में सुरक्षा बढ़ाई।",
+     "बांग्लादेशी रैपिड डिप्लॉयमेंट बटालियन ने अकवे जनरल रेफरल अस्पताल से 10 स्वास्थ्य कर्मियों को निकाला।",
+     "हिंसा के कारण हजारों लोग विस्थापित हुए और स्वास्थ्य सेवाओं तक पहुंच खतरे में पड़ गई।"
     ],
-    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-2 के अंतर्गत अंतर्राष्ट्रीय संबंध और संयुक्त राष्ट्र शांति रक्षा अभियानों के लिए महत्वपूर्ण।",
+    "angle": "सामान्य अध्ययन पेपर II के अंतर्गत अंतर्राष्ट्रीय संबंध और संयुक्त राष्ट्र शांति रक्षा अभियानों के लिए महत्वपूर्ण।",
     "facts": [
      {
       "k": "मिशन",
-      "v": "मोनूस्को (MONUSCO)"
+      "v": "MONUSCO"
+     },
+     {
+      "k": "निकाले गए स्वास्थ्य कर्मी",
+      "v": "10"
      },
      {
       "k": "विस्थापन स्थल की आबादी",
       "v": "लगभग 70,000 लोग"
-     },
-     {
-      "k": "निकाले गए कर्मी",
-      "v": "10 स्वास्थ्य कार्यकर्ता"
      }
     ],
     "context": [
-     "कांगो लोकतांत्रिक गणराज्य (DRC) अपने संसाधन-समृद्ध पूर्वी क्षेत्र में कई सशस्त्र समूहों से जुड़े लंबे समय से चले आ रहे संघर्ष और अस्थिरता का सामना कर रहा है।",
-     "MONUSCO नागरिकों की रक्षा करने और राज्य प्राधिकरण का समर्थन करने के लिए DRC में तैनात संयुक्त राष्ट्र का स्थिरीकरण मिशन है।",
-     "इतुरी प्रांत ने एक साथ सशस्त्र हिंसा और इबोला जैसी सार्वजनिक स्वास्थ्य चुनौतियों का सामना किया है।"
+     "कांगो लोकतांत्रिक गणराज्य को अपने पूर्वी क्षेत्र में कई विद्रोही समूहों से जुड़े लगातार सशस्त्र संघर्ष का सामना करना पड़ा है।",
+     "MONUSCO नागरिकों की रक्षा करने और राज्य सत्ता का समर्थन करने के लिए डीआरसी में काम करने वाला संयुक्त राष्ट्र का शांति मिशन है।"
     ]
    },
    "checks": []
   },
   {
-   "id": "wiki-faf99daa8ecb",
-   "category": "international",
-   "exams": [
-    "upsc",
-    "state_psc"
-   ],
-   "importance": 0.6,
-   "tags": [
-    "Taiwan",
-    "Local elections",
-    "Democracy"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-    "published": "2026-11-28",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Taiwan holds local elections filling approximately 11,000 positions",
-    "bullets": [
-     "Taiwan held local elections across 22 cities and counties.",
-     "The elections filled approximately 11,000 positions.",
-     "Offices contested included city mayors, county magistrates, local councilors, and Indigenous Area chiefs.",
-     "Other positions filled included township chiefs, town chiefs, representatives, and village and borough chiefs."
-    ],
-    "angle": "Relevant for general awareness and international current events in competitive exams.",
-    "facts": [
-     {
-      "k": "Positions filled",
-      "v": "Approximately 11,000"
-     },
-     {
-      "k": "Jurisdictions",
-      "v": "22 cities and counties"
-     }
-    ],
-    "context": [
-     "Taiwan holds regular local and national democratic elections to choose its representatives and administrative leaders.",
-     "Local elections cover various tiers of local government including municipal, county, and village levels."
-    ]
-   },
-   "hi": {
-    "title": "तार्तवान ने लगभग 11,000 पदों को भरने के लिए स्थानीय चुनाव आयोजित किए",
-    "bullets": [
-     "तार्तवान ने 22 शहरों और काउंटियों में स्थानीय चुनाव आयोजित किए।",
-     "इन चुनावों में लगभग 11,000 पदों को भरा गया।",
-     "प्रतिस्पर्धा वाले पदों में शहर के मेयर, काउंटी मजिस्ट्रेट, स्थानीय पार्षद और आदिवासी क्षेत्र के प्रमुख शामिल थे।",
-     "अन्य पदों में टाउनशिप प्रमुख, टाउन प्रमुख, प्रतिनिधि और ग्राम एवं वार्ड प्रमुख शामिल थे।"
-    ],
-    "angle": "प्रतियोगी परीक्षाओं में सामान्य जागरूकता और अंतर्राष्ट्रीय समसामयिक घटनाओं के लिए प्रासंगिक।",
-    "facts": [
-     {
-      "k": "भरे गए पद",
-      "v": "लगभग 11,000"
-     },
-     {
-      "k": "क्षेत्र",
-      "v": "22 शहर और काउंटियां"
-     }
-    ],
-    "context": [
-     "तार्तवान अपने प्रतिनिधियों और प्रशासनिक नेताओं को चुनने के लिए नियमित स्थानीय और राष्ट्रीय लोकतांत्रिक चुनाव आयोजित करता है।",
-     "स्थानीय चुनावों में नगरपालिका, काउंटी और ग्राम स्तर सहित स्थानीय सरकार के विभिन्न स्तर शामिल होते हैं।"
-    ]
-   },
-   "checks": []
-  },
-  {
-   "id": "un-c1c9d14ac2b9",
+   "id": "wiki-76d0a6813ef1",
    "category": "international",
    "exams": [
     "upsc",
     "defence"
    ],
-   "importance": 0.55,
+   "importance": 0.58,
    "tags": [
-    "UN",
-    "Sudan",
-    "food security",
-    "refugees",
-    "Costa Rica"
-   ],
-   "source": {
-    "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-    "published": "2026-11-27"
-   },
-   "en": {
-    "title": "UN updates on global hunger hotspots, Sudan displacement and Costa Rica entry denial",
-    "bullets": [
-     "UN chief António Guterres condemned a drone attack on Kuwait that killed two Italian nationals.",
-     "FAO and WFP warned that acute food insecurity will worsen across 16 hunger hotspots, with Sudan and South Sudan facing famine risks.",
-     "Over 383,000 people have fled Sudan's Kordofan region in the past year amid ongoing conflict, according to the IOM.",
-     "UN rights chief Volker Türk urged Costa Rica to reverse its decision denying entry to UN expert Francesca Albanese."
-    ],
-    "angle": "Important for International Relations and General Studies Paper II covering international organizations, global security, and humanitarian issues.",
-    "facts": [
-     {
-      "k": "Hunger Hotspots",
-      "v": "16 countries"
-     },
-     {
-      "k": "Kordofan Displaced",
-      "v": "Over 383,000 people"
-     },
-     {
-      "k": "Guatemala Food Insecurity",
-      "v": "3.2 million people"
-     }
-    ],
-    "context": [
-     "War erupted in Sudan in April 2023 between the Sudanese Armed Forces and the paramilitary Rapid Support Forces, creating a massive humanitarian crisis.",
-     "The El Niño weather phenomenon is intensifying globally, threatening crops and worsening dry conditions in regions like southern Africa and Central America."
-    ]
-   },
-   "checks": [
-    "Hindi version has numbers not in the source (shown in English only)"
-   ]
-  },
-  {
-   "id": "wiki-b620d71fb58e",
-   "category": "international",
-   "exams": [
-    "upsc"
-   ],
-   "importance": 0.5,
-   "tags": [
-    "Gaza",
-    "MSF",
-    "drone strike",
+    "Myanmar",
+    "airstrikes",
     "conflict"
    ],
    "source": {
@@ -913,50 +844,61 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Israeli drone strike kills two MSF security guards at Gaza City clinic",
+    "title": "Myanmar military airstrikes kill over 60 people across multiple regions",
     "bullets": [
-     "An Israeli drone strike killed two security guards at a clinic in Gaza City, according to Médecins Sans Frontières (MSF).",
-     "Israel identified the killed men as Hamas members.",
-     "Médecins Sans Frontières described the two men as unarmed employees."
+     "Myanmar's military carried out four airstrikes over a period of three days.",
+     "The airstrikes resulted in the deaths of more than 60 people.",
+     "The incidents occurred in Mobye (Shan State), Rakhine State, and Magway Region."
     ],
-    "angle": "Important for International Relations and General Studies Paper II covering West Asia conflicts and international humanitarian organizations.",
+    "angle": "Relevant for international affairs, regional security, and current developments in Southeast Asia.",
     "facts": [
      {
-      "k": "Organization",
-      "v": "Médecins Sans Frontières (MSF)"
+      "k": "Casualties",
+      "v": "More than 60 people"
      },
      {
-      "k": "Location",
-      "v": "Gaza City clinic"
+      "k": "Locations",
+      "v": "Mobye, Rakhine State, and Magway Region"
+     },
+     {
+      "k": "Duration",
+      "v": "Three days"
      }
     ],
     "context": [
-     "Médecins Sans Frontières (Doctors Without Borders) is an international humanitarian non-governmental organization that provides medical aid in conflict zones.",
-     "Gaza City has been a major focal point of military operations and conflict between Israel and Palestinian groups."
+     "Myanmar has experienced severe internal conflict following the military coup, involving clashes between the military government and opposition forces like the National Unity Government and ethnic arme"
     ]
    },
    "hi": {
-    "title": "गाजा सिटी के एक क्लिनिक पर इजरायली ड्रोन हमले में एमएसएफ के दो सुरक्षा गार्ड मारे गए",
+    "title": "म्याममार की सेना के हवाई हमलों में कई क्षेत्रों में 60 से अधिक लोग मारे गए",
     "bullets": [
-     "मेडीसीन्स सैन फ्रंटियर्स (एमएसएफ) के अनुसार, गाजा सिटी के एक क्लिनिक पर इजरायली ड्रोन हमले में उसके दो सुरक्षा गार्ड मारे गए।",
-     "इजरायल ने मारे गए व्यक्तियों को हमास के सदस्य के रूप में पहचाना है।",
-     "एमएसएफ ने इन दोनों पुरुषों को निहत्था कर्मचारी बताया है।"
+     "म्याममार की सेना ने तीन दिनों की अवधि में चार हवाई हमले किए।",
+     "इन हवाई हमलों में 60 से अधिक लोगों की मौत हो गई।",
+     "ये घटनाएं मोब्ये (शान राज्य), रखाइन राज्य और मगवे क्षेत्र में हुईं।"
     ],
-    "angle": "यह पश्चिम एशिया संघर्ष और अंतर्राष्ट्रीय मानवीय संगठनों से संबंधित समसामयिक मामलों के लिए महत्वपूर्ण है।",
+    "angle": "अंतर्राष्ट्रीय मामलों, क्षेत्रीय सुरक्षा और दक्षिण पूर्व एशिया के वर्तमान घटनाक्रम के लिए प्रासंगिक।",
     "facts": [
      {
-      "k": "संगठन",
-      "v": "मेडीसीन्स सैन फ्रंटियर्स (MSF)"
+      "k": "हताहत",
+      "v": "60 से अधिक लोग"
      },
      {
       "k": "स्थान",
-      "v": "गाजा सिटी क्लिनिक"
+      "v": "मोब्ये, रखाइन राज्य और मगवे क्षेत्र"
+     },
+     {
+      "k": "अवधि",
+      "v": "तीन दिन"
      }
     ],
     "context": [
-     "मेडीसीन्स सैन फ्रंटियर्स (डॅक्टर्स विदाउट बॉर्डर) एक अंतर्राष्ट्रीय मानवीय गैर-सरकारी संगठन है जो संघर्ष क्षेत्रों में चिकित्सा सहायता प्रदान करता है।",
-     "गाजा सिटी इज़राइल और फ़िलिस्तीनी समूहों के बीच सैन्य अभियानों का एक प्रमुख केंद्र रहा है।"
+     "सैन्य तख्तापलट के बाद से म्याममार में गंभीर आंतरिक संघर्ष देखा गया है, जिसमें सैन्य सरकार और नेशनल यूनिटी गवर्नमेंट जैसे विपक्षी बलों और जातीय सशस्त्र समूहों के बीच झड़पें शामिल हैं।"
     ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg/500px-Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Airstrike"
    },
    "checks": []
   },
@@ -964,14 +906,15 @@
    "id": "wiki-08ec37104325",
    "category": "international",
    "exams": [
-    "upsc"
+    "upsc",
+    "state_psc"
    ],
-   "importance": 0.48,
+   "importance": 0.55,
    "tags": [
     "Australia",
     "Victoria",
-    "Elections",
-    "Legislative Assembly"
+    "election",
+    "politics"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -980,21 +923,22 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Victoria State Elections Held in Australia",
+    "title": "State Elections Held in Victoria, Australia",
     "bullets": [
-     "Residents of Victoria voted to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council.",
-     "Incumbent premier Ben Carroll is seeking to secure a fourth consecutive Labor government.",
-     "The Labor government faces competition from the Liberal–National Coalition led by Jess Wilson."
+     "Residents of the Australian state of Victoria voted to elect 88 seats of the Legislative Assembly.",
+     "Voters also cast ballots for 40 seats of the Legislative Council.",
+     "Incumbent premier Ben Carroll seeks a fourth consecutive term for the Labor government.",
+     "The Labor government faces opposition from the Liberal–National Coalition, led by Jess Wilson."
     ],
-    "angle": "Important for international current affairs regarding democratic elections and political systems in Australia (GS Paper II / International Relations).",
+    "angle": "Important for international current affairs and understanding democratic political structures abroad for UPSC General Studies Paper II.",
     "facts": [
      {
       "k": "Legislative Assembly Seats",
-      "v": "88 seats"
+      "v": "88"
      },
      {
       "k": "Legislative Council Seats",
-      "v": "40 seats"
+      "v": "40"
      },
      {
       "k": "Incumbent Premier",
@@ -1002,49 +946,54 @@
      }
     ],
     "context": [
-     "Victoria is a state located in southeastern Australia with a bicameral parliament.",
-     "The state parliament consists of the Legislative Assembly (lower house) and the Legislative Council (upper house).",
-     "The Labor Party has been in power in Victoria prior to this election cycle."
+     "Victoria is one of the states of the Commonwealth of Australia.",
+     "The state parliament consists of a bicameral legislature featuring the Legislative Assembly and the Legislative Council.",
+     "The Labor Party has been holding consecutive terms in the state government prior to this election."
     ]
    },
    "hi": {
-    "title": "ऑस्ट्रेलिया के विक्टोरिया राज्य में विधानसभा चुनाव",
+    "title": "ऑस्ट्रेलिया के विक्टोरिया में राज्य चुनाव संपन्न",
     "bullets": [
-     "ऑस्ट्रेलियाई राज्य विक्टोरिया के निवासियों ने विधान सभा की 88 सीटों और विधान परिषद की 40 सीटों के लिए मतदान किया।",
-     "वर्तमान प्रधानमंत्री बेन कैरोल लगातार चौथी बार लेबर पार्टी की सरकार बनाने का प्रयास कर रहे हैं।",
+     "ऑस्ट्रेलियाई राज्य विक्टोरिया के निवासियों ने विधान सभा की 88 सीटों के लिए मतदान किया।",
+     "मतदाताओं ने विधान परिषद की 40 सीटों के लिए भी वोट डाले।",
+     "वर्तमान प्रधानमंत्री बेन कैरल लेबर सरकार के लिए लगातार चौथे कार्यकाल की कोशिश कर रहे हैं।",
      "लेबर सरकार को विपक्ष की नेता जेस विल्सन के नेतृत्व वाले लिबरल-नेशनल गठबंधन से चुनौती मिल रही है।"
     ],
-    "angle": "यह अंतर्राष्ट्रीय संबंधों और विदेशी लोकतांत्रिक प्रणालियों के संदर्भ में परीक्षा के लिए महत्वपूर्ण है।",
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्न पत्र II के लिए अंतर्राष्ट्रीय समसामयिक मामलों के तहत महत्वपूर्ण।",
     "facts": [
      {
       "k": "विधान सभा सीटें",
-      "v": "88 सीटें"
+      "v": "88"
      },
      {
       "k": "विधान परिषद सीटें",
-      "v": "40 सीटें"
+      "v": "40"
      },
      {
       "k": "वर्तमान प्रीमियर",
-      "v": "बेन कैरोल"
+      "v": "बेन कैरल"
      }
     ],
-    "context": []
+    "context": [
+     "विक्टोरिया राष्ट्रमंडल ऑस्ट्रेलिया के राज्यों में से एक है।",
+     "राज्य की संसद में विधान सभा और विधान परिषद वाली द्विसदनीय विधायिका शामिल है।",
+     "इस चुनाव से पहले लेबर पार्टी राज्य सरकार में लगातार कार्यकाल संभाल रही थी।"
+    ]
    },
    "checks": []
   },
   {
-   "id": "wiki-94f2c1e9c378",
+   "id": "wiki-107de9e66267",
    "category": "international",
    "exams": [
     "upsc"
    ],
-   "importance": 0.45,
+   "importance": 0.52,
    "tags": [
-    "Mexico",
-    "United States",
-    "DEA",
-    "Diplomacy"
+    "New Zealand",
+    "government",
+    "coalition",
+    "parliament"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -1053,127 +1002,49 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Mexico Files Formal Complaint Against United States Over DEA Tips",
+    "title": "New Zealand Coalition Government Loses Majority",
     "bullets": [
-     "The Mexican government filed a formal complaint with the United States.",
-     "The complaint concerns anonymous tip lines established by the Drug Enforcement Administration.",
-     "The tip lines receive information regarding organized crime members and allegedly linked officials."
+     "Counting of special votes resulted in the National Party losing two electorate seats, including one overhang seat.",
+     "The National–ACT–NZ First coalition government fell below a majority to 65 seats.",
+     "The shift places the Opportunity Party into a crucial kingmaker position."
     ],
-    "angle": "Relevant for bilateral relations, international law, and global diplomacy (GS Paper II / International Relations).",
+    "angle": "Relevant for understanding parliamentary systems, coalition dynamics, and electoral mechanics in foreign democracies for international relations.",
     "facts": [
      {
-      "k": "Complainant Nation",
-      "v": "Mexico"
+      "k": "Coalition Seats",
+      "v": "65 seats"
      },
      {
-      "k": "Target Agency",
-      "v": "Drug Enforcement Administration (DEA)"
+      "k": "Kingmaker Party",
+      "v": "The Opportunity Party"
      }
     ],
     "context": [
-     "The Drug Enforcement Administration (DEA) is a United States federal law enforcement agency under the Department of Justice.",
-     "Mexico and the United States frequently coordinate, but also face diplomatic friction over cross-border law enforcement and security operations."
+     "New Zealand operates under a Mixed Member Proportional (MMP) voting system which frequently results in coalition governments.",
+     "Special votes are counted after election night and often alter the final seat allocations in New Zealand parliament."
     ]
    },
    "hi": {
-    "title": "मेक्सिको ने यूएस डीईए की टिप लाइनों के खिलाफ औपचारिक शिकायत दर्ज की",
+    "title": "न्यूजीलैंड की गठबंधन सरकार ने बहुमत खोया",
     "bullets": [
-     "मेक्सिको सरकार ने संयुक्त राष्ट्र के साथ नहीं बल्कि संयुक्त राज्य अमेरिका के साथ एक औपचारिक शिकायत दर्ज की।",
-     "यह शिकायत ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन (DEA) द्वारा स्थापित अज्ञात टिप लाइनों से संबंधित है।",
-     "इन टिप लाइनों का उपयोग संगठित अपराध के सदस्यों और उनसे जुड़े अधिकारियों के बारे में जानकारी प्राप्त करने के लिए किया जाता है।"
+     "विशेष वोटों की गिनती के परिणामस्वरूप नेशनल पार्टी ने दो electorate सीटें गंवा दीं, जिसमें एक ओवरहैंग सीट भी शामिल है।",
+     "नेशनल-एसीटी-एनजेड फर्स्ट गठबंधन सरकार बहुमत से नीचे गिरकर 65 सीटों पर आ गई है।",
+     "इस बदलाव ने द ऑपर्चुनिटी पार्टी को किंगमेकर की स्थिति में ला दिया है।"
     ],
-    "angle": "यह द्विपक्षीय संबंधों और अंतर्राष्ट्रीय कूटनीति के अध्ययन के लिए प्रासंगिक है (जीएस पेपर II)।",
+    "angle": "अंतर्राष्ट्रीय संबंधों के लिए विदेशी लोकतंत्रों में संसदीय प्रणालियों और गठबंधन गतिशीलता को समझने के लिए प्रासंगिक।",
     "facts": [
      {
-      "k": "शिकायतकर्ता देश",
-      "v": "मेक्सिको"
+      "k": "गठबंधन सीटें",
+      "v": "65 सीटें"
      },
      {
-      "k": "लक्षित एजेंसी",
-      "v": "ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन (DEA)"
+      "k": "किंगमेकर पार्टी",
+      "v": "द ऑपर्चुनिटी पार्टी"
      }
     ],
     "context": [
-     "ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन (DEA) न्याय विभाग के तहत संयुक्त राज्य अमेरिका की एक संघीय कानून प्रवर्तन एजेंसी है।",
-     "मेक्सिको और संयुक्त राज्य अमेरिका के बीच सीमा पार सुरक्षा और कानून प्रवर्तन को लेकर कूटनीतिक तनाव और समन्वय दोनों देखे जाते हैं।"
-    ]
-   },
-   "checks": [
-    "question 1 dropped: correct option 'Mexico' not supported by the source text"
-   ]
-  },
-  {
-   "id": "wiki-4308a821efca",
-   "category": "environment",
-   "exams": [
-    "upsc",
-    "state_psc"
-   ],
-   "importance": 0.42,
-   "tags": [
-    "Indonesia",
-    "Gold Mine",
-    "Flooding",
-    "Bogor"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
-    "published": "2026-11-27",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Indonesia Terminates Search for Missing Miners After Flood",
-    "bullets": [
-     "Indonesia's National Search and Rescue Agency terminated the search for 14 missing miners.",
-     "The incident followed flooding at an unauthorized gold mine located in Bogor Regency, West Java.",
-     "The disaster killed 13 people, while search operations were halted due to risks of landslides and mine shaft collapses."
-    ],
-    "angle": "Important for disaster management, mining safety regulations, and environmental hazards (GS Paper III / Disaster Management).",
-    "facts": [
-     {
-      "k": "Missing Miners Search",
-      "v": "Terminated for 14 miners"
-     },
-     {
-      "k": "Location",
-      "v": "Bogor Regency, West Java"
-     },
-     {
-      "k": "Fatalities",
-      "v": "13 people"
-     }
-    ],
-    "context": [
-     "Illegal and unauthorized small-scale gold mining operations are a frequent hazard in parts of Indonesia.",
-     "Heavy rainfall often triggers catastrophic flooding and landslides in mountainous regions of West Java."
-    ]
-   },
-   "hi": {
-    "title": "इंडोनेशिया ने बाढ़ के बाद लापता खनिकों की तलाश रोकी",
-    "bullets": [
-     "इंडोनेशिया की राष्ट्रीय खोज और बचाव एजेंसी ने 14 लापता खनिकों की तलाश समाप्त कर दी है।",
-     "यह घटना पश्चिमी जावा के बोगोर रीजेंसी में एक अनधिकृत सोने की खान में बाढ़ आने के बाद हुई।",
-     "इस आपदा में 13 लोगों की मौत हो गई, और भूस्खलन तथा खदान धंसने के जोखिम के कारण बचाव अभियान रोकना पड़ा।"
-    ],
-    "angle": "यह आपदा प्रबंधन, पर्यावरण सुरक्षा और अवैध खनन के खतरों से संबंधित विषयों के लिए महत्वपूर्ण है (जीएस पेपर III)।",
-    "facts": [
-     {
-      "k": "लापता खनिक",
-      "v": "14 खनिकों की तलाश बंद"
-     },
-     {
-      "k": "स्थान",
-      "v": "बोगोर रीजेंसी, पश्चिमी जावा"
-     },
-     {
-      "k": "मृतकों की संख्या",
-      "v": "13 लोग"
-     }
-    ],
-    "context": [
-     "इंडोनेशिया के कई हिस्सों में अवैध और अनधिकृत छोटे पैमाने पर सोने का खनन एक आम खतरा है।",
-     "भारी वर्षा अक्सर पश्चिमी जावा के पहाड़ी क्षेत्रों में विनाशकारी बाढ़ और भूस्खलन का कारण बनती है।"
+     "न्यूजीलैंड मिक्स्ड मेंबर प्रोपोर्शनल (MMP) मतदान प्रणाली के तहत काम करता है जिसके परिणामस्वरूप अक्सर गठबंधन सरकारें बनती हैं।",
+     "चुनाव की रात के बाद विशेष वोटों की गिनती की जाती है और इससे अक्सर न्यूजीलैंड की संसद में अंतिम सीटों का आवंटन बदल जाता है।"
     ]
    },
    "checks": []
@@ -1185,13 +1056,12 @@
     "upsc",
     "defence"
    ],
-   "importance": 0.4,
+   "importance": 0.5,
    "tags": [
     "Bangladesh",
-    "Political Clashes",
+    "clash",
     "Narayanganj",
-    "BNP",
-    "Awami League"
+    "politics"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -1200,60 +1070,332 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Clashes Between BNP and Awami League Leave 20 Injured in Bangladesh",
+    "title": "Political Clash in Fatullah, Bangladesh Injures 20",
     "bullets": [
-     "At least 20 people were injured in an armed clash between the Bangladesh Nationalist Party and the Awami League.",
-     "The clash occurred over local dominance and control of brick kilns in Fatullah, Narayanganj District.",
-     "Police used rubber bullets and tear gas to disperse the crowds, leaving several individuals with spear wounds."
+     "At least 20 people were injured in an armed clash between political factions in Fatullah.",
+     "The clash involved the Bangladesh Nationalist Party and the Awami League over local dominance and control of brick kilns.",
+     "Several individuals suffered injuries including spear wounds during the confrontation.",
+     "Police fired rubber bullets and tear gas to disperse the clashing groups."
     ],
-    "angle": "Important for understanding political developments in neighboring South Asian countries (GS Paper II / International Relations).",
+    "angle": "Important for Indian foreign policy and neighborhood studies regarding domestic political stability in South Asian neighbors.",
     "facts": [
      {
-      "k": "Injured People",
+      "k": "Injured Count",
       "v": "At least 20 people"
      },
      {
       "k": "Location",
       "v": "Fatullah, Narayanganj District"
-     },
-     {
-      "k": "Factions Involved",
-      "v": "Bangladesh Nationalist Party and Awami League"
      }
     ],
     "context": [
-     "The Bangladesh Nationalist Party (BNP) and the Awami League are the two major political parties historically dominating Bangladeshi politics.",
-     "Local turf wars and disputes over economic interests such as brick kilns frequently trigger political violence in parts of Bangladesh."
+     "The Bangladesh Nationalist Party and the Awami League are major political forces in Bangladesh with a history of fierce rivalry.",
+     "Local dominance and economic interests like brick kilns often trigger local turf wars between political supporters in Bangladesh."
     ]
    },
    "hi": {
-    "title": "बांग्लादेश में बीएनपी और अवामी लीग के बीच झड़प में 20 घायल",
+    "title": "बांग्लादेश के फतुल्लाह में राजनीतिक झड़प में 20 घायल",
     "bullets": [
-     "बांग्लादेश नेशनलिस्ट पार्टी और अवामी लीग के बीच हुई हिंसक झड़प में कम से कम 20 लोग घायल हो गए।",
-     "यह संघर्ष फतुल्लाह, नारायणगंज जिले में स्थानीय प्रभुत्व और ईंट भट्टों पर नियंत्रण को लेकर हुआ।",
-     "पुलिस ने भीड़ को तितर-बितर करने के लिए रबर की गोलियों और आंसू गैस का इस्तेमाल किया, जिसमें कई लोग भालों के घावों से घायल हुए।"
+     "फतुल्लाह में राजनीतिक गुटों के बीच हुए सशस्त्र संघर्ष में कम से कम 20 लोग घायल हो गए।",
+     "इस संघर्ष में बांग्लादेश नेशनलिस्ट पार्टी और अवामी लीग के बीच स्थानीय प्रभुत्व और ईंट भट्टों के नियंत्रण को लेकर भिड़ंत हुई।",
+     "टकराव के दौरान कई लोगों को भाले के घाव सहित अन्य चोटें आईं।",
+     "पुलिस ने आपस में भिड़ रहे समूहों को तितर-बितर करने के लिए रबर की गोलियां और आंसू गैस के गोले छोड़े।"
     ],
-    "angle": "यह पड़ोसी देशों में राजनीतिक स्थिति और आंतरिक सुरक्षा के अध्ययन के लिए महत्वपूर्ण है (जीएस पेपर II)।",
+    "angle": "दक्षिण एशियाई पड़ोसियों में घरेलू राजनीतिक स्थिरता के संबंध में भारतीय विदेश नीति और पड़ोसी अध्ययन के लिए महत्वपूर्ण।",
     "facts": [
      {
-      "k": "घायल लोग",
+      "k": "घायलों की संख्या",
       "v": "कम से कम 20 लोग"
      },
      {
       "k": "स्थान",
       "v": "फतुल्लाह, नारायणगंज जिला"
-     },
-     {
-      "k": "शामिल दल",
-      "v": "बांग्लादेश नेशनलिस्ट पार्टी और अवामी लीग"
      }
     ],
     "context": [
-     "बांग्लादेश नेशनलिस्ट पार्टी (BNP) और अवामी लीग बांग्लादेश की राजनीति में दो प्रमुख दल हैं।",
-     "स्थानीय वर्चस्व और ईंट भट्टों जैसे व्यावसायिक संसाधनों पर नियंत्रण को लेकर अक्सर इनके बीच झड़पें होती रहती हैं।"
+     "बांग्लादेश नेशनलिस्ट पार्टी और अवामी लीग बांग्लादेश की प्रमुख राजनीतिक ताकतें हैं जिनके बीच तीव्र प्रतिद्वंद्विता का इतिहास रहा है।",
+     "स्थानीय प्रभुत्व और ईंट भट्टों जैसे आर्थिक हित अक्सर बांग्लादेश में राजनीतिक समर्थकों के बीच स्थानीय संघर्षों को ट्रिगर करते हैं।"
     ]
    },
    "checks": []
+  },
+  {
+   "id": "un-c1c9d14ac2b9",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.48,
+   "tags": [
+    "UN",
+    "Sudan",
+    "hunger",
+    "displacement",
+    "famine"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+    "published": "2026-11-27"
+   },
+   "en": {
+    "title": "UN Warns of Rising Famine Risks, Hunger Hotspots and Displacement",
+    "bullets": [
+     "UN agencies warned that acute food insecurity will worsen across 16 hunger hotspots worldwide due to conflict and El Niño.",
+     "Sudan, South Sudan, Somalia, northern Nigeria, Yemen, and newly added Chad face the world's most severe food crises.",
+     "Over 383,000 people have fled Sudan's Kordofan region in the past year, with ongoing war causing massive humanitarian displacement.",
+     "UN human rights chief Volker Türk urged Costa Rica to reverse its decision denying entry to UN expert Francesca Albanese."
+    ],
+    "angle": "Crucial for International Relations, Global Governance, and Human Rights topics in UPSC General Studies Paper II and Essay.",
+    "facts": [
+     {
+      "k": "Hunger Hotspots Count",
+      "v": "16 hotspots"
+     },
+     {
+      "k": "Kordofan Displaced Population",
+      "v": "More than 383,000 people"
+     },
+     {
+      "k": "Sudan War Outbreak",
+      "v": "April 2023"
+     }
+    ],
+    "context": [
+     "War erupted in Sudan in April 2023 between the Sudanese Armed Forces and the paramilitary Rapid Support Forces, creating a massive humanitarian crisis.",
+     "The El Niño weather phenomenon is intensifying globally, threatening dry conditions and harvests in vulnerable regions like southern Africa and Central America."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र ने अकाल के बढ़ते जोखिमों, भुखमरी और विस्थापन की चेतावनी दी",
+    "bullets": [
+     "संयुक्त राष्ट्र की एजेंसियों ने चेतावनी दी है कि संघर्ष और अल नीनो के कारण दुनिया भर के 16 भुखमरी हॉटस्पॉट में तीव्र खाद्य असुरक्षा और बदतर होगी।",
+     "सुडान, दक्षिण सूडान, सोमालिया, उत्तरी नाइजीरिया, यमन और नए जुड़े चाड दुनिया के सबसे गंभीर खाद्य संकटों का सामना कर रहे हैं।",
+     "पिछले एक साल में सूडान के कोर्दोफान क्षेत्र से 383,000 से अधिक लोग भाग चुके हैं, चल रहे युद्ध के कारण भारी मानवीय विस्थापन हुआ है।",
+     "संयुक्त राष्ट्र मानवाधिकार प्रमुख वोल्कर टर्क ने कोस्टा रिका से आग्रह किया है कि वह संयुक्त राष्ट्र की विशेषज्ञ फ्रांческа अल्बानीज़ के प्रवेश पर प्रतिबंध के फैसले को पलटे।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्न पत्र II और निबंध में अंतर्राष्ट्रीय संबंध, वैश्विक शासन और मानवाधिकार विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "भुखमरी हॉटस्पॉट की संख्या",
+      "v": "16 हॉटस्पॉट"
+     },
+     {
+      "k": "कोर्दोफान विस्थापित आबादी",
+      "v": "383,000 से अधिक लोग"
+     },
+     {
+      "k": "सूडान युद्ध की शुरुआत",
+      "v": "अप्रैल 2023"
+     }
+    ],
+    "context": [
+     "सूडानी सशस्त्र बलों और अर्धसैनिक रैपिड सपोर्ट फोर्सेस के बीच अप्रैल 2023 में सूडान में युद्ध छिड़ गया था, जिससे एक बड़ा मानवीय संकट पैदा हो गया।",
+     "अल नीनो मौसम की घटना वैश्विक स्तर पर तीव्र हो रही है, जिससे दक्षिणी अफ्रीका और मध्य अमेरिका जैसे कमजोर क्षेत्रों में शुष्क स्थिति और फसलें खतरे में पड़ रही हैं।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-b620d71fb58e",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.45,
+   "tags": [
+    "Gaza",
+    "MSF",
+    "Israel",
+    "Conflict"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "published": "2026-11-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Israeli Drone Strike Kills MSF Security Guards in Gaza City",
+    "bullets": [
+     "An Israeli drone strike killed two security guards working for Médecins Sans Frontières (MSF) at a clinic in Gaza City.",
+     "Israel stated that the killed men were Hamas members.",
+     "Médecins Sans Frontières described the victims as unarmed employees."
+    ],
+    "angle": "This event is important for international relations and global conflict studies covered in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Organization",
+      "v": "Médecins Sans Frontières"
+     },
+     {
+      "k": "Location",
+      "v": "Gaza City"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "गाजा सिटी में इजरायली ड्रोन हमले में एमएसएफ सुरक्षा गार्ड मारे गए",
+    "bullets": [
+     "गाजा सिटी के एक क्लिनिक में इजरायली ड्रोन हमले में मेडिसिन्स सैंस फ्रंटियर्स (एमएसएफ) के दो सुरक्षा गार्ड मारे गए।",
+     "इजराइल ने मारे गए पुरुषों की पहचान हमास के सदस्यों के रूप में की।",
+     "एमएसएफ ने इन कर्मचारियों को निहत्था बताया।"
+    ],
+    "angle": "यह घटना सामान्य अध्ययन पेपर II के अंतर्गत अंतर्राष्ट्रीय संबंधों और वैश्विक संघर्ष अध्ययन के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "संगठन",
+      "v": "मेडिसिन्स सैंस फ्रंटियर्स"
+     },
+     {
+      "k": "स्थान",
+      "v": "गाजा सिटी"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/500px-This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
+  },
+  {
+   "id": "wiki-94f2c1e9c378",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.42,
+   "tags": [
+    "Mexico",
+    "United States",
+    "DEA",
+    "Complaint"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Mexico Files Formal Complaint Against US Over DEA Tip Lines",
+    "bullets": [
+     "The Mexican government filed a formal complaint with the United States.",
+     "The complaint concerns anonymous tip lines set up by the Drug Enforcement Administration (DEA).",
+     "The tip lines were established to receive information about organized crime members and allegedly linked officials."
+    ],
+    "angle": "This diplomatic dispute relates to bilateral relations and international law under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Complainant Government",
+      "v": "Mexican government"
+     },
+     {
+      "k": "Target Agency",
+      "v": "Drug Enforcement Administration"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "मेक्सिको ने डीईए टिप लाइनों को लेकर अमेरिका के खिलाफ औपचारिक शिकायत दर्ज कराई",
+    "bullets": [
+     "मेक्सिको सरकार ने संयुक्त राज्य अमेरिका के साथ एक औपचारिक शिकायत दर्ज कराई है।",
+     "यह शिकायत ड्रग एन्फोर्समेंट प्रशासन (DEA) द्वारा स्थापित अज्ञात टिप लाइनों से संबंधित है।",
+     "इन टिप लाइनों को संगठित अपराध के सदस्यों और कथित रूप से जुड़े अधिकारियों के बारे में जानकारी प्राप्त करने के लिए स्थापित किया गया था।"
+    ],
+    "angle": "यह कूटनीतिक विवाद सामान्य अध्ययन पेपर II के तहत द्विपक्षीय संबंधों और अंतरराष्ट्रीय कानून से संबंधित है।",
+    "facts": [
+     {
+      "k": "शिकायतकर्ता सरकार",
+      "v": "मेक्सिको सरकार"
+     },
+     {
+      "k": "लक्षित एजेंसी",
+      "v": "ड्रग एन्फोर्समेंट एडमिनिस्ट्रेशन"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
+  },
+  {
+   "id": "wiki-4308a821efca",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.4,
+   "tags": [
+    "Indonesia",
+    "Mining Accident",
+    "Bogor Regency",
+    "Search and Rescue"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+    "published": "2026-11-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Indonesia Terminates Search After Deadly Gold Mine Flooding",
+    "bullets": [
+     "Indonesia's National Search and Rescue Agency terminated the search for 14 missing miners.",
+     "Flooding at an unauthorized gold mine in Bogor Regency, West Java, killed 13 people.",
+     "The search was halted due to ongoing risks of landslides and mine shaft collapses."
+    ],
+    "angle": "This event relates to disaster management and safety regulations under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Country",
+      "v": "Indonesia"
+     },
+     {
+      "k": "Location",
+      "v": "Bogor Regency, West Java"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "इंडोनेशिया ने घातक स्वर्ण खदान में बाढ़ के बाद तलाश अभियान समाप्त किया",
+    "bullets": [
+     "इंडोनेशिया की राष्ट्रीय खोज और बचाव एजेंसी ने 14 लापता खनिकों की तलाश समाप्त कर दी है।",
+     "पश्चिम जावा के बोगोर रीजेंसी में एक अनधिकृत सोने की खदान में बाढ़ आने से 13 लोगों की मौत हो गई थी।",
+     "भूस्खलन और खदान के शाफ्ट ढहने के जोखिमों का हवाला देते हुए तलाश रोक दी गई।"
+    ],
+    "angle": "यह घटना सामान्य अध्ययन पेपर III के अंतर्गत आपदा प्रबंधन और सुरक्षा नियमों से संबंधित है।",
+    "facts": [
+     {
+      "k": "देश",
+      "v": "इंडोनेशिया"
+     },
+     {
+      "k": "स्थान",
+      "v": "बोगोर रीजेंसी, पश्चिम जावा"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Illegal_Mining%2C_Peru%2C_2017-01-20_by_Planet_Labs.jpg/500px-Illegal_Mining%2C_Peru%2C_2017-01-20_by_Planet_Labs.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Illegal_mining"
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
   }
  ],
  "questions": [
@@ -1261,54 +1403,27 @@
    "id": "rbi-60ddd54971a1-q1",
    "item": "rbi-60ddd54971a1",
    "answer": 0,
-   "difficulty": "medium",
+   "difficulty": "easy",
    "en": {
-    "q": "In November 2026, the RBI issued Amendment Directions on suspected money mule accounts, which are scheduled to come into effect from which date?",
+    "q": "From which date will the RBI Amendment Directions on suspected money mule accounts come into effect across regulated banks?",
     "options": [
      "July 1, 2027",
-     "January 1, 2028",
+     "January 1, 2027",
      "April 1, 2027",
-     "September 11, 2027"
+     "September 11, 2026"
     ],
-    "explain": "The Reserve Bank announced that the Amendment Directions shall come into effect from July 1, 2027, or from an earlier date decided by the bank."
+    "explain": "The Reserve Bank stated that the final Amendment Directions shall come into effect from July 1, 2027, or earlier if a bank decides to implement the SOP."
    },
    "evidence": "Accordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from July 1, 2027, or from such earlier date as a bank may decide to implement the SOP.",
    "hi": {
-    "q": "नवंबर 2026 में, RBI ने संदिग्ध मनी मयूल खातों पर संशोधन निर्देश जारी किए, जो किस तिथि से प्रभावी होने वाले हैं?",
+    "q": "संदिग्ध मनी म्यूल खातों पर आरबीआई के संशोधन निर्देश बैंकों में किस तिथि से प्रभावी होंगे?",
     "options": [
      "1 जुलाई 2027",
-     "1 जनवरी 2028",
+     "1 जनवरी 2027",
      "1 अप्रैल 2027",
-     "11 सितंबर 2027"
+     "11 सितंबर 2026"
     ],
-    "explain": "भारतीय रिजर्व बैंक ने घोषणा की कि संशोधन निर्देश 1 जुलाई 2027 से प्रभावी होंगे।"
-   }
-  },
-  {
-   "id": "un-b33ea9f735a0-q1",
-   "item": "un-b33ea9f735a0",
-   "answer": 0,
-   "difficulty": "easy",
-   "en": {
-    "q": "According to a WHO report released in late 2026, approximately how many people died from measles globally in the year 2025?",
-    "options": [
-     "72,000",
-     "10 million",
-     "60 million",
-     "73,000"
-    ],
-    "explain": "An estimated 72,000 people died from measles in 2025, representing a 91 per cent reduction since 2000."
-   },
-   "evidence": "An estimated 72,000 people died from measles in 2025, a 91 per cent reduction since 2000, according to a WHO report.",
-   "hi": {
-    "q": "2026 के अंत में जारी WHO की रिपोर्ट के अनुसार, वर्ष 2025 में दुनिया भर में खसरे से लगभग कितने लोगों की मौत हुई?",
-    "options": [
-     "72,000",
-     "10 मिलियन",
-     "60 मिलियन",
-     "73,000"
-    ],
-    "explain": "2025 में खसरे से अनुमानित 72,000 लोगों की मौत हुई, जो 2000 के बाद से 91 प्रतिशत की कमी है।"
+    "explain": "आरबीआई ने स्पष्ट किया है कि अंतिम संशोधन निर्देश 1 जुलाई 2027 से प्रभावी होंगे, या उससे पहले यदि बैंक इसे लागू करने का निर्णय ले।"
    }
   },
   {
@@ -1317,52 +1432,79 @@
    "answer": 0,
    "difficulty": "easy",
    "en": {
-    "q": "The 31st meeting of the Standing Advisory Committee to review the flow of credit to MSMEs was held in which city in November 2026?",
+    "q": "Where was the 31st meeting of the Standing Advisory Committee (SAC) to review credit flow to MSMEs held in November 2026?",
     "options": [
      "Kolkata",
      "Mumbai",
      "New Delhi",
      "Bengaluru"
     ],
-    "explain": "The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to MSMEs was held in Kolkata on November 27, 2026."
+    "explain": "The 31st meeting of the Standing Advisory Committee to review the flow of credit to MSMEs took place in Kolkata on November 27, 2026."
    },
    "evidence": "The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium enterprises (MSMEs) was held in Kolkata on November 27, 2026.",
    "hi": {
-    "q": "नवंबर 2026 में MSMEs को ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति की 31वीं बैठक किस शहर में आयोजित की गई थी?",
+    "q": "नवंबर 2026 में एमएसएमई क्षेत्र को ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति (SAC) की 31वीं बैठक कहां आयोजित की गई थी?",
     "options": [
      "कोलकाता",
      "मुंबई",
      "नई दिल्ली",
      "बेंगलुरु"
     ],
-    "explain": "MSMEs को ऋण प्रवाह की समीक्षा के लिए स्थायी सलाहकार समिति (SAC) की 31वीं बैठक 27 नवंबर 2026 को कोलकाता में आयोजित की गई थी।"
+    "explain": "एमएसएमई क्षेत्र में ऋण प्रवाह की समीक्षा हेतु स्थायी सलाहकार समिति की 31वीं बैठक 27 नवंबर 2026 को कोलकाता में आयोजित हुई थी।"
+   }
+  },
+  {
+   "id": "un-b33ea9f735a0-q1",
+   "item": "un-b33ea9f735a0",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to the WHO report released in November 2026, how many countries remained verified as having eliminated measles?",
+    "options": [
+     "92",
+     "95",
+     "88",
+     "72"
+    ],
+    "explain": "WHO data indicates that 92 countries are now verified as having eliminated measles, down from 95 at the end of 2025."
+   },
+   "evidence": "WHO data show 92 countries are now verified as having eliminated measles, down from 95 at the end of 2025.",
+   "hi": {
+    "q": "नवंबर 2026 में जारी डब्ल्यूएचओ की रिपोर्ट के अनुसार, कितने देश खसरा उन्मूलन प्रमाणित बने हुए हैं?",
+    "options": [
+     "92",
+     "95",
+     "88",
+     "72"
+    ],
+    "explain": "डब्ल्यूएचओ के आंकड़ों के अनुसार, खसरा उन्मूलन वाले देशों की संख्या 2025 के अंत में 95 से घटकर अब 92 रह गई है।"
    }
   },
   {
    "id": "un-b3393ebcc0c2-q1",
    "item": "un-b3393ebcc0c2",
    "answer": 0,
-   "difficulty": "medium",
+   "difficulty": "easy",
    "en": {
-    "q": "According to UNCTAD's report released in late 2026, how many critical maritime chokepoints are under pressure simultaneously, leading to a projection of zero growth for 2026?",
+    "q": "What growth rate did UNCTAD project for global seaborne trade volumes in 2026 amid maritime chokepoint pressures?",
     "options": [
-     "Four",
-     "Two",
-     "Three",
-     "Five"
+     "0% (no growth)",
+     "1.9%",
+     "3.2%",
+     "12.1%"
     ],
-    "explain": "UNCTAD projects no growth for 2026 with no less than four critical maritime chokepoints under pressure at the same time."
+    "explain": "With four critical maritime chokepoints under pressure, UNCTAD projected no growth (0%) for maritime trade in 2026, followed by 3.2% recovery in 2027."
    },
-   "evidence": "This year, with no less than four critical maritime chokepoints under pressure at the same time – the Strait of Hormuz, the Red Sea, the Black Sea and the Panama Canal – the agency projects no growth for 2026",
+   "evidence": "This year, with no less than four critical maritime chokepoints under pressure at the same time – the Strait of Hormuz, the Red Sea, the Black Sea and the Panama Canal – the agency projects no growth for 2026 , followed by a recovery of 3.2 per cent in 2027.",
    "hi": {
-    "q": "2026 के अंत में जारी UNCTAD की रिपोर्ट के अनुसार, एक साथ कितने महत्वपूर्ण समुद्री चोकपॉइंट दबाव में हैं, जिसके कारण 2026 में शून्य वृद्धि का अनुमान लगाया गया है?",
+    "q": "समुद्री चोकपॉइंट्स पर बढ़ते दबाव के बीच अंकटाड ने 2026 के लिए वैश्विक समुद्री व्यापार में कितनी वृद्धि दर का अनुमान लगाया?",
     "options": [
-     "चार",
-     "दो",
-     "तीन",
-     "पाँच"
+     "0% (कोई वृद्धि नहीं)",
+     "1.9%",
+     "3.2%",
+     "12.1%"
     ],
-    "explain": "UNCTAD ने एक ही समय में चार महत्वपूर्ण समुद्री चोकपॉइंट्स पर दबाव के कारण 2026 के लिए शून्य वृद्धि का अनुमान लगाया है।"
+    "explain": "चार महत्वपूर्ण समुद्री चोकपॉइंट्स पर दबाव के कारण, अंकटाड ने 2026 में 0% (शून्य वृद्धि) और 2027 में 3.2% सुधार का अनुमान लगाया।"
    }
   },
   {
@@ -1371,79 +1513,52 @@
    "answer": 1,
    "difficulty": "medium",
    "en": {
-    "q": "By what margin did the International Tribunal for the Law of the Sea rule on Argentina's request regarding the Falkland Islands oil dispute?",
+    "q": "In late 2026, which judicial body rejected Argentina's request to halt the Sea Lion oil project near the Falkland Islands?",
     "options": [
-     "15 votes to six",
-     "18 votes to three",
-     "16 votes to five",
-     "20 votes to one"
+     "International Court of Justice",
+     "International Tribunal for the Law of the Sea",
+     "Permanent Court of Arbitration",
+     "European Court of Human Rights"
     ],
-    "explain": "The tribunal ruled by 18 votes to three that the dispute involving territorial sovereignty does not fall under the interpretation or application of the Convention."
+    "explain": "The International Tribunal for the Law of the Sea rejected Argentina's request to halt the project."
    },
-   "evidence": "It ruled by 18 votes to three that a dispute “which requires the determination of a question of territorial sovereignty” does not count as one about how the Convention is interpreted or applied.",
+   "evidence": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
    "hi": {
-    "q": "अंतर्राष्ट्रीय समुद्र तल न्यायाधिकरण ने फ़ॉकलैंड द्वीप तेल विवाद पर अर्जेंटीना के अनुरोध पर किस बहुमत से निर्णय दिया?",
+    "q": "वर्ष 2026 के अंत में, किस न्यायिक निकाय ने फॉकलैंड द्वीप समूह के पास सी लायन तेल परियोजना को रोकने के अर्जेंटीना के अनुरोध को खारिज कर दिया?",
     "options": [
-     "15 के मुकाबले छह वोट",
-     "18 के मुकाबले तीन वोट",
-     "16 के मुकाबले पांच वोट",
-     "20 के मुकाबले एक वोट"
+     "अंतर्राष्ट्रीय न्यायालय",
+     "अंतर्राष्ट्रीय समुद्र कानून न्यायाधिकरण",
+     "स्थायी मध्यस्थता न्यायालय",
+     "मानवाधिकार के लिए यूरोपीय न्यायालय"
     ],
-    "explain": "न्यायाधिकरण ने 18 के मुकाबले तीन मतों से फैसला दिया कि क्षेत्रीय संप्रभुता से जुड़े विवाद कन्वेंशन की व्याख्या के दायरे में नहीं आते।"
+    "explain": "अंतर्राष्ट्रीय समुद्र कानून न्यायाधिकरण ने अर्जेंटीना के अनुरोध को खारिज कर दिया।"
    }
   },
   {
-   "id": "un-66683e41449f-q1",
-   "item": "un-66683e41449f",
+   "id": "wiki-2761e7963eac-q1",
+   "item": "wiki-2761e7963eac",
    "answer": 1,
    "difficulty": "easy",
    "en": {
-    "q": "What was the distance of the swim completed by Lewis Pugh across the Strait of Hormuz?",
+    "q": "In late 2026, which country's economy entered into a recession after contracting for two consecutive quarters?",
     "options": [
-     "10 kilometres",
-     "15 kilometres",
-     "20 kilometres",
-     "25 kilometres"
+     "Germany",
+     "France",
+     "United Kingdom",
+     "Italy"
     ],
-    "explain": "Endurance swimmer Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days."
+    "explain": "France's economy contracted for two consecutive quarters and entered into a recession."
    },
-   "evidence": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+   "evidence": "France 's economy is contracted for two consecutive quarters and enters into a recession .",
    "hi": {
-    "q": "लुईस पग द्वारा होर्मुज जलडमरूमध्य में पूरी की गई तैराकी की दूरी कितनी थी?",
+    "q": "वर्ष 2026 के अंत में, किस देश की अर्थव्यवस्था लगातार दो तिमाहियों तक संकुचन के बाद मंदी में प्रवेश कर गई?",
     "options": [
-     "10 किलोमीटर",
-     "15 किलोमीटर",
-     "20 किलोमीटर",
-     "25 किलोमीटर"
+     "जर्मनी",
+     "फ्रांस",
+     "यूनाइटेड किंगडम",
+     "इटली"
     ],
-    "explain": "धीरज के तैराक लुईस पग ने तीन दिनों में होर्मुज जलडमरूमध्य के पार 15 किलोमीटर की तैराकी पूरी की।"
-   }
-  },
-  {
-   "id": "wiki-b2544d7db8be-q1",
-   "item": "wiki-b2544d7db8be",
-   "answer": 2,
-   "difficulty": "easy",
-   "en": {
-    "q": "What score did Ilia Malinin achieve to set the men's short programme world record in figure skating at the NHK Trophy?",
-    "options": [
-     "112.50 points",
-     "113.97 points",
-     "114.81 points",
-     "115.40 points"
-    ],
-    "explain": "Ilia Malinin set a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo, Japan."
-   },
-   "evidence": "In figure skating , Ilia Malinin of the United States sets a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo , Japan , surpassing compatriot Nathan Chen 's previous record of 113.97 points set at the 2022 Winter Olympics .",
-   "hi": {
-    "q": "एनएचके ट्रॉफी में फिगर स्केटिंग में पुरुषों की शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाने के लिए इलिया मालिनिन ने कितना स्कोर हासिल किया?",
-    "options": [
-     "112.50 अंक",
-     "113.97 अंक",
-     "114.81 अंक",
-     "115.40 अंक"
-    ],
-    "explain": "इलिया मालिनिन ने जापान के टोक्यो में आयोजित एनएचके ट्रॉफी में 114.81 अंकों के साथ पुरुषों की शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया।"
+    "explain": "फ्रांस की अर्थव्यवस्था लगातार दो तिमाहियों तक संकुचन के बाद मंदी में प्रवेश कर गई।"
    }
   },
   {
@@ -1452,52 +1567,106 @@
    "answer": 1,
    "difficulty": "medium",
    "en": {
-    "q": "According to the UNHCR 2025 GBV Impact Report, how many forcibly displaced and stateless people were left without lifesaving prevention and response services?",
+    "q": "How many UNHCR-supported safe spaces for women and girls were forced to close last year according to the report?",
     "options": [
-     "2.2 million",
-     "5.6 million",
-     "60 million",
-     "70 million"
+     "101",
+     "171",
+     "203",
+     "250"
     ],
-    "explain": "The report states that 5.6 million forcibly displaced and stateless people have been left without lifesaving prevention and response services due to funding cuts."
+    "explain": "Last year, 171 UNHCR-supported safe spaces for women and girls were forced to close."
    },
-   "evidence": "In all, 5.6 million forcibly displaced and stateless people have been left without lifesaving prevention and response services, according to UNHCR’s 2025 GBV Impact Report .",
+   "evidence": "Last year, 171 UNHCR-supported “safe spaces” for women and girls were forced to close and today, 203 remain open.",
    "hi": {
-    "q": "यूएनएचसीआर 2025 जीबीवी इम्पैक्ट रिपोर्ट के अनुसार, कितने जबरन विस्थापित और राज्यविहीन लोगों को जीवन रक्षक रोकथाम और प्रतिक्रिया सेवाओं से वंचित होना पड़ा?",
+    "q": "रिपोर्ट के अनुसार पिछले साल महिलाओं और लड़कियों के लिए यूएनएचसीआर समर्थित कितने सुरक्षित स्थानों को बंद करने के लिए मजबूर होना पड़ा था?",
     "options": [
-     "2.2 मिलियन",
-     "5.6 मिलियन",
-     "60 मिलियन",
-     "70 मिलियन"
+     "101",
+     "171",
+     "203",
+     "250"
     ],
-    "explain": "रिपोर्ट में कहा गया है कि फंड कटौती के कारण 5.6 मिलियन जबरन विस्थापित और राज्यविहीन लोगों को जीवन रक्षक रोकथाम और प्रतिक्रिया सेवाओं से वंचित होना पड़ा है।"
+    "explain": "पिछले साल महिलाओं और लड़कियों के लिए यूएनएचसीआर समर्थित 171 सुरक्षित स्थानों को बंद करना पड़ा था।"
    }
   },
   {
-   "id": "wiki-76d0a6813ef1-q1",
-   "item": "wiki-76d0a6813ef1",
+   "id": "un-66683e41449f-q1",
+   "item": "un-66683e41449f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What distance did endurance swimmer Lewis Pugh swim across the Strait of Hormuz over three days?",
+    "options": [
+     "10 kilometres",
+     "15 kilometres",
+     "20 kilometres",
+     "25 kilometres"
+    ],
+    "explain": "Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days."
+   },
+   "evidence": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+   "hi": {
+    "q": "धीरज के तैराक लुईस पुघ ने तीन दिनों में होर्मुज जलडमरूमध्य में कितनी दूरी तक तैराकी की?",
+    "options": [
+     "10 किलोमीटर",
+     "15 किलोमीटर",
+     "20 किलोमीटर",
+     "25 किलोमीटर"
+    ],
+    "explain": "लुईस पुघ ने तीन दिनों में होर्मुज जलडमरूमध्य में 15 किलोमीटर की तैराकी पूरी की।"
+   }
+  },
+  {
+   "id": "wiki-b2544d7db8be-q1",
+   "item": "wiki-b2544d7db8be",
    "answer": 0,
    "difficulty": "easy",
    "en": {
-    "q": "In which region or state did the Myanmar military's airstrikes kill more than 60 people over three days?",
+    "q": "At which event did Ilia Malinin set the men's short programme world record in figure skating?",
     "options": [
-     "Mobye in Shan State, Rakhine State, and Magway Region",
-     "Yangon, Mandalay, and Naypyidaw",
-     "Kachin State, Kayah State, and Chin State",
-     "Ayeyarwady Region, Bago Region, and Mon State"
+     "NHK Trophy",
+     "Winter Olympics",
+     "World Figure Skating Championships",
+     "Skate America"
     ],
-    "explain": "The document states that the military carried out four airstrikes killing over 60 people in Mobye, Shan State; Rakhine State, and Magway Region."
+    "explain": "Ilia Malinin set the world record with 114.81 points at the NHK Trophy in Tokyo, Japan."
    },
-   "evidence": "Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .",
+   "evidence": "In figure skating , Ilia Malinin of the United States sets a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo , Japan , surpassing compatriot Nathan Chen 's previous record of 113.97 points set at the 2022 Winter Olympics .",
    "hi": {
-    "q": "म्यांमार की सेना के तीन दिनों में किए गए हवाई हमलों में किस क्षेत्र या राज्य में 60 से अधिक लोग मारे गए?",
+    "q": "फिगर स्केटिंग में आलिया मलिलीन ने किस प्रतियोगिता में पुरुष शॉर्ट प्रोग्राम का विश्व रिकॉर्ड बनाया?",
     "options": [
-     "शान राज्य में मोब्ये, रखाइन राज्य और माग्वे क्षेत्र",
-     "यांगून, मांडले और नेप्यीडॉ",
-     "कचिन राज्य, काया राज्य और चिन राज्य",
-     "इरावदी क्षेत्र, बागो क्षेत्र और मोन राज्य"
+     "एनएचके ट्रॉफी",
+     "शीतकालीन ओलंपिक",
+     "विश्व फिगर स्केटिंग चैंपियनशिप",
+     "स्केट अमेरिका"
     ],
-    "explain": "दस्तावेज़ में कहा गया है कि सेना ने शान राज्य के मोब्ये, रखाइन राज्य और माग्वे क्षेत्र में चार हवाई हमले किए जिसमें 60 से अधिक लोग मारे गए।"
+    "explain": "आलिया मलिलीन ने जापान के टोक्यो में एनएचके ट्रॉफी में 114.81 अंकों के साथ विश्व रिकॉर्ड बनाया।"
+   }
+  },
+  {
+   "id": "wiki-faf99daa8ecb-q1",
+   "item": "wiki-faf99daa8ecb",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many positions were approximately filled during Taiwan's local elections across 22 cities and counties?",
+    "options": [
+     "5,000 positions",
+     "11,000 positions",
+     "22,000 positions",
+     "75,000 positions"
+    ],
+    "explain": "The local elections in Taiwan filled approximately 11,000 positions across 22 cities and counties."
+   },
+   "evidence": "Taiwan holds local elections for city mayors, county magistrates , local councilors , township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties .",
+   "hi": {
+    "q": "22 शहरों और काउंटियों में तवान के स्थानीय चुनावों के दौरान लगभग कितने पद भरे गए?",
+    "options": [
+     "5,000 पद",
+     "11,000 पद",
+     "22,000 पद",
+     "75,000 पद"
+    ],
+    "explain": "तवान में स्थानीय चुनावों ने 22 शहरों और काउंटियों में लगभग 11,000 पदों को भरा।"
    }
   },
   {
@@ -1506,106 +1675,52 @@
    "answer": 0,
    "difficulty": "medium",
    "en": {
-    "q": "Which UN mission is operating in the Democratic Republic of the Congo to step up civilian protection and support Ebola response efforts?",
+    "q": "Which UN mission is operating in the Democratic Republic of the Congo to protect civilians and support Ebola response efforts?",
     "options": [
      "MONUSCO",
      "UNMISS",
      "MINUSMA",
      "UNIFIL"
     ],
-    "explain": "The UN mission in the Democratic Republic of the Congo is MONUSCO, which stepped up civilian protection in Ituri province."
+    "explain": "MONUSCO is the UN mission in the Democratic Republic of the Congo that stepped up efforts to protect civilians and health workers in Ituri province."
    },
-   "evidence": "The UN mission in the country, MONUSCO , reports that security has significantly deteriorated in several areas due to clashes between Congolese forces and the Convention for the Popular Revolution (CRP)",
+   "evidence": "The UN mission in the country, MONUSCO , reports that security has significantly deteriorated in several areas due to clashes between Congolese forces and the Convention for the Popular Revolution (CRP), one of dozens of armed groups in the resource-rich east.",
    "hi": {
-    "q": "कांगो लोकतांत्रिक गणराज्य में नागरिक सुरक्षा बढ़ाने और इबोला प्रतिक्रिया प्रयासों का समर्थन करने के लिए कौन सा संयुक्त राष्ट्र मिशन कार्यरत है?",
+    "q": "नागरिकों की सुरक्षा और इबोला प्रतिक्रिया प्रयासों का समर्थन करने के लिए कांगो लोकतांत्रिक गणराज्य में कौन सा संयुक्त राष्ट्र मिशन कार्यरत है?",
     "options": [
      "MONUSCO",
      "UNMISS",
      "MINUSMA",
      "UNIFIL"
     ],
-    "explain": "कांगो लोकतांत्रिक गणराज्य में संयुक्त राष्ट्र मिशन MONUSCO है, जिसने इतुरी प्रांत में नागरिक सुरक्षा बढ़ाई है।"
+    "explain": "MONUSCO कांगो लोकतांत्रिक गणराज्य में संयुक्त राष्ट्र का मिशन है जिसने इतुरी प्रांत में नागरिकों और स्वास्थ्य कर्मियों की रक्षा के प्रयास तेज किए।"
    }
   },
   {
-   "id": "wiki-faf99daa8ecb-q1",
-   "item": "wiki-faf99daa8ecb",
+   "id": "wiki-76d0a6813ef1-q1",
+   "item": "wiki-76d0a6813ef1",
    "answer": 2,
    "difficulty": "easy",
    "en": {
-    "q": "How many positions were filled across 22 cities and counties during Taiwan's local elections?",
+    "q": "How many people were reported killed in Myanmar's military airstrikes across Mobye, Rakhine State, and Magway Region?",
     "options": [
-     "Approximately 1,000",
-     "Approximately 5,000",
-     "Approximately 11,000",
-     "Approximately 22,000"
+     "More than 20 people",
+     "More than 40 people",
+     "More than 60 people",
+     "More than 100 people"
     ],
-    "explain": "The document states that Taiwan's local elections filled approximately 11,000 positions across 22 cities and counties."
+    "explain": "Myanmar's military carried out four airstrikes over three days, killing more than 60 people."
    },
-   "evidence": "Taiwan holds local elections for city mayors, county magistrates , local councilors , township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties .",
+   "evidence": "Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .",
    "hi": {
-    "q": "तार्तवान के स्थानीय चुनावों के दौरान 22 शहरों और काउंटियों में कुल कितने पदों को भरा गया?",
+    "q": "मोब्ये, रखाइन राज्य और मगवे क्षेत्र में म्याममार के सैन्य हवाई हमलों में कितने लोगों के मारे जाने की सूचना है?",
     "options": [
-     "लगभग 1,000",
-     "लगभग 5,000",
-     "लगभग 11,000",
-     "लगभग 22,000"
+     "20 से अधिक लोग",
+     "40 से अधिक लोग",
+     "60 से अधिक लोग",
+     "100 से अधिक लोग"
     ],
-    "explain": "दस्तावेज़ में कहा गया है कि तार्तवान के स्थानीय चुनावों में 22 शहरों और काउंटियों में लगभग 11,000 पदों को भरा गया।"
-   }
-  },
-  {
-   "id": "un-c1c9d14ac2b9-q1",
-   "item": "un-c1c9d14ac2b9",
-   "answer": 1,
-   "difficulty": "easy",
-   "en": {
-    "q": "According to UN agencies in November 2026, how many hunger hotspots worldwide are expected to experience worsening acute food insecurity?",
-    "options": [
-     "10 hotspots",
-     "16 hotspots",
-     "22 hotspots",
-     "30 hotspots"
-    ],
-    "explain": "The UN agencies warned that acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots worldwide."
-   },
-   "evidence": "Acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots worldwide, UN agencies warned on Friday .",
-   "hi": {
-    "q": "नवंबर 2026 में संयुक्त राष्ट्र एजेंसियों के अनुसार, दुनिया भर में कितने भुखमरी हॉटस्पॉट में तीव्र खाद्य असुरक्षा के और खराब होने की आशंका है?",
-    "options": [
-     "10 हॉटस्पॉट",
-     "16 हॉटस्पॉट",
-     "22 हॉटस्पॉट",
-     "30 हॉटस्पॉट"
-    ],
-    "explain": "संयुक्त राष्ट्र एजेंसियों ने चेतावनी दी कि दुनिया भर के 16 भुखमरी हॉटस्पॉट में खाद्य असुरक्षा बद से बदतर हो सकती है।"
-   }
-  },
-  {
-   "id": "wiki-b620d71fb58e-q1",
-   "item": "wiki-b620d71fb58e",
-   "answer": 1,
-   "difficulty": "easy",
-   "en": {
-    "q": "In November 2026, an Israeli drone strike at a clinic in Gaza City killed two security guards belonging to which international humanitarian organization?",
-    "options": [
-     "Amnesty International",
-     "Médecins Sans Frontières (MSF)",
-     "Red Cross",
-     "Oxfam"
-    ],
-    "explain": "Médecins Sans Frontières (MSF) reported that an Israeli drone strike killed two of its security guards at a clinic in Gaza City."
-   },
-   "evidence": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a clinic in Gaza City .",
-   "hi": {
-    "q": "नवंबर 2026 में, गाजा सिटी के एक क्लिनिक पर इजरायली ड्रोन हमले में किस अंतर्राष्ट्रीय मानवीय संगठन के दो सुरक्षा गार्ड मारे गए?",
-    "options": [
-     "एमनेस्टी इंटरनेशनल",
-     "मेडीसीन्स सैन फ्रंटियर्स (MSF)",
-     "रेड क्रॉस",
-     "ऑक्सफैम"
-    ],
-    "explain": "मेडीसीन्स सैन फ्रंटियर्स (MSF) ने रिपोर्ट किया कि गाजा सिटी में एक क्लिनिक पर इजरायली ड्रोन हमले में उसके दो सुरक्षा गार्ड मारे गए।"
+    "explain": "म्याममार की सेना ने तीन दिनों में चार हवाई हमले किए, जिसमें 60 से अधिक लोग मारे गए।"
    }
   },
   {
@@ -1614,81 +1729,135 @@
    "answer": 1,
    "difficulty": "easy",
    "en": {
-    "q": "How many seats of the Legislative Assembly were contested in the Victoria state elections in Australia?",
+    "q": "In the Australian state of Victoria, how many seats of the Legislative Assembly were up for election?",
     "options": [
      "40 seats",
      "88 seats",
-     "100 seats",
+     "65 seats",
      "128 seats"
     ],
-    "explain": "Residents of Victoria voted to elect 88 seats of the Legislative Assembly as stated in the document."
+    "explain": "Residents of Victoria voted to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council."
    },
    "evidence": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council .",
    "hi": {
-    "q": "ऑस्ट्रेलिया के विक्टोरिया राज्य के चुनावों में विधान सभा की कितनी सीटों के लिए मतदान हुआ?",
+    "q": "ऑस्ट्रेलियाई राज्य विक्टोरिया में, विधान सभा की कितनी सीटों के लिए चुनाव हुए?",
     "options": [
      "40 सीटें",
      "88 सीटें",
-     "100 सीटें",
+     "65 सीटें",
      "128 सीटें"
     ],
-    "explain": "दस्तावेज़ के अनुसार, विक्टोरिया के निवासियों ने विधान सभा की 88 सीटों के लिए मतदान किया।"
+    "explain": "विक्टोरिया के निवासियों ने विधान सभा की 88 सीटों और विधान परिषद की 40 सीटों के लिए मतदान किया।"
    }
   },
   {
-   "id": "wiki-4308a821efca-q1",
-   "item": "wiki-4308a821efca",
-   "answer": 0,
-   "difficulty": "easy",
+   "id": "wiki-107de9e66267-q1",
+   "item": "wiki-107de9e66267",
+   "answer": 2,
+   "difficulty": "medium",
    "en": {
-    "q": "In which region of Indonesia did flooding at an unauthorized gold mine result in 13 deaths?",
+    "q": "Following the counting of special votes, to how many seats did the New Zealand National-ACT-NZ First coalition government fall?",
     "options": [
-     "Bogor Regency, West Java",
-     "Bali Province",
-     "Medan, North Sumatra",
-     "Bandung, Central Java"
+     "88 seats",
+     "40 seats",
+     "65 seats",
+     "20 seats"
     ],
-    "explain": "Flooding at an unauthorized gold mine in Bogor Regency, West Java, killed 13 people according to the report."
+    "explain": "The National-ACT-NZ First coalition government fell below a majority to 65 seats after losing two electorate seats."
    },
-   "evidence": "Indonesia 's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at an unauthorized gold mine in Bogor Regency , West Java , killed 13 people, citing risks of landslides and mine shaft collapses.",
+   "evidence": "The National– ACT – NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
    "hi": {
-    "q": "इंडोनेशिया के किस क्षेत्र में एक अनधिकृत सोने की खान में बाढ़ आने से 13 लोगों की मौत हो गई?",
+    "q": "विशेष वोटों की गिनती के बाद, न्यूजीलैंड की नेशनल-एसीटी-एनजेड फर्स्ट गठबंधन सरकार कितनी सीटों पर आ गई?",
     "options": [
-     "बोगोर रीजेंसी, पश्चिमी जावा",
-     "बाली प्रांत",
-     "मेदान, उत्तरी सुमात्रा",
-     "बांडुंग, मध्य जावा"
+     "88 सीटें",
+     "40 सीटें",
+     "65 सीटें",
+     "20 सीटें"
     ],
-    "explain": "रिपोर्ट के अनुसार, पश्चिमी जावा के बोगोर रीजेंसी में एक अनधिकृत सोने की खान में बाढ़ आने से 13 लोगों की मौत हो गई।"
+    "explain": "दो electorate सीटें हारने के बाद नेशनल-एसीटी-एनजेड फर्स्ट गठबंधन सरकार बहुमत से नीचे गिरकर 65 सीटों पर आ गई।"
    }
   },
   {
    "id": "wiki-cf4ed6fc262b-q1",
    "item": "wiki-cf4ed6fc262b",
-   "answer": 0,
+   "answer": 1,
    "difficulty": "easy",
    "en": {
-    "q": "In which district of Bangladesh did a clash over brick kilns between the BNP and Awami League injure at least 20 people?",
+    "q": "In which district of Bangladesh did an armed clash between the Bangladesh Nationalist Party and the Awami League take place over control of brick kilns?",
     "options": [
-     "Narayanganj District",
      "Dhaka District",
+     "Narayanganj District",
      "Chittagong District",
      "Sylhet District"
     ],
     "explain": "The armed clash occurred in Fatullah, Narayanganj District, Bangladesh."
    },
-   "evidence": "At least 20 people are injured, several with spear wounds, in an armed clash between the Bangladesh Nationalist Party and the Awami League over local dominance and control of brick kilns in Fatullah , Narayanganj District , Bangladesh , with police firing rubber bullets and tear gas to disperse them.",
+   "evidence": "At least 20 people are injured, several with spear wounds, in an armed clash between the Bangladesh Nationalist Party and the Awami League over local dominance and control of brick kilns in Fatullah , Narayanganj District , Bangladesh",
    "hi": {
-    "q": "बांग्लादेश के किस जिले में बीएनपी और अवामी लीग के बीच ईंट भट्टों को लेकर हुई झड़प में कम से कम 20 लोग घायल हुए?",
+    "q": "बांग्लादेश के किस जिले में ईंट भट्टों के नियंत्रण को लेकर बांग्लादेश नेशनलिस्ट पार्टी और अवामी लीग के बीच सशस्त्र संघर्ष हुआ?",
     "options": [
-     "नारायणगंज जिला",
      "ढाका जिला",
+     "नारायणगंज जिला",
      "चटगांव जिला",
      "सिलहट जिला"
     ],
-    "explain": "यह सशस्त्र झड़प बांग्लादेश के नारायणगंज जिले के फतुल्लाह में हुई थी।"
+    "explain": "सशस्त्र संघर्ष बांग्लादेश के नारायणगंज जिले के फतुल्लाह में हुआ।"
+   }
+  },
+  {
+   "id": "un-c1c9d14ac2b9-q1",
+   "item": "un-c1c9d14ac2b9",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to UN agencies, acute food insecurity is expected to worsen in how many hunger hotspots worldwide over the next six months?",
+    "options": [
+     "10 hotspots",
+     "16 hotspots",
+     "25 hotspots",
+     "38 hotspots"
+    ],
+    "explain": "UN agencies warned that acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots worldwide."
+   },
+   "evidence": "Acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots worldwide, UN agencies warned on Friday .",
+   "hi": {
+    "q": "संयुक्त राष्ट्र एजेंसियों के अनुसार, अगले छह महीनों में दुनिया भर के कितने भुखमरी हॉटस्पॉट में तीव्र खाद्य असुरक्षा के और बदतर होने की उम्मीद है?",
+    "options": [
+     "10 हॉटस्पॉट",
+     "16 हॉटस्पॉट",
+     "25 हॉटस्पॉट",
+     "38 हॉटस्पॉट"
+    ],
+    "explain": "संयुक्त राष्ट्र एजेंसियों ने चेतावनी दी कि दुनिया भर के 16 भुखमरी हॉटस्पॉट में अगले छह महीनों में तीव्र खाद्य असुरक्षा के और बदतर होने की उम्मीद है।"
+   }
+  },
+  {
+   "id": "un-c1c9d14ac2b9-q2",
+   "item": "un-c1c9d14ac2b9",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "In which month and year did war erupt in Sudan between the Sudanese Armed Forces and the paramilitary Rapid Support Forces?",
+    "options": [
+     "January 2021",
+     "April 2023",
+     "July 2025",
+     "November 2026"
+    ],
+    "explain": "War erupted in Sudan in April 2023 between former allies, the Sudanese Armed Forces and the paramilitary Rapid Support Forces."
+   },
+   "evidence": "War erupted in Sudan in April 2023 between former allies, the Sudanese Armed Forces and the paramilitary Rapid Support Forces, causing one of the world’s biggest humanitarian crises.",
+   "hi": {
+    "q": "सूडानी सशस्त्र बलों और अर्धसैनिक रैपिड सपोर्ट फोर्सेस के बीच सूडान में किस महीने और वर्ष में युद्ध छिड़ गया था?",
+    "options": [
+     "जनवरी 2021",
+     "अप्रैल 2023",
+     "जुलाई 2025",
+     "नवंबर 2026"
+    ],
+    "explain": "पूर्व सहयोगियों, सूडानी सशस्त्र बलों और अर्धसैनिक रैपिड सपोर्ट फोर्सेस के बीच अप्रैल 2023 में सूडान में युद्ध छिड़ गया था।"
    }
   }
  ],
- "generated_at": "2026-11-28T20:48:31+00:00"
+ "generated_at": "2026-11-28T21:16:28+00:00"
 }

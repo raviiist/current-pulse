@@ -9,6 +9,7 @@
   "rbi-b38bcb9643fa": "2026-11-28",
   "rbi-32c8b0bcb072": "2026-11-28",
   "wiki-2e2083b148e4": "2026-11-28",
+  "un-ed44740c0a37": "2026-11-28",
   "wiki-ac358edb332a": "2026-11-28",
   "wiki-c92ca088c9b6": "2026-11-28",
   "wiki-471fbca9b07a": "2026-11-28",
@@ -19,12 +20,12 @@
   "un-b33ea9f735a0": "2026-11-28",
   "un-c1c9d14ac2b9": "2026-11-28",
   "un-2117cc9140c3": "2026-11-28",
-  "un-ed44740c0a37": "2026-11-28",
   "un-647dcfd47559": "2026-11-28",
   "un-b3393ebcc0c2": "2026-11-28",
   "un-271723a138c7": "2026-11-28",
   "wiki-b620d71fb58e": "2026-11-28",
   "wiki-76d0a6813ef1": "2026-11-28",
+  "wiki-fae6ac02da12": "2026-11-28",
   "wiki-ab64edb19a60": "2026-11-28",
   "wiki-658db3d82483": "2026-11-28",
   "wiki-faf99daa8ecb": "2026-11-28",
@@ -40,44 +41,44 @@
  },
  "sources": {
   "pib": {
-   "fail": 2,
+   "fail": 3,
    "last_error": "OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError"
   },
   "rbi": {
    "fail": 0,
-   "last_ok": "2026-11-28T20:38:27+00:00",
+   "last_ok": "2026-11-28T21:09:14+00:00",
    "last_count": 10,
    "last_error": null
   },
   "un": {
    "fail": 0,
-   "last_ok": "2026-11-28T20:38:29+00:00",
+   "last_ok": "2026-11-28T21:09:15+00:00",
    "last_count": 9,
    "last_error": null
   },
   "wiki": {
    "fail": 0,
-   "last_ok": "2026-11-28T20:38:31+00:00",
-   "last_count": 18,
+   "last_ok": "2026-11-28T21:09:17+00:00",
+   "last_count": 19,
    "last_error": null
   },
   "air": {
-   "fail": 1,
+   "fail": 2,
    "last_error": "OSError: https://newsonair.gov.in/feed/ -> HTTP 500"
   }
  },
  "last_run": {
   "day": "2026-11-28",
-  "collected": 37,
-  "new": 29,
+  "collected": 38,
+  "new": 30,
   "noise": 8,
   "picked": 20,
   "written": 20,
-  "published_items": 17,
-  "published_questions": 16,
-  "held_for_review": 2,
-  "dropped": 1,
-  "questions_dropped": 2,
+  "published_items": 19,
+  "published_questions": 17,
+  "held_for_review": 1,
+  "dropped": 0,
+  "questions_dropped": 4,
   "duplicates": 0,
   "ai_calls": 13,
   "sources_failed": [
