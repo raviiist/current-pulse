@@ -30,7 +30,27 @@ def probe_pib():
                 print(f"   probe {host} [{name}] -> {type(e).__name__}")
 
 
+def probe_candidates():
+    """Plain, honest HTTP check of feeds being considered (status, size, looks-like-RSS, newest title)."""
+    import re
+    import requests
+    from cp.sources import UA
+    path = HERE / "config" / "candidates.txt"
+    if not path.exists():
+        return
+    print("Candidate feeds:")
+    for url in [l.strip() for l in path.read_text().splitlines() if l.strip() and not l.startswith("#")]:
+        try:
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+            rss = "<rss" in r.text[:2000] or "<feed" in r.text[:2000]
+            t = re.search(r"<item>.*?<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", r.text, re.S)
+            print(f"   {r.status_code} rss={rss} {len(r.content)}B {url}  | {(t.group(1).strip()[:80] if t else '')}")
+        except Exception as e:  # noqa: BLE001
+            print(f"   ERR {type(e).__name__} {url}")
+
+
 def main():
+    probe_candidates()
     print("PIB probe:")
     probe_pib()
     cfg = load_config(HERE / "config" / "sources.yaml")

@@ -1,0 +1,13 @@
+# Feeds being evaluated (not used by the nightly job). Checked by Actions › sources-check.
+https://ddnews.gov.in/en/feed/
+https://ddnews.gov.in/feed/
+https://www.mea.gov.in/rss/press-releases.xml
+https://www.isro.gov.in/rss.xml
+https://www.niti.gov.in/rss.xml
+https://sansadtv.nic.in/feed
+https://indiasciencewire.in/feed/
+https://vigyanprasar.gov.in/feed/
+https://www.sebi.gov.in/sebirss.xml
+https://eci.gov.in/rss
+https://newsonair.gov.in/feed/
+https://newsonair.gov.in/rss-feeds/
