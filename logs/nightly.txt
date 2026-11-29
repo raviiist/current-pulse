@@ -1,10 +1,9 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46299701048
-time: Sun Nov 29 19:20:29 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46300876444
+time: Sun Nov 29 19:32:31 UTC 2026
 status: unknown
-runner: GitHub Actions 1000000467 (github-hosted)
-[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (5 nights in a row)
-[ERROR] SOURCE_FAILED (air): All India Radio News (newsonair.gov.in): OSError: https://newsonair.gov.in/feed/ -> HTTP 500 (4 nights in a row)
-collected 42, new 20, noise 0
-triage picks: ['wiki-bac37433c03c', 'wiki-0f1a5435b22e', 'wiki-ab89185429b0', 'wiki-47b3e37a6779', 'wiki-af8f94b78480', 'un-eadbefcc7e08', 'wiki-da49af8208db', 'wiki-c879227f8ae3', 'wiki-7ab6332a3530', 'wiki-10a1a56a20e4']
-{'day': '2026-11-29', 'collected': 42, 'new': 20, 'noise': 0, 'picked': 10, 'written': 10, 'published_items': 8, 'published_questions': 7, 'held_for_review': 1, 'dropped': 1, 'questions_dropped': 1, 'duplicates': 0, 'ai_calls': 11, 'sources_failed': ['pib', 'air'], 'notes': []}
-AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 9}
+runner: GitHub Actions 1000000477 (github-hosted)
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (6 nights in a row)
+collected 173, new 130, noise 21
+triage picks: ['air-eb096502eddb', 'air-9682569e5b38', 'air-b2c3cf150abe', 'air-9ef1efd68bb2', 'air-418480196232', 'air-70b2a353c439', 'air-ce8129895825', 'air-ffa0004ce12c', 'air-958395f22227', 'air-aa4a51bba132', 'sebi-bad3ab11179e', 'sebi-6993ace7d4e0', 'air-36b47740c915', 'air-7e22afeaca1e', 'air-ed7179b41853', 'wiki-af8f94b78480', 'wiki-bac37433c03c', 'wiki-ab89185429b0', 'un-eadbefcc7e08', 'wiki-0f1a5435b22e']
+{'day': '2026-11-29', 'collected': 173, 'new': 130, 'noise': 21, 'picked': 20, 'written': 12, 'published_items': 10, 'published_questions': 4, 'held_for_review': 1, 'dropped': 1, 'questions_dropped': 9, 'duplicates': 0, 'ai_calls': 9, 'sources_failed': ['pib'], 'notes': ['rewrite: day written again with the current format', 'air-b2c3cf150abe: text too short', 'air-9ef1efd68bb2: text too short', 'air-70b2a353c439: text too short', 'air-ffa0004ce12c: text too short', 'air-958395f22227: text too short', 'sebi-bad3ab11179e: text too short', 'air-36b47740c915: text too short', 'air-7e22afeaca1e: text too short']}
+AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 7}
