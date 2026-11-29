@@ -1,9 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46301679295
-time: Sun Nov 29 19:39:37 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46304452423
+time: Sun Nov 29 20:06:25 UTC 2026
 status: unknown
-runner: GitHub Actions 1000000483 (github-hosted)
-[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (7 nights in a row)
-collected 172, new 129, noise 21
-triage picks: ['air-9ef1efd68bb2', 'air-b2c3cf150abe', 'air-9682569e5b38', 'air-eb096502eddb', 'sebi-bad3ab11179e', 'air-ffa0004ce12c', 'air-aa4a51bba132', 'air-418480196232', 'air-ce8129895825', 'air-7e22afeaca1e', 'air-70b2a353c439', 'wiki-bac37433c03c', 'sebi-e3c0687062db', 'air-bab2281c32a7', 'air-958395f22227', 'air-26384f83f1ad', 'wiki-af8f94b78480', 'air-f05c9afa2f11']
-{'day': '2026-11-29', 'collected': 172, 'new': 129, 'noise': 21, 'picked': 18, 'written': 9, 'published_items': 8, 'published_questions': 8, 'held_for_review': 0, 'dropped': 1, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 9, 'sources_failed': ['pib'], 'notes': ['rewrite: day written again with the current format', 'air-9ef1efd68bb2: text too short', 'air-b2c3cf150abe: text too short', 'sebi-bad3ab11179e: text too short', 'air-ffa0004ce12c: text too short', 'air-7e22afeaca1e: text too short', 'air-70b2a353c439: text too short', 'sebi-e3c0687062db: text too short', 'air-958395f22227: text too short', 'air-f05c9afa2f11: text too short']}
-AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 7}
+runner: GitHub Actions 1000000500 (github-hosted)
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (8 nights in a row)
+collected 172, new 0, noise 0
+{'day': '2026-11-29', 'collected': 172, 'new': 0, 'noise': 0, 'picked': 0, 'written': 0, 'published_items': 0, 'published_questions': 0, 'held_for_review': 0, 'dropped': 0, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 0, 'sources_failed': ['pib'], 'notes': ['photos added to 14 earlier item(s)']}
+AI calls by model: {}
