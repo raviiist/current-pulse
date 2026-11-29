@@ -1,4 +1,4 @@
 day=2026-11-29
 rewrite=yes
-run=2
+run=3
 # Edit and commit this file to write a day again with the current format.

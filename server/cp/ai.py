@@ -68,8 +68,10 @@ Pick the {n} MOST exam-relevant DIFFERENT stories. Indian exams ask mostly about
 - Skip routine items: meetings with no decision, greetings, speeches without a new fact, minor inaugurations,
   district events, statistics bulletins, auctions, penalties on banks, repeated stories.
 
-ALWAYS return {n} picks when that many usable stories exist (at least {min_picks}). The India share is a
-preference: if few Indian stories are in today's list, fill the rest with the best world stories.
+Return up to {n} picks, and never fewer than {min_picks} when the list has that many usable stories. Do not
+pad with trivia (club football, foreign local banks or local referendums, celebrity news): if fewer good
+stories exist, return fewer (but at least {min_picks}). The India share is a preference: on a day with few
+Indian stories, the best world stories may fill the gap.
 
 Already covered in the last days (do NOT pick the same story again unless there is a NEW decision):
 {recent}
@@ -269,7 +271,7 @@ class Gemini:
     def triage(self, briefs: list[dict], recent_titles: list[str], n: int) -> list[dict]:
         items = "\n".join(f"{b['id']} | {b['src']} | {b['ministry']} | {b['title']}" for b in briefs)
         recent = "\n".join(f"- {t}" for t in recent_titles[-80:]) or "(none)"
-        data = self.call(TRIAGE_PROMPT.format(n=n, min_picks=min(n, 8), recent=recent, cats=list(CATEGORIES),
+        data = self.call(TRIAGE_PROMPT.format(n=n, min_picks=min(n, 6), recent=recent, cats=list(CATEGORIES),
                                               exams=EXAMS, items=items), temperature=0.1)
         return self.picks_from(data)
 

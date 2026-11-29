@@ -102,8 +102,13 @@ def _rss_items(xml_bytes: bytes) -> list[dict]:
         def g(tag):
             el = it.find(tag)
             return norm_space(el.text) if el is not None and el.text else ""
+        # WordPress-style feeds carry the whole article in <content:encoded>: use it when present.
+        enc = it.find("{http://purl.org/rss/1.0/modules/content/}encoded")
+        full = BeautifulSoup(enc.text, "html.parser").get_text("\n") if enc is not None and enc.text else ""
+        full = "\n".join(x for x in (norm_space(l) for l in full.split("\n")) if x)
         out.append({"title": g("title"), "link": g("link"), "pubDate": g("pubDate"),
-                    "description": norm_space(BeautifulSoup(g("description"), "html.parser").get_text(" "))})
+                    "description": norm_space(BeautifulSoup(g("description"), "html.parser").get_text(" ")),
+                    "content": full})
     # Atom fallback
     if not out:
         ns = {"a": "http://www.w3.org/2005/Atom"}
@@ -195,9 +200,12 @@ def _collect_rss(src: dict, f: Fetcher, day: date) -> list[Candidate]:
         d = _rss_date(it["pubDate"])
         if d and d < oldest.isoformat():
             continue
+        body = it.get("content") or ""
         out.append(Candidate(uid=f"{src['id']}-{sha(it['link'], 12)}", source_id=src["id"],
                              source_name=src["name"], title=it["title"], url=it["link"], published=d,
-                             lang=_lang(it["title"]), summary=it["description"][:600]))
+                             lang=_lang(it["title"]), summary=it["description"][:600],
+                             # full article from the feed itself → no need to open the page
+                             text=(it["title"] + "\n" + body)[:9000] if len(body) > 400 else ""))
     return out
 
 
@@ -293,7 +301,7 @@ def read_full_text(c: Candidate, f: Fetcher, max_chars: int = 9000) -> None:
             t.decompose()
         paras = [norm_space(p.get_text(" ")) for p in soup.find_all("p")]
         body = "\n".join(p for p in paras if len(p) > 40)
-        c.text = (c.title + "\n" + body)[:max_chars] if body else (c.title + "\n" + c.summary)
+        c.text = (c.title + "\n" + body)[:max_chars] if len(body) > len(c.summary) else (c.title + "\n" + c.summary)
     except Exception:  # noqa: BLE001 — fall back to the RSS description
         c.text = c.title + "\n" + c.summary
 

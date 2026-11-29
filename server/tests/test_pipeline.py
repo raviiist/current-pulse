@@ -303,3 +303,17 @@ def test_no_content_is_not_healthy(tmp_path):
             return []
     Nightly(store, cfg(), Nothing(), data, fetcher=FakeFetcher()).run(day=DAY)
     assert store.status["nightly"]["state"] == "no_content" and "last_success" not in store.status["nightly"]
+
+
+def test_rss_full_content_used():
+    from cp.sources import _collect_rss
+    body = "<p>" + "The Union Cabinet approved the mission today. " * 15 + "</p>"
+    xml = ('<?xml version="1.0"?><rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item>'
+           '<title>Cabinet approves mission</title><link>https://newsonair.gov.in/x</link>'
+           f'<description>short</description><content:encoded><![CDATA[{body}]]></content:encoded></item></channel></rss>')
+
+    class F:
+        def get(self, url, tries=3):
+            return Resp(xml)
+    c = _collect_rss({"id": "air", "name": "AIR", "url": "u"}, F(), DAY)[0]
+    assert c.text.startswith("Cabinet approves mission\nThe Union Cabinet") and len(c.text) > 400
