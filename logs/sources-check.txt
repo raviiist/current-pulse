@@ -1,26 +1,26 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46300876402
-time: Sun Nov 29 19:28:48 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46301679234
+time: Sun Nov 29 19:36:59 UTC 2026
 status: success
-...............                                                          [100%]
-15 passed in 0.41s
+................                                                         [100%]
+16 passed in 0.17s
 Candidate feeds:
    ERR ConnectionError https://ddnews.gov.in/en/feed/
    ERR ReadTimeout https://ddnews.gov.in/feed/
-   403 rss=False 919B https://www.mea.gov.in/rss/press-releases.xml  | 
-   404 rss=False 236B https://www.isro.gov.in/rss.xml  | 
+   200 rss=False 16981B https://www.mea.gov.in/rss/press-releases.xml  | 
+   404 rss=False 89B https://www.isro.gov.in/rss.xml  | 
    403 rss=False 384B https://www.niti.gov.in/rss.xml  | 
    ERR ConnectTimeout https://sansadtv.nic.in/feed
    ERR ConnectionError https://indiasciencewire.in/feed/
    ERR ConnectionError https://vigyanprasar.gov.in/feed/
    200 rss=True 18833B https://www.sebi.gov.in/sebirss.xml  | Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN
-   ERR ReadTimeout https://eci.gov.in/rss
+   200 rss=False 1279B https://eci.gov.in/rss  | 
    ERR ReadTimeout https://newsonair.gov.in/feed/
    200 rss=True 46453B https://newsonair.gov.in/rss-feeds/  | Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of al
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
 
@@ -57,16 +57,16 @@ PIB probe:
    text rbi-5e9db5424282: 1726 chars, published=2026-11-27, ministry=None
      | Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026 / The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium ente
 
-=== un (UN News): 7 items, 0 noise
-   languages: {'en': 7}
+=== un (UN News): 8 items, 0 noise
+   languages: {'en': 8}
+   - [en] UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike
    - [en] From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis
    - [en] Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)
    - [en] Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll
-   - [en] Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status
+   text un-878e919a6305: 2505 chars, published=2026-11-29, ministry=None
+     | UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike / UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of th
    text un-eadbefcc7e08: 4811 chars, published=2026-11-29, ministry=None
      | From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis / In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the wo
-   text un-0717633d8f4b: 2679 chars, published=2026-11-28, ministry=None
-     | Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas) / The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying t
 
 === wiki (Wikipedia – Current events (CC BY-SA)): 25 items, 0 noise
    languages: {'en': 25}
