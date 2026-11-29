@@ -68,6 +68,9 @@ Pick the {n} MOST exam-relevant DIFFERENT stories. Indian exams ask mostly about
 - Skip routine items: meetings with no decision, greetings, speeches without a new fact, minor inaugurations,
   district events, statistics bulletins, auctions, penalties on banks, repeated stories.
 
+ALWAYS return {n} picks when that many usable stories exist (at least {min_picks}). The India share is a
+preference: if few Indian stories are in today's list, fill the rest with the best world stories.
+
 Already covered in the last days (do NOT pick the same story again unless there is a NEW decision):
 {recent}
 
@@ -266,9 +269,28 @@ class Gemini:
     def triage(self, briefs: list[dict], recent_titles: list[str], n: int) -> list[dict]:
         items = "\n".join(f"{b['id']} | {b['src']} | {b['ministry']} | {b['title']}" for b in briefs)
         recent = "\n".join(f"- {t}" for t in recent_titles[-80:]) or "(none)"
-        data = self.call(TRIAGE_PROMPT.format(n=n, recent=recent, cats=list(CATEGORIES), exams=EXAMS,
-                                              items=items), temperature=0.1)
-        return data.get("picked") or []
+        data = self.call(TRIAGE_PROMPT.format(n=n, min_picks=min(n, 8), recent=recent, cats=list(CATEGORIES),
+                                              exams=EXAMS, items=items), temperature=0.1)
+        return self.picks_from(data)
+
+    @staticmethod
+    def picks_from(data) -> list[dict]:
+        """Accept the shapes models actually return: {"picked": [...]}, another key, or ids as plain strings."""
+        lst = None
+        if isinstance(data, dict):
+            lst = data.get("picked")
+            if not isinstance(lst, list):
+                lst = next((v for v in data.values() if isinstance(v, list)), None)
+        elif isinstance(data, list):
+            lst = data
+        out = []
+        for p in lst or []:
+            if isinstance(p, str):
+                p = {"id": p}
+            if isinstance(p, dict) and p.get("id") is not None:
+                p["id"] = str(p["id"]).strip()
+                out.append(p)
+        return out
 
     def write(self, docs: list[dict], q_per_item: str = "1 or 2") -> list[dict]:
         text = "\n\n".join(f"=== DOCUMENT id={d['id']} | source: {d['source']} | {d.get('ministry') or ''}"

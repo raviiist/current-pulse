@@ -83,6 +83,9 @@ class Nightly:
         src_state: dict = state.setdefault("sources", {})
         existing = read_json(self.day_path(day)) or {"schema": SCHEMA, "date": st.day, "items": [], "questions": []}
         self._previous = None
+        if rewrite:
+            for k in [k for k, v in seen.items() if v == st.day]:
+                seen.pop(k)
         if rewrite and existing["items"]:
             # Write the day again with the current prompts (e.g. after adding photos / timelines). The old
             # version is kept and restored if the new run produces nothing.
@@ -160,9 +163,24 @@ class Nightly:
             self._finish(state, existing, day, settings, ai_ok=False)
             return st
         by_id = {c.uid: c for c in fresh}
+
+        def match(pid: str):
+            if pid in by_id:
+                return by_id[pid]
+            hit = [c for uid, c in by_id.items() if uid in pid or pid in uid]   # "id: pib-123" / "123"
+            return hit[0] if len(hit) == 1 else None
+
+        if not [p for p in picks if match(str(p.get("id")))]:
+            # The editor picked nothing usable: ask once more, plainly, before giving up on the day.
+            st.notes.append(f"triage returned {len(picks)} usable picks; asked again")
+            try:
+                picks = self.gem.triage(briefs, recent_titles[-20:], n=min(want, 10))
+            except AIError as e:
+                self._ai_failed(e)
+        print(f"triage picks: {[p.get('id') for p in picks]}", flush=True)
         chosen: list[tuple[Candidate, dict]] = []
         for p in picks:
-            c = by_id.get(str(p.get("id")))
+            c = match(str(p.get("id")))
             if c and all(c is not x for x, _ in chosen):
                 chosen.append((c, p))
             for d in p.get("dupes") or []:
@@ -361,11 +379,11 @@ class Nightly:
                     self.store.resolve("LOW_CONTENT", ref=ref)
                     self.store.resolve("NO_CONTENT", ref=ref)
         self.store.set_status("nightly", {
-            "last_run": iso(now_utc()), "state": "ok" if ai_ok else "ai_failed", "day": st.day,
+            "last_run": iso(now_utc()), "state": ("ok" if n else "no_content") if ai_ok else "ai_failed", "day": st.day,
             "items": n, "questions": len(pack["questions"]), "stats": {k: v for k, v in st.__dict__.items()
                                                                         if k not in ("notes",)},
             "notes": st.notes[:20], "run_url": self.run_url,
-            **({"last_success": iso(now_utc())} if ai_ok else {}),
+            **({"last_success": iso(now_utc())} if ai_ok and n else {}),
         })
         self.store.flush()
 

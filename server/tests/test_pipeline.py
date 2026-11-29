@@ -277,3 +277,29 @@ def test_wiki_image_choice():
     img = wiki_image(["MSF", "Israel", "Drone_warfare"], W())
     assert img["url"] == "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/SBU_Alpha.jpg/500px-SBU_Alpha.jpg"
     assert image_ok(img)
+
+
+def test_empty_triage_retried_and_shapes_accepted(tmp_path):
+    from cp.ai import Gemini
+    assert Gemini.picks_from({"stories": ["pib-1", {"id": 2}]}) == [{"id": "pib-1"}, {"id": "2"}]
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+
+    class Picky(FakeGemini):
+        n = 0
+        def triage(self, briefs, recent, n):
+            Picky.n += 1
+            return [] if Picky.n == 1 else [{"id": "2342836"}]     # first: nothing; then a bare PRID
+    st = Nightly(store, cfg(), Picky(), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert st.published_items == 1 and Picky.n == 2
+
+
+def test_no_content_is_not_healthy(tmp_path):
+    data = tmp_path / "data"
+    store = LocalStore(data / "state" / "admin.json")
+
+    class Nothing(FakeGemini):
+        def triage(self, briefs, recent, n):
+            return []
+    Nightly(store, cfg(), Nothing(), data, fetcher=FakeFetcher()).run(day=DAY)
+    assert store.status["nightly"]["state"] == "no_content" and "last_success" not in store.status["nightly"]

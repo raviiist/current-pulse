@@ -55,7 +55,8 @@ jobs:
       - name: Digest
         run: |
           set -o pipefail
-          python server/run_nightly.py ${{ inputs.day && format('--day {0}', inputs.day) || '' }} 2>&1 | tee nightly.log
+          echo "runner: ${RUNNER_NAME} (${RUNNER_ENVIRONMENT})" | tee nightly.log
+          python server/run_nightly.py ${{ inputs.day && format('--day {0}', inputs.day) || '' }} 2>&1 | tee -a nightly.log
       - name: Save data to the repo
         run: |
           git config user.name "current-pulse-bot"
