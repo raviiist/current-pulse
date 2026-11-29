@@ -305,7 +305,7 @@ private fun HealthTab(app: CurrentPulseApp, key: Int) {
 private fun StatusCard(title: String, m: Map<String, Any?>, redAfterHours: Long) {
     val last = (m["last_success"] as? String)?.let { runCatching { Instant.parse(it.replace("+00:00", "Z")) }.getOrNull() }
     val hours = last?.let { Duration.between(it, Instant.now()).toHours() }
-    val ok = hours != null && hours < redAfterHours && m["state"] != "failed"
+    val ok = hours != null && hours < redAfterHours && (m["state"] == null || m["state"] == "ok")
     SoftCard(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
         Column {
             Row(verticalAlignment = Alignment.CenterVertically) {
