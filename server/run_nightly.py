@@ -37,6 +37,7 @@ def main():
     store = open_store(DATA / "state" / "admin.json")
     day = date.fromisoformat(a.day) if a.day else pack_date()
     rewrite = a.rewrite
+    req = {}
     # A push that changes server/rerun.txt asks for a re-write: lines "day=YYYY-MM-DD" (optional) and "rewrite=yes".
     if os.environ.get("RUN_EVENT") == "push":
         req = dict(l.split("=", 1) for l in (HERE / "rerun.txt").read_text().split() if "=" in l)
@@ -54,6 +55,12 @@ def main():
             print(f"Already ran {hours:.1f} h ago - skipping this late scheduled run.")
             return
     gem = None if a.no_ai else Gemini(max_calls=int(os.environ.get("AI_MAX_CALLS") or "60"))
+    if os.environ.get("RUN_EVENT") == "push" and req.get("photos", "").lower() in ("yes", "true", "1") \
+            and not rewrite:
+        # Photos only (no AI): add photo links to recent days that lack them.
+        n = Nightly(store, cfg, None, DATA, run_url=run_url()).backfill_photos(day, days=14)
+        print(f"photos added: {n}")
+        return
     st = safe_run(Nightly(store, cfg, gem, DATA, run_url=run_url()), day=day, rewrite=rewrite)
     print({k: v for k, v in st.__dict__.items()})
     if gem:

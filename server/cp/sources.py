@@ -365,3 +365,51 @@ def image_ok(img) -> bool:
         return False
     u = urlparse(img["url"])
     return u.scheme == "https" and u.hostname in IMAGE_HOSTS and len(img["url"]) < 400
+
+
+# Fallback photo topics per subject (Wikipedia article titles; the server takes each article's free lead photo).
+CATEGORY_PHOTO_TOPICS = {
+    "polity": ["New_Parliament_House,_New_Delhi", "Supreme_Court_of_India", "Rashtrapati_Bhavan"],
+    "economy": ["Reserve_Bank_of_India", "Bombay_Stock_Exchange", "Indian_rupee"],
+    "international": ["United_Nations_headquarters", "Hyderabad_House", "Diplomacy"],
+    "science_tech": ["Satish_Dhawan_Space_Centre", "Polar_Satellite_Launch_Vehicle", "Giant_Metrewave_Radio_Telescope"],
+    "environment": ["Western_Ghats", "Sundarbans", "Kaziranga_National_Park"],
+    "defence": ["Indian_Army", "INS_Vikrant_(2013)", "HAL_Tejas"],
+    "schemes": ["Rural_India", "Agriculture_in_India", "Women_in_India"],
+    "social": ["All_India_Institute_of_Medical_Sciences,_New_Delhi", "Education_in_India", "Primary_health_care"],
+    "reports": ["NITI_Aayog", "Statistics", "Economy_of_India"],
+    "appointments": ["North_Block", "Secretariat_Building,_New_Delhi", "Rashtrapati_Bhavan"],
+    "awards": ["Rashtrapati_Bhavan", "Trophy", "Medal"],
+    "sports": ["Jawaharlal_Nehru_Stadium,_Delhi", "Narendra_Modi_Stadium", "Field_hockey"],
+    "states": ["Indian_Railways", "Golden_Quadrilateral", "Villages_of_India"],
+    "culture": ["Sanchi", "Hampi", "Konark_Sun_Temple"],
+}
+
+
+def wiki_search_titles(query: str, f: "Fetcher", n: int = 3) -> list[str]:
+    from urllib.parse import quote
+    api = ("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&formatversion=2"
+           f"&srlimit={n}&srsearch={quote(query)}")
+    try:
+        hits = f.get(api, tries=2).json().get("query", {}).get("search", [])
+    except Exception:  # noqa: BLE001
+        return []
+    return [quote(h["title"].replace(" ", "_")) for h in hits if h.get("title")]
+
+
+def find_photo(item: dict, f: "Fetcher", cache: dict) -> dict | None:
+    """A free illustrative photo for a news item: AI's photo subject → title words → subject fallback.
+    Returns {url, credit, page} (a link only; the phone loads it)."""
+    queries = [q for q in (item.get("image_query"), " ".join(item.get("tags") or [])[:80]) if q]
+    for q in queries:
+        key = "q:" + q.lower()
+        if key not in cache:
+            titles = wiki_search_titles(q, f)
+            cache[key] = wiki_image(titles, f) if titles else None
+        if cache[key]:
+            return cache[key]
+    cat = item.get("category", "")
+    key = "c:" + cat
+    if key not in cache or not cache[key]:
+        cache[key] = wiki_image(CATEGORY_PHOTO_TOPICS.get(cat, []), f)
+    return cache[key]

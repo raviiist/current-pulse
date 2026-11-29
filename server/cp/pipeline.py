@@ -12,7 +12,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .ai import AIError, KeyInvalid, ModelMissing, QuotaExhausted
-from .sources import Candidate, Fetcher, collect, image_ok, is_noise, read_full_text, wiki_image
+from .sources import Candidate, Fetcher, collect, find_photo, image_ok, is_noise, read_full_text, wiki_image
 from .util import iso, jaccard, now_utc, pack_date, read_json, write_json
 from .verify import check_item, needs_review
 
@@ -334,6 +334,7 @@ class Nightly:
                 seen.setdefault(c.uid, st.day)
 
         # 7. save ------------------------------------------------------------------------
+        self.add_photos(new_items)
         new_items.sort(key=lambda x: -x["importance"])
         existing["items"] += new_items
         existing["questions"] += new_qs
@@ -342,12 +343,51 @@ class Nightly:
         self._finish(state, existing, day, settings, ai_ok=True)
         return st
 
+    def add_photos(self, items: list[dict]) -> int:
+        """Every item gets a photo link: its own (PIB/Wikipedia) or a free illustrative Wikimedia one."""
+        cache: dict = {}
+        n = 0
+        for it in items:
+            if it.get("image"):
+                continue
+            try:
+                img = find_photo(it, self.f, cache)
+            except Exception as e:  # noqa: BLE001 — a photo is never worth failing the night
+                img = None
+                self.stats.notes.append(f"photo lookup failed: {type(e).__name__}")
+            if img and image_ok(img):
+                it["image"] = img
+                n += 1
+        return n
+
+    def backfill_photos(self, day: date, days: int = 14) -> int:
+        """Add photo links to recent days written before photos existed (no AI needed)."""
+        total = 0
+        for i in range(days):
+            p = self.day_path(day - timedelta(days=i))
+            pack = read_json(p)
+            if not pack or all(it.get("image") for it in pack["items"]):
+                continue
+            added = self.add_photos(pack["items"])
+            if added:
+                write_json(p, pack)
+                total += added
+        if total:
+            self.stats.notes.append(f"photos added to {total} earlier item(s)")
+        return total
+
     def _is_duplicate(self, item: dict, others: list[dict]) -> bool:
         t = item["en"]["title"] + " " + " ".join(item.get("tags", []))
         return any(jaccard(t, o["en"]["title"] + " " + " ".join(o.get("tags", []))) > 0.6 for o in others)
 
     def _finish(self, state, pack, day, settings, ai_ok: bool):
         st = self.stats
+        try:
+            if pack["items"]:
+                self.add_photos(pack["items"])
+            self.backfill_photos(day - timedelta(days=1))
+        except Exception as e:  # noqa: BLE001
+            st.notes.append(f"photo backfill skipped: {type(e).__name__}")
         st.ai_calls = getattr(self.gem, "calls", 0) if self.gem else 0
         # Forget seen ids older than 10 days (feeds don't go back that far).
         cutoff = (day - timedelta(days=10)).isoformat()

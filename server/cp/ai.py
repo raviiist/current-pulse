@@ -92,6 +92,9 @@ For every item return:
 "keep": true|false
 "category": one of {cats}
 "tags": 2-5 short keywords (English)
+"image_query": 2-5 English words naming ONE concrete, photographable subject of this news that has a Wikipedia
+               article: a place, monument, building, institution, species, vehicle, sport or event — e.g.
+               "Sanchi Stupa", "Sikkim railway", "Field hockey", "Reserve Bank of India". Not a private person.
 "en": {{
   "title": clear headline, max 90 characters,
   "bullets": 3 or 4 short bullet points (each max 160 characters) with the key facts,

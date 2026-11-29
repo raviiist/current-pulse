@@ -317,3 +317,22 @@ def test_rss_full_content_used():
             return Resp(xml)
     c = _collect_rss({"id": "air", "name": "AIR", "url": "u"}, F(), DAY)[0]
     assert c.text.startswith("Cabinet approves mission\nThe Union Cabinet") and len(c.text) > 400
+
+
+def test_every_item_gets_a_photo(tmp_path):
+    from cp.sources import find_photo
+
+    class W:
+        def get(self, url, tries=3):
+            if "list=search" in url:
+                hits = [{"title": "Sanchi Stupa"}] if "Sanchi" in url else []
+                return Resp(json.dumps({"query": {"search": hits}}))
+            if "summary/Sanchi_Stupa" in url:
+                return Resp(json.dumps({"thumbnail": {"source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Sanchi.jpg/330px-Sanchi.jpg"}}))
+            if "summary/Reserve_Bank_of_India" in url:
+                return Resp(json.dumps({"thumbnail": {"source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/RBI.jpg/330px-RBI.jpg"}}))
+            return Resp(json.dumps({}))
+    a = find_photo({"image_query": "Sanchi Stupa", "category": "culture"}, W(), {})
+    assert a["url"].endswith("/500px-Sanchi.jpg")
+    b = find_photo({"image_query": "nothing matches", "tags": [], "category": "economy"}, W(), {})
+    assert "RBI.jpg" in b["url"]          # subject fallback

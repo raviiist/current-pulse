@@ -167,6 +167,7 @@ def check_item(ai: dict, cand: dict) -> tuple[dict | None, list[dict], list[str]
         "exams": [e for e in (cand.get("exams") or EXAMS) if e in EXAMS] or EXAMS,
         "importance": round(float(cand.get("importance") or 0.5), 2),
         "tags": [_s(t, 30) for t in (ai.get("tags") or [])][:5],
+        "image_query": _s(ai.get("image_query"), 80) or None,
         "source": {"name": cand["source"] + (f" · {cand['ministry']}" if cand.get("ministry") else ""),
                    "url": cand["url"], "published": cand.get("published")},
         "en": en,
