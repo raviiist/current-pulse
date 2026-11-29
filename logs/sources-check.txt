@@ -1,13 +1,13 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46189899836
-time: Sat Nov 28 21:09:21 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46299701168
+time: Sun Nov 29 19:16:04 UTC 2026
 status: success
-.............                                                            [100%]
-13 passed in 0.22s
+...............                                                          [100%]
+15 passed in 0.17s
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
 
@@ -24,38 +24,40 @@ PIB probe:
    text rbi-5e9db5424282: 1726 chars, published=2026-11-27, ministry=None
      | Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026 / The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium ente
 
-=== un (UN News): 9 items, 0 noise
-   languages: {'en': 9}
+=== un (UN News): 7 items, 0 noise
+   languages: {'en': 7}
+   - [en] From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis
    - [en] Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)
    - [en] Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll
    - [en] Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status
-   - [en] World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese 
+   text un-eadbefcc7e08: 4811 chars, published=2026-11-29, ministry=None
+     | From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis / In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the wo
    text un-0717633d8f4b: 2679 chars, published=2026-11-28, ministry=None
      | Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas) / The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying t
-   text un-66683e41449f: 6000 chars, published=2026-11-28, ministry=None
-     | Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll / Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environme
 
-=== wiki (Wikipedia – Current events (CC BY-SA)): 19 items, 0 noise
-   languages: {'en': 19}
-   - [en] Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a
-   - [en] Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan S
-   - [en] United Fidelity Bank is shut down by the Office of the Comptroller of the Currency , after regulators found th
-   - [en] Explosives belonging to mining companies explode at a depot in Asadabad , Afghanistan , killing ten students a
-   text wiki-b620d71fb58e: 223 chars, published=2026-11-28, ministry=None
-     | Médecins Sans Frontières (MSF) reports that an Israeli drone strike has killed two of its security guards at a clinic in Gaza City . Israel identified the men as Hamas members, while MSF described them as unarmed employees.
-   text wiki-76d0a6813ef1: 222 chars, published=2026-11-28, ministry=None
-     | Myanmar 's military carries out four airstrikes over three days, killing more than 60 people in Mobye , Shan State ; Rakhine State , and Magway Region , according to witnesses and the opposition National Unity Government .
-   wiki summary M%C3%A9decins_Sans_Fronti%C3%A8res: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/3'
-   photo for ['M%C3%A9decins_Sans_Fronti%C3%A8res', 'Israel', 'Drone_warfare']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/500px-This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res'}
-   wiki summary Myanmar: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/330px-Flag_of_Myanmar.svg.png?utm_source=en.wikipedia.org&utm_c'
-   wiki summary Tatmadaw: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Full_Emblem_of_the_Myanmar_Armed_Forces.svg/330px-Full_Emblem_of_the_Myanmar_Armed_'
-   wiki summary Airstrike: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9r'
-   photo for ['Myanmar', 'Tatmadaw', 'Airstrike']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg/500px-Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Airstrike'}
-   wiki summary Office_of_the_Comptroller_of_the_Currency: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg/330px-Seal_of_the_Office_'
-   wiki summary United_States: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/330px-Flag_of_the_Uni'
-   wiki summary Republic_First_Bancorp: type=standard thumb=''
-   photo for ['Office_of_the_Comptroller_of_the_Currency', 'United_States', 'Republic_First_Bancorp']: None
-   wiki summary Mining: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sulphur_Mining_at_Kawah_Ijen_3.jpg/330px-Sulphur_Mining_at_Kawah_Ijen_3.jpg?utm_sou'
-   photo for ['Mining', 'Asadabad,_Afghanistan', 'Afghanistan']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sulphur_Mining_at_Kawah_Ijen_3.jpg/500px-Sulphur_Mining_at_Kawah_Ijen_3.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Mining'}
+=== wiki (Wikipedia – Current events (CC BY-SA)): 25 items, 0 noise
+   languages: {'en': 25}
+   - [en] At least two people are killed and several others are injured in clashes between the Awami League and the Bang
+   - [en] Awami League supporters attack a police station in Bera , Pabna District , Bangladesh , with spears and crude 
+   - [en] The death toll from the collapse of a six-storey building under construction in Baloch Colony , Karachi , Paki
+   - [en] Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj ,
+   text wiki-62416e7f335a: 419 chars, published=2026-11-29, ministry=None
+     | At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party , with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila , during which hundre
+   text wiki-38d841a85ae1: 217 chars, published=2026-11-29, ministry=None
+     | Awami League supporters attack a police station in Bera , Pabna District , Bangladesh , with spears and crude bombs and set a police motorcycle on fire, with police firing tear gas and rubber bullets to disperse them.
+   wiki summary Awami_League: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%86%'
+   wiki summary Bangladesh_Nationalist_Party: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/BNP_logo.png/330px-BNP_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_co'
+   wiki summary Shariatpur-1: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0-%'
+   photo for ['Awami_League', 'Bangladesh_Nationalist_Party', 'Shariatpur-1']: None
+   wiki summary Awami_League: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%86%'
+   wiki summary Bangladesh_Police: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bangladesh_Police_Insignia_Patch.svg/330px-Bangladesh_Police_Insignia_Patch.svg.png'
+   wiki summary Bera_Upazila: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%B0%E0%A6%B9%E0%A6%BE%E0%A6%9F.jpg/330px-'
+   photo for ['Awami_League', 'Bangladesh_Police', 'Bera_Upazila']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%B0%E0%A6%B9%E0%A6%BE%E0%A6%9F.jpg/500px-%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%B0%E0%A6%B9%E0%A6%BE%E0%A6%9F.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Bera_Upazila'}
+   wiki summary Baloch_Colony: type=standard thumb=''
+   wiki summary Karachi: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Clifton_Karachi_View.jpg/330px-Clifton_Karachi_View.jpg?utm_source=en.wikipedia.org'
+   photo for ['Baloch_Colony', 'Karachi', 'Pakistan']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Clifton_Karachi_View.jpg/500px-Clifton_Karachi_View.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Karachi'}
+   wiki summary Border_Guard_Bangladesh: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Roundel_of_Bangladesh_%E2%80%93_Border_Guard.svg/330px-Roundel_of_Bangladesh_%E2%80'
+   wiki summary Platoon: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/UMC_Platoon_20_1945.JPG/330px-UMC_Platoon_20_1945.JPG?utm_source=en.wikipedia.org&u'
+   photo for ['Border_Guard_Bangladesh', 'Platoon', 'Dhaka']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/UMC_Platoon_20_1945.JPG/500px-UMC_Platoon_20_1945.JPG', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Platoon'}
 
 Sources with problems: 2
