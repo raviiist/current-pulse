@@ -30,18 +30,18 @@
 == shot 15-session-end
 == tap 'Start the quiz' at 540 1007
 == shot 16-quiz
-== tap 'A' at 121 826
+== tap 'A' at 121 757
 == shot 17-quiz-answered
-== tap 'Next question' at 540 1699
-== tap 'B' at 121 1000
-== tap 'Next question' at 540 1699
-== tap 'B' at 121 1000
 == tap 'Next question' at 540 1699
 == tap 'B' at 121 931
 == tap 'Next question' at 540 1699
-== tap 'B' at 121 950
+== tap 'B' at 121 931
+== tap 'Next question' at 540 1699
+== tap 'B' at 121 931
+== tap 'Next question' at 540 1699
+== tap 'B' at 121 931
 == NOT FOUND: 'Next question'
-== tap 'B' at 121 950
+== tap 'B' at 121 931
 == tap 'See result' at 540 1699
 == shot 18-quiz-result
 == tap 'Done' at 757 842
@@ -64,6 +64,7 @@
 == NOT FOUND: 'Settings'
 == shot 25-settings
 == shot 26-settings-2
+== NOT FOUND: About logo
 == NOT FOUND: 'Today'
 == 3. dark theme
 == shot 30-today-dark
