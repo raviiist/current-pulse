@@ -1,0 +1,793 @@
+{
+ "schema": 1,
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "wiki-bac37433c03c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Spain",
+    "election",
+    "Congress of Deputies",
+    "Senate"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+    "published": "2026-11-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Spain Holds Snap Election for Parliament",
+    "bullets": [
+     "Spaniards voted in a snap election to choose new members for the Congress of Deputies and the Senate.",
+     "The snap election triggered a national parliamentary renewal process.",
+     "Voters cast ballots to fill legislative seats in both chambers of the Spanish parliament."
+    ],
+    "angle": "This event is important for international affairs and global political developments relevant to world history and polity syllabi.",
+    "facts": [
+     {
+      "k": "Country",
+      "v": "Spain"
+     },
+     {
+      "k": "Bodies elected",
+      "v": "Congress of Deputies and Senate"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "स्पेन में संसद के लिए हुआ समयपूर्व चुनाव",
+    "bullets": [
+     "स्पेन के नागरिकों ने एक समयपूर्व चुनाव में कांग्रेस ऑफ डेप्युटीज और सीनेट के नए सदस्यों को चुनने के लिए मतदान किया।",
+     "इस समयपूर्व चुनाव के माध्यम से राष्ट्रीय संसदीय नवीनीकरण प्रक्रिया पूरी की गई।",
+     "मतदाताओं ने स्पेनिश संसद के दोनों सदनों की विधायी सीटों को भरने के लिए वोट डाले।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय मामलों और वैश्विक राजनीतिक विकास से संबंधित है जो सिविल सेवा परीक्षा के लिए महत्वपूर्ण हो सकती है।",
+    "facts": [
+     {
+      "k": "देश",
+      "v": "स्पेन"
+     },
+     {
+      "k": "निर्वाचित निकाय",
+      "v": "कांग्रेस ऑफ डेप्युटीज और सीनेट"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: correct option 'Spain' not supported by the source text"
+   ]
+  },
+  {
+   "id": "wiki-0f1a5435b22e",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Switzerland",
+    "ballot measures",
+    "fireworks",
+    "weapons export"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+    "published": "2026-11-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Swiss Citizens Vote on Four Ballot Measures",
+    "bullets": [
+     "Swiss citizens voted on four ballot measures covering VAT, fireworks, married couples' taxes, and weapons export restrictions.",
+     "The firework initiative and the easement of export restrictions on weapons were accepted by voters.",
+     "Proposals to increase value-added tax for pensions and joint taxation for married couples were rejected."
+    ],
+    "angle": "This event is important for international current affairs and comparative constitutional governance studies.",
+    "facts": [
+     {
+      "k": "Accepted measures",
+      "v": "Firework initiative and weapon export easement"
+     },
+     {
+      "k": "Rejected measures",
+      "v": "VAT increase and married couples' joint taxation"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "स्विस नागरिकों ने चार मतदान प्रस्तावों पर किया मतदान",
+    "bullets": [
+     "स्विस नागरिकों ने वैट, आतिशबाजी, विवाहित जोड़ों के करों और हथियार निर्यात प्रतिबंधों से जुड़े चार मतदान प्रस्तावों पर वोट डाला।",
+     "मतदाताओं द्वारा आतिशबाजी पहल और हथियारों पर निर्यात प्रतिबंधों में ढิล के प्रस्ताव को स्वीकार कर लिया गया।",
+     "पेंशन के लिए मूल्य वर्धित कर (वैट) में वृद्धि और विवाहित जोड़ों के लिए संयुक्त कराधान के प्रस्तावों को अस्वीकार कर दिया गया।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय समसामिकी और तुलनात्मक संवैधानिक शासन अध्ययन के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "स्वीकृत प्रस्ताव",
+      "v": "आतिशबाजी पहल और हथियार निर्यात में ढील"
+     },
+     {
+      "k": "अस्वीकृत प्रस्ताव",
+      "v": "वैट वृद्धि और विवाहित जोड़ों का संयुक्त कराधान"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg/500px-Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ballot_measures"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-ab89185429b0",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "United Fidelity Bank",
+    "bank failure",
+    "OCC",
+    "United States"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "published": "2026-11-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "United Fidelity Bank Shut Down by U.S. Regulators",
+    "bullets": [
+     "United Fidelity Bank of Indiana was shut down by the Office of the Comptroller of the Currency.",
+     "Regulators found that the bank was likely to default on its debts.",
+     "With about $5.9 billion in assets, it marks the largest U.S. bank failure since Republic First Bancorp in 2024."
+    ],
+    "angle": "This event is relevant for the economy section, particularly concerning global financial stability and banking regulations.",
+    "facts": [
+     {
+      "k": "Bank affected",
+      "v": "United Fidelity Bank (Indiana)"
+     },
+     {
+      "k": "Regulator",
+      "v": "Office of the Comptroller of the Currency"
+     },
+     {
+      "k": "Assets",
+      "v": "~$5.9 billion"
+     }
+    ],
+    "context": [
+     "Regulators found the bank was likely to default on its debts.",
+     "It is the largest bank failure in the U.S. since Republic First Bancorp's failure in 2024."
+    ]
+   },
+   "hi": {
+    "title": "यूनाइटेड फिडेलिटी बैंक अमेरिकी नियामकों द्वारा बंद किया गया",
+    "bullets": [
+     "संयुक्त राज्य अमेरिका के इंडियाना स्थित यूनाइटेड फिडेलिटी बैंक को कॉट्रोलर ऑफ द करेंसी कार्यालय द्वारा बंद कर दिया गया।",
+     "नियामकों ने पाया कि बैंक अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था।",
+     "लगभग 5.9 बिलियन डॉलर की संपत्ति के साथ, यह 2024 में रिपब्लिक फर्स्ट बैंकोर्प के बाद अमेरिका में सबसे बड़ा बैंक पतन है।"
+    ],
+    "angle": "यह घटना अर्थव्यवस्था खंड के अंतर्गत वैश्विक वित्तीय स्थिरता और बैंकिंग नियमों के अध्ययन के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "प्रभावित बैंक",
+      "v": "यूनाइटेड फिडेलिटी बैंक (इंडियाना)"
+     },
+     {
+      "k": "नियामक",
+      "v": "कंट्रोलर ऑफ द करेंसी कार्यालय"
+     },
+     {
+      "k": "संपत्ति",
+      "v": "~5.9 बिलियन डॉलर"
+     }
+    ],
+    "context": [
+     "नियामकों ने पाया कि बैंक अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था।",
+     "यह 2024 में रिपब्लिक फर्स्ट बैंकोर्प के पतन के बाद अमेरिका में सबसे बड़ा बैंक पतन है।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-47b3e37a6779",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Georgia",
+    "Tbilisi",
+    "European Union",
+    "protests"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "published": "2026-11-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Protests in Georgia Mark EU Accession Bid Halt Anniversary",
+    "bullets": [
+     "Tens of thousands rallied in Tbilisi, Georgia's capital, to mark the second anniversary of the government halting its EU accession bid.",
+     "The Georgian Dream government's decision to halt the EU bid previously sparked continuous anti-government demonstrations.",
+     "The political crisis has also been accompanied by an escalating state crackdown in the country."
+    ],
+    "angle": "This event is important for international relations, geopolitics, and European integration studies in world affairs.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Tbilisi, Georgia"
+     },
+     {
+      "k": "Ruling government",
+      "v": "Georgian Dream government"
+     },
+     {
+      "k": "Anniversary",
+      "v": "Second anniversary of halting EU accession bid"
+     }
+    ],
+    "context": [
+     "The Georgian Dream government halted its European Union accession bid two years prior to the rally.",
+     "That halt sparked continuous anti-government demonstrations and an escalating state crackdown."
+    ]
+   },
+   "hi": {
+    "title": "जॉर्जिया में यूरोपीय संघ प्रवेश प्रयास रोकने की वर्षगांठ पर प्रदर्शन",
+    "bullets": [
+     "जॉर्जिया की राजधानी त्बिलिसी में दसियों हज़ार लोग जॉर्जियाई ड्रीम सरकार द्वारा यूरोपीय संघ में प्रवेश के प्रयास को रोकने की दूसरी वर्षगांठ मनाने के लिए एकत्र हुए।",
+     "जॉर्जियाई ड्रीम सरकार के यूरोपीय संघ के प्रस्ताव को रोकने के निर्णय ने पहले भी निरंतर सरकार विरोधी प्रदर्शनों को जन्म दिया था।",
+     "इस राजनीतिक संकट के साथ देश में बढ़ती हुई सरकारी कार्रवाई (क्रैकडाउन) भी देखी गई है।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय संबंधों, भू-राजनीति और विश्व मामलों में यूरोपीय एकीकरण के अध्ययन के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "त्बिलिसी, जॉर्जिया"
+     },
+     {
+      "k": "सत्ताधारी सरकार",
+      "v": "जॉर्जियाई ड्रीम सरकार"
+     },
+     {
+      "k": "अवसर",
+      "v": "ईयू प्रवेश प्रयास रोकने की दूसरी वर्षगांठ"
+     }
+    ],
+    "context": [
+     "रैली से दो साल पहले जॉर्जियाई ड्रीम सरकार ने अपने यूरोपीय संघ में प्रवेश के प्रयास को रोक दिया था।",
+     "इस कदम के कारण लगातार सरकार विरोधी प्रदर्शन हुए और राज्य द्वारा दमन की कार्रवाई में तेजी आई।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg/500px-View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Tbilisi"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-af8f94b78480",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Copa Libertadores",
+    "Palmeiras",
+    "Football",
+    "Brazil"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "published": "2026-11-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Palmeiras wins fourth Copa Libertadores title",
+    "bullets": [
+     "Brazilian football team Palmeiras defeated Argentine team Estudiantes de La Plata 1–0.",
+     "This victory secured their fourth Copa Libertadores title.",
+     "Palmeiras and Flamengo are now the most successful Brazilian clubs in the continental competition."
+    ],
+    "angle": "Important for sports current affairs questions in competitive exams, testing knowledge of major international football tournaments.",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "Palmeiras"
+     },
+     {
+      "k": "Runner-up",
+      "v": "Estudiantes de La Plata"
+     },
+     {
+      "k": "Score",
+      "v": "1–0"
+     }
+    ],
+    "context": [
+     "Copa Libertadores is a prestigious annual international club football competition organized by CONMEBOL.",
+     "It features top-tier South American football clubs.",
+     "Palmeiras and Flamengo are now tied as the most successful Brazilian clubs in the history of the continental competition."
+    ]
+   },
+   "hi": {
+    "title": "पल्मेरास ने चौथा कोपा लिबर्टाडोरेस खिताब जीता",
+    "bullets": [
+     "ब्राजील की फुटबॉल टीम पल्मेरास ने अर्जेंटीना की टीम एस्टुडिऐंतेस डी ला प्लाटा को 1-0 से हराया।",
+     "इस जीत के साथ उन्होंने अपना चौथा कोपा लिबर्टाडोरेस खिताब जीता है।",
+     "पल्मेरास और फ्लामेंगो अब महाद्वीपीय प्रतियोगिता में सबसे सफल ब्राजीलियाई क्लब बन गए हैं।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में खेल करंट अफेयर्स के तहत महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "पल्मेरास"
+     },
+     {
+      "k": "उपविजेता",
+      "v": "एस्टुडिऐंतेस डी ला प्लाटा"
+     },
+     {
+      "k": "स्कोर",
+      "v": "1-0"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/500px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Association_football"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-eadbefcc7e08",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "Cycleau",
+    "Water treatment",
+    "UNEP",
+    "Young Champions of the Earth"
+   ],
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "Noemi Florea's Cycleau system tackles global water crisis",
+    "bullets": [
+     "Innovator Noemi Florea developed Cycleau, a compact water treatment system that filters greywater for reuse.",
+     "The system was designed in response to aging water infrastructure and contamination issues in US cities like Baltimore.",
+     "Cycleau has been piloted in three countries, earning Florea a 2025 Young Champions of the Earth award from UNEP."
+    ],
+    "angle": "Important for environment and science & technology sections in civil services examinations, covering sustainable technology and water security.",
+    "facts": [
+     {
+      "k": "Innovator",
+      "v": "Noemi Florea"
+     },
+     {
+      "k": "Invention",
+      "v": "Cycleau"
+     },
+     {
+      "k": "Award",
+      "v": "2025 Young Champions of the Earth award (UNEP)"
+     }
+    ],
+    "context": [
+     "In 2020, Noemi Florea witnessed water access issues during volunteering in Baltimore, US.",
+     "Outdated post-industrial municipal water infrastructure in cities like Baltimore allowed heavy metals and bacteria to contaminate tap water.",
+     "More than two billion people worldwide currently lack access to clean water."
+    ]
+   },
+   "hi": {
+    "title": "नोएमी फ्लोरिया की साइक्लो प्रणाली वैश्विक जल संकट से निपटती है",
+    "bullets": [
+     "नवाचारकर्ता नोएमी फ्लोरिया ने 'साइक्लो' (Cycleau) नामक जल उपचार प्रणाली विकसित की है जो ग्रेवाटर को पुन: उपयोग योग्य बनाती है।",
+     "यह प्रणाली बाल्टीमोर जैसे अमेरिकी शहरों में पुराने जल बुनियादी ढांचे और संदूषण के मुद्दों के जवाब में डिजाइन की गई थी।",
+     "साइक्लो का तीन देशों में परीक्षण किया गया है, जिसके लिए फ्लोरिया को यूएनईपी द्वारा 2025 यंग चैंपियंस ऑफ द अर्थ पुरस्कार मिला है।"
+    ],
+    "angle": "पर्यावरण और विज्ञान एवं प्रौद्योगिकी अनुभाग के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "नवाचारकर्ता",
+      "v": "नोएमी फ्लोरिया"
+     },
+     {
+      "k": "आविष्कार",
+      "v": "साइक्लो (Cycleau)"
+     },
+     {
+      "k": "पुरस्कार",
+      "v": "2025 यंग चैंपियंस ऑफ द अर्थ अवार्ड (UNEP)"
+     }
+    ],
+    "context": [
+     "2020 में, नोएमी फ्लोरिया ने अमेरिकी शहर बाल्टीमोर में स्वयंसेवा के दौरान पानी की कमी को देखा था।",
+     "पुराने बुनियादी ढांचे के कारण भारी धातुएं और बैक्टीरिया नल के पानी में मिल जाते थे।",
+     "दुनिया भर में दो अरब से अधिक लोगों के पास स्वच्छ पानी की पहुंच नहीं है।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-da49af8208db",
+   "category": "states",
+   "exams": [
+    "ssc"
+   ],
+   "importance": 0.5,
+   "tags": [
+    "Karachi",
+    "Building collapse",
+    "Pakistan",
+    "Baloch Colony"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+    "published": "2026-11-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Death toll rises in Karachi building collapse",
+    "bullets": [
+     "The death toll from the collapse of a six-storey building under construction rose to 16.",
+     "The incident occurred in Baloch Colony, Karachi, Pakistan."
+    ],
+    "angle": "Relevant for general awareness and international current events in competitive exams.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Baloch Colony, Karachi, Pakistan"
+     },
+     {
+      "k": "Death toll",
+      "v": "16"
+     },
+     {
+      "k": "Incident",
+      "v": "Collapse of a six-storey building under construction"
+     }
+    ],
+    "context": [
+     "Accidents involving structural collapses of under-construction buildings have occurred in densely populated urban centers due to regulatory lapses."
+    ]
+   },
+   "hi": {
+    "title": "कराची में इमारत ढंसने से मरने वालों की संख्या बढ़ी",
+    "bullets": [
+     "कराची के बलोच कॉलोनी में निर्माणाधीन छह मंजिला इमारत ढंसने से मरने वालों की संख्या बढ़कर 16 हो गई है।",
+     "यह घटना पाकिस्तान के कराची शहर में हुई।"
+    ],
+    "angle": "सामान्य ज्ञान और अंतरराष्ट्रीय घटनाओं के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "बलोच कॉलोनी, कराची, पाकिस्तान"
+     },
+     {
+      "k": "मृतकों की संख्या",
+      "v": "16"
+     },
+     {
+      "k": "घटना",
+      "v": "निर्माणाधीन छह मंजिला इमारत का गिरना"
+     }
+    ],
+    "context": [
+     "शहरी क्षेत्रों में नियमों की अनदेखी के कारण इस तरह की दुर्घटनाएं होती हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Clifton_Karachi_View.jpg/500px-Clifton_Karachi_View.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Karachi"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-c879227f8ae3",
+   "category": "international",
+   "exams": [
+    "ssc"
+   ],
+   "importance": 0.45,
+   "tags": [
+    "Yemen",
+    "Hijack",
+    "Marsa Virgo",
+    "Somalia"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "published": "2026-11-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Merchant vessel Marsa Virgo hijacked off Yemen coast",
+    "bullets": [
+     "Six gunmen from Somalia hiding among refugees in Yemen hijacked a merchant vessel.",
+     "The hijacked ship, Marsa Virgo, is Panama-flagged and United Arab Emirates-operated.",
+     "The hijacking took place off Balhaf, Yemen."
+    ],
+    "angle": "Important for international relations and security affairs in competitive exams.",
+    "facts": [
+     {
+      "k": "Vessel",
+      "v": "Marsa Virgo"
+     },
+     {
+      "k": "Location",
+      "v": "Off Balhaf, Yemen"
+     },
+     {
+      "k": "Attackers",
+      "v": "Six gunmen from Somalia"
+     }
+    ],
+    "context": [
+     "Yemen's protracted conflict and instability have left coastal areas vulnerable to maritime security incidents.",
+     "Somalia has historically faced challenges with armed piracy and militant groups operating in the wider region."
+    ]
+   },
+   "hi": {
+    "title": "यमन के तट पर व्यापारी जहाज 'मार्स विर्गो' का अपहरण",
+    "bullets": [
+     "यमन में शरणार्थियों के बीच छिपे सोमालिया के छह बंदूकधारियों ने एक व्यापारी जहाज का अपहरण कर लिया।",
+     "अपहृत जहाज 'मार्स विर्गो' पनामा के झंडे वाला और संयुक्त अरब अमीरात द्वारा संचालित है।",
+     "यह अपहरण यमन के बालहफ के पास हुआ।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और सुरक्षा मामलों से जुड़ी परीक्षाओं के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "जहाज",
+      "v": "मार्स विर्गो"
+     },
+     {
+      "k": "स्थान",
+      "v": "बालहफ, यमन के पास"
+     },
+     {
+      "k": "हमलावर",
+      "v": "सोमालिया के छह बंदूकधारी"
+     }
+    ],
+    "context": []
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "wiki-0f1a5435b22e-q1",
+   "item": "wiki-0f1a5435b22e",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "In November 2026, which of the following ballot measures was accepted by Swiss citizens?",
+    "options": [
+     "Value-added tax increase for funding pensions",
+     "Joint taxation for married couples",
+     "Easement of export restrictions on weapons",
+     "National healthcare budget expansion"
+    ],
+    "explain": "The firework initiative and the easement of export restrictions on weapons were accepted by Swiss voters."
+   },
+   "evidence": "The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+   "hi": {
+    "q": "नवंबर 2026 में, स्विस नागरिकों द्वारा निम्नलिखित में से कौन सा मतदान प्रस्ताव स्वीकार किया गया था?",
+    "options": [
+     "पेंशन निधि के लिए मूल्य वर्धित कर में वृद्धि",
+     "विवाहित जोड़ों के लिए संयुक्त कराधान",
+     "हथियारों पर निर्यात प्रतिबंधों में ढील",
+     "राष्ट्रीय स्वास्थ्य देखभाल बजट का विस्तार"
+    ],
+    "explain": "स्विस मतदाताओं द्वारा आतिशबाजी पहल और हथियारों पर निर्यात प्रतिबंधों में ढील के प्रस्ताव को स्वीकार कर लिया गया।"
+   }
+  },
+  {
+   "id": "wiki-ab89185429b0-q1",
+   "item": "wiki-ab89185429b0",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which U.S. regulator shut down United Fidelity Bank of Indiana in November 2026 after finding it likely to default on its debts?",
+    "options": [
+     "Federal Reserve",
+     "Office of the Comptroller of the Currency",
+     "Federal Deposit Insurance Corporation",
+     "Securities and Exchange Commission"
+    ],
+    "explain": "United Fidelity Bank of Indiana was shut down by the Office of the Comptroller of the Currency."
+   },
+   "evidence": "United Fidelity Bank of Indiana , United States , is shut down by the Office of the Comptroller of the Currency , after regulators found the bank likely to default on its debts.",
+   "hi": {
+    "q": "नवंबर 2026 में किस अमेरिकी नियामक ने इंडियाना के यूनाइटेड फिडेलिटी बैंक को बंद कर दिया, क्योंकि वह अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था?",
+    "options": [
+     "फेडरल रिजर्व",
+     "कंट्रोलर ऑफ द करेंसी कार्यालय",
+     "फेडरल डिपॉजिट इंश्योरेंस कॉर्पोरेशन",
+     "सिक्योरिटीज एंड एक्सचेंज कमीशन"
+    ],
+    "explain": "इंडियाना के यूनाइटेड फिडेलिटी बैंक को कॉट्रोलर ऑफ द करेंसी कार्यालय द्वारा बंद कर दिया गया।"
+   }
+  },
+  {
+   "id": "wiki-47b3e37a6779-q1",
+   "item": "wiki-47b3e37a6779",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "In November 2026, tens of thousands rallied in Tbilisi to mark the second anniversary of which government action in Georgia?",
+    "options": [
+     "Joining the Eurasian Economic Union",
+     "Halting its European Union accession bid",
+     "Withdrawing from the United Nations",
+     "Dissolving the national parliament"
+    ],
+    "explain": "Tens of thousands rallied in Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid."
+   },
+   "evidence": "Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
+   "hi": {
+    "q": "नवंबर 2026 में, जॉर्जिया में किस सरकारी कार्रवाई की दूसरी वर्षगांठ मनाने के लिए त्बिलिसी में दसियों हज़ार लोग एकत्र हुए?",
+    "options": [
+     "यूरेशियन आर्थिक संघ में शामिल होना",
+     "अपने यूरोपीय संघ में प्रवेश के प्रयास को रोकना",
+     "संयुक्त राष्ट्र से हटना",
+     "राष्ट्रीय संसद को भंग करना"
+    ],
+    "explain": "जॉर्जिया की राजधानी त्बिलिसी में जॉर्जियाई ड्रीम सरकार द्वारा यूरोपीय संघ में प्रवेश के प्रयास को रोकने की दूसरी वर्षगांठ पर प्रदर्शन किए गए।"
+   }
+  },
+  {
+   "id": "wiki-af8f94b78480-q1",
+   "item": "wiki-af8f94b78480",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which team did Brazil's Palmeiras defeat to win their fourth Copa Libertadores title?",
+    "options": [
+     "Estudiantes de La Plata",
+     "Flamengo",
+     "River Plate",
+     "Boca Juniors"
+    ],
+    "explain": "Palmeiras defeated the Argentine team Estudiantes de La Plata 1–0 to win the title."
+   },
+   "evidence": "In association football , Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo , the most successful Brazilian clubs in the continental competition.",
+   "hi": {
+    "q": "ब्राजील के पल्मेरास ने अपना चौथा कोपा लिबर्टाडोरेस खिताब जीतने के लिए किस टीम को हराया?",
+    "options": [
+     "एस्टुडिऐंतेस डी ला प्लाटा",
+     "फ्लामेंगो",
+     "रिवर प्लेट",
+     "बोका जूनियर"
+    ],
+    "explain": "पल्मेरास ने खिताब जीतने के लिए अर्जेंटीना की टीम एस्टुडिऐंतेस डी ला प्लाटा को 1-0 से हराया।"
+   }
+  },
+  {
+   "id": "un-eadbefcc7e08-q1",
+   "item": "un-eadbefcc7e08",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which organization awarded Noemi Florea the 2025 Young Champions of the Earth award for her invention Cycleau?",
+    "options": [
+     "UN Environment Programme (UNEP)",
+     "World Health Organization (WHO)",
+     "UNICEF",
+     "UNESCO"
+    ],
+    "explain": "Noemi Florea received the 2025 Young Champions of the Earth award from the UN Environment Programme (UNEP)."
+   },
+   "evidence": "It has earned Ms. Florea a string of awards, including a 2025 Young Champions of the Earth award from the UN Environment Programme ( UNEP ).",
+   "hi": {
+    "q": "किस संगठन ने अपने आविष्कार 'साइक्लो' के लिए नोएमी फ्लोरिया को 2025 यंग चैंपियंस ऑफ द अर्थ पुरस्कार प्रदान किया?",
+    "options": [
+     "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP)",
+     "विश्व स्वास्थ्य संगठन (WHO)",
+     "यिसेफ",
+     "यूनेस्को"
+    ],
+    "explain": "नोएमी फ्लोरिया को संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) से 2025 यंग चैंपियंस ऑफ द अर्थ पुरस्कार मिला।"
+   }
+  },
+  {
+   "id": "wiki-da49af8208db-q1",
+   "item": "wiki-da49af8208db",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which city did the collapse of an under-construction six-storey building in Baloch Colony result in 16 deaths?",
+    "options": [
+     "Karachi",
+     "Lahore",
+     "Islamabad",
+     "Peshawar"
+    ],
+    "explain": "The building collapse took place in Baloch Colony, Karachi, Pakistan."
+   },
+   "evidence": "The death toll from the collapse of a six-storey building under construction in Baloch Colony , Karachi , Pakistan , rises to 16.",
+   "hi": {
+    "q": "बलोच कॉलोनी में निर्माणाधीन छह मंजिला इमारत के ढहने से 16 मौतें किस शहर में हुईं?",
+    "options": [
+     "कराची",
+     "लाहौर",
+     "इस्लामाबाद",
+     "पेशेवर"
+    ],
+    "explain": "यह घटना पाकिस्तान के कराची की बलोच कॉलोनी में हुई।"
+   }
+  },
+  {
+   "id": "wiki-c879227f8ae3-q1",
+   "item": "wiki-c879227f8ae3",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Off the coast of which location was the merchant vessel Marsa Virgo hijacked by gunmen?",
+    "options": [
+     "Balhaf, Yemen",
+     "Aden, Yemen",
+     "Salalah, Oman",
+     "Jeddah, Saudi Arabia"
+    ],
+    "explain": "The Panama-flagged, UAE-operated merchant vessel Marsa Virgo was hijacked off Balhaf, Yemen."
+   },
+   "evidence": "Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama - flagged , United Arab Emirates -operated merchant vessel Marsa Virgo off Balhaf , Yemen .",
+   "hi": {
+    "q": "बंदूकधारियों द्वारा व्यापारी जहाज 'मार्स विर्गो' का अपहरण किस स्थान के तट के पास किया गया?",
+    "options": [
+     "बालहफ, यमन",
+     "अदन, यमन",
+     "सलालाह, ओमान",
+     "जेद्दा, सऊदी अरब"
+    ],
+    "explain": "पनामा के झंडे वाले और यूएई द्वारा संचालित जहाज मार्स विर्गो को यमन के बालहफ के पास अपहृत किया गया।"
+   }
+  }
+ ],
+ "generated_at": "2026-11-29T19:20:21+00:00"
+}
