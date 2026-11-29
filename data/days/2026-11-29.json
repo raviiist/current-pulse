@@ -3,101 +3,18 @@
  "date": "2026-11-29",
  "items": [
   {
-   "id": "air-eb096502eddb",
-   "category": "sports",
-   "exams": [
-    "upsc",
-    "state_psc",
-    "ssc",
-    "banking",
-    "railways",
-    "defence"
-   ],
-   "importance": 0.98,
-   "tags": [
-    "Hockey",
-    "Women's Asian Champions Trophy",
-    "India",
-    "Bhopal"
-   ],
-   "source": {
-    "name": "All India Radio News (newsonair.gov.in)",
-    "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
-    "published": "2026-11-29"
-   },
-   "en": {
-    "title": "India defeats China to win Women's Asian Champions Trophy fourth time",
-    "bullets": [
-     "Defending champions India defeated China 3-1 in the final held in Bhopal to win the Women's Asian Champions Trophy for the fourth time.",
-     "China led 1-0 at half-time after Chen Yujun scored in the second quarter following a goalless first quarter.",
-     "India made a strong comeback in the third quarter with two goals from Deepika and one goal from Ishika.",
-     "Deepika was named Player of the Match, and India became the most successful team in the tournament's history."
-    ],
-    "angle": "Important for current affairs and sports questions in competitive exams under the General Studies category.",
-    "facts": [
-     {
-      "k": "Winner",
-      "v": "India"
-     },
-     {
-      "k": "Venue",
-      "v": "Bhopal"
-     },
-     {
-      "k": "Top Scorers",
-      "v": "Deepika (2), Ishika (1)"
-     }
-    ],
-    "context": [
-     "India entered the tournament as the defending champions.",
-     "Before this edition, India and South Korea shared the record with three titles each.",
-     "With this fourth title win, India moved ahead of South Korea to become the most successful team in the tournament's history."
-    ]
-   },
-   "hi": {
-    "title": "भारत ने चीन को हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीती",
-    "bullets": [
-     "डिफेंडिंग चैंपियन भारत ने भोपाल में खेले गए फाइनल में चीन को 3-1 से हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीत ली।",
-     "पहले क्वार्टर में कोई गोल नहीं होने के बाद, चीन की चेन युजुन ने दूसरे क्वार्टर में गोल करके अपनी टीम को हाफ-टाइम तक 1-0 की बढ़त दिलाई।",
-     "भारत ने तीसरे क्वार्टर में शानदार वापसी की, जिसमें दीपिका ने दो और इशिका ने एक गोल किया।",
-     "दीपिका को प्लेयर ऑफ़ द मैच चुना गया और इस जीत के साथ भारत टूर्नामेंट के इतिहास की सबसे सफल टीम बन गया।"
-    ],
-    "angle": "प्रतियोगिता परीक्षाओं में खेल और करेंट अफेयर्स के तहत महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "विजेता",
-      "v": "भारत"
-     },
-     {
-      "k": "स्थान",
-      "v": "भोपाल"
-     },
-     {
-      "k": "गोल करने वाले खिलाड़ी",
-      "v": "दीपिका (2), इशिका (1)"
-     }
-    ],
-    "context": [
-     "भारत इस टूर्नामेंट में डिफेंडिंग चैंपियन के रूप में उतरा था।",
-     "इस संस्करण से पहले भारत और दक्षिण कोरिया दोनों के पास तीन-तीन खिताब थे।",
-     "इस जीत के साथ भारत दक्षिण कोरिया को पीछे छोड़कर टूर्नामेंट के इतिहास की सबसे सफल टीम बन गया है।"
-    ]
-   },
-   "checks": []
-  },
-  {
    "id": "air-9682569e5b38",
    "category": "international",
    "exams": [
     "upsc",
     "state_psc",
-    "ssc"
+    "banking"
    ],
-   "importance": 0.96,
+   "importance": 0.94,
    "tags": [
     "IORA",
     "India",
-    "Delhi Communique 2026",
+    "Delhi Communiqué 2026",
     "Indian Ocean"
    ],
    "source": {
@@ -106,21 +23,25 @@
     "published": "2026-11-29"
    },
    "en": {
-    "title": "India announces $500,000 grant for IORA capacity-building at New Delhi meeting",
+    "title": "India Announces $500,000 Grant for IORA Capacity-Building at New Delhi Meeting",
     "bullets": [
-     "The 25th Meeting of the Council of Ministers of the Indian Ocean Rim Association (IORA) was held in New Delhi, chaired by Dr S. Jaishankar.",
-     "India announced a 500 thousand dollar grant for institutional and financial capacity-building within the Association.",
-     "The Council endorsed India's proposals to set up an IORA Digital Innovation Hub in Goa and an IORA Centre of Excellence in Maritime Law in Gujarat.",
+     "The 25th Meeting of the Council of Ministers of IORA was held in New Delhi, chaired by External Affairs Minister Dr S. Jaishankar.",
+     "India announced a $500,000 grant towards IORA's institutional and financial capacity-building.",
+     "The Council endorsed India's proposals to establish the IORA Digital Innovation Hub in Goa and the Maritime Law Centre in Gujarat.",
      "The meeting concluded with the adoption of the Delhi Communiqué 2026 for a peaceful, stable, and prosperous Indian Ocean."
     ],
-    "angle": "Important for International Relations and Indian foreign policy under General Studies Paper II.",
+    "angle": "Important for UPSC Civil Services Exam under International Relations, bilateral and regional groupings involving India.",
     "facts": [
      {
       "k": "Grant Amount",
       "v": "$500,000"
      },
      {
-      "k": "Meeting Chairperson",
+      "k": "Meeting Venue",
+      "v": "New Delhi"
+     },
+     {
+      "k": "Chaired By",
       "v": "Dr S. Jaishankar"
      },
      {
@@ -129,37 +50,204 @@
      }
     ],
     "context": [
-     "The Indian Ocean Rim Association (IORA) is an inter-governmental organisation aimed at strengthening regional cooperation and sustainable development in the Indian Ocean region.",
-     "The 25th Meeting of the Council of Ministers brought together member states, dialogue partners, and observers to deliberate on regional developments and future action plans."
+     "IORA brings together member states from the Indian Ocean region to foster economic cooperation and maritime security.",
+     "India continues to play a leading role in regional capacity building and institutional strengthening within multilateral frameworks like IORA."
     ]
    },
    "hi": {
-    "title": "भारत ने नई दिल्ली बैठक में IORA क्षमता-निर्माण के लिए 500,000 डॉलर के अनुदान की घोषणा की",
+    "title": "भारत ने IORA क्षमता-निर्माण के लिए पांच लाख डॉलर के अनुदान की घोषणा की",
     "bullets": [
-     "इंडियन ओशन रिम एसोसिएशन (IORA) की मंत्रिपरिषद की 25वीं बैठक नई दिल्ली में आयोजित की गई, जिसकी अध्यक्षता डॉ. एस. जयशंकर ने की।",
+     "आईओआरए (IORA) के मंत्रिपरिषद की 25वीं बैठक नई दिल्ली में आयोजित की गई, जिसकी अध्यक्षता विदेश मंत्री डॉ. एस. जयशंकर ने की।",
      "भारत ने एसोसिएशन के संस्थागत और वित्तीय क्षमता-निर्माण के लिए 5 लाख डॉलर के अनुदान की घोषणा की।",
-     "परिषद ने गोवा में IORA डिजिटल इनोवेशन हब और गुजरात में समुद्री कानून पर IORA उत्कृष्टता केंद्र स्थापित करने के भारत के प्रस्तावों का समर्थन किया।",
-     "बैठक का समापन एक शांत, स्थिर और समृद्ध हिंद महासागर के लिए 'दिल्ली कम्युनिस्ट 2026' को अपनाने के साथ हुआ।"
+     "परिषद ने गोवा में डिजिटल इनोवेशन हब और गुजरात में मैरीटाइम लॉ सेंटर स्थापित करने के भारत के प्रस्तावों का समर्थन किया।",
+     "बैठक का समापन एक शांत, स्थिर और समृद्ध हिंद महासागर के लिए दिल्ली विज्ञप्ति 2026 को अपनाने के साथ हुआ।"
     ],
-    "angle": "सामान्य अध्ययन प्रश्नपत्र II के तहत अंतर्राष्ट्रीय संबंध और भारतीय विदेश नीति के लिए महत्वपूर्ण।",
+    "angle": "संघ लोक सेवा आयोग परीक्षा के अंतर्राष्ट्रीय संबंध और क्षेत्रीय समूहों के दृष्टिकोण से महत्वपूर्ण।",
     "facts": [
      {
       "k": "अनुदान राशि",
       "v": "$500,000"
      },
      {
-      "k": "बैठक के अध्यक्ष",
+      "k": "बैठक स्थल",
+      "v": "नई दिल्ली"
+     },
+     {
+      "k": "अध्यक्षता",
       "v": "डॉ. एस. जयशंकर"
      },
      {
-      "k": "अपनाया गया दस्तावेज़",
-      "v": "दिल्ली कम्युनिक्वे 2026"
+      "k": "स्वीकृत दस्तावेज",
+      "v": "दिल्ली विज्ञप्ति 2026"
+     }
+    ],
+    "context": []
+   },
+   "checks": []
+  },
+  {
+   "id": "air-eb096502eddb",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Hockey",
+    "Women's Asian Champions Trophy",
+    "India",
+    "China"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "India Defeats China 3-1 to Win Women's Asian Champions Trophy for Fourth Time",
+    "bullets": [
+     "Defending champions India defeated China 3-1 to win the Women's Asian Champions Trophy in Bhopal.",
+     "Deepka scored two goals and Ishika added one after a goalless first quarter and a 1-0 deficit at half-time.",
+     "Deepika was named Player of the Match for her stellar performance.",
+     "India has now become the most successful team in the tournament's history, securing their fourth title."
+    ],
+    "angle": "Important for sports current affairs section in various competitive examinations.",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "India"
+     },
+     {
+      "k": "Score",
+      "v": "3-1"
+     },
+     {
+      "k": "Player of the Match",
+      "v": "Deepika"
+     },
+     {
+      "k": "Venue",
+      "v": "Bhopal"
      }
     ],
     "context": [
-     "इंडियन ओशन रिम एसोसिएशन (IORA) हिंद महासागर क्षेत्र में क्षेत्रीय सहयोग और सतत विकास को मजबूत करने के लिए एक अंतर-सरकारी संगठन है।",
-     "मंत्रिपरिषद की 25वीं बैठक में क्षेत्रीय विकास और भविष्य की कार्य योजनाओं पर विचार-विमर्श करने के लिए सदस्य देश, संवाद भागीदार और पर्यवेक्षक शामिल हुए।"
+     "India entered the tournament as the defending champions.",
+     "Prior to this edition, India and South Korea shared the record with three titles each, making India the sole most successful team now."
     ]
+   },
+   "hi": {
+    "title": "भारत ने चीन को 3-1 से हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीती",
+    "bullets": [
+     "डिफेंडिंग चैंपियन भारत ने भोपाल में महिला एशियाई चैंपियंस ट्रॉफी जीतने के लिए चीन को 3-1 से हराया।",
+     "पहले क्वार्टर के गोलरहित रहने और हाफ-टाइम तक 1-0 से पिछड़ने के बाद दीपिका ने दो और इशिका ने एक गोल किया।",
+     "शानदार प्रदर्शन के लिए दीपिका को 'प्लेयर ऑफ द मैच' चुना गया।",
+     "भारत अब अपना चौथा खिताब जीतकर इस टूर्नामेंट के इतिहास की सबसे सफल टीम बन गया है।"
+    ],
+    "angle": "विभिन्न प्रतियोगी परीक्षाओं में खेलकूद से जुड़े समसामयिक प्रश्नों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "भारत"
+     },
+     {
+      "k": "स्कोर",
+      "v": "3-1"
+     },
+     {
+      "k": "प्लेयर ऑफ द मैच",
+      "v": "दीपिका"
+     },
+     {
+      "k": "स्थान",
+      "v": "भोपाल"
+     }
+    ],
+    "context": []
+   },
+   "checks": []
+  },
+  {
+   "id": "air-aa4a51bba132",
+   "category": "states",
+   "exams": [
+    "railways",
+    "ssc",
+    "state_psc"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "Sikkim",
+    "Indian Railways",
+    "Sivok-Rangpo Line",
+    "Tunnel 10"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/completion-of-excavation-work-in-tunnel-10-brings-sikkim-closer-to-first-rail-connectivity/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "Excavation Completed in Tunnel 10, Bringing Sikkim Closer to First Rail Link",
+    "bullets": [
+     "Indian Railways completed excavation in Tunnel 10, the longest of the 14 tunnels in the Sivok-Rangpo New Line Project.",
+     "This breakthrough completes excavation in all 14 tunnels, bringing Sikkim closer to its first rail connectivity.",
+     "The 45-km broad gauge line passes through Darjeeling, Kalimpong, and Pakyong districts.",
+     "The project connects Sivok in West Bengal to Rangpo in Sikkim, linking the state to the national railway network."
+    ],
+    "angle": "Important for infrastructure development, geography, and regional connectivity in Indian Polity and Economy.",
+    "facts": [
+     {
+      "k": "Project Name",
+      "v": "Sivok-Rangpo New Line Railway Project"
+     },
+     {
+      "k": "Total Tunnels",
+      "v": "14"
+     },
+     {
+      "k": "Tunnel 10 Length",
+      "v": "5.3 kilometres"
+     },
+     {
+      "k": "Project Length",
+      "v": "45-kilometre"
+     }
+    ],
+    "context": [
+     "Sikkim has historically lacked direct railway connectivity due to its rugged mountainous terrain.",
+     "The Sivok-Rangpo project was initiated to integrate Sikkim into India's broad gauge railway network, boosting tourism and trade."
+    ]
+   },
+   "hi": {
+    "title": "सुरंग 10 की खुदाई पूरी, सिक्किम अपनी पहली रेल कनेक्टिविटी के करीब पहुँचा",
+    "bullets": [
+     "भारतीय रेलवे ने सिवोक-रंगपो नई लाइन परियोजना में सुरंग संख्या 10 की खुदाई का काम पूरा कर लिया है।",
+     "यह सुरंग इस परियोजना की 14 सुरंगों में सबसे लंबी है, जिसकी लंबाई 5.3 किमी है।",
+     "इस सफलता के साथ परियोजना की सभी 14 सुरंगों की खुदाई पूरी हो गई है और सिक्किम अपनी पहली रेल कनेक्टिविटी के करीब पहुँच गया है।",
+     "यह 45 किलोमीटर लंबी ब्रॉड गेज परियोजना पश्चिम बंगाल और सिक्किम से होकर गुजरती है।"
+    ],
+    "angle": "भारतीय अर्थव्यवस्था, अवसंरचना विकास और क्षेत्रीय कनेक्टिविटी के दृष्टिकोण से महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परियोजना",
+      "v": "सिवोक-रंगपो नई लाइन रेलवे परियोजना"
+     },
+     {
+      "k": "कुल सुरंगें",
+      "v": "14"
+     },
+     {
+      "k": "सुरंग 10 की लंबाई",
+      "v": "5.3 किलोमीटर"
+     },
+     {
+      "k": "परियोजना की लंबाई",
+      "v": "45 किलोमीटर"
+     }
+    ],
+    "context": []
    },
    "checks": []
   },
@@ -167,13 +255,11 @@
    "id": "air-418480196232",
    "category": "sports",
    "exams": [
-    "upsc",
-    "state_psc",
     "ssc",
     "banking",
     "railways"
    ],
-   "importance": 0.92,
+   "importance": 0.88,
    "tags": [
     "Chess",
     "World Junior Chess Championshi",
@@ -186,46 +272,50 @@
     "published": "2026-11-29"
    },
    "en": {
-    "title": "Ethan Vaz and B. Savitha Shri win World U20 Chess Championship titles",
+    "title": "Ethan Vaz and B. Savitha Shri Clean Sweep U20 World Chess Championship Titles",
     "bullets": [
      "India's Ethan Vaz won the Open category title at the World Junior Under-20 Chess Championship in Caracas, Venezuela.",
-     "B. Savitha Shri emerged victorious in the Girls section, remaining unbeaten with 9.5 points.",
-     "This marks the first time since 2008 that India has won both open and girls' categories at the World Juniors.",
-     "Ethan Vaz finished with 9 points from 11 rounds, while Savitha Shri drew three games between rounds 8 and 10."
+     "B. Savitha Shri emerged victorious in the Girls section, remaining unbeaten throughout the tournament.",
+     "This is the first time since 2008 that India has won both open and girls' categories at the World Juniors.",
+     "Ethan Vaz scored 9 points from 11 rounds, while Savitha Shri secured 9.5 points."
     ],
-    "angle": "Important for national and international sports achievements in competitive exams.",
+    "angle": "Important for sports section and achievements of Indian sportspersons in international events.",
     "facts": [
      {
       "k": "Open Category Winner",
       "v": "Ethan Vaz"
      },
      {
-      "k": "Girls Section Winner",
+      "k": "Girls Category Winner",
       "v": "B. Savitha Shri"
      },
      {
       "k": "Venue",
       "v": "Caracas, Venezuela"
+     },
+     {
+      "k": "Previous Double Win Year",
+      "v": "2008"
      }
     ],
     "context": [
-     "The last time India won both the open and girls' categories at the World Juniors was in 2008 in Gaziantep, Turkey, through Abhijeet Gupta and Harika Dronavalli.",
-     "Ethan Vaz is 15 years old and secured 9 points from 11 rounds to claim the open title."
+     "India previously achieved a double win in the World Junior Chess Championship in 2008 through Abhijeet Gupta and Harika Dronavalli.",
+     "India has rapidly emerged as a global powerhouse in chess with several young grandmasters and champions."
     ]
    },
    "hi": {
-    "title": "इथन वाज़ और बी. सविता श्री ने विश्व U20 शतरंज चैंपियनशिप के खिताब जीते",
+    "title": "इथन वाज और बी. सविता श्री ने अंडर-20 विश्व शतरंज चैंपियनशिप के दोनों खिताब जीते",
     "bullets": [
-     "भारत के इथन वाज़ ने वेनेजुएला के काराकास में आयोजित विश्व जूनियर अंडर-20 शतरंज चैंपियनशिप में ओपन वर्ग का खिताब जीता।",
-     "बालिका वर्ग में बी. सविता श्री विजयी रहीं, जिन्होंने 9.5 अंकों के साथ पूरे टूर्नामेंट में कोई मैच नहीं गंवाया।",
-     "वर्ष 2008 के बाद यह पहला मौका है जब भारत ने विश्व जूनियर चैंपियनशिप में ओपन और बालिका दोनों वर्ग जीते हैं।",
-     "15 वर्षीय इथन वाज़ ने 11 राउंड में 9 अंक हासिल किए, जबकि सविता श्री ने राउंड 8 और 10 के बीच तीन मैच ड्रॉ खेले।"
+     "वेनेजुएला के काराकास में आयोजित विश्व जूनियर अंडर-20 शतरंज चैंपियनशिप में भारत के इथन वाज ने ओपन वर्ग का खिताब जीता।",
+     "बालिका वर्ग में बी. सविता श्री ने शानदार प्रदर्शन करते हुए बिना कोई मैच हारे चैंपियनशिप जीती।",
+     "यह 2008 के बाद पहला मौका है जब भारत ने विश्व जूनियर चैंपियनशिप में ओपन और बालिका दोनों वर्ग जीते हैं।",
+     "15 वर्षीय इथन वाज ने 11 राउंड में 9 अंक हासिल किए, जबकि सविता श्री ने 9.5 अंक प्राप्त किए।"
     ],
-    "angle": "प्रतियोगिता परीक्षाओं में खेल और राष्ट्रीय उपलब्धियों के लिए महत्वपूर्ण।",
+    "angle": "अंतरराष्ट्रीय खेल आयोजनों में भारतीय खिलाड़ियों की सफलता से जुड़े प्रश्नों के लिए महत्वपूर्ण।",
     "facts": [
      {
       "k": "ओपन वर्ग विजेता",
-      "v": "इथन वाज़"
+      "v": "इथन वाज"
      },
      {
       "k": "बालिका वर्ग विजेता",
@@ -234,27 +324,27 @@
      {
       "k": "स्थान",
       "v": "काराकास, वेनेजुएला"
+     },
+     {
+      "k": "पिछला दोहरा खिताब वर्ष",
+      "v": "2008"
      }
     ],
-    "context": [
-     "इससे पहले 2008 में तुर्की के गाज़ियांटेप में अभिजीत गुप्ता और हरिका द्रोणावल्ली ने विश्व जूनियर में भारत के लिए दोनों वर्ग जीते थे।",
-     "15 वर्षीय इथन वाज़ ने इस प्रतियोगिता में शानदार प्रदर्शन करते हुए ओपन वर्ग का खिताब हासिल किया।"
-    ]
+    "context": []
    },
    "checks": []
   },
   {
    "id": "air-ce8129895825",
-   "category": "states",
+   "category": "polity",
    "exams": [
-    "upsc",
     "state_psc",
-    "ssc"
+    "upsc"
    ],
-   "importance": 0.89,
+   "importance": 0.87,
    "tags": [
-    "Jammu and Kashmir",
     "National Law University",
+    "Jammu and Kashmir",
     "Budgam",
     "Higher Education"
    ],
@@ -264,250 +354,227 @@
     "published": "2026-11-29"
    },
    "en": {
-    "title": "J&K Government notifies establishment of National Law University in Budgam",
+    "title": "J&K Government Notifies National Law University with Main Campus in Budgam",
     "bullets": [
-     "The Jammu and Kashmir Government notified the establishment of the Jammu and Kashmir National Law University, coming into force on November 30, 2026.",
-     "The main campus and headquarters will be located in Budgam, with an additional satellite campus in Jammu.",
-     "The initiative fulfils a commitment made by Chief Minister Omar Abdullah in his maiden Budget Speech on March 7, 2025.",
-     "A budgetary allocation of 50 crore rupees was announced during the March 2025 budget speech to set up the university."
+     "The Jammu and Kashmir Government notified the establishment of the J&K National Law University with its main campus in Budgam and satellite campus in Jammu.",
+     "The Jammu and Kashmir National Law University Act will come into force on November 30, 2026.",
+     "The initiative fulfils Chief Minister Omar Abdullah's budget speech commitment on March 7, 2025, allocating 50 crore rupees for an NLU."
     ],
-    "angle": "Important for state governance, legal education developments, and current affairs under General Studies Paper V (State-specific).",
+    "angle": "This is important for civil services aspirants studying state governance, educational institutions, and regional development under GS Paper II (Polity and Governance).",
     "facts": [
      {
       "k": "Main Campus Location",
       "v": "Budgam"
      },
      {
-      "k": "Satellite Campus",
-      "v": "Jammu"
+      "k": "Act Enforcement Date",
+      "v": "November 30, 2026"
      },
      {
-      "k": "Budget Allocation",
+      "k": "Initial Budgetary Allocation",
       "v": "50 crore rupees"
      }
     ],
     "context": [
-     "Chief Minister Omar Abdullah announced the plan for setting up the National Law University during his maiden Budget Speech on March 7, 2025.",
-     "The university aims to serve as a centre of excellence in legal education, research, and professional training in Jammu and Kashmir."
+     "Chief Minister Omar Abdullah announced a budgetary allocation of 50 crore rupees for setting up a National Law University in Jammu and Kashmir during his maiden Budget Speech on March 7, 2025.",
+     "The university is envisaged as a centre of excellence in legal education, research, and professional training in the region."
     ]
    },
    "hi": {
-    "title": "जम्मू-कश्मीर सरकार ने बडगाम में नेशनल लॉ यूनिवर्सिटी की स्थापना की अधिसूचना जारी की",
+    "title": "जम्मू-कश्मीर सरकार ने बडगाम में मुख्य परिसर के साथ राष्ट्रीय विधि विश्वविद्यालय की अधिसूचना जारी की",
     "bullets": [
-     "जम्मू-कश्मीर सरकार ने जम्मू-कश्मीर नेशनल लॉ यूनिवर्सिटी की स्थापना की अधिसूचना जारी कर दी है, जो 30 नवंबर 2026 से लागू होगी।",
-     "विश्वविद्यालय का मुख्य परिसर और मुख्यालय बडगाम में होगा, जबकि इसका एक उप-परिसर (सैटेलाइट कैंपस) जम्मू में होगा।",
-     "यह पहल मुख्यमंत्री उमर अब्दुल्ला द्वारा 7 मार्च 2025 को अपने पहले बजट भाषण में की गई एक प्रमुख प्रतिबद्धता को पूरा करती है।",
-     "बजट भाषण के दौरान इस विश्वविद्यालय की स्थापना के लिए 50 करोड़ रुपये के बजटीय आवंटन की घोषणा की गई थी।"
+     "जम्मू-कश्मीर सरकार ने बडगाम में मुख्य परिसर और जम्मू में उप-परिसर के साथ जम्मू-कश्मीर राष्ट्रीय विधि विश्वविद्यालय की स्थापना की अधिसूचना जारी की है।",
+     "जम्मू-कश्मीर राष्ट्रीय विधि विश्वविद्यालय अधिनियम 30 नवंबर, 2026 को लागू होगा।",
+     "यह पहल मुख्यमंत्री उमर अब्दुल्ला द्वारा 7 मार्च, 2025 को अपने पहले बजट भाषण में एनएलयू की स्थापना के लिए 50 करोड़ रुपये के आवंटन की प्रतिबद्धता को पूरा करती है।"
     ],
-    "angle": "राज्य प्रशासन और उच्च शिक्षा से संबंधित करेंट अफेयर्स के लिए महत्वपूर्ण।",
+    "angle": "यह यूपीएससी मुख्य परीक्षा के सामान्य अध्ययन प्रश्नपत्र-2 (राजव्यवस्था और शासन) के लिए महत्वपूर्ण है।",
     "facts": [
      {
       "k": "मुख्य परिसर का स्थान",
       "v": "बडगाम"
      },
      {
-      "k": "सैटेलाइट कैंपस",
-      "v": "जम्मू"
+      "k": "अधिनियम लागू होने की तिथि",
+      "v": "30 नवंबर, 2026"
      },
      {
       "k": "बजट आवंटन",
       "v": "50 करोड़ रुपये"
      }
     ],
+    "context": []
+   },
+   "checks": []
+  },
+  {
+   "id": "air-bab2281c32a7",
+   "category": "culture",
+   "exams": [
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Mahabodhi Festival",
+    "Sanchi Stupa",
+    "Madhya Pradesh",
+    "Lord Buddha"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/2-day-mahabodhi-festival-starts-at-world-famous-sanchi-stupa-in-mps-raisen-district/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "Two-Day Mahabodhi Festival Begins at Sanchi Stupa in Madhya Pradesh",
+    "bullets": [
+     "The two-day Mahabodhi Festival commenced at the Sanchi Stupa in Raisen district, Madhya Pradesh.",
+     "Holy remains of Lord Buddha’s disciples Sariputra and Mahamaudgalyayana are displayed for devotees.",
+     "Former Prime Minister Jawaharlal Nehru originally placed these holy remains at Sanchi in 1952, which are typically displayed once a year.",
+     "The 2,300-year-old Sanchi Stupa was included in the UNESCO World Heritage List in 1989."
+    ],
+    "angle": "Important for art, culture, and heritage topics under GS Paper I (Indian Heritage and Culture).",
+    "facts": [
+     {
+      "k": "Festival Location",
+      "v": "Sanchi Stupa, Raisen district, MP"
+     },
+     {
+      "k": "Relics Displayed",
+      "v": "Sariputra and Mahamaudgalyayana"
+     },
+     {
+      "k": "Stupa UNESCO Status Year",
+      "v": "1989"
+     }
+    ],
     "context": [
-     "मुख्यमंत्री उमर अब्दुल्ला ने 7 मार्च 2025 को अपने पहले बजट भाषण के दौरान जम्मू-कश्मीर में एक नेशनल लॉ यूनिवर्सिटी स्थापित करने की घोषणा की थी।",
-     "इस विश्वविद्यालय का उद्देश्य कानूनी शिक्षा, अनुसंधान और व्यावसायिक प्रशिक्षण में उत्कृष्टता का केंद्र बनना है।"
+     "Former Prime Minister Jawaharlal Nehru placed the holy remains at Sanchi in 1952.",
+     "The holy remains are usually displayed once a year, and earlier in May this year, they were taken to Mongolia for public viewing before returning in June.",
+     "The Sanchi Stupa is around 2,300 years old and was designated a UNESCO World Heritage site in 1989."
+    ]
+   },
+   "hi": {
+    "title": "मध्य प्रदेश के सांची स्तूप में दो दिवसीय महाबोधि महोत्सव शुरू",
+    "bullets": [
+     "मध्य प्रदेश के रायसेन जिले में विश्व प्रसिद्ध सांची स्तूप में दो दिवसीय महाबोधि महोत्सव शुरू हो गया है।",
+     "महोत्सव के दौरान भगवान बुद्ध के दो मुख्य शिष्यों सारिपूट और महामौद्गल्यायन के पवित्र अवशेष दर्शन के लिए बाहर लाए जाते हैं।",
+     "पूर्व प्रधानमंत्री जवाहरलाल नेहरू ने 1952 में इन पवित्र अवशेषों को सांची में स्थापित किया था, जिन्हें आमतौर पर साल में एक बार प्रदर्शित किया जाता है।",
+     "लगभग 2,300 साल पुराने सांची स्तूप को 1989 में यूनेस्को की विश्व धरोहर सूची में शामिल किया गया था।"
+    ],
+    "angle": "यह यूपीएससी सिविल सेवा परीक्षा के सामान्य अध्ययन प्रश्नपत्र-1 (भारतीय संस्कृति और विरासत) के अंतर्गत कला और संस्कृति के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "महोत्सव का स्थान",
+      "v": "सांची स्तूप, रायसेन जिला, म.प्र."
+     },
+     {
+      "k": "प्रदर्शित अवशेष",
+      "v": "सारिपूट और महामौद्गल्यायन"
+     },
+     {
+      "k": "यूनेस्को मान्यता वर्ष",
+      "v": "1989"
+     }
+    ],
+    "context": [
+     "पूर्व प्रधानमंत्री जवाहरलाल नेहरू ने 1952 में इन पवित्र अवशेषों को सांची में रखा था।",
+     "ये अवशेष आमतौर पर साल में एक बार प्रदर्शित किए जाते हैं; इस साल मई में इन्हें मंगोलिया ले जाया गया था और जून में ये सांची लौटे।",
+     "सांची स्तूप लगभग 2,300 वर्ष पुराना है और इसे 1989 में यूनेस्को विश्व धरोहर स्थल घोषित किया गया था।"
     ]
    },
    "checks": []
   },
   {
-   "id": "air-aa4a51bba132",
-   "category": "polity",
-   "exams": [
-    "upsc",
-    "state_psc",
-    "ssc",
-    "banking",
-    "railways"
-   ],
-   "importance": 0.86,
-   "tags": [
-    "Sivok-Rangpo",
-    "Sikkim",
-    "Indian Railways",
-    "Tunnel 10"
-   ],
-   "source": {
-    "name": "All India Radio News (newsonair.gov.in)",
-    "url": "https://newsonair.gov.in/completion-of-excavation-work-in-tunnel-10-brings-sikkim-closer-to-first-rail-connectivity/",
-    "published": "2026-11-29"
-   },
-   "en": {
-    "title": "Sivok-Rangpo Rail Project: Excavation of All 14 Tunnels Completed",
-    "bullets": [
-     "Indian Railways completed excavation work in Tunnel Number 10, the longest of the 14 tunnels in the Sivok-Rangpo New Line Project.",
-     "This breakthrough marks the completion of excavation in all 14 tunnels, bringing Sikkim closer to its first railway connectivity.",
-     "The 45-km broad gauge project passes through West Bengal and Sikkim, connecting Sivok to the national railway network at New Jalpaiguri-Alipurduar.",
-     "The new rail link will facilitate the movement of essential goods, improve market access for businesses, and boost tourism in Sikkim."
-    ],
-    "angle": "Important for UPSC Prelims and Mains (General Studies Paper III: Infrastructure, Transport and Economic Development).",
-    "facts": [
-     {
-      "k": "Project Name",
-      "v": "Sivok-Rangpo New Line Railway Project"
-     },
-     {
-      "k": "Total Tunnels",
-      "v": "14 tunnels"
-     },
-     {
-      "k": "Project Length",
-      "v": "45 kilometres"
-     }
-    ],
-    "context": [
-     "Sikkim has historically lacked direct railway connectivity, depending primarily on roadways like NH 10 for transit and supply lines.",
-     "The Sivok-Rangpo railway project was undertaken to integrate Sikkim into India's broad-gauge national railway network.",
-     "The route traverses difficult hilly terrain across Darjeeling, Kalimpong, and Pakyong districts, requiring extensive tunneling works.",
-     "Indian Railways planned the project to enhance logistical efficiency, local commerce, and tourism in the Himalayan state."
-    ]
-   },
-   "hi": {
-    "title": "सिवोक-रंगपो रेल परियोजना: सभी 14 सुरंगों का उत्खनन कार्य पूरा",
-    "bullets": [
-     "भारतीय रेलवे ने सिवोक-रंगपो नई लाइन परियोजना में सुरंग नंबर 10 का उत्खनन कार्य पूरा करके एक बड़ी सफलता हासिल की है।",
-     "यह सफलता परियोजना की सभी 14 सुरंगों के उत्खनन को पूरा करती है, जिससे सिक्किम अपनी पहली रेलवे कनेक्टिविटी के करीब आ गया है।",
-     "45 किमी लंबी ब्रॉड गेज परियोजना पश्चिम बंगाल और सिक्किम से गुजरती है, जो सिवोक को राष्ट्रीय रेलवे नेटवर्क से जोड़ती है।",
-     "यह नया रेल लिंक आवश्यक वस्तुओं की आवाजाही को सुगम बनाएगा, व्यापार को बढ़ावा देगा और सिक्किम में पर्यटन को गति देगा।"
-    ],
-    "angle": "संघ लोक सेवा आयोग की प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्न पत्र III: बुनियादी ढांचा और परिवहन) के लिए महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "परियोजना का नाम",
-      "v": "सिवोक-रंगपो नई लाइन रेलवे परियोजना"
-     },
-     {
-      "k": "कुल सुरंगे",
-      "v": "14 सुरंगें"
-     },
-     {
-      "k": "परियोजना की लंबाई",
-      "v": "45 किलोमीटर"
-     }
-    ],
-    "context": [
-     "सिक्किम में ऐतिहासिक रूप से सीधी रेलवे कनेक्टिविटी का अभाव रहा है, और यह मुख्य रूप से सड़क मार्ग पर निर्भर रहा है।",
-     "सिक्किम को भारत के ब्रॉड-गेज राष्ट्रीय रेलवे नेटवर्क से जोड़ने के लिए सिवोक-Rangpo रेलवे परियोजना शुरू की गई थी।",
-     "यह मार्ग दार्जिलिंग, कलिम्पोंग और पाक्योंग जिलों के कठिन पहाड़ी इलाकों से गुजरता है, जिसके लिए व्यापक सुरंग निर्माण की आवश्यकता थी।",
-     "भारतीय रेलवे ने इस परियोजना को हिमालयी राज्य में रसद दक्षता, स्थानीय वाणिज्य और पर्यटन को बढ़ाने के लिए योजनाबद्ध किया था।"
-    ]
-   },
-   "checks": [
-    "unknown category 'infrastructure' (set to 'polity')",
-    "question 1 dropped: answer index missing",
-    "question 2 dropped: answer index missing"
-   ]
-  },
-  {
-   "id": "air-ed7179b41853",
-   "category": "polity",
+   "id": "air-26384f83f1ad",
+   "category": "schemes",
    "exams": [
     "upsc",
     "state_psc",
     "ssc"
    ],
-   "importance": 0.81,
+   "importance": 0.8,
    "tags": [
-    "Supreme Court",
-    "Thiruparankundram",
-    "Karthigai Deepam",
-    "Tamil Nadu"
+    "NAVYA 2.0",
+    "Skill Development",
+    "Women and Child Development",
+    "Uttarakhand"
    ],
    "source": {
     "name": "All India Radio News (newsonair.gov.in)",
-    "url": "https://newsonair.gov.in/victory-to-lord-murugan-pm-modi-after-sc-orders-lamp-lighting-at-deepathoon-again-on-thiruparankundram-hill/",
+    "url": "https://newsonair.gov.in/mwcd-and-msde-to-jointly-launch-navya-2-0-in-uttarakhand-today/",
     "published": "2026-11-29"
    },
    "en": {
-    "title": "Supreme Court Orders Lamp Lighting at Thiruparankundram Hill",
+    "title": "MWCD and MSDE Jointly Launch Second Phase of NAVYA in Uttarakhand",
     "bullets": [
-     "The Supreme Court ordered the lighting of the ceremonial Karthigai Deepam lamp at the Deepathoon pillar on Thiruparankundram hill in Madurai.",
-     "A bench of Justices Aravind Kumar and Vipul M Pancholi issued contempt notices to the Tamil Nadu Chief Secretary, DGP, and Madurai collector.",
-     "The Apex Court also suspended the board of trustees of the Arulmigu Subramaniaswamy temple over non-compliance with its orders.",
-     "The Tamil Nadu Chief Secretary was directed to appear personally and file an affidavit detailing communications regarding the issue."
+     "The Ministry of Women and Child Development and the Ministry of Skill Development and Entrepreneurship jointly launched NAVYA 2.0 in Haridwar.",
+     "The initiative provides skill training to adolescent girls and young women aged 16 to 25 across 100 districts in 24 States and UTs.",
+     "It aims to connect participants with employment, apprenticeship, and self-employment opportunities.",
+     "Saksham Anganwadi Centres and PM JANMAN Anganwadi Centres in Uttarakhand were also inaugurated during the programme."
     ],
-    "angle": "Important for UPSC Polity and Governance (Judicial oversight, executive compliance, and contempt of court).",
+    "angle": "Important for government schemes, women empowerment, and skill development programs under GS Paper II (Social Justice and Governance).",
     "facts": [
      {
-      "k": "Location",
-      "v": "Thiruparankundram hill, Madurai"
+      "k": "Launch Location",
+      "v": "Haridwar, Uttarakhand"
      },
      {
-      "k": "Judicial Bench",
-      "v": "Justices Aravind Kumar and Vipul M Pancholi"
+      "k": "Target Age Group",
+      "v": "16 to 25 years"
      },
      {
-      "k": "Temple Affected",
-      "v": "Arulmigu Subramaniaswamy temple"
+      "k": "Geographical Reach",
+      "v": "100 districts in 24 States/UTs"
      }
     ],
     "context": [
-     "Disputes regarding religious rituals and the lighting of the Karthigai Deepam on Thiruparankundram hill led to legal petitions in courts.",
-     "The Supreme Court had previously issued orders regarding the conduct of the Karthigai Deepam ceremony at the site.",
-     "Allegations of wilful non-compliance and violation of these judicial directives by state executive authorities triggered contempt proceedings.",
-     "The Supreme Court stepped in to enforce its directives, suspending local temple management bodies and summoning top state bureaucrats."
+     "The initiative is a joint effort by the Ministry of Women and Child Development and the Ministry of Skill Development and Entrepreneurship.",
+     "It focuses on adolescent girls and young women from aspirational and underserved regions to help them contribute to the vision of Viksit Bharat."
     ]
    },
    "hi": {
-    "title": "सुप्रीम कोर्ट ने तिरुपतिपरंकुंड्रम पहाड़ी पर दीप प्रज्ज्वलन का आदेश दिया",
+    "title": "महिला एवं बाल विकास मंत्रालय और कौशल विकास मंत्रालय ने उत्तराखंड में नव्या का दूसरा चरण शुरू किया",
     "bullets": [
-     "सुप्रीम कोर्ट ने मदुरै के तिरुपतिपरंकुंड्रम पहाड़ी पर दीपथून स्तंभ पर पारंपरिक कार्तिकीय दीपम प्रज्वलित करने का आदेश दिया।",
-     "न्यायमूर्ति अरविंद कुमार और न्यायमूर्ति विपुल एम पंचोली की पीठ ने तमिलनाडु के मुख्य सचिव, डीजीपी और मदुरै कलेक्टर को अवमानना नोटिस जारी किया।",
-     "शीर्ष अदालत ने अपने आदेशों की अवहेलना करने पर अरुलमिगु सुब्रह्मण्यस्वामी मंदिर के न्यासी बोर्ड को भी निलंबित कर दिया।",
-     "तमिलनाडु के मुख्य सचिव को व्यक्तिगत रूप से पेश होने और अधिकारियों के बीच आदान-प्रदान किए गए संचार का विवरण देने वाला हलफनामा दायर करने का निर्देश दिया गया।"
+     "महिला एवं बाल विकास मंत्रालय तथा कौशल विकास और उद्यमिता मंत्रालय ने संयुक्त रूप से हरिद्वार में नव्या के दूसरे चरण की शुरुआत की।",
+     "इस पहल के तहत 24 राज्यों और केंद्र शासित प्रदेशों के 100 जिलों में 16 से 25 वर्ष की किशोरियों और युवतियों को कौशल प्रशिक्षण दिया जाएगा।",
+     "इसका उद्देश्य उन्हें रोजगार, प्रशिक्षुता (apprenticeship) और स्व-रोजगार के अवसरों से जोड़ना है।",
+     "कार्यक्रम के दौरान उत्तराखंड में सक्षम आंगनवाड़ी केंद्रों और पीएम-जनमन के तहत नवनिर्मित आंगनवाड़ी केंद्रों का उद्घाटन भी किया गया।"
     ],
-    "angle": "संघ लोक सेवा आयोग की राजव्यवस्था और शासन (न्यायिक समीक्षा, कार्यकारी अनुपालन और अदालत की अवमानना) के लिए महत्वपूर्ण।",
+    "angle": "यह यूपीएससी सिविल सेवा परीक्षा के सामान्य अध्ययन प्रश्नपत्र-2 (सामाजिक न्याय और शासन) के अंतर्गत सरकारी योजनाओं और महिला सशक्तिकरण के लिए महत्वपूर्ण है।",
     "facts": [
      {
-      "k": "स्थान",
-      "v": "थिरुपरांकुंड्रम पहाड़ी, मदुरै"
+      "k": "शुभारंभ स्थल",
+      "v": "हरिद्वार, उत्तराखंड"
      },
      {
-      "k": "न्यायिक पीठ",
-      "v": "न्यायमूर्ति अरविंद कुमार और न्यायमूर्ति विपुल एम पंचोली"
+      "k": "लक्षित आयु वर्ग",
+      "v": "16 से 25 वर्ष"
      },
      {
-      "k": "प्रभावित मंदिर",
-      "v": "अरुलमिगु सुब्रमण्यस्वामी मंदिर"
+      "k": "भौगोलिक विस्तार",
+      "v": "24 राज्यों और केंद्र शासित प्रदेशों के 100 जिले"
      }
     ],
     "context": [
-     "थिरुपरांकुंड्रम पहाड़ी पर धार्मिक अनुष्ठानों और कार्तिकीय दीपम जलाने को लेकर अदालतों में कानूनी याचिकाएं दायर की गईं।",
-     "सुप्रीम कोर्ट ने पहले भी इस स्थल पर कार्तिकीय दीपम समारोह के संचालन के संबंध में आदेश जारी किए थे।",
-     "राज्य के कार्यकारी अधिकारियों द्वारा इन न्यायिक निर्देशों के जानबूझकर पालन न करने और उल्लंघन के आरोपों के कारण अवमानना की कार्यवाही शुरू हुई।",
-     "सुप्रीम कोर्ट ने अपने निर्देशों को लागू करने के लिए हस्तक्षेप किया, स्थानीय मंदिर प्रबंधन निकायों को निलंबित किया और शीर्ष राज्य नौकरशाहों को तलब किया।"
+     "यह पहल महिला एवं बाल विकास मंत्रालय और कौशल विकास और उद्यमिता मंत्रालय का एक संयुक्त प्रयास है।",
+     "इसका उद्देश्य आकांक्षी और कम सेवा प्राप्त क्षेत्रों की किशोरियों और युवतियों को सशक्त बनाना है।"
     ]
    },
-   "checks": [
-    "question 1 dropped: answer index missing",
-    "question 2 dropped: answer index missing"
-   ]
+   "checks": []
   },
   {
    "id": "wiki-af8f94b78480",
    "category": "sports",
    "exams": [
     "ssc",
-    "banking",
-    "railways"
+    "banking"
    ],
    "importance": 0.79,
    "tags": [
-    "Palmeiras",
+    "football",
     "Copa Libertadores",
-    "Football",
-    "Estudiantes"
+    "Palmeiras"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -516,61 +583,59 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Palmeiras Wins Fourth Copa Libertadores Football Title",
+    "title": "Palmeiras Wins Fourth Copa Libertadores Title",
     "bullets": [
-     "Brazilian football team Palmeiras defeated Argentina's Estudiantes de La Plata 1–0 to win the Copa Libertadores.",
-     "This victory marks Palmeiras's fourth Copa Libertadores title in the continental competition.",
-     "With this win, Palmeiras joins Flamengo as the most successful Brazilian club in the tournament."
+     "Brazilian team Palmeiras defeated Estudiantes de La Plata with a score of 1–0.",
+     "This victory marked Palmeiras's fourth Copa Libertadores title in association football.",
+     "Palmeiras joined Flamengo as the most successful Brazilian clubs in this continental competition."
     ],
-    "angle": "Relevant for general awareness and sports updates in competitive exams.",
+    "angle": "This sports news is important for general awareness questions in competitive exams regarding international football tournaments.",
     "facts": [
      {
       "k": "Winner",
-      "v": "Palmeiras (Brazil)"
+      "v": "Palmeiras"
      },
      {
       "k": "Runner-up",
-      "v": "Estudiantes de La Plata (Argentina)"
+      "v": "Estudiantes de La Plata"
      },
      {
-      "k": "Titles Won",
-      "v": "4 titles"
+      "k": "Score",
+      "v": "1–0"
      }
     ],
     "context": [
-     "The Copa Libertadores is the premier club football competition organized by CONMEBOL in South America.",
-     "Brazilian and Argentine clubs have traditionally dominated the continental tournament.",
-     "Palmeiras has built a strong legacy in South American football with multiple prior championship titles.",
-     "The rivalry between Brazilian and Argentine football powerhouses adds high competitive stakes to the final matches."
+     "Copa Libertadores is a prestigious continental club football competition involving top South American teams.",
+     "Brazilian clubs have historically competed strongly in South American club football.",
+     "Palmeiras and Flamengo share the record as the most successful Brazilian clubs in the competition."
     ]
    },
    "hi": {
-    "title": "पालमेरास ने जीता चौथा कोपा लिबर्टाडोरेस फुटबॉल खिताब",
+    "title": "पालमीरास ने जीता चौथा कोपा लिबर्टाडोरेस खिताब",
     "bullets": [
-     "ब्राजीलियाई फुटबॉल टीम पाल्मेरास ने अर्जेंटीना की टीम एस्टुडििएंट्स डी ला प्लाटा को 1-0 से हराकर कोपा लिबर्टाडोरेस जीता।",
-     "यह जीत महाद्वीपीय प्रतियोगिता में पाल्मेरास का चौथा कोपा लिबर्टाडोरेस खिताब है।",
-     "इस जीत के साथ, पाल्मेरास, फलामेंगो के साथ टूर्नामेंट में सबसे सफल ब्राजीलियाई क्लब बन गया है।"
+     "ब्राजीलियाई टीम पालमीरास ने इस्टुडिएन्ट्स डी ला प्लाटा को 1-0 से हराया।",
+     "इस जीत के साथ पालमीरास ने अपना चौथा कोपा लिबर्टाडोरेस फुटबॉल खिताब जीता।",
+     "पालमीरास महाद्वीपीय प्रतियोगिता में फ्लामेंगो के साथ सबसे सफल ब्राजीलियाई क्लब बन गया है।"
     ],
-    "angle": "प्रतियोगी परीक्षाओं में सामान्य ज्ञान और खेल खंड के लिए उपयोगी।",
+    "angle": "यह खेल समाचार प्रतियोगी परीक्षाओं में अंतरराष्ट्रीय फुटबॉल टूर्नामेंट से संबंधित सामान्य ज्ञान के लिए महत्वपूर्ण है।",
     "facts": [
      {
       "k": "विजेता",
-      "v": "पालमेरास (ब्राजील)"
+      "v": "पालमीरास"
      },
      {
       "k": "उपविजेता",
-      "v": "एस्टुडिएंट्स डी ला प्लाटा (अर्जेंटीना)"
+      "v": "इस्टुडिएन्ट्स डी ला प्लाटा"
      },
      {
-      "k": "जीते गए खिताब",
-      "v": "4 खिताब"
+      "k": "स्कोर",
+      "v": "1-0"
      }
     ],
     "context": [
-     "कोपा लिबर्टाडोरेस दक्षिण अमेरिका में CONMEBOL द्वारा आयोजित प्रमुख क्लब फुटबॉल प्रतियोगिता है।",
-     "पारंपरिक रूप से ब्राजीलियाई और अर्जेंटीना के क्लबों ने इस महाद्वीपीय टूर्नामेंट में दबदबा बनाया है।",
-     "पालमेरास ने दक्षिण अमेरिकी फुटबॉल में कई पूर्व चैंपियनशिप खिताबों के साथ एक मजबूत विरासत बनाई है।",
-     "ब्राजील और अर्जेंटीना के फुटबॉल दिग्गजों के बीच की प्रतिद्वंद्विता फाइनल मैचों में उच्च प्रतिस्पर्धा जोड़ती है।"
+     "कोपा लिबर्टाडोरेस दक्षिण अमेरिका की एक प्रतिष्ठित महाद्वीपीय क्लब फुटबॉल प्रतियोगिता है।",
+     "ब्राजीलियाई क्लब दक्षिण अमेरिकी क्लब फुटबॉल में ऐतिहासिक रूप से मजबूत प्रदर्शन करते रहे हैं।",
+     "पालमीरास और फ्लामेंगो इस प्रतियोगिता में सबसे सफल ब्राजीलियाई क्लब हैं।"
     ]
    },
    "image": {
@@ -578,297 +643,89 @@
     "credit": "Wikimedia Commons",
     "page": "https://en.wikipedia.org/wiki/Association_football"
    },
-   "checks": [
-    "question 1 dropped: answer index missing"
-   ]
-  },
-  {
-   "id": "wiki-bac37433c03c",
-   "category": "international",
-   "exams": [
-    "upsc",
-    "state_psc",
-    "ssc"
-   ],
-   "importance": 0.78,
-   "tags": [
-    "Spain",
-    "Elections",
-    "Congress of Deputies",
-    "Senate"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
-    "published": "2026-11-29",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Spain holds snap election for Congress and Senate members",
-    "bullets": [
-     "Spaniards voted in a snap election to elect new members of the Congress of Deputies and the Senate.",
-     "The snap election was called to renew the parliamentary representation in both legislative houses.",
-     "Citizens cast their ballots to choose lawmakers for Spain's bicameral parliament."
-    ],
-    "angle": "Important for International Relations and global political developments covered in General Studies Paper II.",
-    "facts": [
-     {
-      "k": "Country",
-      "v": "Spain"
-     },
-     {
-      "k": "Houses",
-      "v": "Congress of Deputies and Senate"
-     }
-    ],
-    "context": [
-     "Spain operates as a parliamentary democracy with a bicameral legislature consisting of the Congress of Deputies and the Senate.",
-     "Snap elections occur when a government calls an election ahead of the normal schedule, often due to political deadlock or a loss of majority."
-    ]
-   },
-   "hi": {
-    "title": "स्पेन में कांग्रेस और सीनेट के सदस्यों के लिए समयपूर्व चुनाव",
-    "bullets": [
-     "स्पेन के नागरिकों ने कांग्रेस ऑफ़ डिप्टीज़ और सीनेट के नए सदस्यों को चुनने के लिए समयपूर्व मतदान किया।",
-     "यह समयपूर्व चुनाव दोनों विधाई सदनों के संसदीय प्रतिनिधित्व को नवीनीकृत करने के लिए आयोजित किया गया था।",
-     "नागरिकों ने स्पेन की द्विसदनीय संसद के लिए कानून निर्माताओं का चयन करने के वास्ते अपने मत डाले।"
-    ],
-    "angle": "अंतर्राष्ट्रीय संबंध और वैश्विक राजनीतिक घटनाओं के दृष्टिकोण से महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "देश",
-      "v": "स्पेन"
-     },
-     {
-      "k": "सदन",
-      "v": "कांग्रेस ऑफ़ डिप्टीज़ और सीनेट"
-     }
-    ],
-    "context": [
-     "स्पेन एक संसदीय लोकतंत्र है जहाँ कांग्रेस ऑफ़ डिप्टीज़ और सीनेट से मिलकर बनी द्विसदनीय विधायिका है।",
-     "समयपूर्व चुनाव तब होते हैं जब सरकार सामान्य कार्यक्रम से पहले चुनाव कराती है।"
-    ]
-   },
-   "checks": [
-    "question 1 dropped: answer index missing"
-   ]
-  },
-  {
-   "id": "wiki-ab89185429b0",
-   "category": "economy",
-   "exams": [
-    "upsc",
-    "state_psc",
-    "ssc",
-    "banking"
-   ],
-   "importance": 0.76,
-   "tags": [
-    "United Fidelity Bank",
-    "Bank Failure",
-    "United States",
-    "OCC"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-    "published": "2026-11-28",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "United Fidelity Bank of Indiana shut down by U.S. regulators",
-    "bullets": [
-     "United Fidelity Bank of Indiana was shut down by the Office of the Comptroller of the Currency.",
-     "Regulators found that the bank was likely to default on its debts.",
-     "With around $5.9 billion in assets, it is the largest U.S. bank failure since Republic First Bancorp in 2024."
-    ],
-    "angle": "Important for Economy and Banking sector updates tested in General Studies Paper III.",
-    "facts": [
-     {
-      "k": "Bank",
-      "v": "United Fidelity Bank of Indiana"
-     },
-     {
-      "k": "Regulator",
-      "v": "Office of the Comptroller of the Currency"
-     },
-     {
-      "k": "Assets",
-      "v": "$5.9 billion"
-     }
-    ],
-    "context": [
-     "Bank failures in the United States are handled by regulatory bodies like the Office of the Comptroller of the Currency when institutions face financial distress or insolvency.",
-     "Republic First Bancorp experienced a bank failure earlier in 2024 before this incident."
-    ]
-   },
-   "hi": {
-    "title": "यूनाइटेड फिडेलिटी बैंक ऑफ इंडियाना अमेरिकी नियामकों द्वारा बंद किया गया",
-    "bullets": [
-     "यूनाइटेड फिडेलिटी बैंक ऑफ इंडियाना को ऑफिस ऑफ द कॉम्ट्रोलर ऑफ द करेंसी द्वारा बंद कर दिया गया।",
-     "नियामकों ने पाया कि बैंक अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था।",
-     "लगभग 5.9 बिलियन डॉलर की संपत्ति के साथ, यह 2024 में रिपब्लिक फर्स्ट बैन्कोर्प के बाद से अमेरिका की सबसे बड़ी बैंक विफलता है।"
-    ],
-    "angle": "सामान्य अध्ययन पेपर III में परीक्षण किए गए अर्थव्यवस्था और बैंकिंग क्षेत्र के अपडेट के लिए महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "बैंक",
-      "v": "यूनाइटेड फिडेलिटी बैंक ऑफ इंडियाना"
-     },
-     {
-      "k": "नियामक",
-      "v": "ऑफिस ऑफ द कॉम्ट्रोलर ऑफ द करेंसी"
-     },
-     {
-      "k": "संपत्ति",
-      "v": "5.9 बिलियन डॉलर"
-     }
-    ],
-    "context": [
-     "संयुक्त राज्य अमेरिका में बैंक विफलताओं को ऑफिस ऑफ द कॉम्ट्रोलर ऑफ द करेंसी जैसे नियामकों द्वारा प्रबंधित किया जाता है।",
-     "इससे पहले 2024 में रिपब्लिक फर्स्ट बैन्कोर्प की विफलता हुई थी।"
-    ]
-   },
-   "checks": [
-    "question 1 dropped: answer index missing"
-   ]
-  },
-  {
-   "id": "wiki-0f1a5435b22e",
-   "category": "international",
-   "exams": [
-    "upsc",
-    "state_psc",
-    "ssc"
-   ],
-   "importance": 0.73,
-   "tags": [
-    "Switzerland",
-    "Referendum",
-    "Firework initiative",
-    "Weapons export"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
-    "published": "2026-11-29",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Swiss citizens vote on four ballot measures in referendum",
-    "bullets": [
-     "Swiss citizens voted on four ballot measures covering pensions, fireworks, married couples' taxes, and weapons export restrictions.",
-     "Voters accepted the initiative to restrict fireworks and the proposal to ease weapons export restrictions.",
-     "Proposals to increase the value-added tax for pensions and change joint taxation for married couples were rejected."
-    ],
-    "angle": "Important for International Relations and global political systems examined in General Studies Paper II.",
-    "facts": [
-     {
-      "k": "Country",
-      "v": "Switzerland"
-     },
-     {
-      "k": "Accepted Measures",
-      "v": "Firework initiative and weapons export easement"
-     },
-     {
-      "k": "Rejected Measures",
-      "v": "VAT increase and joint taxation for married couples"
-     }
-    ],
-    "context": [
-     "Switzerland frequently utilizes direct democracy through national referendums and ballot measures, allowing citizens to vote directly on laws and constitutional amendments."
-    ]
-   },
-   "hi": {
-    "title": "स्विट्जरलैंड के नागरिकों ने जनमत संग्रह में चार प्रस्तावों पर मतदान किया",
-    "bullets": [
-     "स्विस नागरिकों ने पेंशन, आतिशबाजी, विवाहित जोड़ों के कर और हथियार निर्यात प्रतिबंधों से संबंधित चार प्रस्तावों पर मतदान किया।",
-     "मतादाताओं ने आतिशबाजी को प्रतिबंधित करने और हथियार निर्यात प्रतिबंधों को आसान बनाने के प्रस्ताव को स्वीकार कर लिया।",
-     "पेंशन के लिए मूल्य वर्धित कर (VAT) बढ़ाने और विवाहित जोड़ों के लिए संयुक्त कराधान के प्रस्तावों को खारिज कर दिया गया।"
-    ],
-    "angle": "सामान्य अध्ययन पेपर II में अंतर्राष्ट्रीय संबंध और वैश्विक राजनीतिक प्रणालियों के लिए महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "देश",
-      "v": "स्विट्जरलैंड"
-     },
-     {
-      "k": "स्वीकृत प्रस्ताव",
-      "v": "पटाखा पहल और हथियार निर्यात में ढील"
-     },
-     {
-      "k": "अस्वीकृत प्रस्ताव",
-      "v": "वैट वृद्धि और विवाहित जोड़ों का संयुक्त कराधान"
-     }
-    ],
-    "context": [
-     "स्विट्जरलैंड राष्ट्रीय जनमत संग्रह और मतदान उपायों के माध्यम से प्रत्यक्ष लोकतंत्र का उपयोग करता है।"
-    ]
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg/500px-Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg",
-    "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Ballot_measures"
-   },
-   "checks": [
-    "question 1 dropped: answer index missing"
-   ]
+   "checks": []
   }
  ],
  "questions": [
+  {
+   "id": "air-9682569e5b38-q1",
+   "item": "air-9682569e5b38",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the 25th Meeting of the Council of Ministers of the Indian Ocean Rim Association (IORA) held?",
+    "options": [
+     "Mumbai",
+     "New Delhi",
+     "Gandhinagar",
+     "Goa"
+    ],
+    "explain": "The 25th Meeting of the Council of Ministers of IORA was held in New Delhi, chaired by External Affairs Minister Dr S. Jaishankar."
+   },
+   "evidence": "The 25th Meeting of the Council of Ministers of the Indian Ocean Rim Association (IORA) was held in New Delhi, where views were exchanged on regional and global developments, with a focus on the Indian Ocean Region.",
+   "hi": {
+    "q": "इंडियन ओशन रिम एसोसिएशन (IORA) के मंत्रिपरिषद की 25वीं बैठक कहाँ आयोजित की गई थी?",
+    "options": [
+     "मुंबई",
+     "नई दिल्ली",
+     "गांधीनगर",
+     "गोवा"
+    ],
+    "explain": "The 25th Meeting of the Council of Ministers of the Indian Ocean Rim Association (IORA) was held in New Delhi, where views were exchanged on regional and global developments, with a focus on the Indian Ocean Region."
+   }
+  },
   {
    "id": "air-eb096502eddb-q1",
    "item": "air-eb096502eddb",
    "answer": 2,
    "difficulty": "easy",
    "en": {
-    "q": "How many times has India won the Women's Asian Champions Trophy as of November 2026?",
+    "q": "How many times has India won the Women's Asian Champions Trophy after defeating China?",
     "options": [
      "Two times",
      "Three times",
      "Four times",
      "Five times"
     ],
-    "explain": "India defeated China 3-1 to win the Women's Asian Champions Trophy for the fourth time."
+    "explain": "India defeated China 3-1 to win the Women's Asian Champions Trophy for the fourth time, becoming the most successful team."
    },
    "evidence": "In Hockey, defending champions India defeated China 3-1 to win Women’s Asian Champions Trophy for the fourth time.",
    "hi": {
-    "q": "नवंबर 2026 तक भारत ने महिला एशियाई चैंपियंस ट्रॉफी कितनी बार जीती है?",
+    "q": "चीन को हराकर भारत ने कितनी बार महिला एशियाई चैंपियंस ट्रॉफी जीती है?",
     "options": [
      "दो बार",
      "तीन बार",
      "चार बार",
      "पाँच बार"
     ],
-    "explain": "भारत ने चीन को 3-1 से हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीती।"
+    "explain": "In Hockey, defending champions India defeated China 3-1 to win Women’s Asian Champions Trophy for the fourth time."
    }
   },
   {
-   "id": "air-9682569e5b38-q1",
-   "item": "air-9682569e5b38",
-   "answer": 1,
+   "id": "air-aa4a51bba132-q1",
+   "item": "air-aa4a51bba132",
+   "answer": 2,
    "difficulty": "medium",
    "en": {
-    "q": "Which document was adopted at the conclusion of the 25th Meeting of the Council of Ministers of IORA in New Delhi?",
+    "q": "What is the total number of tunnels in the Sivok-Rangpo New Line Railway Project where excavation has been completed?",
     "options": [
-     "Delhi Declaration 2026",
-     "Delhi Communiqué 2026",
-     "IORA Action Charter 2026",
-     "New Delhi Maritime Accord"
+     "10",
+     "12",
+     "14",
+     "16"
     ],
-    "explain": "The meeting concluded with the adoption of the Delhi Communiqué 2026, reflecting the commitment of IORA Member States."
+    "explain": "The breakthrough in Tunnel 10 marked the completion of excavation in all 14 tunnels of the Sivok-Rangpo railway project."
    },
-   "evidence": "The Meeting concluded with the adoption of the Delhi Communiqué 2026, reflecting the steadfast commitment of IORA Member States to a peaceful, stable and prosperous Indian Ocean.",
+   "evidence": "The breakthrough in this 5.3-kilometres-long tunnel marks the completion of excavation in all 14 tunnels of the project and brings Sikkim a step closer to its first railway connectivity.",
    "hi": {
-    "q": "नई दिल्ली में IORA की मंत्रिपरिषद की 25वीं बैठक के समापन पर कौन सा दस्तावेज़ अपनाया गया?",
+    "q": "सिवोक-रंगपो नई लाइन रेलवे परियोजना में कुल कितनी सुरंगें हैं जिनकी खुदाई का कार्य पूरा हो गया है?",
     "options": [
-     "दिल्ली घोषणा 2026",
-     "दिल्ली कम्युनिक्वे 2026",
-     "IORA एक्शन चार्टर 2026",
-     "नई दिल्ली समुद्री समझौता"
+     "10",
+     "12",
+     "14",
+     "16"
     ],
-    "explain": "बैठक का समापन दिल्ली कम्युनिक्वे 2026 को अपनाने के साथ हुआ।"
+    "explain": "The breakthrough in this 5.3-kilometres-long tunnel marks the completion of excavation in all 14 tunnels of the project and brings Sikkim a step closer to its first railway connectivity."
    }
   },
   {
@@ -882,20 +739,20 @@
      "Gaziantep, Turkey",
      "Caracas, Venezuela",
      "Baku, Azerbaijan",
-     "Moscow, Russia"
+     "Tashkent, Uzbekistan"
     ],
-    "explain": "Ethan Vaz and B. Savitha Shri won their respective titles at the championship in Caracas, Venezuela."
+    "explain": "Ethan Vaz and B. Savitha Shri won their respective categories at the World Junior Under-20 Chess Championship in Caracas, Venezuela."
    },
    "evidence": "India’s Ethan Vaz clinched the championship title in the Open category, while B. Savitha Shri emerged victorious in the Girls section at the World Junior Under-20 Chess Championship in Caracas, Venezuela.",
    "hi": {
-    "q": "विश्व जूनियर अंडर-20 शतरंज चैंपियनशिप कहाँ आयोजित की गई थी जहाँ भारतीय खिलाड़ियों ने दोनों खिताब जीते?",
+    "q": "विश्व जूनियर अंडर-20 शतरंज चैंपियनशिप कहाँ आयोजित की गई थी जहाँ भारतीय खिलाड़ियों ने दोनों वर्ग जीते?",
     "options": [
      "गाज़ियांटेप, तुर्की",
      "काराकास, वेनेजुएला",
      "बाकू, अज़रबैजान",
-     "मॉस्को, रूस"
+     "ताशकंद, उज्बेकिस्तान"
     ],
-    "explain": "इथन वाज़ और बी. सविता श्री ने वेनेजुएला के काराकास में आयोजित चैंपियनशिप में अपने-अपने खिताब जीते।"
+    "explain": "India’s Ethan Vaz clinched the championship title in the Open category, while B. Savitha Shri emerged victorious in the Girls section at the World Junior Under-20 Chess Championship in Caracas, Venezuela."
    }
   },
   {
@@ -904,27 +761,108 @@
    "answer": 2,
    "difficulty": "easy",
    "en": {
-    "q": "Where is the headquarters-cum-main campus of the newly notified Jammu and Kashmir National Law University located?",
+    "q": "Where is the main campus of the newly notified Jammu and Kashmir National Law University located?",
     "options": [
-     "Srinagar",
      "Jammu",
+     "Srinagar",
      "Budgam",
      "Anantnag"
     ],
-    "explain": "The university's headquarters and main campus are established in Budgam, with a satellite campus in Jammu."
+    "explain": "The Jammu and Kashmir Government notified the university with its headquarters-cum-main campus at Budgam."
    },
    "evidence": "The Jammu and Kashmir Government has notified the establishment of the Jammu and Kashmir National Law University, with its headquarters-cum-main campus at Budgam and a satellite campus at Jammu.",
    "hi": {
-    "q": "नव-अधिग्रहित जम्मू-कश्मीर नेशनल लॉ यूनिवर्सिटी का मुख्यालय सह मुख्य परिसर कहाँ स्थित है?",
+    "q": "नव-अधिसूचित जम्मू-कश्मीर राष्ट्रीय विधि विश्वविद्यालय का मुख्य परिसर कहाँ स्थित है?",
     "options": [
-     "्रीनगर",
      "जम्मू",
+     "श्रीनगर",
      "बडगाम",
      "अनंतनाग"
     ],
-    "explain": "विश्वविद्यालय का मुख्यालय और मुख्य परिसर बडगाम में स्थापित किया गया है, और इसका उप-परिसर जम्मू में है।"
+    "explain": "जम्मू-कश्मीर सरकार ने बडगाम में मुख्यालय सह मुख्य परिसर के साथ विश्वविद्यालय की स्थापना की अधिसूचना जारी की है।"
+   }
+  },
+  {
+   "id": "air-bab2281c32a7-q1",
+   "item": "air-bab2281c32a7",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which year was the Sanchi Stupa included in the UNESCO World Heritage List?",
+    "options": [
+     "1952",
+     "1989",
+     "2001",
+     "1947"
+    ],
+    "explain": "The 2,300-year-old Sanchi Stupa was included in the UNESCO World Heritage List in 1989."
+   },
+   "evidence": "It was included in the UNESCO World Heritage List in 1989.",
+   "hi": {
+    "q": "सांची स्तूप को किस वर्ष यूनेस्को की विश्व धरोहर सूची में शामिल किया गया था?",
+    "options": [
+     "1952",
+     "1989",
+     "2001",
+     "1947"
+    ],
+    "explain": "सांची स्तूप को 1989 में यूनेस्को की विश्व धरोहर सूची में शामिल किया गया था।"
+   }
+  },
+  {
+   "id": "air-26384f83f1ad-q1",
+   "item": "air-26384f83f1ad",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "What is the target age group for adolescent girls and young women under the NAVYA 2.0 initiative?",
+    "options": [
+     "12 to 18 years",
+     "16 to 25 years",
+     "18 to 30 years",
+     "21 to 35 years"
+    ],
+    "explain": "Under the second phase of Navya, skill training is provided to adolescent girls and young women aged between 16 and 25 years."
+   },
+   "evidence": "...skill training will be provided to adolescent girls and young women aged between 16 and 25 years across 100 districts in 24 States and Union Territories.",
+   "hi": {
+    "q": "नव्या 2.0 पहल के तहत किशोरियों और युवतियों के लिए लक्षित आयु वर्ग क्या है?",
+    "options": [
+     "12 से 18 वर्ष",
+     "16 से 25 वर्ष",
+     "18 से 30 वर्ष",
+     "21 से 35 वर्ष"
+    ],
+    "explain": "नव्या के दूसरे चरण के तहत 16 से 25 वर्ष की आयु की किशोरियों और युवतियों को कौशल प्रशिक्षण प्रदान किया जाता है।"
+   }
+  },
+  {
+   "id": "wiki-af8f94b78480-q1",
+   "item": "wiki-af8f94b78480",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which team did Palmeiras defeat to win their fourth Copa Libertadores title?",
+    "options": [
+     "Estudiantes de La Plata",
+     "Flamengo",
+     "Boca Juniors",
+     "River Plate"
+    ],
+    "explain": "Palmeiras defeated the Argentine team Estudiantes de La Plata 1–0 to win the title."
+   },
+   "evidence": "In association football , Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo , the most successful Brazilian clubs in the continental competition.",
+   "hi": {
+    "q": "पालमीरास ने अपना चौथा कोपा लिबर्टाडोरेस खिताब जीतने के लिए किस टीम को हराया?",
+    "options": [
+     "इस्टुडिएन्ट्स डी ला प्लाटा",
+     "फ्लामेंगो",
+     "बोका जूनियर",
+     "रिवर प्लेट"
+    ],
+    "explain": "पालमीरास ने खिताब जीतने के लिए अर्जेंटीना की टीम इस्टुडिएन्ट्स डी ला प्लाटा को 1-0 से हराया।"
    }
   }
  ],
- "generated_at": "2026-11-29T19:32:24+00:00"
+ "generated_at": "2026-11-29T19:39:30+00:00"
 }
