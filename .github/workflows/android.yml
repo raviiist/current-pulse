@@ -53,6 +53,22 @@ jobs:
           for f in app/build/outputs/apk/release/*.apk; do [ -f "$f" ] && cp "$f" "../out/CurrentPulse-v$V-release.apk"; done
           for f in app/build/outputs/bundle/release/*.aab; do [ -f "$f" ] && cp "$f" "../out/CurrentPulse-v$V.aab"; done
           ls -la ../out
+      - name: Owner edition (full access, for the developer only) — stored encrypted, never as an artifact
+        if: success()
+        env:
+          CP_SIGNING_PASSWORD: ${{ secrets.CP_SIGNING_PASSWORD }}
+        shell: bash
+        run: |
+          export PASS=$(printf %s "$CP_SIGNING_PASSWORD" | tr -d ' \r\n')
+          [ -n "$PASS" ] || { echo "no signing secret - owner edition skipped"; exit 0; }
+          ./gradlew --no-daemon assembleRelease -Pcp.owner=true \
+            -Pcp.storeFile="$RUNNER_TEMP/upload.jks" -Pcp.storePassword="$PASS" \
+            -Pcp.keyAlias=currentpulse -Pcp.keyPassword="$PASS" 2>&1 | tail -5
+          V=$(grep -m1 'versionName' app/build.gradle.kts | sed 's/.*"\(.*\)".*/\1/')
+          mkdir -p ../owner
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in app/build/outputs/apk/release/app-release.apk \
+            -out "../owner/CurrentPulse-v$V-owner.apk.enc" -pass env:PASS
+          ls -la ../owner
       - uses: actions/upload-artifact@v4
         with:
           name: CurrentPulse-builds
@@ -64,3 +80,8 @@ jobs:
         env:
           JOB_STATUS: ${{ job.status }}
         run: bash .github/save-log.sh android build.log
+      - name: Keep encrypted owner edition (branch ci-logs, folder owner/)
+        if: success()
+        working-directory: .
+        run: '[ -d owner ] && bash .github/save-shots.sh owner owner || true'
+

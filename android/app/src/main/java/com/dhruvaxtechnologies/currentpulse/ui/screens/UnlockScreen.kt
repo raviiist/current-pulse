@@ -60,7 +60,7 @@ fun UnlockScreen(app: CurrentPulseApp, nav: NavController) {
 
     Page("Current Pulse full version", nav) { pad ->
         Column(Modifier.padding(pad).verticalScroll(rememberScrollState()).padding(20.dp)) {
-            if (unlocked) {
+            if (unlocked || com.dhruvaxtechnologies.currentpulse.BuildConfig.OWNER) {
                 Icon(Icons.Outlined.CheckCircle, null, Modifier.size(48.dp), tint = Ok)
                 Text("Full version unlocked", style = MaterialTheme.typography.titleLarge)
                 Text("Thank you for supporting Current Pulse. Best of luck for your exams!", color = MaterialTheme.colorScheme.onSurfaceVariant)

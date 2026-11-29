@@ -108,6 +108,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
                 Column(Modifier.weight(1f)) {
                     Text("Full version", style = MaterialTheme.typography.titleMedium)
                     Text(when {
+                        BuildConfig.OWNER -> "Owner edition — everything unlocked"
                         unlocked -> "Unlocked — thank you!"
                         app.billing.trialActive -> "Free trial: ${app.billing.trialDaysLeft()} days left"
                         else -> "Trial over · today's news stays free"

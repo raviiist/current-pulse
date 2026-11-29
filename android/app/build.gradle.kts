@@ -25,6 +25,10 @@ android {
         versionName = "1.2"
 
         buildConfigField("String", "FEED_BASE_URL", cfgStr("FEED_BASE_URL"))
+        // Owner edition (only for Ravi, never published): full access, no trial. Built with -Pcp.owner=true.
+        val owner = (project.findProperty("cp.owner") as String?) == "true"
+        buildConfigField("boolean", "OWNER", owner.toString())
+        if (owner) versionNameSuffix = "-owner"
         buildConfigField("String", "ADMIN_EMAIL", cfgStr("ADMIN_EMAIL"))
         buildConfigField("String", "FIREBASE_PROJECT_ID", cfgStr("FIREBASE_PROJECT_ID"))
         buildConfigField("String", "FIREBASE_APP_ID", cfgStr("FIREBASE_APP_ID"))

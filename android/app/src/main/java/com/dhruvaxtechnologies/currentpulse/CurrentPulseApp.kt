@@ -66,7 +66,7 @@ class CurrentPulseApp : Application(), SingletonImageLoader.Factory {
         .build()
 
     /** Trial running, app bought, or the developer signed in. Today's news is always free. */
-    fun fullAccess(): Boolean = billing.unlocked.value || billing.trialActive || admin.isAdmin()
+    fun fullAccess(): Boolean = BuildConfig.OWNER || billing.unlocked.value || billing.trialActive || admin.isAdmin()
 
     @OptIn(FlowPreview::class)
     override fun onCreate() {
