@@ -3,18 +3,597 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "air-eb096502eddb",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways",
+    "defence"
+   ],
+   "importance": 0.98,
+   "tags": [
+    "Hockey",
+    "Women's Asian Champions Trophy",
+    "India",
+    "Bhopal"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "India defeats China to win Women's Asian Champions Trophy fourth time",
+    "bullets": [
+     "Defending champions India defeated China 3-1 in the final held in Bhopal to win the Women's Asian Champions Trophy for the fourth time.",
+     "China led 1-0 at half-time after Chen Yujun scored in the second quarter following a goalless first quarter.",
+     "India made a strong comeback in the third quarter with two goals from Deepika and one goal from Ishika.",
+     "Deepika was named Player of the Match, and India became the most successful team in the tournament's history."
+    ],
+    "angle": "Important for current affairs and sports questions in competitive exams under the General Studies category.",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "India"
+     },
+     {
+      "k": "Venue",
+      "v": "Bhopal"
+     },
+     {
+      "k": "Top Scorers",
+      "v": "Deepika (2), Ishika (1)"
+     }
+    ],
+    "context": [
+     "India entered the tournament as the defending champions.",
+     "Before this edition, India and South Korea shared the record with three titles each.",
+     "With this fourth title win, India moved ahead of South Korea to become the most successful team in the tournament's history."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने चीन को हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीती",
+    "bullets": [
+     "डिफेंडिंग चैंपियन भारत ने भोपाल में खेले गए फाइनल में चीन को 3-1 से हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीत ली।",
+     "पहले क्वार्टर में कोई गोल नहीं होने के बाद, चीन की चेन युजुन ने दूसरे क्वार्टर में गोल करके अपनी टीम को हाफ-टाइम तक 1-0 की बढ़त दिलाई।",
+     "भारत ने तीसरे क्वार्टर में शानदार वापसी की, जिसमें दीपिका ने दो और इशिका ने एक गोल किया।",
+     "दीपिका को प्लेयर ऑफ़ द मैच चुना गया और इस जीत के साथ भारत टूर्नामेंट के इतिहास की सबसे सफल टीम बन गया।"
+    ],
+    "angle": "प्रतियोगिता परीक्षाओं में खेल और करेंट अफेयर्स के तहत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "भारत"
+     },
+     {
+      "k": "स्थान",
+      "v": "भोपाल"
+     },
+     {
+      "k": "गोल करने वाले खिलाड़ी",
+      "v": "दीपिका (2), इशिका (1)"
+     }
+    ],
+    "context": [
+     "भारत इस टूर्नामेंट में डिफेंडिंग चैंपियन के रूप में उतरा था।",
+     "इस संस्करण से पहले भारत और दक्षिण कोरिया दोनों के पास तीन-तीन खिताब थे।",
+     "इस जीत के साथ भारत दक्षिण कोरिया को पीछे छोड़कर टूर्नामेंट के इतिहास की सबसे सफल टीम बन गया है।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "air-9682569e5b38",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.96,
+   "tags": [
+    "IORA",
+    "India",
+    "Delhi Communique 2026",
+    "Indian Ocean"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-announces-500000-grant-for-indian-ocean-rim-association-institutions-capacity-building-adopts-delhi-communique-2026-for-peaceful-and-stable-indian-ocean/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "India announces $500,000 grant for IORA capacity-building at New Delhi meeting",
+    "bullets": [
+     "The 25th Meeting of the Council of Ministers of the Indian Ocean Rim Association (IORA) was held in New Delhi, chaired by Dr S. Jaishankar.",
+     "India announced a 500 thousand dollar grant for institutional and financial capacity-building within the Association.",
+     "The Council endorsed India's proposals to set up an IORA Digital Innovation Hub in Goa and an IORA Centre of Excellence in Maritime Law in Gujarat.",
+     "The meeting concluded with the adoption of the Delhi Communiqué 2026 for a peaceful, stable, and prosperous Indian Ocean."
+    ],
+    "angle": "Important for International Relations and Indian foreign policy under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Grant Amount",
+      "v": "$500,000"
+     },
+     {
+      "k": "Meeting Chairperson",
+      "v": "Dr S. Jaishankar"
+     },
+     {
+      "k": "Adopted Document",
+      "v": "Delhi Communiqué 2026"
+     }
+    ],
+    "context": [
+     "The Indian Ocean Rim Association (IORA) is an inter-governmental organisation aimed at strengthening regional cooperation and sustainable development in the Indian Ocean region.",
+     "The 25th Meeting of the Council of Ministers brought together member states, dialogue partners, and observers to deliberate on regional developments and future action plans."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने नई दिल्ली बैठक में IORA क्षमता-निर्माण के लिए 500,000 डॉलर के अनुदान की घोषणा की",
+    "bullets": [
+     "इंडियन ओशन रिम एसोसिएशन (IORA) की मंत्रिपरिषद की 25वीं बैठक नई दिल्ली में आयोजित की गई, जिसकी अध्यक्षता डॉ. एस. जयशंकर ने की।",
+     "भारत ने एसोसिएशन के संस्थागत और वित्तीय क्षमता-निर्माण के लिए 5 लाख डॉलर के अनुदान की घोषणा की।",
+     "परिषद ने गोवा में IORA डिजिटल इनोवेशन हब और गुजरात में समुद्री कानून पर IORA उत्कृष्टता केंद्र स्थापित करने के भारत के प्रस्तावों का समर्थन किया।",
+     "बैठक का समापन एक शांत, स्थिर और समृद्ध हिंद महासागर के लिए 'दिल्ली कम्युनिस्ट 2026' को अपनाने के साथ हुआ।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II के तहत अंतर्राष्ट्रीय संबंध और भारतीय विदेश नीति के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अनुदान राशि",
+      "v": "$500,000"
+     },
+     {
+      "k": "बैठक के अध्यक्ष",
+      "v": "डॉ. एस. जयशंकर"
+     },
+     {
+      "k": "अपनाया गया दस्तावेज़",
+      "v": "दिल्ली कम्युनिक्वे 2026"
+     }
+    ],
+    "context": [
+     "इंडियन ओशन रिम एसोसिएशन (IORA) हिंद महासागर क्षेत्र में क्षेत्रीय सहयोग और सतत विकास को मजबूत करने के लिए एक अंतर-सरकारी संगठन है।",
+     "मंत्रिपरिषद की 25वीं बैठक में क्षेत्रीय विकास और भविष्य की कार्य योजनाओं पर विचार-विमर्श करने के लिए सदस्य देश, संवाद भागीदार और पर्यवेक्षक शामिल हुए।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "air-418480196232",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Chess",
+    "World Junior Chess Championshi",
+    "Ethan Vaz",
+    "B. Savitha Shri"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "Ethan Vaz and B. Savitha Shri win World U20 Chess Championship titles",
+    "bullets": [
+     "India's Ethan Vaz won the Open category title at the World Junior Under-20 Chess Championship in Caracas, Venezuela.",
+     "B. Savitha Shri emerged victorious in the Girls section, remaining unbeaten with 9.5 points.",
+     "This marks the first time since 2008 that India has won both open and girls' categories at the World Juniors.",
+     "Ethan Vaz finished with 9 points from 11 rounds, while Savitha Shri drew three games between rounds 8 and 10."
+    ],
+    "angle": "Important for national and international sports achievements in competitive exams.",
+    "facts": [
+     {
+      "k": "Open Category Winner",
+      "v": "Ethan Vaz"
+     },
+     {
+      "k": "Girls Section Winner",
+      "v": "B. Savitha Shri"
+     },
+     {
+      "k": "Venue",
+      "v": "Caracas, Venezuela"
+     }
+    ],
+    "context": [
+     "The last time India won both the open and girls' categories at the World Juniors was in 2008 in Gaziantep, Turkey, through Abhijeet Gupta and Harika Dronavalli.",
+     "Ethan Vaz is 15 years old and secured 9 points from 11 rounds to claim the open title."
+    ]
+   },
+   "hi": {
+    "title": "इथन वाज़ और बी. सविता श्री ने विश्व U20 शतरंज चैंपियनशिप के खिताब जीते",
+    "bullets": [
+     "भारत के इथन वाज़ ने वेनेजुएला के काराकास में आयोजित विश्व जूनियर अंडर-20 शतरंज चैंपियनशिप में ओपन वर्ग का खिताब जीता।",
+     "बालिका वर्ग में बी. सविता श्री विजयी रहीं, जिन्होंने 9.5 अंकों के साथ पूरे टूर्नामेंट में कोई मैच नहीं गंवाया।",
+     "वर्ष 2008 के बाद यह पहला मौका है जब भारत ने विश्व जूनियर चैंपियनशिप में ओपन और बालिका दोनों वर्ग जीते हैं।",
+     "15 वर्षीय इथन वाज़ ने 11 राउंड में 9 अंक हासिल किए, जबकि सविता श्री ने राउंड 8 और 10 के बीच तीन मैच ड्रॉ खेले।"
+    ],
+    "angle": "प्रतियोगिता परीक्षाओं में खेल और राष्ट्रीय उपलब्धियों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "ओपन वर्ग विजेता",
+      "v": "इथन वाज़"
+     },
+     {
+      "k": "बालिका वर्ग विजेता",
+      "v": "बी. सविता श्री"
+     },
+     {
+      "k": "स्थान",
+      "v": "काराकास, वेनेजुएला"
+     }
+    ],
+    "context": [
+     "इससे पहले 2008 में तुर्की के गाज़ियांटेप में अभिजीत गुप्ता और हरिका द्रोणावल्ली ने विश्व जूनियर में भारत के लिए दोनों वर्ग जीते थे।",
+     "15 वर्षीय इथन वाज़ ने इस प्रतियोगिता में शानदार प्रदर्शन करते हुए ओपन वर्ग का खिताब हासिल किया।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "air-ce8129895825",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "Jammu and Kashmir",
+    "National Law University",
+    "Budgam",
+    "Higher Education"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/jk-government-notifies-establishment-of-national-law-university-with-main-campus-in-budgam/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "J&K Government notifies establishment of National Law University in Budgam",
+    "bullets": [
+     "The Jammu and Kashmir Government notified the establishment of the Jammu and Kashmir National Law University, coming into force on November 30, 2026.",
+     "The main campus and headquarters will be located in Budgam, with an additional satellite campus in Jammu.",
+     "The initiative fulfils a commitment made by Chief Minister Omar Abdullah in his maiden Budget Speech on March 7, 2025.",
+     "A budgetary allocation of 50 crore rupees was announced during the March 2025 budget speech to set up the university."
+    ],
+    "angle": "Important for state governance, legal education developments, and current affairs under General Studies Paper V (State-specific).",
+    "facts": [
+     {
+      "k": "Main Campus Location",
+      "v": "Budgam"
+     },
+     {
+      "k": "Satellite Campus",
+      "v": "Jammu"
+     },
+     {
+      "k": "Budget Allocation",
+      "v": "50 crore rupees"
+     }
+    ],
+    "context": [
+     "Chief Minister Omar Abdullah announced the plan for setting up the National Law University during his maiden Budget Speech on March 7, 2025.",
+     "The university aims to serve as a centre of excellence in legal education, research, and professional training in Jammu and Kashmir."
+    ]
+   },
+   "hi": {
+    "title": "जम्मू-कश्मीर सरकार ने बडगाम में नेशनल लॉ यूनिवर्सिटी की स्थापना की अधिसूचना जारी की",
+    "bullets": [
+     "जम्मू-कश्मीर सरकार ने जम्मू-कश्मीर नेशनल लॉ यूनिवर्सिटी की स्थापना की अधिसूचना जारी कर दी है, जो 30 नवंबर 2026 से लागू होगी।",
+     "विश्वविद्यालय का मुख्य परिसर और मुख्यालय बडगाम में होगा, जबकि इसका एक उप-परिसर (सैटेलाइट कैंपस) जम्मू में होगा।",
+     "यह पहल मुख्यमंत्री उमर अब्दुल्ला द्वारा 7 मार्च 2025 को अपने पहले बजट भाषण में की गई एक प्रमुख प्रतिबद्धता को पूरा करती है।",
+     "बजट भाषण के दौरान इस विश्वविद्यालय की स्थापना के लिए 50 करोड़ रुपये के बजटीय आवंटन की घोषणा की गई थी।"
+    ],
+    "angle": "राज्य प्रशासन और उच्च शिक्षा से संबंधित करेंट अफेयर्स के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मुख्य परिसर का स्थान",
+      "v": "बडगाम"
+     },
+     {
+      "k": "सैटेलाइट कैंपस",
+      "v": "जम्मू"
+     },
+     {
+      "k": "बजट आवंटन",
+      "v": "50 करोड़ रुपये"
+     }
+    ],
+    "context": [
+     "मुख्यमंत्री उमर अब्दुल्ला ने 7 मार्च 2025 को अपने पहले बजट भाषण के दौरान जम्मू-कश्मीर में एक नेशनल लॉ यूनिवर्सिटी स्थापित करने की घोषणा की थी।",
+     "इस विश्वविद्यालय का उद्देश्य कानूनी शिक्षा, अनुसंधान और व्यावसायिक प्रशिक्षण में उत्कृष्टता का केंद्र बनना है।"
+    ]
+   },
+   "checks": []
+  },
+  {
+   "id": "air-aa4a51bba132",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "Sivok-Rangpo",
+    "Sikkim",
+    "Indian Railways",
+    "Tunnel 10"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/completion-of-excavation-work-in-tunnel-10-brings-sikkim-closer-to-first-rail-connectivity/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "Sivok-Rangpo Rail Project: Excavation of All 14 Tunnels Completed",
+    "bullets": [
+     "Indian Railways completed excavation work in Tunnel Number 10, the longest of the 14 tunnels in the Sivok-Rangpo New Line Project.",
+     "This breakthrough marks the completion of excavation in all 14 tunnels, bringing Sikkim closer to its first railway connectivity.",
+     "The 45-km broad gauge project passes through West Bengal and Sikkim, connecting Sivok to the national railway network at New Jalpaiguri-Alipurduar.",
+     "The new rail link will facilitate the movement of essential goods, improve market access for businesses, and boost tourism in Sikkim."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper III: Infrastructure, Transport and Economic Development).",
+    "facts": [
+     {
+      "k": "Project Name",
+      "v": "Sivok-Rangpo New Line Railway Project"
+     },
+     {
+      "k": "Total Tunnels",
+      "v": "14 tunnels"
+     },
+     {
+      "k": "Project Length",
+      "v": "45 kilometres"
+     }
+    ],
+    "context": [
+     "Sikkim has historically lacked direct railway connectivity, depending primarily on roadways like NH 10 for transit and supply lines.",
+     "The Sivok-Rangpo railway project was undertaken to integrate Sikkim into India's broad-gauge national railway network.",
+     "The route traverses difficult hilly terrain across Darjeeling, Kalimpong, and Pakyong districts, requiring extensive tunneling works.",
+     "Indian Railways planned the project to enhance logistical efficiency, local commerce, and tourism in the Himalayan state."
+    ]
+   },
+   "hi": {
+    "title": "सिवोक-रंगपो रेल परियोजना: सभी 14 सुरंगों का उत्खनन कार्य पूरा",
+    "bullets": [
+     "भारतीय रेलवे ने सिवोक-रंगपो नई लाइन परियोजना में सुरंग नंबर 10 का उत्खनन कार्य पूरा करके एक बड़ी सफलता हासिल की है।",
+     "यह सफलता परियोजना की सभी 14 सुरंगों के उत्खनन को पूरा करती है, जिससे सिक्किम अपनी पहली रेलवे कनेक्टिविटी के करीब आ गया है।",
+     "45 किमी लंबी ब्रॉड गेज परियोजना पश्चिम बंगाल और सिक्किम से गुजरती है, जो सिवोक को राष्ट्रीय रेलवे नेटवर्क से जोड़ती है।",
+     "यह नया रेल लिंक आवश्यक वस्तुओं की आवाजाही को सुगम बनाएगा, व्यापार को बढ़ावा देगा और सिक्किम में पर्यटन को गति देगा।"
+    ],
+    "angle": "संघ लोक सेवा आयोग की प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्न पत्र III: बुनियादी ढांचा और परिवहन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परियोजना का नाम",
+      "v": "सिवोक-रंगपो नई लाइन रेलवे परियोजना"
+     },
+     {
+      "k": "कुल सुरंगे",
+      "v": "14 सुरंगें"
+     },
+     {
+      "k": "परियोजना की लंबाई",
+      "v": "45 किलोमीटर"
+     }
+    ],
+    "context": [
+     "सिक्किम में ऐतिहासिक रूप से सीधी रेलवे कनेक्टिविटी का अभाव रहा है, और यह मुख्य रूप से सड़क मार्ग पर निर्भर रहा है।",
+     "सिक्किम को भारत के ब्रॉड-गेज राष्ट्रीय रेलवे नेटवर्क से जोड़ने के लिए सिवोक-Rangpo रेलवे परियोजना शुरू की गई थी।",
+     "यह मार्ग दार्जिलिंग, कलिम्पोंग और पाक्योंग जिलों के कठिन पहाड़ी इलाकों से गुजरता है, जिसके लिए व्यापक सुरंग निर्माण की आवश्यकता थी।",
+     "भारतीय रेलवे ने इस परियोजना को हिमालयी राज्य में रसद दक्षता, स्थानीय वाणिज्य और पर्यटन को बढ़ाने के लिए योजनाबद्ध किया था।"
+    ]
+   },
+   "checks": [
+    "unknown category 'infrastructure' (set to 'polity')",
+    "question 1 dropped: answer index missing",
+    "question 2 dropped: answer index missing"
+   ]
+  },
+  {
+   "id": "air-ed7179b41853",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.81,
+   "tags": [
+    "Supreme Court",
+    "Thiruparankundram",
+    "Karthigai Deepam",
+    "Tamil Nadu"
+   ],
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/victory-to-lord-murugan-pm-modi-after-sc-orders-lamp-lighting-at-deepathoon-again-on-thiruparankundram-hill/",
+    "published": "2026-11-29"
+   },
+   "en": {
+    "title": "Supreme Court Orders Lamp Lighting at Thiruparankundram Hill",
+    "bullets": [
+     "The Supreme Court ordered the lighting of the ceremonial Karthigai Deepam lamp at the Deepathoon pillar on Thiruparankundram hill in Madurai.",
+     "A bench of Justices Aravind Kumar and Vipul M Pancholi issued contempt notices to the Tamil Nadu Chief Secretary, DGP, and Madurai collector.",
+     "The Apex Court also suspended the board of trustees of the Arulmigu Subramaniaswamy temple over non-compliance with its orders.",
+     "The Tamil Nadu Chief Secretary was directed to appear personally and file an affidavit detailing communications regarding the issue."
+    ],
+    "angle": "Important for UPSC Polity and Governance (Judicial oversight, executive compliance, and contempt of court).",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Thiruparankundram hill, Madurai"
+     },
+     {
+      "k": "Judicial Bench",
+      "v": "Justices Aravind Kumar and Vipul M Pancholi"
+     },
+     {
+      "k": "Temple Affected",
+      "v": "Arulmigu Subramaniaswamy temple"
+     }
+    ],
+    "context": [
+     "Disputes regarding religious rituals and the lighting of the Karthigai Deepam on Thiruparankundram hill led to legal petitions in courts.",
+     "The Supreme Court had previously issued orders regarding the conduct of the Karthigai Deepam ceremony at the site.",
+     "Allegations of wilful non-compliance and violation of these judicial directives by state executive authorities triggered contempt proceedings.",
+     "The Supreme Court stepped in to enforce its directives, suspending local temple management bodies and summoning top state bureaucrats."
+    ]
+   },
+   "hi": {
+    "title": "सुप्रीम कोर्ट ने तिरुपतिपरंकुंड्रम पहाड़ी पर दीप प्रज्ज्वलन का आदेश दिया",
+    "bullets": [
+     "सुप्रीम कोर्ट ने मदुरै के तिरुपतिपरंकुंड्रम पहाड़ी पर दीपथून स्तंभ पर पारंपरिक कार्तिकीय दीपम प्रज्वलित करने का आदेश दिया।",
+     "न्यायमूर्ति अरविंद कुमार और न्यायमूर्ति विपुल एम पंचोली की पीठ ने तमिलनाडु के मुख्य सचिव, डीजीपी और मदुरै कलेक्टर को अवमानना नोटिस जारी किया।",
+     "शीर्ष अदालत ने अपने आदेशों की अवहेलना करने पर अरुलमिगु सुब्रह्मण्यस्वामी मंदिर के न्यासी बोर्ड को भी निलंबित कर दिया।",
+     "तमिलनाडु के मुख्य सचिव को व्यक्तिगत रूप से पेश होने और अधिकारियों के बीच आदान-प्रदान किए गए संचार का विवरण देने वाला हलफनामा दायर करने का निर्देश दिया गया।"
+    ],
+    "angle": "संघ लोक सेवा आयोग की राजव्यवस्था और शासन (न्यायिक समीक्षा, कार्यकारी अनुपालन और अदालत की अवमानना) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "थिरुपरांकुंड्रम पहाड़ी, मदुरै"
+     },
+     {
+      "k": "न्यायिक पीठ",
+      "v": "न्यायमूर्ति अरविंद कुमार और न्यायमूर्ति विपुल एम पंचोली"
+     },
+     {
+      "k": "प्रभावित मंदिर",
+      "v": "अरुलमिगु सुब्रमण्यस्वामी मंदिर"
+     }
+    ],
+    "context": [
+     "थिरुपरांकुंड्रम पहाड़ी पर धार्मिक अनुष्ठानों और कार्तिकीय दीपम जलाने को लेकर अदालतों में कानूनी याचिकाएं दायर की गईं।",
+     "सुप्रीम कोर्ट ने पहले भी इस स्थल पर कार्तिकीय दीपम समारोह के संचालन के संबंध में आदेश जारी किए थे।",
+     "राज्य के कार्यकारी अधिकारियों द्वारा इन न्यायिक निर्देशों के जानबूझकर पालन न करने और उल्लंघन के आरोपों के कारण अवमानना की कार्यवाही शुरू हुई।",
+     "सुप्रीम कोर्ट ने अपने निर्देशों को लागू करने के लिए हस्तक्षेप किया, स्थानीय मंदिर प्रबंधन निकायों को निलंबित किया और शीर्ष राज्य नौकरशाहों को तलब किया।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing",
+    "question 2 dropped: answer index missing"
+   ]
+  },
+  {
+   "id": "wiki-af8f94b78480",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "Palmeiras",
+    "Copa Libertadores",
+    "Football",
+    "Estudiantes"
+   ],
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "published": "2026-11-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Palmeiras Wins Fourth Copa Libertadores Football Title",
+    "bullets": [
+     "Brazilian football team Palmeiras defeated Argentina's Estudiantes de La Plata 1–0 to win the Copa Libertadores.",
+     "This victory marks Palmeiras's fourth Copa Libertadores title in the continental competition.",
+     "With this win, Palmeiras joins Flamengo as the most successful Brazilian club in the tournament."
+    ],
+    "angle": "Relevant for general awareness and sports updates in competitive exams.",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "Palmeiras (Brazil)"
+     },
+     {
+      "k": "Runner-up",
+      "v": "Estudiantes de La Plata (Argentina)"
+     },
+     {
+      "k": "Titles Won",
+      "v": "4 titles"
+     }
+    ],
+    "context": [
+     "The Copa Libertadores is the premier club football competition organized by CONMEBOL in South America.",
+     "Brazilian and Argentine clubs have traditionally dominated the continental tournament.",
+     "Palmeiras has built a strong legacy in South American football with multiple prior championship titles.",
+     "The rivalry between Brazilian and Argentine football powerhouses adds high competitive stakes to the final matches."
+    ]
+   },
+   "hi": {
+    "title": "पालमेरास ने जीता चौथा कोपा लिबर्टाडोरेस फुटबॉल खिताब",
+    "bullets": [
+     "ब्राजीलियाई फुटबॉल टीम पाल्मेरास ने अर्जेंटीना की टीम एस्टुडििएंट्स डी ला प्लाटा को 1-0 से हराकर कोपा लिबर्टाडोरेस जीता।",
+     "यह जीत महाद्वीपीय प्रतियोगिता में पाल्मेरास का चौथा कोपा लिबर्टाडोरेस खिताब है।",
+     "इस जीत के साथ, पाल्मेरास, फलामेंगो के साथ टूर्नामेंट में सबसे सफल ब्राजीलियाई क्लब बन गया है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में सामान्य ज्ञान और खेल खंड के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "पालमेरास (ब्राजील)"
+     },
+     {
+      "k": "उपविजेता",
+      "v": "एस्टुडिएंट्स डी ला प्लाटा (अर्जेंटीना)"
+     },
+     {
+      "k": "जीते गए खिताब",
+      "v": "4 खिताब"
+     }
+    ],
+    "context": [
+     "कोपा लिबर्टाडोरेस दक्षिण अमेरिका में CONMEBOL द्वारा आयोजित प्रमुख क्लब फुटबॉल प्रतियोगिता है।",
+     "पारंपरिक रूप से ब्राजीलियाई और अर्जेंटीना के क्लबों ने इस महाद्वीपीय टूर्नामेंट में दबदबा बनाया है।",
+     "पालमेरास ने दक्षिण अमेरिकी फुटबॉल में कई पूर्व चैंपियनशिप खिताबों के साथ एक मजबूत विरासत बनाई है।",
+     "ब्राजील और अर्जेंटीना के फुटबॉल दिग्गजों के बीच की प्रतिद्वंद्विता फाइनल मैचों में उच्च प्रतिस्पर्धा जोड़ती है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/500px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Association_football"
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
+  },
+  {
    "id": "wiki-bac37433c03c",
    "category": "international",
    "exams": [
     "upsc",
     "state_psc",
-    "ssc",
-    "banking"
+    "ssc"
    ],
-   "importance": 0.85,
+   "importance": 0.78,
    "tags": [
     "Spain",
-    "election",
+    "Elections",
     "Congress of Deputies",
     "Senate"
    ],
@@ -25,130 +604,70 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Spain Holds Snap Election for Parliament",
+    "title": "Spain holds snap election for Congress and Senate members",
     "bullets": [
-     "Spaniards voted in a snap election to choose new members for the Congress of Deputies and the Senate.",
-     "The snap election triggered a national parliamentary renewal process.",
-     "Voters cast ballots to fill legislative seats in both chambers of the Spanish parliament."
+     "Spaniards voted in a snap election to elect new members of the Congress of Deputies and the Senate.",
+     "The snap election was called to renew the parliamentary representation in both legislative houses.",
+     "Citizens cast their ballots to choose lawmakers for Spain's bicameral parliament."
     ],
-    "angle": "This event is important for international affairs and global political developments relevant to world history and polity syllabi.",
+    "angle": "Important for International Relations and global political developments covered in General Studies Paper II.",
     "facts": [
      {
       "k": "Country",
       "v": "Spain"
      },
      {
-      "k": "Bodies elected",
+      "k": "Houses",
       "v": "Congress of Deputies and Senate"
      }
     ],
-    "context": []
+    "context": [
+     "Spain operates as a parliamentary democracy with a bicameral legislature consisting of the Congress of Deputies and the Senate.",
+     "Snap elections occur when a government calls an election ahead of the normal schedule, often due to political deadlock or a loss of majority."
+    ]
    },
    "hi": {
-    "title": "स्पेन में संसद के लिए हुआ समयपूर्व चुनाव",
+    "title": "स्पेन में कांग्रेस और सीनेट के सदस्यों के लिए समयपूर्व चुनाव",
     "bullets": [
-     "स्पेन के नागरिकों ने एक समयपूर्व चुनाव में कांग्रेस ऑफ डेप्युटीज और सीनेट के नए सदस्यों को चुनने के लिए मतदान किया।",
-     "इस समयपूर्व चुनाव के माध्यम से राष्ट्रीय संसदीय नवीनीकरण प्रक्रिया पूरी की गई।",
-     "मतदाताओं ने स्पेनिश संसद के दोनों सदनों की विधायी सीटों को भरने के लिए वोट डाले।"
+     "स्पेन के नागरिकों ने कांग्रेस ऑफ़ डिप्टीज़ और सीनेट के नए सदस्यों को चुनने के लिए समयपूर्व मतदान किया।",
+     "यह समयपूर्व चुनाव दोनों विधाई सदनों के संसदीय प्रतिनिधित्व को नवीनीकृत करने के लिए आयोजित किया गया था।",
+     "नागरिकों ने स्पेन की द्विसदनीय संसद के लिए कानून निर्माताओं का चयन करने के वास्ते अपने मत डाले।"
     ],
-    "angle": "यह घटना अंतर्राष्ट्रीय मामलों और वैश्विक राजनीतिक विकास से संबंधित है जो सिविल सेवा परीक्षा के लिए महत्वपूर्ण हो सकती है।",
+    "angle": "अंतर्राष्ट्रीय संबंध और वैश्विक राजनीतिक घटनाओं के दृष्टिकोण से महत्वपूर्ण।",
     "facts": [
      {
       "k": "देश",
       "v": "स्पेन"
      },
      {
-      "k": "निर्वाचित निकाय",
-      "v": "कांग्रेस ऑफ डेप्युटीज और सीनेट"
+      "k": "सदन",
+      "v": "कांग्रेस ऑफ़ डिप्टीज़ और सीनेट"
      }
     ],
-    "context": []
+    "context": [
+     "स्पेन एक संसदीय लोकतंत्र है जहाँ कांग्रेस ऑफ़ डिप्टीज़ और सीनेट से मिलकर बनी द्विसदनीय विधायिका है।",
+     "समयपूर्व चुनाव तब होते हैं जब सरकार सामान्य कार्यक्रम से पहले चुनाव कराती है।"
+    ]
    },
    "checks": [
-    "question 1 dropped: correct option 'Spain' not supported by the source text"
+    "question 1 dropped: answer index missing"
    ]
-  },
-  {
-   "id": "wiki-0f1a5435b22e",
-   "category": "international",
-   "exams": [
-    "upsc",
-    "state_psc"
-   ],
-   "importance": 0.8,
-   "tags": [
-    "Switzerland",
-    "ballot measures",
-    "fireworks",
-    "weapons export"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
-    "published": "2026-11-29",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Swiss Citizens Vote on Four Ballot Measures",
-    "bullets": [
-     "Swiss citizens voted on four ballot measures covering VAT, fireworks, married couples' taxes, and weapons export restrictions.",
-     "The firework initiative and the easement of export restrictions on weapons were accepted by voters.",
-     "Proposals to increase value-added tax for pensions and joint taxation for married couples were rejected."
-    ],
-    "angle": "This event is important for international current affairs and comparative constitutional governance studies.",
-    "facts": [
-     {
-      "k": "Accepted measures",
-      "v": "Firework initiative and weapon export easement"
-     },
-     {
-      "k": "Rejected measures",
-      "v": "VAT increase and married couples' joint taxation"
-     }
-    ],
-    "context": []
-   },
-   "hi": {
-    "title": "स्विस नागरिकों ने चार मतदान प्रस्तावों पर किया मतदान",
-    "bullets": [
-     "स्विस नागरिकों ने वैट, आतिशबाजी, विवाहित जोड़ों के करों और हथियार निर्यात प्रतिबंधों से जुड़े चार मतदान प्रस्तावों पर वोट डाला।",
-     "मतदाताओं द्वारा आतिशबाजी पहल और हथियारों पर निर्यात प्रतिबंधों में ढิล के प्रस्ताव को स्वीकार कर लिया गया।",
-     "पेंशन के लिए मूल्य वर्धित कर (वैट) में वृद्धि और विवाहित जोड़ों के लिए संयुक्त कराधान के प्रस्तावों को अस्वीकार कर दिया गया।"
-    ],
-    "angle": "यह घटना अंतर्राष्ट्रीय समसामिकी और तुलनात्मक संवैधानिक शासन अध्ययन के लिए महत्वपूर्ण है।",
-    "facts": [
-     {
-      "k": "स्वीकृत प्रस्ताव",
-      "v": "आतिशबाजी पहल और हथियार निर्यात में ढील"
-     },
-     {
-      "k": "अस्वीकृत प्रस्ताव",
-      "v": "वैट वृद्धि और विवाहित जोड़ों का संयुक्त कराधान"
-     }
-    ],
-    "context": []
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg/500px-Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg",
-    "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Ballot_measures"
-   },
-   "checks": []
   },
   {
    "id": "wiki-ab89185429b0",
    "category": "economy",
    "exams": [
     "upsc",
-    "banking",
-    "ssc"
+    "state_psc",
+    "ssc",
+    "banking"
    ],
-   "importance": 0.75,
+   "importance": 0.76,
    "tags": [
     "United Fidelity Bank",
-    "bank failure",
-    "OCC",
-    "United States"
+    "Bank Failure",
+    "United States",
+    "OCC"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -157,17 +676,17 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "United Fidelity Bank Shut Down by U.S. Regulators",
+    "title": "United Fidelity Bank of Indiana shut down by U.S. regulators",
     "bullets": [
      "United Fidelity Bank of Indiana was shut down by the Office of the Comptroller of the Currency.",
      "Regulators found that the bank was likely to default on its debts.",
-     "With about $5.9 billion in assets, it marks the largest U.S. bank failure since Republic First Bancorp in 2024."
+     "With around $5.9 billion in assets, it is the largest U.S. bank failure since Republic First Bancorp in 2024."
     ],
-    "angle": "This event is relevant for the economy section, particularly concerning global financial stability and banking regulations.",
+    "angle": "Important for Economy and Banking sector updates tested in General Studies Paper III.",
     "facts": [
      {
-      "k": "Bank affected",
-      "v": "United Fidelity Bank (Indiana)"
+      "k": "Bank",
+      "v": "United Fidelity Bank of Indiana"
      },
      {
       "k": "Regulator",
@@ -175,292 +694,59 @@
      },
      {
       "k": "Assets",
-      "v": "~$5.9 billion"
+      "v": "$5.9 billion"
      }
     ],
     "context": [
-     "Regulators found the bank was likely to default on its debts.",
-     "It is the largest bank failure in the U.S. since Republic First Bancorp's failure in 2024."
+     "Bank failures in the United States are handled by regulatory bodies like the Office of the Comptroller of the Currency when institutions face financial distress or insolvency.",
+     "Republic First Bancorp experienced a bank failure earlier in 2024 before this incident."
     ]
    },
    "hi": {
-    "title": "यूनाइटेड फिडेलिटी बैंक अमेरिकी नियामकों द्वारा बंद किया गया",
+    "title": "यूनाइटेड फिडेलिटी बैंक ऑफ इंडियाना अमेरिकी नियामकों द्वारा बंद किया गया",
     "bullets": [
-     "संयुक्त राज्य अमेरिका के इंडियाना स्थित यूनाइटेड फिडेलिटी बैंक को कॉट्रोलर ऑफ द करेंसी कार्यालय द्वारा बंद कर दिया गया।",
+     "यूनाइटेड फिडेलिटी बैंक ऑफ इंडियाना को ऑफिस ऑफ द कॉम्ट्रोलर ऑफ द करेंसी द्वारा बंद कर दिया गया।",
      "नियामकों ने पाया कि बैंक अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था।",
-     "लगभग 5.9 बिलियन डॉलर की संपत्ति के साथ, यह 2024 में रिपब्लिक फर्स्ट बैंकोर्प के बाद अमेरिका में सबसे बड़ा बैंक पतन है।"
+     "लगभग 5.9 बिलियन डॉलर की संपत्ति के साथ, यह 2024 में रिपब्लिक फर्स्ट बैन्कोर्प के बाद से अमेरिका की सबसे बड़ी बैंक विफलता है।"
     ],
-    "angle": "यह घटना अर्थव्यवस्था खंड के अंतर्गत वैश्विक वित्तीय स्थिरता और बैंकिंग नियमों के अध्ययन के लिए महत्वपूर्ण है।",
+    "angle": "सामान्य अध्ययन पेपर III में परीक्षण किए गए अर्थव्यवस्था और बैंकिंग क्षेत्र के अपडेट के लिए महत्वपूर्ण।",
     "facts": [
      {
-      "k": "प्रभावित बैंक",
-      "v": "यूनाइटेड फिडेलिटी बैंक (इंडियाना)"
+      "k": "बैंक",
+      "v": "यूनाइटेड फिडेलिटी बैंक ऑफ इंडियाना"
      },
      {
       "k": "नियामक",
-      "v": "कंट्रोलर ऑफ द करेंसी कार्यालय"
+      "v": "ऑफिस ऑफ द कॉम्ट्रोलर ऑफ द करेंसी"
      },
      {
       "k": "संपत्ति",
-      "v": "~5.9 बिलियन डॉलर"
+      "v": "5.9 बिलियन डॉलर"
      }
     ],
     "context": [
-     "नियामकों ने पाया कि बैंक अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था।",
-     "यह 2024 में रिपब्लिक फर्स्ट बैंकोर्प के पतन के बाद अमेरिका में सबसे बड़ा बैंक पतन है।"
+     "संयुक्त राज्य अमेरिका में बैंक विफलताओं को ऑफिस ऑफ द कॉम्ट्रोलर ऑफ द करेंसी जैसे नियामकों द्वारा प्रबंधित किया जाता है।",
+     "इससे पहले 2024 में रिपब्लिक फर्स्ट बैन्कोर्प की विफलता हुई थी।"
     ]
    },
-   "checks": []
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
   },
   {
-   "id": "wiki-47b3e37a6779",
+   "id": "wiki-0f1a5435b22e",
    "category": "international",
    "exams": [
     "upsc",
-    "state_psc"
-   ],
-   "importance": 0.7,
-   "tags": [
-    "Georgia",
-    "Tbilisi",
-    "European Union",
-    "protests"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-    "published": "2026-11-28",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Protests in Georgia Mark EU Accession Bid Halt Anniversary",
-    "bullets": [
-     "Tens of thousands rallied in Tbilisi, Georgia's capital, to mark the second anniversary of the government halting its EU accession bid.",
-     "The Georgian Dream government's decision to halt the EU bid previously sparked continuous anti-government demonstrations.",
-     "The political crisis has also been accompanied by an escalating state crackdown in the country."
-    ],
-    "angle": "This event is important for international relations, geopolitics, and European integration studies in world affairs.",
-    "facts": [
-     {
-      "k": "Location",
-      "v": "Tbilisi, Georgia"
-     },
-     {
-      "k": "Ruling government",
-      "v": "Georgian Dream government"
-     },
-     {
-      "k": "Anniversary",
-      "v": "Second anniversary of halting EU accession bid"
-     }
-    ],
-    "context": [
-     "The Georgian Dream government halted its European Union accession bid two years prior to the rally.",
-     "That halt sparked continuous anti-government demonstrations and an escalating state crackdown."
-    ]
-   },
-   "hi": {
-    "title": "जॉर्जिया में यूरोपीय संघ प्रवेश प्रयास रोकने की वर्षगांठ पर प्रदर्शन",
-    "bullets": [
-     "जॉर्जिया की राजधानी त्बिलिसी में दसियों हज़ार लोग जॉर्जियाई ड्रीम सरकार द्वारा यूरोपीय संघ में प्रवेश के प्रयास को रोकने की दूसरी वर्षगांठ मनाने के लिए एकत्र हुए।",
-     "जॉर्जियाई ड्रीम सरकार के यूरोपीय संघ के प्रस्ताव को रोकने के निर्णय ने पहले भी निरंतर सरकार विरोधी प्रदर्शनों को जन्म दिया था।",
-     "इस राजनीतिक संकट के साथ देश में बढ़ती हुई सरकारी कार्रवाई (क्रैकडाउन) भी देखी गई है।"
-    ],
-    "angle": "यह घटना अंतर्राष्ट्रीय संबंधों, भू-राजनीति और विश्व मामलों में यूरोपीय एकीकरण के अध्ययन के लिए महत्वपूर्ण है।",
-    "facts": [
-     {
-      "k": "स्थान",
-      "v": "त्बिलिसी, जॉर्जिया"
-     },
-     {
-      "k": "सत्ताधारी सरकार",
-      "v": "जॉर्जियाई ड्रीम सरकार"
-     },
-     {
-      "k": "अवसर",
-      "v": "ईयू प्रवेश प्रयास रोकने की दूसरी वर्षगांठ"
-     }
-    ],
-    "context": [
-     "रैली से दो साल पहले जॉर्जियाई ड्रीम सरकार ने अपने यूरोपीय संघ में प्रवेश के प्रयास को रोक दिया था।",
-     "इस कदम के कारण लगातार सरकार विरोधी प्रदर्शन हुए और राज्य द्वारा दमन की कार्रवाई में तेजी आई।"
-    ]
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg/500px-View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
-    "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Tbilisi"
-   },
-   "checks": []
-  },
-  {
-   "id": "wiki-af8f94b78480",
-   "category": "sports",
-   "exams": [
-    "ssc",
-    "railways"
-   ],
-   "importance": 0.65,
-   "tags": [
-    "Copa Libertadores",
-    "Palmeiras",
-    "Football",
-    "Brazil"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-    "published": "2026-11-28",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Palmeiras wins fourth Copa Libertadores title",
-    "bullets": [
-     "Brazilian football team Palmeiras defeated Argentine team Estudiantes de La Plata 1–0.",
-     "This victory secured their fourth Copa Libertadores title.",
-     "Palmeiras and Flamengo are now the most successful Brazilian clubs in the continental competition."
-    ],
-    "angle": "Important for sports current affairs questions in competitive exams, testing knowledge of major international football tournaments.",
-    "facts": [
-     {
-      "k": "Winner",
-      "v": "Palmeiras"
-     },
-     {
-      "k": "Runner-up",
-      "v": "Estudiantes de La Plata"
-     },
-     {
-      "k": "Score",
-      "v": "1–0"
-     }
-    ],
-    "context": [
-     "Copa Libertadores is a prestigious annual international club football competition organized by CONMEBOL.",
-     "It features top-tier South American football clubs.",
-     "Palmeiras and Flamengo are now tied as the most successful Brazilian clubs in the history of the continental competition."
-    ]
-   },
-   "hi": {
-    "title": "पल्मेरास ने चौथा कोपा लिबर्टाडोरेस खिताब जीता",
-    "bullets": [
-     "ब्राजील की फुटबॉल टीम पल्मेरास ने अर्जेंटीना की टीम एस्टुडिऐंतेस डी ला प्लाटा को 1-0 से हराया।",
-     "इस जीत के साथ उन्होंने अपना चौथा कोपा लिबर्टाडोरेस खिताब जीता है।",
-     "पल्मेरास और फ्लामेंगो अब महाद्वीपीय प्रतियोगिता में सबसे सफल ब्राजीलियाई क्लब बन गए हैं।"
-    ],
-    "angle": "प्रतियोगी परीक्षाओं में खेल करंट अफेयर्स के तहत महत्वपूर्ण है।",
-    "facts": [
-     {
-      "k": "विजेता",
-      "v": "पल्मेरास"
-     },
-     {
-      "k": "उपविजेता",
-      "v": "एस्टुडिऐंतेस डी ला प्लाटा"
-     },
-     {
-      "k": "स्कोर",
-      "v": "1-0"
-     }
-    ],
-    "context": []
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/500px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
-    "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Association_football"
-   },
-   "checks": []
-  },
-  {
-   "id": "un-eadbefcc7e08",
-   "category": "science_tech",
-   "exams": [
-    "upsc",
-    "state_psc"
-   ],
-   "importance": 0.6,
-   "tags": [
-    "Cycleau",
-    "Water treatment",
-    "UNEP",
-    "Young Champions of the Earth"
-   ],
-   "source": {
-    "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-    "published": "2026-11-29"
-   },
-   "en": {
-    "title": "Noemi Florea's Cycleau system tackles global water crisis",
-    "bullets": [
-     "Innovator Noemi Florea developed Cycleau, a compact water treatment system that filters greywater for reuse.",
-     "The system was designed in response to aging water infrastructure and contamination issues in US cities like Baltimore.",
-     "Cycleau has been piloted in three countries, earning Florea a 2025 Young Champions of the Earth award from UNEP."
-    ],
-    "angle": "Important for environment and science & technology sections in civil services examinations, covering sustainable technology and water security.",
-    "facts": [
-     {
-      "k": "Innovator",
-      "v": "Noemi Florea"
-     },
-     {
-      "k": "Invention",
-      "v": "Cycleau"
-     },
-     {
-      "k": "Award",
-      "v": "2025 Young Champions of the Earth award (UNEP)"
-     }
-    ],
-    "context": [
-     "In 2020, Noemi Florea witnessed water access issues during volunteering in Baltimore, US.",
-     "Outdated post-industrial municipal water infrastructure in cities like Baltimore allowed heavy metals and bacteria to contaminate tap water.",
-     "More than two billion people worldwide currently lack access to clean water."
-    ]
-   },
-   "hi": {
-    "title": "नोएमी फ्लोरिया की साइक्लो प्रणाली वैश्विक जल संकट से निपटती है",
-    "bullets": [
-     "नवाचारकर्ता नोएमी फ्लोरिया ने 'साइक्लो' (Cycleau) नामक जल उपचार प्रणाली विकसित की है जो ग्रेवाटर को पुन: उपयोग योग्य बनाती है।",
-     "यह प्रणाली बाल्टीमोर जैसे अमेरिकी शहरों में पुराने जल बुनियादी ढांचे और संदूषण के मुद्दों के जवाब में डिजाइन की गई थी।",
-     "साइक्लो का तीन देशों में परीक्षण किया गया है, जिसके लिए फ्लोरिया को यूएनईपी द्वारा 2025 यंग चैंपियंस ऑफ द अर्थ पुरस्कार मिला है।"
-    ],
-    "angle": "पर्यावरण और विज्ञान एवं प्रौद्योगिकी अनुभाग के लिए महत्वपूर्ण है।",
-    "facts": [
-     {
-      "k": "नवाचारकर्ता",
-      "v": "नोएमी फ्लोरिया"
-     },
-     {
-      "k": "आविष्कार",
-      "v": "साइक्लो (Cycleau)"
-     },
-     {
-      "k": "पुरस्कार",
-      "v": "2025 यंग चैंपियंस ऑफ द अर्थ अवार्ड (UNEP)"
-     }
-    ],
-    "context": [
-     "2020 में, नोएमी फ्लोरिया ने अमेरिकी शहर बाल्टीमोर में स्वयंसेवा के दौरान पानी की कमी को देखा था।",
-     "पुराने बुनियादी ढांचे के कारण भारी धातुएं और बैक्टीरिया नल के पानी में मिल जाते थे।",
-     "दुनिया भर में दो अरब से अधिक लोगों के पास स्वच्छ पानी की पहुंच नहीं है।"
-    ]
-   },
-   "checks": []
-  },
-  {
-   "id": "wiki-da49af8208db",
-   "category": "states",
-   "exams": [
+    "state_psc",
     "ssc"
    ],
-   "importance": 0.5,
+   "importance": 0.73,
    "tags": [
-    "Karachi",
-    "Building collapse",
-    "Pakistan",
-    "Baloch Colony"
+    "Switzerland",
+    "Referendum",
+    "Firework initiative",
+    "Weapons export"
    ],
    "source": {
     "name": "Wikipedia – Current events (CC BY-SA)",
@@ -469,325 +755,176 @@
     "license": "CC BY-SA 4.0"
    },
    "en": {
-    "title": "Death toll rises in Karachi building collapse",
+    "title": "Swiss citizens vote on four ballot measures in referendum",
     "bullets": [
-     "The death toll from the collapse of a six-storey building under construction rose to 16.",
-     "The incident occurred in Baloch Colony, Karachi, Pakistan."
+     "Swiss citizens voted on four ballot measures covering pensions, fireworks, married couples' taxes, and weapons export restrictions.",
+     "Voters accepted the initiative to restrict fireworks and the proposal to ease weapons export restrictions.",
+     "Proposals to increase the value-added tax for pensions and change joint taxation for married couples were rejected."
     ],
-    "angle": "Relevant for general awareness and international current events in competitive exams.",
+    "angle": "Important for International Relations and global political systems examined in General Studies Paper II.",
     "facts": [
      {
-      "k": "Location",
-      "v": "Baloch Colony, Karachi, Pakistan"
+      "k": "Country",
+      "v": "Switzerland"
      },
      {
-      "k": "Death toll",
-      "v": "16"
+      "k": "Accepted Measures",
+      "v": "Firework initiative and weapons export easement"
      },
      {
-      "k": "Incident",
-      "v": "Collapse of a six-storey building under construction"
+      "k": "Rejected Measures",
+      "v": "VAT increase and joint taxation for married couples"
      }
     ],
     "context": [
-     "Accidents involving structural collapses of under-construction buildings have occurred in densely populated urban centers due to regulatory lapses."
+     "Switzerland frequently utilizes direct democracy through national referendums and ballot measures, allowing citizens to vote directly on laws and constitutional amendments."
     ]
    },
    "hi": {
-    "title": "कराची में इमारत ढंसने से मरने वालों की संख्या बढ़ी",
+    "title": "स्विट्जरलैंड के नागरिकों ने जनमत संग्रह में चार प्रस्तावों पर मतदान किया",
     "bullets": [
-     "कराची के बलोच कॉलोनी में निर्माणाधीन छह मंजिला इमारत ढंसने से मरने वालों की संख्या बढ़कर 16 हो गई है।",
-     "यह घटना पाकिस्तान के कराची शहर में हुई।"
+     "स्विस नागरिकों ने पेंशन, आतिशबाजी, विवाहित जोड़ों के कर और हथियार निर्यात प्रतिबंधों से संबंधित चार प्रस्तावों पर मतदान किया।",
+     "मतादाताओं ने आतिशबाजी को प्रतिबंधित करने और हथियार निर्यात प्रतिबंधों को आसान बनाने के प्रस्ताव को स्वीकार कर लिया।",
+     "पेंशन के लिए मूल्य वर्धित कर (VAT) बढ़ाने और विवाहित जोड़ों के लिए संयुक्त कराधान के प्रस्तावों को खारिज कर दिया गया।"
     ],
-    "angle": "सामान्य ज्ञान और अंतरराष्ट्रीय घटनाओं के लिए उपयोगी।",
+    "angle": "सामान्य अध्ययन पेपर II में अंतर्राष्ट्रीय संबंध और वैश्विक राजनीतिक प्रणालियों के लिए महत्वपूर्ण।",
     "facts": [
      {
-      "k": "स्थान",
-      "v": "बलोच कॉलोनी, कराची, पाकिस्तान"
+      "k": "देश",
+      "v": "स्विट्जरलैंड"
      },
      {
-      "k": "मृतकों की संख्या",
-      "v": "16"
+      "k": "स्वीकृत प्रस्ताव",
+      "v": "पटाखा पहल और हथियार निर्यात में ढील"
      },
      {
-      "k": "घटना",
-      "v": "निर्माणाधीन छह मंजिला इमारत का गिरना"
+      "k": "अस्वीकृत प्रस्ताव",
+      "v": "वैट वृद्धि और विवाहित जोड़ों का संयुक्त कराधान"
      }
     ],
     "context": [
-     "शहरी क्षेत्रों में नियमों की अनदेखी के कारण इस तरह की दुर्घटनाएं होती हैं।"
+     "स्विट्जरलैंड राष्ट्रीय जनमत संग्रह और मतदान उपायों के माध्यम से प्रत्यक्ष लोकतंत्र का उपयोग करता है।"
     ]
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Clifton_Karachi_View.jpg/500px-Clifton_Karachi_View.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg/500px-Pike_Place_Market_Initiative_flyer%2C_1971_%2848880312513%29.jpg",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Karachi"
+    "page": "https://en.wikipedia.org/wiki/Ballot_measures"
    },
-   "checks": []
-  },
-  {
-   "id": "wiki-c879227f8ae3",
-   "category": "international",
-   "exams": [
-    "ssc"
-   ],
-   "importance": 0.45,
-   "tags": [
-    "Yemen",
-    "Hijack",
-    "Marsa Virgo",
-    "Somalia"
-   ],
-   "source": {
-    "name": "Wikipedia – Current events (CC BY-SA)",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-    "published": "2026-11-28",
-    "license": "CC BY-SA 4.0"
-   },
-   "en": {
-    "title": "Merchant vessel Marsa Virgo hijacked off Yemen coast",
-    "bullets": [
-     "Six gunmen from Somalia hiding among refugees in Yemen hijacked a merchant vessel.",
-     "The hijacked ship, Marsa Virgo, is Panama-flagged and United Arab Emirates-operated.",
-     "The hijacking took place off Balhaf, Yemen."
-    ],
-    "angle": "Important for international relations and security affairs in competitive exams.",
-    "facts": [
-     {
-      "k": "Vessel",
-      "v": "Marsa Virgo"
-     },
-     {
-      "k": "Location",
-      "v": "Off Balhaf, Yemen"
-     },
-     {
-      "k": "Attackers",
-      "v": "Six gunmen from Somalia"
-     }
-    ],
-    "context": [
-     "Yemen's protracted conflict and instability have left coastal areas vulnerable to maritime security incidents.",
-     "Somalia has historically faced challenges with armed piracy and militant groups operating in the wider region."
-    ]
-   },
-   "hi": {
-    "title": "यमन के तट पर व्यापारी जहाज 'मार्स विर्गो' का अपहरण",
-    "bullets": [
-     "यमन में शरणार्थियों के बीच छिपे सोमालिया के छह बंदूकधारियों ने एक व्यापारी जहाज का अपहरण कर लिया।",
-     "अपहृत जहाज 'मार्स विर्गो' पनामा के झंडे वाला और संयुक्त अरब अमीरात द्वारा संचालित है।",
-     "यह अपहरण यमन के बालहफ के पास हुआ।"
-    ],
-    "angle": "अंतरराष्ट्रीय संबंध और सुरक्षा मामलों से जुड़ी परीक्षाओं के लिए महत्वपूर्ण।",
-    "facts": [
-     {
-      "k": "जहाज",
-      "v": "मार्स विर्गो"
-     },
-     {
-      "k": "स्थान",
-      "v": "बालहफ, यमन के पास"
-     },
-     {
-      "k": "हमलावर",
-      "v": "सोमालिया के छह बंदूकधारी"
-     }
-    ],
-    "context": []
-   },
-   "checks": []
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
   }
  ],
  "questions": [
   {
-   "id": "wiki-0f1a5435b22e-q1",
-   "item": "wiki-0f1a5435b22e",
+   "id": "air-eb096502eddb-q1",
+   "item": "air-eb096502eddb",
    "answer": 2,
-   "difficulty": "medium",
+   "difficulty": "easy",
    "en": {
-    "q": "In November 2026, which of the following ballot measures was accepted by Swiss citizens?",
+    "q": "How many times has India won the Women's Asian Champions Trophy as of November 2026?",
     "options": [
-     "Value-added tax increase for funding pensions",
-     "Joint taxation for married couples",
-     "Easement of export restrictions on weapons",
-     "National healthcare budget expansion"
+     "Two times",
+     "Three times",
+     "Four times",
+     "Five times"
     ],
-    "explain": "The firework initiative and the easement of export restrictions on weapons were accepted by Swiss voters."
+    "explain": "India defeated China 3-1 to win the Women's Asian Champions Trophy for the fourth time."
    },
-   "evidence": "The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+   "evidence": "In Hockey, defending champions India defeated China 3-1 to win Women’s Asian Champions Trophy for the fourth time.",
    "hi": {
-    "q": "नवंबर 2026 में, स्विस नागरिकों द्वारा निम्नलिखित में से कौन सा मतदान प्रस्ताव स्वीकार किया गया था?",
+    "q": "नवंबर 2026 तक भारत ने महिला एशियाई चैंपियंस ट्रॉफी कितनी बार जीती है?",
     "options": [
-     "पेंशन निधि के लिए मूल्य वर्धित कर में वृद्धि",
-     "विवाहित जोड़ों के लिए संयुक्त कराधान",
-     "हथियारों पर निर्यात प्रतिबंधों में ढील",
-     "राष्ट्रीय स्वास्थ्य देखभाल बजट का विस्तार"
+     "दो बार",
+     "तीन बार",
+     "चार बार",
+     "पाँच बार"
     ],
-    "explain": "स्विस मतदाताओं द्वारा आतिशबाजी पहल और हथियारों पर निर्यात प्रतिबंधों में ढील के प्रस्ताव को स्वीकार कर लिया गया।"
+    "explain": "भारत ने चीन को 3-1 से हराकर चौथी बार महिला एशियाई चैंपियंस ट्रॉफी जीती।"
    }
   },
   {
-   "id": "wiki-ab89185429b0-q1",
-   "item": "wiki-ab89185429b0",
+   "id": "air-9682569e5b38-q1",
+   "item": "air-9682569e5b38",
    "answer": 1,
    "difficulty": "medium",
    "en": {
-    "q": "Which U.S. regulator shut down United Fidelity Bank of Indiana in November 2026 after finding it likely to default on its debts?",
+    "q": "Which document was adopted at the conclusion of the 25th Meeting of the Council of Ministers of IORA in New Delhi?",
     "options": [
-     "Federal Reserve",
-     "Office of the Comptroller of the Currency",
-     "Federal Deposit Insurance Corporation",
-     "Securities and Exchange Commission"
+     "Delhi Declaration 2026",
+     "Delhi Communiqué 2026",
+     "IORA Action Charter 2026",
+     "New Delhi Maritime Accord"
     ],
-    "explain": "United Fidelity Bank of Indiana was shut down by the Office of the Comptroller of the Currency."
+    "explain": "The meeting concluded with the adoption of the Delhi Communiqué 2026, reflecting the commitment of IORA Member States."
    },
-   "evidence": "United Fidelity Bank of Indiana , United States , is shut down by the Office of the Comptroller of the Currency , after regulators found the bank likely to default on its debts.",
+   "evidence": "The Meeting concluded with the adoption of the Delhi Communiqué 2026, reflecting the steadfast commitment of IORA Member States to a peaceful, stable and prosperous Indian Ocean.",
    "hi": {
-    "q": "नवंबर 2026 में किस अमेरिकी नियामक ने इंडियाना के यूनाइटेड फिडेलिटी बैंक को बंद कर दिया, क्योंकि वह अपने ऋणों पर डिफ़ॉल्ट होने की संभावना रखता था?",
+    "q": "नई दिल्ली में IORA की मंत्रिपरिषद की 25वीं बैठक के समापन पर कौन सा दस्तावेज़ अपनाया गया?",
     "options": [
-     "फेडरल रिजर्व",
-     "कंट्रोलर ऑफ द करेंसी कार्यालय",
-     "फेडरल डिपॉजिट इंश्योरेंस कॉर्पोरेशन",
-     "सिक्योरिटीज एंड एक्सचेंज कमीशन"
+     "दिल्ली घोषणा 2026",
+     "दिल्ली कम्युनिक्वे 2026",
+     "IORA एक्शन चार्टर 2026",
+     "नई दिल्ली समुद्री समझौता"
     ],
-    "explain": "इंडियाना के यूनाइटेड फिडेलिटी बैंक को कॉट्रोलर ऑफ द करेंसी कार्यालय द्वारा बंद कर दिया गया।"
+    "explain": "बैठक का समापन दिल्ली कम्युनिक्वे 2026 को अपनाने के साथ हुआ।"
    }
   },
   {
-   "id": "wiki-47b3e37a6779-q1",
-   "item": "wiki-47b3e37a6779",
+   "id": "air-418480196232-q1",
+   "item": "air-418480196232",
    "answer": 1,
    "difficulty": "medium",
    "en": {
-    "q": "In November 2026, tens of thousands rallied in Tbilisi to mark the second anniversary of which government action in Georgia?",
+    "q": "Where was the World Junior Under-20 Chess Championship held where Indian players won both titles?",
     "options": [
-     "Joining the Eurasian Economic Union",
-     "Halting its European Union accession bid",
-     "Withdrawing from the United Nations",
-     "Dissolving the national parliament"
+     "Gaziantep, Turkey",
+     "Caracas, Venezuela",
+     "Baku, Azerbaijan",
+     "Moscow, Russia"
     ],
-    "explain": "Tens of thousands rallied in Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid."
+    "explain": "Ethan Vaz and B. Savitha Shri won their respective titles at the championship in Caracas, Venezuela."
    },
-   "evidence": "Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
+   "evidence": "India’s Ethan Vaz clinched the championship title in the Open category, while B. Savitha Shri emerged victorious in the Girls section at the World Junior Under-20 Chess Championship in Caracas, Venezuela.",
    "hi": {
-    "q": "नवंबर 2026 में, जॉर्जिया में किस सरकारी कार्रवाई की दूसरी वर्षगांठ मनाने के लिए त्बिलिसी में दसियों हज़ार लोग एकत्र हुए?",
+    "q": "विश्व जूनियर अंडर-20 शतरंज चैंपियनशिप कहाँ आयोजित की गई थी जहाँ भारतीय खिलाड़ियों ने दोनों खिताब जीते?",
     "options": [
-     "यूरेशियन आर्थिक संघ में शामिल होना",
-     "अपने यूरोपीय संघ में प्रवेश के प्रयास को रोकना",
-     "संयुक्त राष्ट्र से हटना",
-     "राष्ट्रीय संसद को भंग करना"
+     "गाज़ियांटेप, तुर्की",
+     "काराकास, वेनेजुएला",
+     "बाकू, अज़रबैजान",
+     "मॉस्को, रूस"
     ],
-    "explain": "जॉर्जिया की राजधानी त्बिलिसी में जॉर्जियाई ड्रीम सरकार द्वारा यूरोपीय संघ में प्रवेश के प्रयास को रोकने की दूसरी वर्षगांठ पर प्रदर्शन किए गए।"
+    "explain": "इथन वाज़ और बी. सविता श्री ने वेनेजुएला के काराकास में आयोजित चैंपियनशिप में अपने-अपने खिताब जीते।"
    }
   },
   {
-   "id": "wiki-af8f94b78480-q1",
-   "item": "wiki-af8f94b78480",
-   "answer": 0,
+   "id": "air-ce8129895825-q1",
+   "item": "air-ce8129895825",
+   "answer": 2,
    "difficulty": "easy",
    "en": {
-    "q": "Which team did Brazil's Palmeiras defeat to win their fourth Copa Libertadores title?",
+    "q": "Where is the headquarters-cum-main campus of the newly notified Jammu and Kashmir National Law University located?",
     "options": [
-     "Estudiantes de La Plata",
-     "Flamengo",
-     "River Plate",
-     "Boca Juniors"
+     "Srinagar",
+     "Jammu",
+     "Budgam",
+     "Anantnag"
     ],
-    "explain": "Palmeiras defeated the Argentine team Estudiantes de La Plata 1–0 to win the title."
+    "explain": "The university's headquarters and main campus are established in Budgam, with a satellite campus in Jammu."
    },
-   "evidence": "In association football , Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo , the most successful Brazilian clubs in the continental competition.",
+   "evidence": "The Jammu and Kashmir Government has notified the establishment of the Jammu and Kashmir National Law University, with its headquarters-cum-main campus at Budgam and a satellite campus at Jammu.",
    "hi": {
-    "q": "ब्राजील के पल्मेरास ने अपना चौथा कोपा लिबर्टाडोरेस खिताब जीतने के लिए किस टीम को हराया?",
+    "q": "नव-अधिग्रहित जम्मू-कश्मीर नेशनल लॉ यूनिवर्सिटी का मुख्यालय सह मुख्य परिसर कहाँ स्थित है?",
     "options": [
-     "एस्टुडिऐंतेस डी ला प्लाटा",
-     "फ्लामेंगो",
-     "रिवर प्लेट",
-     "बोका जूनियर"
+     "्रीनगर",
+     "जम्मू",
+     "बडगाम",
+     "अनंतनाग"
     ],
-    "explain": "पल्मेरास ने खिताब जीतने के लिए अर्जेंटीना की टीम एस्टुडिऐंतेस डी ला प्लाटा को 1-0 से हराया।"
-   }
-  },
-  {
-   "id": "un-eadbefcc7e08-q1",
-   "item": "un-eadbefcc7e08",
-   "answer": 0,
-   "difficulty": "easy",
-   "en": {
-    "q": "Which organization awarded Noemi Florea the 2025 Young Champions of the Earth award for her invention Cycleau?",
-    "options": [
-     "UN Environment Programme (UNEP)",
-     "World Health Organization (WHO)",
-     "UNICEF",
-     "UNESCO"
-    ],
-    "explain": "Noemi Florea received the 2025 Young Champions of the Earth award from the UN Environment Programme (UNEP)."
-   },
-   "evidence": "It has earned Ms. Florea a string of awards, including a 2025 Young Champions of the Earth award from the UN Environment Programme ( UNEP ).",
-   "hi": {
-    "q": "किस संगठन ने अपने आविष्कार 'साइक्लो' के लिए नोएमी फ्लोरिया को 2025 यंग चैंपियंस ऑफ द अर्थ पुरस्कार प्रदान किया?",
-    "options": [
-     "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP)",
-     "विश्व स्वास्थ्य संगठन (WHO)",
-     "यिसेफ",
-     "यूनेस्को"
-    ],
-    "explain": "नोएमी फ्लोरिया को संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) से 2025 यंग चैंपियंस ऑफ द अर्थ पुरस्कार मिला।"
-   }
-  },
-  {
-   "id": "wiki-da49af8208db-q1",
-   "item": "wiki-da49af8208db",
-   "answer": 0,
-   "difficulty": "easy",
-   "en": {
-    "q": "In which city did the collapse of an under-construction six-storey building in Baloch Colony result in 16 deaths?",
-    "options": [
-     "Karachi",
-     "Lahore",
-     "Islamabad",
-     "Peshawar"
-    ],
-    "explain": "The building collapse took place in Baloch Colony, Karachi, Pakistan."
-   },
-   "evidence": "The death toll from the collapse of a six-storey building under construction in Baloch Colony , Karachi , Pakistan , rises to 16.",
-   "hi": {
-    "q": "बलोच कॉलोनी में निर्माणाधीन छह मंजिला इमारत के ढहने से 16 मौतें किस शहर में हुईं?",
-    "options": [
-     "कराची",
-     "लाहौर",
-     "इस्लामाबाद",
-     "पेशेवर"
-    ],
-    "explain": "यह घटना पाकिस्तान के कराची की बलोच कॉलोनी में हुई।"
-   }
-  },
-  {
-   "id": "wiki-c879227f8ae3-q1",
-   "item": "wiki-c879227f8ae3",
-   "answer": 0,
-   "difficulty": "medium",
-   "en": {
-    "q": "Off the coast of which location was the merchant vessel Marsa Virgo hijacked by gunmen?",
-    "options": [
-     "Balhaf, Yemen",
-     "Aden, Yemen",
-     "Salalah, Oman",
-     "Jeddah, Saudi Arabia"
-    ],
-    "explain": "The Panama-flagged, UAE-operated merchant vessel Marsa Virgo was hijacked off Balhaf, Yemen."
-   },
-   "evidence": "Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama - flagged , United Arab Emirates -operated merchant vessel Marsa Virgo off Balhaf , Yemen .",
-   "hi": {
-    "q": "बंदूकधारियों द्वारा व्यापारी जहाज 'मार्स विर्गो' का अपहरण किस स्थान के तट के पास किया गया?",
-    "options": [
-     "बालहफ, यमन",
-     "अदन, यमन",
-     "सलालाह, ओमान",
-     "जेद्दा, सऊदी अरब"
-    ],
-    "explain": "पनामा के झंडे वाले और यूएई द्वारा संचालित जहाज मार्स विर्गो को यमन के बालहफ के पास अपहृत किया गया।"
+    "explain": "विश्वविद्यालय का मुख्यालय और मुख्य परिसर बडगाम में स्थापित किया गया है, और इसका उप-परिसर जम्मू में है।"
    }
   }
  ],
- "generated_at": "2026-11-29T19:20:21+00:00"
+ "generated_at": "2026-11-29T19:32:24+00:00"
 }
