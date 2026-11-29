@@ -1,12 +1,25 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46299701168
-time: Sun Nov 29 19:16:04 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46300414612
+time: Sun Nov 29 19:25:43 UTC 2026
 status: success
 ...............                                                          [100%]
-15 passed in 0.17s
+15 passed in 0.16s
+Candidate feeds:
+   ERR ConnectionError https://ddnews.gov.in/en/feed/
+   ERR ReadTimeout https://ddnews.gov.in/feed/
+   200 rss=False 16981B https://www.mea.gov.in/rss/press-releases.xml  | 
+   404 rss=False 236B https://www.isro.gov.in/rss.xml  | 
+   403 rss=False 384B https://www.niti.gov.in/rss.xml  | 
+   ERR ConnectTimeout https://sansadtv.nic.in/feed
+   ERR ConnectionError https://indiasciencewire.in/feed/
+   ERR ConnectionError https://vigyanprasar.gov.in/feed/
+   200 rss=True 18833B https://www.sebi.gov.in/sebirss.xml  | Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN
+   200 rss=False 1279B https://eci.gov.in/rss  | 
+   ERR ReadTimeout https://newsonair.gov.in/feed/
+   200 rss=True 46453B https://newsonair.gov.in/rss-feeds/  | Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of al
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
