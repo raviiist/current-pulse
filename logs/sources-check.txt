@@ -1,30 +1,50 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46300414612
-time: Sun Nov 29 19:25:43 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46300876402
+time: Sun Nov 29 19:28:48 UTC 2026
 status: success
 ...............                                                          [100%]
-15 passed in 0.16s
+15 passed in 0.41s
 Candidate feeds:
    ERR ConnectionError https://ddnews.gov.in/en/feed/
    ERR ReadTimeout https://ddnews.gov.in/feed/
-   200 rss=False 16981B https://www.mea.gov.in/rss/press-releases.xml  | 
+   403 rss=False 919B https://www.mea.gov.in/rss/press-releases.xml  | 
    404 rss=False 236B https://www.isro.gov.in/rss.xml  | 
    403 rss=False 384B https://www.niti.gov.in/rss.xml  | 
    ERR ConnectTimeout https://sansadtv.nic.in/feed
    ERR ConnectionError https://indiasciencewire.in/feed/
    ERR ConnectionError https://vigyanprasar.gov.in/feed/
    200 rss=True 18833B https://www.sebi.gov.in/sebirss.xml  | Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN
-   200 rss=False 1279B https://eci.gov.in/rss  | 
+   ERR ReadTimeout https://eci.gov.in/rss
    ERR ReadTimeout https://newsonair.gov.in/feed/
    200 rss=True 46453B https://newsonair.gov.in/rss-feeds/  | Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of al
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
 
-=== air (All India Radio News (newsonair.gov.in)): 0 items, 0 noise  ERROR: OSError: https://newsonair.gov.in/feed/ -> HTTP 500
+=== air (All India Radio News (newsonair.gov.in)): 100 items, 0 noise
+   languages: {'en': 100}
+   - [en] Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of all beings
+   - [en] Arunachal CM Pema Khandu congratulates six officers on completing NCC course
+   - [en] Manipur CM Yumnam Khemchand Singh urges farmers to adopt double cropping
+   - [en] SAI Sports Training Centre hosts 100th ‘Sundays on Cycle’ event in Imphal
+   text air-a52499f23c0f: 982 chars, published=None, ministry=None
+     | Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of all beings / Maharashtra Chief Minister Devendra Fadnavis has said that Indian culture upholds every living being’s right to life, with non-violence, compassion, sacrifice and self-res
+   text air-82c29b89a36b: 850 chars, published=None, ministry=None
+     | Arunachal CM Pema Khandu congratulates six officers on completing NCC course / Chief Minister Pema Khandu has congratulated six officers from Arunachal Pradesh for successfully completing the 175th Senior Division Pre-Commission Course at the NCC Officers’ Train
+
+=== sebi (SEBI press releases): 30 items, 21 noise
+   languages: {'en': 30}
+   - [en] Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter o
+   - [en] Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matte
+   - [en] FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)
+   - [en] Appeal No. 7169 of 2026
+   text sebi-ba18134b3091: 133 chars, published=None, ministry=None
+     | FPI Participation in Exchange Traded Commodity Derivatives (ETCDs) / FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)
+   text sebi-02a9640068e8: 47 chars, published=None, ministry=None
+     | Appeal No. 7169 of 2026 / Appeal No. 7169 of 2026
 
 === rbi (Reserve Bank of India): 10 items, 8 noise
    languages: {'en': 10}
