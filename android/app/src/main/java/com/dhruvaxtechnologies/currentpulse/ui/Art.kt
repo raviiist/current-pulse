@@ -4,6 +4,7 @@ import android.content.Context
 import android.net.ConnectivityManager
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
@@ -144,9 +145,12 @@ fun NewsImage(app: CurrentPulseApp, item: Item, modifier: Modifier = Modifier, i
             if (showCredit && img.credit.isNotBlank()) {
                 // PIB photos are of the event itself; Wikimedia ones only illustrate the topic — say so.
                 val label = if (img.credit.contains("Wikimedia", true)) "Illustrative photo · Wikimedia Commons" else "Photo: ${img.credit}"
-                Text(label, color = Color.White, style = MaterialTheme.typography.labelSmall,
+                val page = img.page
+                Text(label + if (page != null) "  ↗" else "", color = Color.White, style = MaterialTheme.typography.labelSmall,
                      modifier = Modifier.align(Alignment.BottomEnd).padding(8.dp).clip(RoundedCornerShape(6.dp))
-                         .background(Color.Black.copy(alpha = 0.45f)).padding(horizontal = 6.dp, vertical = 2.dp))
+                         .background(Color.Black.copy(alpha = 0.45f))
+                         .then(if (page != null) Modifier.clickable { ctx.openUrl(page) } else Modifier)
+                         .padding(horizontal = 6.dp, vertical = 2.dp))
             }
         }
     }

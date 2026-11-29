@@ -128,6 +128,7 @@ fun QuizScreen(app: CurrentPulseApp, nav: NavController) {
             if (finished) Result(app, nav, spec, chosen.toList(), lang)
             else QuestionPage(app, qs[index], index, qs.size, chosen[index], exam, lang, secondsLeft,
                 answeredCount = chosen.count { it != null },
+                onReadNews = { openItems(app, nav, "News", null, listOf(it), 0) },
                 onChoose = { opt ->
                     if (exam) chosen[index] = opt
                     else if (chosen[index] == null) {
@@ -152,7 +153,8 @@ fun QuizScreen(app: CurrentPulseApp, nav: NavController) {
 
 @Composable
 private fun QuestionPage(app: CurrentPulseApp, q: Question, index: Int, total: Int, chosen: Int?, exam: Boolean, lang: String,
-                         secondsLeft: Int, answeredCount: Int, onChoose: (Int) -> Unit, onPrev: () -> Unit,
+                         secondsLeft: Int, answeredCount: Int, onReadNews: (com.dhruvaxtechnologies.currentpulse.data.Item) -> Unit,
+                         onChoose: (Int) -> Unit, onPrev: () -> Unit,
                          onNext: () -> Unit, onSubmit: () -> Unit) {
     val ctx = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -220,6 +222,7 @@ private fun QuestionPage(app: CurrentPulseApp, q: Question, index: Int, total: I
                     Spacer(Modifier.height(8.dp))
                     Text("From: ${item.block(lang).title}", style = MaterialTheme.typography.labelSmall,
                          color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    TextButton({ onReadNews(item) }) { Text("Read this news") }
                 }
             }
         }

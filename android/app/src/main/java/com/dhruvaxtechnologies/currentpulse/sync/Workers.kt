@@ -127,7 +127,7 @@ class ReminderWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(c
         val alreadyToday = !isSnooze && app.prefs.lastReminderDay == today
         if (!dp.sessionDone && !dp.skipped && !snoozed && !alreadyToday) {
             val items = Planner.sessionItems(latest, s).size
-            val qs = if (app.fullAccess()) Planner.sessionQuestions(latest, Planner.sessionItems(latest, s), s.quizGoal).size else 0
+            val qs = if (app.fullAccess()) Planner.sessionQuestions(latest, Planner.sessionItems(latest, s), s.quizGoal, lib, app.progress.data.value.answers.keys).size else 0
             val mins = (items * 50 + qs * 25) / 60 + 1
             val text = "$items news" + (if (qs > 0) " + $qs questions" else "") + " · about $mins min. Tap to start."
             val ok = Notifier.daily(applicationContext, "Today's Pulse is ready", text)

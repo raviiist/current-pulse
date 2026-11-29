@@ -272,7 +272,7 @@ private fun SessionCard(app: CurrentPulseApp, nav: NavController, pack: DayPack)
     val dp = progress.days[pack.date]
     val items = Planner.sessionItems(pack, s)
     val full = app.fullAccess()
-    val qs = if (full) Planner.sessionQuestions(pack, items, s.quizGoal) else emptyList()
+    val qs = if (full) Planner.sessionQuestions(pack, items, s.quizGoal, app.repo.library.value, app.progress.data.value.answers.keys) else emptyList()
     val read = items.count { it.id in (dp?.read ?: emptySet()) }
     val mins = (items.size * 50 + qs.size * 25) / 60 + 1
     val name = pulseName(pack.date, app.repo.library.value.latest?.date == pack.date)

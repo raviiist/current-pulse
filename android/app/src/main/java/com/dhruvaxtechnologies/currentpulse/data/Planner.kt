@@ -18,7 +18,8 @@ object Planner {
         return (mine + rest).take(s.newsGoal).sortedBy { it.rank }
     }
 
-    fun sessionQuestions(pack: DayPack, items: List<Item>, goal: Int): List<Question> {
+    fun sessionQuestions(pack: DayPack, items: List<Item>, goal: Int, lib: Library? = null,
+                         answered: Set<String> = emptySet()): List<Question> {
         val ids = items.map { it.id }.toSet()
         val first = pack.questions.filter { it.item in ids }
         // One question per item first, then the second ones, then other items of the day.
@@ -31,7 +32,12 @@ object Planner {
             if (round > 5) break
         }
         val extra = pack.questions.filter { it.item !in ids }
-        return (ordered + extra).take(goal)
+        val day = (ordered + extra).take(goal)
+        if (day.size >= goal || lib == null) return day
+        // Quiet news day: top up with not-yet-answered questions from the previous 7 days (revision).
+        val older = lib.days.filter { it.date < pack.date }.take(7).flatMap { it.questions }
+            .filter { it.id !in answered && it !in day }
+        return day + older.take(goal - day.size)
     }
 
     /** Days the user still has to do (skipped or unfinished) among the last [window] packs, newest first. */

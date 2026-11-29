@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
@@ -219,6 +220,15 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
             }
 
             SectionTitle("About")
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                com.dhruvaxtechnologies.currentpulse.ui.SignatureLogo()
+                Spacer(Modifier.width(12.dp))
+                Column {
+                    Text("Current Pulse", style = MaterialTheme.typography.titleMedium)
+                    Text("Daily current affairs for exam students", style = MaterialTheme.typography.bodySmall,
+                         color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
             TextButton({ showDisclaimer = true }) { Text("Disclaimer & sources") }
             TextButton({ ctx.openUrl(PRIVACY_URL) }) { Text("Privacy policy") }
             if (BuildConfig.SUPPORT_EMAIL.isNotBlank()) TextButton({

@@ -73,6 +73,11 @@ tap "Search all news"; adb shell input text "RBI"; sleep 1; adb shell input keye
 tap "Progress"; shot 24-progress
 tap "Today"; sleep 1; adb shell input swipe 540 600 540 1700 300; sleep 1; tap "Settings"; shot 25-settings
 scroll_down; scroll_down; shot 26-settings-2
+scroll_down; scroll_down; scroll_down
+dump; if P=$(python3 $T/find.py /tmp/ui.xml "Daily current affairs for exam students"); then
+  Y=$(echo $P | cut -d' ' -f2); for i in 1 2 3 4 5 6 7 8; do adb shell input tap 115 $Y; sleep 0.3; done; shot 27-signature
+  adb shell input keyevent KEYCODE_BACK; sleep 1
+else log "NOT FOUND: About logo"; fi
 adb shell input keyevent KEYCODE_BACK
 tap "Today"; adb shell input keyevent KEYCODE_HOME; sleep 1
 

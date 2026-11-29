@@ -295,7 +295,7 @@ private fun SessionEnd(app: CurrentPulseApp, nav: NavController, date: String, i
     val s = app.prefs.settings.value
     val pack = app.repo.library.value.day(date)
     val full = app.fullAccess()
-    val qs = if (pack != null) Planner.sessionQuestions(pack, items, s.quizGoal) else emptyList()
+    val qs = if (pack != null) Planner.sessionQuestions(pack, items, s.quizGoal, app.repo.library.value, app.progress.data.value.answers.keys) else emptyList()
     Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center,
            horizontalAlignment = Alignment.CenterHorizontally) {
         Text("🎯", style = MaterialTheme.typography.headlineSmall)
