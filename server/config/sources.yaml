@@ -24,7 +24,13 @@ sources:
   - id: air
     name: All India Radio News (newsonair.gov.in)
     kind: rss
-    url: https://newsonair.gov.in/feed/
+    url: https://newsonair.gov.in/rss-feeds/
+    max_age_days: 2
+
+  - id: sebi
+    name: SEBI press releases
+    kind: rss
+    url: https://www.sebi.gov.in/sebirss.xml
     max_age_days: 2
 
   - id: rbi
@@ -73,3 +79,11 @@ noise_title_patterns:
   - "markets? (up|down|open|close)"
   - "weather (update|forecast)"
   - "rupee (gains|falls|opens|closes)"
+  - "recovery certificate"
+  - "release order"
+  - "in the matter of"
+  - "adjudication order"
+  - "settlement order"
+  - "attachment of"
+  - "notice of demand"
+  - "show cause"

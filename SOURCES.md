@@ -5,8 +5,9 @@ remove a source; the next nightly run uses it, problems show in Admin › Proble
 
 | Source | What it gives students | Weight |
 |---|---|---|
-| **Press Information Bureau (pib.gov.in)** — English + Hindi feeds of all ministries | The single most-used source for UPSC/State PSC/SSC current affairs: Cabinet decisions, schemes and missions, bills, appointments, MoUs and visits, defence exercises, ISRO/DRDO, awards, sports, days and themes | **Main source** (100–250 releases a day; needs the India server) |
-| **All India Radio News (newsonair.gov.in)** | Public broadcaster's national news: quick coverage of the same Indian events plus states and sports | High |
+| **Press Information Bureau (pib.gov.in)** — English + Hindi feeds of all ministries | The single most-used source for UPSC/State PSC/SSC current affairs: Cabinet decisions, schemes and missions, bills, appointments, MoUs and visits, defence exercises, ISRO/DRDO, awards, sports, days and themes | Main source **when reachable** — PIB's bot shield currently refuses automated readers (GitHub and the Oracle India server alike); we do not try to get around it |
+| **All India Radio News (newsonair.gov.in)** | Public broadcaster's national news: Indian government, states, economy, sports — the main Indian source while PIB is unavailable | **High** |
+| **SEBI press releases** | Market-regulator decisions for banking/finance exams (enforcement orders are filtered out) | Low |
 | **Reserve Bank of India press releases** | Monetary policy, regulations, committees — banking-exam must-haves (routine auctions/penalties are filtered out) | Medium |
 | **UN News** | UN reports, agencies, global indices, summits | Low (only big stories pass) |
 | **Wikipedia – Current events** | Major world events (elections, disasters, treaties); free images | Low (only big stories pass) |
