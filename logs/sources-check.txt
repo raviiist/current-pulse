@@ -1,8 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46304452427
-time: Sun Nov 29 20:07:15 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46336149639
+time: Mon Nov 30 01:41:29 UTC 2026
 status: success
-.................                                                        [100%]
-17 passed in 0.24s
+..................                                                       [100%]
+18 passed in 0.24s
 Candidate feeds:
    ERR ConnectionError https://ddnews.gov.in/en/feed/
    ERR ReadTimeout https://ddnews.gov.in/feed/
@@ -13,9 +13,9 @@ Candidate feeds:
    ERR ConnectionError https://indiasciencewire.in/feed/
    ERR ConnectionError https://vigyanprasar.gov.in/feed/
    200 rss=True 18833B https://www.sebi.gov.in/sebirss.xml  | Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN
-   ERR ConnectionError https://eci.gov.in/rss
+   200 rss=False 1279B https://eci.gov.in/rss  | 
    ERR ReadTimeout https://newsonair.gov.in/feed/
-   200 rss=True 46453B https://newsonair.gov.in/rss-feeds/  | Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of al
+   200 rss=True 46264B https://newsonair.gov.in/rss-feeds/  | Second group of teachers from Tamil Nadu arrives in Varanasi for Kashi Tamil San
 PIB probe:
    probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
@@ -26,14 +26,14 @@ PIB probe:
 
 === air (All India Radio News (newsonair.gov.in)): 100 items, 0 noise
    languages: {'en': 100}
-   - [en] Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of all beings
-   - [en] Arunachal CM Pema Khandu congratulates six officers on completing NCC course
-   - [en] Manipur CM Yumnam Khemchand Singh urges farmers to adopt double cropping
-   - [en] SAI Sports Training Centre hosts 100th ‘Sundays on Cycle’ event in Imphal
-   text air-a52499f23c0f: 982 chars, published=None, ministry=None
-     | Maharashtra CM Devendra Fadnavis says Indian culture upholds right to life of all beings / Maharashtra Chief Minister Devendra Fadnavis has said that Indian culture upholds every living being’s right to life, with non-violence, compassion, sacrifice and self-res
-   text air-82c29b89a36b: 850 chars, published=None, ministry=None
-     | Arunachal CM Pema Khandu congratulates six officers on completing NCC course / Chief Minister Pema Khandu has congratulated six officers from Arunachal Pradesh for successfully completing the 175th Senior Division Pre-Commission Course at the NCC Officers’ Train
+   - [en] Second group of teachers from Tamil Nadu arrives in Varanasi for Kashi Tamil Sangamam 5.0
+   - [en] NFR announces cancellation of 155 train trips during winter season in view of foggy weather
+   - [en] Government to introduce three key bills on delimitation and women’s reservation during special Lok Sabha sitti
+   - [en] President Droupadi Murmu to attend Mizoram University’s 21st Convocation and Silver Jubilee closing ceremony
+   text air-d2762ae33030: 156 chars, published=None, ministry=None
+     | Second group of teachers from Tamil Nadu arrives in Varanasi for Kashi Tamil Sangamam 5.0 / Privacy Policy | Copyright © 2026 News On Air. All rights reserved
+   text air-7af2dc06f32f: 682 chars, published=None, ministry=None
+     | NFR announces cancellation of 155 train trips during winter season in view of foggy weather / Northeast Frontier Railway (NFR) will cancel 155 trips of Eight Express Trains on selected days between December 1, 2026, and March 2, 2027. These trains include North 
 
 === sebi (SEBI press releases): 30 items, 21 noise
    languages: {'en': 30}
@@ -46,19 +46,16 @@ PIB probe:
    text sebi-02a9640068e8: 47 chars, published=None, ministry=None
      | Appeal No. 7169 of 2026 / Appeal No. 7169 of 2026
 
-=== rbi (Reserve Bank of India): 10 items, 8 noise
-   languages: {'en': 10}
+=== rbi (Reserve Bank of India): 3 items, 2 noise
+   languages: {'en': 3}
    - [en] RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’
    - [en] RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026
    - [en] Auction of State Government Securities
-   - [en] Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector 
    text rbi-60ddd54971a1: 1704 chars, published=2026-11-28, ministry=None
      | RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’ / The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback
-   text rbi-5e9db5424282: 1726 chars, published=2026-11-27, ministry=None
-     | Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026 / The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium ente
 
-=== un (UN News): 8 items, 0 noise
-   languages: {'en': 8}
+=== un (UN News): 4 items, 0 noise
+   languages: {'en': 4}
    - [en] UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike
    - [en] From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis
    - [en] Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)
@@ -68,8 +65,8 @@ PIB probe:
    text un-eadbefcc7e08: 4811 chars, published=2026-11-29, ministry=None
      | From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis / In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the wo
 
-=== wiki (Wikipedia – Current events (CC BY-SA)): 25 items, 0 noise
-   languages: {'en': 25}
+=== wiki (Wikipedia – Current events (CC BY-SA)): 6 items, 0 noise
+   languages: {'en': 6}
    - [en] At least two people are killed and several others are injured in clashes between the Awami League and the Bang
    - [en] Awami League supporters attack a police station in Bera , Pabna District , Bangladesh , with spears and crude 
    - [en] The death toll from the collapse of a six-storey building under construction in Baloch Colony , Karachi , Paki
