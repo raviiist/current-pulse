@@ -1,5 +1,5 @@
 #!/bin/bash
-# Emulator smoke test: installs the debug APK, walks through every main screen, saves screenshots
+# Emulator smoke test (v1.2): installs the debug APK, walks through every main screen, saves screenshots
 # and any crash to ui-shots/. Run by .github/workflows/ui-test.yml inside the Android emulator.
 set -u
 PKG=com.dhruvaxtechnologies.currentpulse
