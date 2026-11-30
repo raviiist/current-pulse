@@ -40,7 +40,8 @@ def main():
     req = {}
     # A push that changes server/rerun.txt asks for a re-write: lines "day=YYYY-MM-DD" (optional) and "rewrite=yes".
     if os.environ.get("RUN_EVENT") == "push":
-        req = dict(l.split("=", 1) for l in (HERE / "rerun.txt").read_text().split() if "=" in l)
+        lines = [l.split("#", 1)[0].strip() for l in (HERE / "rerun.txt").read_text().splitlines()]
+        req = dict(l.split("=", 1) for l in lines if "=" in l and " " not in l)   # comment lines ignored
         if req.get("day"):
             day = date.fromisoformat(req["day"])
         rewrite = rewrite or req.get("rewrite", "").lower() in ("yes", "true", "1")
