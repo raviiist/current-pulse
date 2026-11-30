@@ -1,4 +1,5 @@
 day=2026-11-29
 photos=yes
 redo=yes
+run=2
 # Settings: photos / redo / rewrite (value yes). photos = add photo links to recent days without AI.

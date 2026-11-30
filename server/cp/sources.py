@@ -347,6 +347,24 @@ def is_person(summary: dict) -> bool:
     return bool(_PERSON.search(desc)) or "(born " in extract or "; born " in extract
 
 
+_HUMAN_CACHE: dict = {}
+
+
+def is_human_entity(qid: str | None, f: "Fetcher") -> bool:
+    """Wikidata says the article is about a human (P31 = Q5)."""
+    if not qid:
+        return False
+    if qid not in _HUMAN_CACHE:
+        url = f"https://www.wikidata.org/w/api.php?action=wbgetclaims&entity={qid}&property=P31&format=json"
+        try:
+            claims = f.get(url, tries=2).json().get("claims", {}).get("P31", [])
+            ids = {((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id") for c in claims}
+            _HUMAN_CACHE[qid] = "Q5" in ids
+        except Exception:  # noqa: BLE001 — unknown: be safe and treat as a person
+            _HUMAN_CACHE[qid] = True
+    return _HUMAN_CACHE[qid]
+
+
 def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
     """Lead photo of the first linked Wikipedia article that has one (Wikipedia's page summary uses the
     article's free 'page image' from Wikimedia Commons). Maps, flags and logos are skipped (not photos)."""
@@ -357,7 +375,7 @@ def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
         except Exception as e:  # noqa: BLE001
             print(f"wiki image lookup failed for {title}: {type(e).__name__} {str(e)[:120]}", flush=True)
             continue
-        if is_person(data):
+        if is_person(data) or is_human_entity(data.get("wikibase_item"), f):
             continue                           # never a portrait: it could be the wrong person for the news
         src = (data.get("thumbnail") or {}).get("source") or ""
         low = src.lower()

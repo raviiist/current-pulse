@@ -350,3 +350,19 @@ def test_no_portraits():
                 return Resp(json.dumps({"description": "Indian politician", "thumbnail": {"source": "https://upload.wikimedia.org/a/b/P.jpg/330px-P.jpg"}}))
             return Resp(json.dumps({"description": "Port city", "thumbnail": {"source": "https://upload.wikimedia.org/a/b/Port.jpg/330px-Port.jpg"}}))
     assert "Port.jpg" in wiki_image(["Some_Person", "Mundra_Port"], W())["url"]
+
+
+def test_wikidata_human_skipped():
+    from cp.sources import wiki_image
+
+    class W:
+        def get(self, url, tries=3):
+            if "wikidata" in url:
+                human = "Q1" in url
+                return Resp(json.dumps({"claims": {"P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q5" if human else "Q515"}}}}]}}))
+            if "Criminal" in url:
+                return Resp(json.dumps({"description": "Mexican criminal", "wikibase_item": "Q1",
+                                        "thumbnail": {"source": "https://upload.wikimedia.org/a/b/C.jpg/330px-C.jpg"}}))
+            return Resp(json.dumps({"description": "City", "wikibase_item": "Q2",
+                                    "thumbnail": {"source": "https://upload.wikimedia.org/a/b/City.jpg/330px-City.jpg"}}))
+    assert "City.jpg" in wiki_image(["Some_Criminal", "Mexico_City"], W())["url"]
