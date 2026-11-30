@@ -1,0 +1,831 @@
+{
+ "schema": 1,
+ "date": "2026-11-30",
+ "items": [
+  {
+   "id": "rbi-1bbcb4f270b2",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.94,
+   "tags": [
+    "RBI",
+    "Urban Co-operative Banks",
+    "Banking"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "RBI Issues Final Guidelines for 'on tap' Licensing of Urban Co-operative Banks",
+    "bullets": [
+     "The Reserve Bank of India issued the final guidelines for 'on tap' licensing of Urban Co-operative Banks (UCBs).",
+     "Draft guidelines were earlier issued for stakeholder consultation on August 05, 2026.",
+     "Feedback received on the draft has been examined and modifications incorporated into the final guidelines.",
+     "RBI also issued the Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (Paper III - Economy and Banking Sector Reforms).",
+    "facts": [
+     {
+      "k": "Draft Release Date",
+      "v": "August 05, 2026"
+     },
+     {
+      "k": "Regulatory Body",
+      "v": "Reserve Bank of India"
+     }
+    ],
+    "context": [
+     "Urban Co-operative Banks in India play a vital role in financial inclusion and micro-banking in urban and semi-urban areas.",
+     "The Reserve Bank of India regulates and supervises banking operations of cooperative banks under the Banking Regulation Act, 1949."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने शहरी सहकारी बैंकों के 'ऑन टैप' लाइसेंसिंग के लिए अंतिम दिशानिर्देश जारी किए",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने शहरी सहकारी बैंकों (UCBs) के 'ऑन टैप' लाइसेंसिंग के लिए अंतिम दिशानिर्देश जारी कर दिए हैं।",
+     "ड्राफ्ट दिशानिर्देश पहले 05 अगस्त 2026 को हितधारकों के परामर्श के लिए जारी किए गए थे।",
+     "ड्राफ्ट पर प्राप्त प्रतिक्रिया की जांच की गई है और तदनुसार अंतिम दिशानिर्देशों में संशोधन किए गए हैं।",
+     "RBI ने भारतीय रिजर्व बैंक (शहरी सहकारी बैंक - लाइसेंसिंग, शेड्यूलिंग और नियामक वर्गीकरण) निरसन दिशानिर्देश, 2026 भी जारी किए हैं।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (अर्थव्यवस्था और बैंकिंग क्षेत्र सुधार) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "ड्राफ्ट जारी करने की तिथि",
+      "v": "05 अगस्त 2026"
+     },
+     {
+      "k": "नियामक निकाय",
+      "v": "भारतीय रिजर्व बैंक"
+     }
+    ],
+    "context": [
+     "भारत में शहरी सहकारी बैंक शहरी और अर्ध-शहरी क्षेत्रों में वित्तीय समावेशन और माइक्रो-बैंकिंग में महत्वपूर्ण भूमिका निभाते हैं।",
+     "भारतीय रिजर्व बैंक बैंकिंग विनियमन अधिनियम, 1949 के तहत सहकारी बैंकों के बैंकिंग संचालन को नियंत्रित और विनियमित करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Co-operative_Bank_head_office_20051019.jpg/500px-Co-operative_Bank_head_office_20051019.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Cooperative_banking"
+   }
+  },
+  {
+   "id": "wiki-396bd14b4886",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "International Criminal Court",
+    "Rodrigo Duterte",
+    "Philippines",
+    "War on Drugs"
+   ],
+   "image_query": "International Criminal Court",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
+    "published": "2026-11-30",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "International Criminal Court Begins Trial of Former Philippine President Rodrigo Duterte",
+    "bullets": [
+     "The International Criminal Court began the trial of Rodrigo Duterte, the first former leader of an Asian nation to stand trial.",
+     "He faces three counts of crimes against humanity linked to his war on drugs during his tenure as mayor of Davao City and president of the Philippines.",
+     "Rodrigo Duterte pleaded not guilty to all charges brought against him."
+    ],
+    "angle": "Important for UPSC GS Paper II (International Relations and Global Institutions).",
+    "facts": [
+     {
+      "k": "Accused Leader",
+      "v": "Rodrigo Duterte"
+     },
+     {
+      "k": "Charges",
+      "v": "Three counts of crimes against humanity"
+     }
+    ],
+    "context": [
+     "The International Criminal Court (ICC), located in The Hague, prosecutes individuals for international crimes of genocide, crimes against humanity, war crimes, and the crime of aggression.",
+     "Rodrigo Duterte served as the president of the Philippines and earlier as the mayor of Davao City, during which his administration implemented a controversial anti-drug campaign."
+    ]
+   },
+   "hi": {
+    "title": "अंतर्राष्ट्रीय आपराधिक न्यायालय ने फिलीपींस के पूर्व राष्ट्रपति रोड्रिगो दुतेरे का मुकदमा शुरू किया",
+    "bullets": [
+     "अंतर्राष्ट्रीय आपराधिक न्यायालय ने रोड्रिगो दुतेरे का मुकदमा शुरू किया, जो मुकदमा का सामना करने वाले किसी एशियाई देश के पहले पूर्व नेता हैं।",
+     "वहदावाओ शहर के मेयर और बाद में फिलीपींस के राष्ट्रपति के रूप में अपने कार्यकाल के दौरान अपने ड्रग्स के खिलाफ युद्ध के संबंध में मानवता के खिलाफ अपराधों के तीन मामलों का सामना कर रहे हैं।",
+     "रोड्रिगो दुतेरे ने सभी आरोपों से इनकार किया और खुद को बेकसूर बताया।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर II (अंतर्राष्ट्रीय संबंध और वैश्विक संस्थान) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "आरोपी नेता",
+      "v": "रोड्रिगो दुतेरे"
+     },
+     {
+      "k": "आरोप",
+      "v": "मानवता के खिलाफ अपराध के तीन मामले"
+     }
+    ],
+    "context": [
+     "हेग में स्थित अंतर्राष्ट्रीय आपराधिक न्यायालय (ICC) नरसंहार, मानवता के खिलाफ अपराध, युद्ध अपराध और आक्रामकता के अपराध के लिए व्यक्तियों पर मुकदमा चलाता है।",
+     "रोड्रिगो दुतेरे ने फिलीपींस के राष्ट्रपति और उससे पहले दावाओ शहर के मेयर के रूप में कार्य किया था, जिनके कार्यकाल के दौरान एक विवादास्पद अभियान चलाया गया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/International_Criminal_Court_Headquarters%2C_Netherlands.jpg/500px-International_Criminal_Court_Headquarters%2C_Netherlands.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_States_and_the_International_Criminal_Court"
+   }
+  },
+  {
+   "id": "air-6494c3b78b68",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Public Sector Banks",
+    "Finance Ministry",
+    "Banking",
+    "Economy"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/public-sector-banks-net-profit-expected-to-reach-nearly-2-lakh-crore-rupees-in-2026-27-says-finance-ministry/",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "Public Sector Banks' Net Profit Expected to Reach Nearly ₹2 Lakh Crore in 2026-27",
+    "bullets": [
+     "Finance Ministry stated that Public Sector Banks' (PSBs) net profits are nearly reaching two lakh crore rupees in 2026-27.",
+     "PSBs earned a net profit of 8 lakh crore rupees in the last five and a half years with a provision coverage ratio above 95 per cent.",
+     "PSBs achieved historically low Net NPA ratio of 0.3 per cent as of 30th September.",
+     "Total capital raised from the market reached 2.62 lakh crore rupees in the last five and a half years with no capital infusion by the Government."
+    ],
+    "angle": "Crucial for UPSC Mains GS Paper III (Indian Economy, Banking, and Financial Sector).",
+    "facts": [
+     {
+      "k": "Expected Net Profit (2026-27)",
+      "v": "Nearly ₹2 lakh crore"
+     },
+     {
+      "k": "Net NPA Ratio (as of Sept 30)",
+      "v": "0.3 per cent"
+     },
+     {
+      "k": "Capital to Risk-Weighted Assets Ratio",
+      "v": "16.9%"
+     }
+    ],
+    "context": [
+     "Public Sector Banks in India underwent massive recapitalization, merger reforms, and asset quality reviews over the past decade to clean up balance sheets.",
+     "Measures like the Insolvency and Bankruptcy Code (IBC) and stricter NPA recognition norms helped banks reduce stressed assets significantly."
+    ]
+   },
+   "hi": {
+    "title": "सार्वजनिक क्षेत्र के बैंकों का शुद्ध लाभ 2026-27 में लगभग 2 लाख करोड़ रुपये तक पहुंचने की उम्मीद",
+    "bullets": [
+     "वित्त मंत्रालय ने कहा कि वित्तीय वर्ष 2026-27 में सार्वजनिक क्षेत्र के बैंकों (PSBs) का शुद्ध लाभ लगभग दो लाख करोड़ रुपये तक पहुंच रहा है।",
+     "पिछले साढ़े पांच वर्षों में पीएसबी ने 95 प्रतिशत से अधिक के प्रावधान कवरेज अनुपात के साथ 8 लाख करोड़ रुपये का शुद्ध लाभ कमाया है।",
+     "30 सितंबर तक पीएसबी ने 0.3 प्रतिशत के शुद्ध एनपीए अनुपात के साथ ऐतिहासिक रूप से कम तनावग्रस्त संपत्ति हासिल की है।",
+     "सरकार द्वारा बिना किसी पूंजी निवेश के, पिछले साढ़े पांच वर्षों में बाजार से कुल 2.62 लाख करोड़ रुपये की पूंजी जुटाई गई है।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा जीएस पेपर III (भारतीय अर्थव्यवस्था, बैंकिंग और वित्तीय क्षेत्र) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अपेक्षित शुद्ध लाभ (2026-27)",
+      "v": "लगभग ₹2 लाख करोड़"
+     },
+     {
+      "k": "शुद्ध एनपीए अनुपात (30 सितंबर तक)",
+      "v": "0.3 प्रतिशत"
+     },
+     {
+      "k": "पूंजी से जोखिम-भारित परिसंपत्ति अनुपात",
+      "v": "16.9%"
+     }
+    ],
+    "context": [
+     "भारत में सार्वजनिक क्षेत्र के बैंकों ने अपनी बैलेंस शीट को दुरुस्त करने के लिए पिछले दशक में बड़े पैमाने पर पुनर्पूंजीकरण, विलय सुधार और संपत्ति गुणवत्ता समीक्षा की है।",
+     "दिवाला और शोधन अक्षमता संहिता (IBC) और कड़े एनपीए पहचान मानदंडों जैसे उपायों ने बैंकों को तनावग्रस्त संपत्तियों को काफी हद तक कम करने में मदद की है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-a1a46874acd8",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "CyberEx-2026",
+    "HQ IDS",
+    "Cyber Security",
+    "Defence"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/cyberex-2026-joint-cyber-exercise-commences-under-aegis-of-hq-ids-in-new-delhi/",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "CyberEx-2026 Joint Cyber Exercise Commences in New Delhi",
+    "bullets": [
+     "CyberEx-2026 commenced in New Delhi under the aegis of Headquarters Integrated Defence Staff (HQ IDS).",
+     "It features over 120 participants from national-level agencies and defence stakeholders.",
+     "The multi-phased exercise aims to strengthen national cyber capabilities and inter-agency coordination.",
+     "It includes specialized training sessions and practical exercises in simulated cyber threat environments until December 11."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper III - Internal Security and Cyber Threats).",
+    "facts": [
+     {
+      "k": "Organiser",
+      "v": "HQ IDS"
+     },
+     {
+      "k": "Participants",
+      "v": "Over 120"
+     },
+     {
+      "k": "Conclusion Date",
+      "v": "December 11"
+     }
+    ],
+    "context": [
+     "India has been progressively scaling up its joint military and inter-agency exercises to address modern hybrid and cyber warfare challenges.",
+     "Headquarters Integrated Defence Staff (HQ IDS) acts as the central point for promoting jointness and synergy among the Indian Armed Forces.",
+     "Growing digitization across critical infrastructure has necessitated multi-agency collaborative exercises like CyberEx to counter emerging national security threats."
+    ]
+   },
+   "hi": {
+    "title": "साइबरएक्स-2026 संयुक्त साइबर अभ्यास नई दिल्ली में शुरू",
+    "bullets": [
+     "मुख्यालय एकीकृत रक्षा स्टाफ (HQ IDS) के तत्वावधान में नई दिल्ली में साइबरएक्स-2026 शुरू हुआ।",
+     "इसमें रक्षा क्षेत्र के राष्ट्रीय स्तर के एजेंसियों और हितधारकों के 120 से अधिक प्रतिभागी हिस्सा ले रहे हैं।",
+     "इस बहु-चरणीय अभ्यास का उद्देश्य राष्ट्रीय साइबर क्षमताओं को मजबूत करना और आपसी समन्वय बढ़ाना है।",
+     "इसमें 11 दिसंबर तक चलने वाले सिमुलेटेड साइबर खतरों के माहौल में विशेष प्रशिक्षण सत्र शामिल हैं।"
+    ],
+    "angle": "यूपीएससी परीक्षा के आंतरिक सुरक्षा और साइबर खतरों से संबंधित विषयों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "आयोजक",
+      "v": "मुख्यालय एकीकृत रक्षा स्टाफ (HQ IDS)"
+     },
+     {
+      "k": "प्रतिभागी",
+      "v": "120 से अधिक"
+     },
+     {
+      "k": "समापन तिथि",
+      "v": "11 दिसंबर"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "wiki-ae0ac9774bb5",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "World Athletics",
+    "Alison dos Santos",
+    "Masai Russell",
+    "Athletics"
+   ],
+   "image_query": "World Athletics",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+    "published": "2026-11-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Alison dos Santos and Masai Russell Named World Athletics Athletes of the Year",
+    "bullets": [
+     "Brazilian 400-metre hurdler Alison dos Santos has been named Athlete of the Year by World Athletics.",
+     "American 100-metre hurdler Masai Russell received the same honor alongside dos Santos.",
+     "The recognition follows their unbeaten seasons and world-record performances."
+    ],
+    "angle": "Important for current affairs questions relating to international sports awards and personalities.",
+    "facts": [
+     {
+      "k": "Athlete (Brazil)",
+      "v": "Alison dos Santos"
+     },
+     {
+      "k": "Athlete (USA)",
+      "v": "Masai Russell"
+     }
+    ],
+    "context": [
+     "World Athletics annually honours top track and field athletes for exceptional achievements across global competitions.",
+     "Both athletes achieved remarkable dominance in their respective hurdle events throughout the season."
+    ]
+   },
+   "hi": {
+    "title": "एलिसन डोस सैंटोस और मसाई रसेल वर्ल्ड एथलेटिक्स द्वारा वर्ष के सर्वश्रेष्ठ एथलीट घोषित",
+    "bullets": [
+     "ब्राजील के 400 मीटर हर्डलर एलिसन डोस सैंटोस को वर्ल्ड एथलेटिक्स द्वारा एथलीट ऑफ द ईयर चुना गया है।",
+     "अमेरिकी 100 मीटर हर्डलर मसाई रसेल को भी डोस सैंटोस के साथ इस सम्मान से नवाजा गया है।",
+     "यह मान्यता उनके अजेय सत्रों और विश्व-रिकॉर्ड प्रदर्शन के बाद मिली है।"
+    ],
+    "angle": "अंतरराष्ट्रीय खेल पुरस्कारों और व्यक्तित्वों से जुड़े करेंट अफेयर्स प्रश्नों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "एथलीट (ब्राजील)",
+      "v": "एलिसन डोस सैंटोस"
+     },
+     {
+      "k": "एथलीट (अमेरिका)",
+      "v": "मसाई रसेल"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/MNSTATE.jpg/500px-MNSTATE.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Sport_of_athletics"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-1e7a54c030e3",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "Sweden",
+    "Ulf Kristersson",
+    "Riksdag",
+    "Prime Minister"
+   ],
+   "image_query": "Riksdag",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
+    "published": "2026-11-30",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Ulf Kristersson Elected for Second Consecutive Term as Swedish Prime Minister",
+    "bullets": [
+     "The Riksdag elected Ulf Kristersson for a second consecutive term as Swedish prime minister.",
+     "The election followed a split in the Centre Party and the abstention of the Sweden Democrats."
+    ],
+    "angle": "Relevant for international affairs and global political developments in competitive exams.",
+    "facts": [
+     {
+      "k": "Prime Minister",
+      "v": "Ulf Kristersson"
+     },
+     {
+      "k": "Legislature",
+      "v": "The Riksdag"
+     }
+    ],
+    "context": [
+     "Sweden operates under a parliamentary system where the legislature (Riksdag) elects the Prime Minister.",
+     "Shifting political alignments and parliamentary dynamics often shape government formation in Sweden."
+    ]
+   },
+   "hi": {
+    "title": "उल्फ क्रिस्टर्सन स्वीडिश प्रधानमंत्री के रूप में लगातार दूसरे कार्यकाल के लिए चुने गए",
+    "bullets": [
+     "riksdag (संसद) ने उल्फ क्रिस्टर्सन को स्वीडिश प्रधानमंत्री के रूप में लगातार दूसरे कार्यकाल के लिए चुना है।",
+     "यह चुनाव सेंटर पार्टी में विभाजन और स्वीडन डेमोक्रेट्स के मतदान से दूर रहने के बाद हुआ।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में अंतरराष्ट्रीय मामलों और वैश्विक राजनीतिक विकास से संबंधित प्रश्नों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "प्रधानमंत्री",
+      "v": "उल्फ क्रिस्टर्सन"
+     },
+     {
+      "k": "विधायिका",
+      "v": "द रिग्स्टैग"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Olof_Palme%2C_Tage_Erlander%2C_Sten_Andersson_and_Ingvar_Carlsson_1968.jpg/500px-Olof_Palme%2C_Tage_Erlander%2C_Sten_Andersson_and_Ingvar_Carlsson_1968.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Sweden"
+   }
+  },
+  {
+   "id": "rbi-0ac93c93986e",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "FATF",
+    "Money Laundering",
+    "Myanmar",
+    "RBI"
+   ],
+   "image_query": "Financial Action Task Force",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "FATF Updates High-Risk and Increased Monitoring Jurisdictions List",
+    "bullets": [
+     "FATF maintained its call for action regarding DPRK, Iran, and Myanmar (added in October 2022).",
+     "Bulgaria, Côte d’Ivoire, the Democratic Republic of the Congo, and Monaco were removed from jurisdictions under increased monitoring.",
+     "The FATF is an inter-governmental body established in 1989 to combat money laundering and terrorist financing."
+    ],
+    "angle": "Important for Banking, RBI exams, and Economics Paper III (International Financial Bodies).",
+    "facts": [
+     {
+      "k": "Removed Jurisdictions",
+      "v": "Bulgaria, Côte d’Ivoire, DRC, Monaco"
+     },
+     {
+      "k": "FATF Establishment",
+      "v": "1989"
+     }
+    ],
+    "context": [
+     "The Financial Action Task Force (FATF) sets global standards for combating money laundering and terrorist financing.",
+     "It regularly reviews countries with strategic AML/CFT deficiencies and classifies them under 'Call for Action' or 'Increased Monitoring'."
+    ]
+   },
+   "hi": {
+    "title": "एफएटीएफ ने उच्च जोखिम और बढ़ी हुई निगरानी वाले देशों की सूची को अद्यतन किया",
+    "bullets": [
+     "एफएटीएफ ने उत्तर कोरिया, ईरान और म्यांमार के संबंध में अपनी कार्रवाई के आह्वान को बनाए रखा।",
+     "बुल्गारिया, कोट डी आइवर, कांगो लोकतांत्रिक गणराज्य और मोनाको को बढ़ी हुई निगरानी वाले देशों की सूची से हटा दिया गया।",
+     "एफएटीएफ की स्थापना 1989 में मनी लॉन्ड्रिंग और आतंकवाद के वित्तपोषण से निपटने के लिए की गई थी।"
+    ],
+    "angle": "बैंकिंग, आरबीआई परीक्षाओं और अर्थव्यवस्था (अंतरराष्ट्रीय वित्तीय निकाय) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "हटाए गए देश",
+      "v": "बुल्गारिया, कोट डी आइवर, डीआरसी, मोनाको"
+     },
+     {
+      "k": "स्थापना वर्ष",
+      "v": "1989"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_001.jpg/500px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_001.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Anti%E2%80%93money_laundering"
+   }
+  },
+  {
+   "id": "air-9f82852a948c",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Earthquake",
+    "Ladakh",
+    "Leh",
+    "National Centre for Seismology"
+   ],
+   "image_query": "Leh",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/earthquake-of-magnitude-5-5-strikes-leh-region-of-ladakh-followed-by-an-aftershock-of-magnitude-3-6/",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "Earthquake of Magnitude 5.5 Strikes Leh Region in Ladakh",
+    "bullets": [
+     "An earthquake of magnitude 5.5 struck the Leh region of Ladakh at a depth of 17 kilometres.",
+     "An aftershock of magnitude 3.6 hit the same region an hour and a half later at a depth of 15 kilometres.",
+     "No loss of life or damage to property has been reported so far following the tremors."
+    ],
+    "angle": "Important for Geography and Disaster Management topics in General Studies Paper I and III.",
+    "facts": [
+     {
+      "k": "Initial Magnitude",
+      "v": "5.5"
+     },
+     {
+      "k": "Epicentre Location",
+      "v": "170 km northwest of Leh"
+     },
+     {
+      "k": "Agency",
+      "v": "National Centre for Seismology"
+     }
+    ],
+    "context": [
+     "The National Centre for Seismology (NCS) monitors earthquake activity across the country.",
+     "The Himalayan region is highly active seismically due to tectonic plate movements."
+    ]
+   },
+   "hi": {
+    "title": "लद्दाख के लेह क्षेत्र में 5.5 तीव्रता का भूकंप",
+    "bullets": [
+     "लद्दाख के लेह क्षेत्र में 17 किलोमीटर की गहराई पर 5.5 तीव्रता का भूकंप आया।",
+     "लगभग डेढ़ घंटे बाद इसी क्षेत्र में 15 किलोमीटर की गहराई पर 3.6 तीव्रता का आफ्टरशॉक आया।",
+     "भूकंप के बाद अभी तक किसी भी जान या مال के नुकसान की सूचना नहीं मिली है।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर I और III के तहत भूगोल और आपदा प्रबंधन विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रारंभिक तीव्रता",
+      "v": "5.5"
+     },
+     {
+      "k": "उपेंद्र की स्थिति",
+      "v": "लेह से 170 किमी उत्तर-पश्चिम"
+     },
+     {
+      "k": "एजेंसी",
+      "v": "राष्ट्रीय भूकंप विज्ञान केंद्र"
+     }
+    ],
+    "context": [
+     "राष्ट्रीय भूकंप विज्ञान केंद्र (NCS) देश भर में भूकंप की गतिविधियों पर नजर रखता है।",
+     "विवर्तनिक प्लेटों की हलचल के कारण हिमालयी क्षेत्र भूकंपीय रूप से अत्यधिक सक्रिय है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Leh_City_seen_from_Shanti_Stupa.JPG/500px-Leh_City_seen_from_Shanti_Stupa.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Leh"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "rbi-1bbcb4f270b2-q1",
+   "item": "rbi-1bbcb4f270b2",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "When were the draft guidelines for 'on tap' licensing of Urban Co-operative Banks issued by the RBI for stakeholder consultation in 2026?",
+    "options": [
+     "August 05, 2026",
+     "July 15, 2026",
+     "September 10, 2026",
+     "August 25, 2026"
+    ],
+    "explain": "The draft guidelines were issued for stakeholder consultation on August 05, 2026."
+   },
+   "evidence": "The Reserve Bank of India had issued the ‘ Draft Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks ’ for stakeholder consultation on August 05, 2026.",
+   "hi": {
+    "q": "वर्ष 2026 में आरबीआई द्वारा शहरी सहकारी बैंकों के 'ऑन टैप' लाइसेंसिंग के लिए ड्राफ्ट दिशानिर्देश हितधारकों के परामर्श हेतु कब जारी किए गए थे?",
+    "options": [
+     "05 अगस्त 2026",
+     "15 जुलाई 2026",
+     "10 सितंबर 2026",
+     "25 अगस्त 2026"
+    ],
+    "explain": "ड्राफ्ट दिशानिर्देश 05 अगस्त 2026 को हितधारकों के परामर्श के लिए जारी किए गए थे।"
+   }
+  },
+  {
+   "id": "wiki-396bd14b4886-q1",
+   "item": "wiki-396bd14b4886",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Rodrigo Duterte, whose trial began at the International Criminal Court, previously served in which prominent roles in the Philippines?",
+    "options": [
+     "Mayor of Davao City and President of the Philippines",
+     "Prime Minister and Foreign Minister of the Philippines",
+     "Governor of Manila and Vice President",
+     "Chief Justice and Defense Minister"
+    ],
+    "explain": "He faced trial in connection with his war on drugs during his tenure as mayor of Davao City and later as president of the Philippines."
+   },
+   "evidence": "...in connection with his war on drugs during his tenure as mayor of Davao City and later as president of the Philippines .",
+   "hi": {
+    "q": "रोड्रिगो दुतेरे, जिनका मुकदमा अंतर्राष्ट्रीय आपराधिक न्यायालय में शुरू हुआ, ने फिलीपींस में किन प्रमुख पदों पर कार्य किया था?",
+    "options": [
+     "दावाओ शहर के मेयर और फिलीपींस के राष्ट्रपति",
+     "फिलीपींस के प्रधानमंत्री और विदेश मंत्री",
+     "मनीला के गवर्नर और उपराष्ट्रपति",
+     "मुख्य न्यायाधीश और रक्षा मंत्री"
+    ],
+    "explain": "वह दावाओ शहर के मेयर और बाद में फिलीपींस के राष्ट्रपति के रूप में अपने कार्यकाल के दौरान ड्रग्स के खिलाफ युद्ध के संबंध में मुकदमे का सामना कर रहे हैं।"
+   }
+  },
+  {
+   "id": "air-6494c3b78b68-q1",
+   "item": "air-6494c3b78b68",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "What was the Net Non-Performing Assets (NPA) ratio achieved by Public Sector Banks as of September 30th, according to the Finance Ministry?",
+    "options": [
+     "0.3 per cent",
+     "1.5 per cent",
+     "2.8 per cent",
+     "0.0 per cent"
+    ],
+    "explain": "The Ministry informed that PSBs achieved historically low stressed assets with a Net Non-Performing Assets (NPA) ratio of 0.3 per cent as of 30th September."
+   },
+   "evidence": "The Ministry has informed that PSBs have also achieved historically low stressed assets with Net Non-Performing Assets (NPA) ratio of 0.3 per cent as of 30th September this year.",
+   "hi": {
+    "q": "वित्त मंत्रालय के अनुसार, 30 सितंबर तक सार्वजनिक क्षेत्र के बैंकों द्वारा प्राप्त शुद्ध गैर-निष्पादित परिसंपत्ति (NPA) अनुपात क्या था?",
+    "options": [
+     "0.3 प्रतिशत",
+     "1.5 प्रतिशत",
+     "2.8 प्रतिशत",
+     "0.0 प्रतिशत"
+    ],
+    "explain": "मंत्रालय ने सूचित किया कि पीएसबी ने 30 सितंबर तक 0.3 प्रतिशत के शुद्ध गैर-निष्पादित परिसंपत्ति (NPA) अनुपात के साथ ऐतिहासिक रूप से कम तनावग्रस्त संपत्ति हासिल की है।"
+   }
+  },
+  {
+   "id": "air-a1a46874acd8-q1",
+   "item": "air-a1a46874acd8",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In November 2026, under whose aegis was the CyberEx-2026 joint cyber exercise organized in New Delhi?",
+    "options": [
+     "Headquarters Integrated Defence Staff (HQ IDS)",
+     "National Security Guard (NSG)",
+     "Defence Research and Development Organisation (DRDO)",
+     "Indian Space Research Organisation (ISRO)"
+    ],
+    "explain": "CyberEx-2026 was organised under the aegis of Headquarters Integrated Defence Staff (HQ IDS) in New Delhi."
+   },
+   "evidence": "CyberEx-2026, a Joint Cyber Exercise organised under the aegis of Headquarters Integrated Defence Staff (HQ IDS), commenced today in New Delhi.",
+   "hi": {
+    "q": "नवंबर 2026 में, नई दिल्ली में आयोजित CyberEx-2026 संयुक्त साइबर अभ्यास किसके तत्वावधान में आयोजित किया गया था?",
+    "options": [
+     "मुख्यालय एकीकृत रक्षा स्टाफ (HQ IDS)",
+     "राष्ट्रीय सुरक्षा गार्ड (NSG)",
+     "रक्षा अनुसंधान और विकास संगठन (DRDO)",
+     "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO)"
+    ],
+    "explain": "CyberEx-2026 का आयोजन नई दिल्ली में मुख्यालय एकीकृत रक्षा स्टाफ (HQ IDS) के तत्वावधान में किया गया था।"
+   }
+  },
+  {
+   "id": "wiki-ae0ac9774bb5-q1",
+   "item": "wiki-ae0ac9774bb5",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In November 2026, which American 100-metre hurdler was named Athlete of the Year by World Athletics?",
+    "options": [
+     "Masai Russell",
+     "Sydney McLaughlin",
+     "Dalilah Muhammad",
+     "Keni Harrison"
+    ],
+    "explain": "American 100-metre hurdler Masai Russell was named Athlete of the Year by World Athletics."
+   },
+   "evidence": "In athletics , Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics , following their unbeaten seasons and world-record performances.",
+   "hi": {
+    "q": "नवंबर 2026 में, किस अमेरिकी 100 मीटर हर्डलर को वर्ल्ड एथलेटिक्स द्वारा एथलीट ऑफ द ईयर नामित किया गया?",
+    "options": [
+     "मसाई रसेल",
+     "सिडनी मै La Laughlin",
+     "दलिहा मुहम्मद",
+     "केनी हैरिसन"
+    ],
+    "explain": "अमेरिकी 100 मीटर हर्डलर मसाई रसेल को वर्ल्ड एथलेटिक्स द्वारा एथलीट ऑफ द ईयर नामित किया गया था।"
+   }
+  },
+  {
+   "id": "wiki-1e7a54c030e3-q1",
+   "item": "wiki-1e7a54c030e3",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In November 2026, who was elected by the Riksdag for a second consecutive term as Swedish prime minister?",
+    "options": [
+     "Ulf Kristersson",
+     "Magdalena Andersson",
+     "Stefan Löfven",
+     "Jimmie Åkesson"
+    ],
+    "explain": "The Riksdag elected Ulf Kristersson for a second consecutive term as Swedish prime minister."
+   },
+   "evidence": "The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister , following a split in the Centre Party and the abstention of the Sweden Democrats .",
+   "hi": {
+    "q": "नवंबर 2026 में, रिग्स्टैग द्वारा स्वीडिश प्रधानमंत्री के रूप में लगातार दूसरे कार्यकाल के लिए किसे चुना गया?",
+    "options": [
+     "उल्फ क्रिस्टर्सन",
+     "मागदालेना एंडरसन",
+     "स्टिफ़न लोफ़वेन",
+     "जिम्मी ओकसन"
+    ],
+    "explain": "रिग्स्टैग ने उल्फ क्रिस्टर्सन को स्वीडिश प्रधानमंत्री के रूप में लगातार दूसरे कार्यकाल के लिए चुना।"
+   }
+  },
+  {
+   "id": "rbi-0ac93c93986e-q1",
+   "item": "rbi-0ac93c93986e",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which jurisdictions were removed from the FATF list of jurisdictions under increased monitoring in October 2026?",
+    "options": [
+     "Bulgaria, Côte d’Ivoire, Democratic Republic of the Congo, and Monaco",
+     "Myanmar, DPRK, Iran, and Syria",
+     "Angola, Bolivia, Nepal, and Vietnam",
+     "Cameroon, Haiti, Kenya, and Lebanon"
+    ],
+    "explain": "FATF agreed to remove Bulgaria, Côte d’Ivoire, the Democratic Republic of the Congo and Monaco from its list of jurisdictions under increased monitoring in October 2026."
+   },
+   "evidence": "As per the October 30, 2026 FATF public statement, FATF agreed to remove Bulgaria, Côte d’Ivoire, the Democratic Republic of the Congo and Monaco from its list of jurisdictions under increased monitoring.",
+   "hi": {
+    "q": "अक्टूबर 2026 में किन देशों को बढ़ी हुई निगरानी वाले देशों की FATF सूची से हटा दिया गया?",
+    "options": [
+     "बुल्गारिया, कोट डी आइवर, डेमोक्रेटिक रिपब्लिक ऑफ कांगो, और मोनाको",
+     "म्यांमार, उत्तर कोरिया, ईरान, और सीरिया",
+     "अंगोला, बोलीविया, नेपाल, और वियतनाम",
+     "कैमरून, हैती, केन्या, और लेबनान"
+    ],
+    "explain": "एफएटीएफ ने अक्टूबर 2026 में बुल्गारिया, कोट डी आइवर, कांगो लोकतांत्रिक गणराज्य और मोनाको को बढ़ी हुई निगरानी वाले देशों की सूची से हटाने पर सहमति व्यक्त की।"
+   }
+  },
+  {
+   "id": "air-9f82852a948c-q1",
+   "item": "air-9f82852a948c",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What was the magnitude of the earthquake that struck the Leh region of Ladakh?",
+    "options": [
+     "4.2",
+     "5.5",
+     "6.1",
+     "3.6"
+    ],
+    "explain": "An earthquake of magnitude 5.5 struck the Leh region of Ladakh, followed by an aftershock of magnitude 3.6."
+   },
+   "evidence": "An earthquake of magnitude 5.5 struck the Leh region of Ladakh this morning, followed by an aftershock of magnitude 3.6 nearly an hour and a half later.",
+   "hi": {
+    "q": "लद्दाख के लेह क्षेत्र में आए भूकंप की तीव्रता क्या थी?",
+    "options": [
+     "4.2",
+     "5.5",
+     "6.1",
+     "3.6"
+    ],
+    "explain": "लद्दाख के लेह क्षेत्र में 5.5 तीव्रता का भूकंप आया, जिसके बाद 3.6 तीव्रता का आफ्टरशॉक आया।"
+   }
+  }
+ ],
+ "generated_at": "2026-11-30T17:44:23+00:00"
+}
