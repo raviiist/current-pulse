@@ -1,10 +1,10 @@
-# Current Pulse — Play Store upload sheet (v1.0, code 1)
+# Current Pulse — Play Store upload sheet (v1.2, code 3)
 
 Everything to copy into Play Console, in order. Graphics are in this folder:
-`icon-512.png` (app icon), `feature-graphic-1024x500.png`, `screenshots/` (phone screenshots, 1080×1920).
+`icon-512.png` (app icon), `feature-graphic-1024x500.png`, `screenshots/` (8 phone screenshots, 1080×1920, real content).
 
 **Package:** `com.dhruvaxtechnologies.currentpulse` · **AAB:** Actions → android → latest run → Artifacts →
-`CurrentPulse-builds` → `CurrentPulse-v1.0.aab` (needs the `CP_SIGNING_PASSWORD` secret, see SETUP.md)
+`CurrentPulse-builds` → `CurrentPulse-v1.2.aab` (on a phone: Chrome ⋮ → Desktop site to see Artifacts) (needs the `CP_SIGNING_PASSWORD` secret, see SETUP.md)
 **Privacy policy URL:** https://raviiist.github.io/current-pulse/privacy.html (live after the first publish)
 **In-app product:** `currentpulse_full_unlock` (one-time) · **Free trial:** 10 days, built into the app
 
@@ -28,7 +28,8 @@ Made for UPSC, State PSC (KPSC, MPSC, BPSC, UPPSC…), SSC, Banking & Insurance,
 
 WHAT YOU GET EVERY DAY
 • Only exam-relevant news, picked from official public releases: Press Information Bureau (PIB), Reserve Bank of India, UN News and Wikipedia's Current events
-• 3–4 bullet notes per news, an "Exam angle" line and key facts
+• 3–4 bullet notes per news, an "Exam angle" line, key facts and a short "how we got here" background timeline
+• A photo with every news (official PIB photos or free Wikimedia Commons pictures)
 • A daily quiz with explanations (5, 10 or 15 questions — you choose)
 • English and Hindi (हिंदी), switch any time
 • Every news links to its official source
@@ -44,7 +45,8 @@ REVISE SMARTLY
 • Bookmarks with your own notes, offline search, monthly notes as PDF
 
 STAY MOTIVATED
-• Streaks, accuracy by subject, badges, home-screen widget, dark theme, adjustable text size, read-aloud
+• Streaks, accuracy by subject, badges, exam countdown, home-screen widget, dark theme, adjustable text size, read-aloud
+• Revision tables: schemes, appointments, awards, reports & indices, sports — one line each, month-wise
 
 PRIVATE AND OFFLINE
 • No sign-up, no ads. Your progress stays on your phone (backup file available)
@@ -54,10 +56,10 @@ FREE TRIAL
 Everything is free for 10 days. After that the latest day's news stays free; quizzes, archive, revision and tests need a one-time purchase (no subscription).
 
 IMPORTANT
-Current Pulse is an independent app by DhruvaX Technologies. It is NOT affiliated with, endorsed by or acting on behalf of the Government of India, PIB, RBI, the United Nations or any other organisation. Summaries and questions are written with the help of AI from the official releases and checked automatically, but can contain mistakes — always confirm with the official source (linked on every item). Sources: pib.gov.in · rbi.org.in · news.un.org · en.wikipedia.org/wiki/Portal:Current_events (CC BY-SA 4.0).
+Current Pulse is an independent app by DhruvaX Technologies. It is NOT affiliated with, endorsed by or acting on behalf of the Government of India, PIB, RBI, the United Nations or any other organisation. Summaries and questions are written with the help of AI from the official releases and checked automatically, but can contain mistakes — always confirm with the official source (linked on every item). Sources: pib.gov.in · newsonair.gov.in · rbi.org.in · sebi.gov.in · news.un.org · en.wikipedia.org/wiki/Portal:Current_events (CC BY-SA 4.0). Photos: PIB and Wikimedia Commons (free licences, credited in the app).
 ```
 - App icon: `icon-512.png` · Feature graphic: `feature-graphic-1024x500.png`
-- Phone screenshots: 4–8 from `screenshots/` (suggested order: today, reader, quiz-answered, result, practice, archive, progress, dark)
+- Phone screenshots: the 8 in `screenshots/`, in file-name order
 - Category: **Education** · Tags: Education, Exam preparation, Study
 - Contact email: sherlockadbone@gmail.com (or your support address) · Website: https://raviiist.github.io/current-pulse/
 
@@ -95,7 +97,8 @@ Monetize → Products → **One-time products** → Create:
 - Licence testing (Settings → Licence testing): add your Gmail → test Buy / Restore without being charged.
 
 ## 5. Testing track (personal account rule)
-1. Internal testing → upload `CurrentPulse-v1.0.aab` → accept **Play App Signing**.
+1. Internal testing → upload `CurrentPulse-v1.2.aab` → accept **Play App Signing**. Release name `1.2 (3)`.
+   Release notes: `Daily exam-relevant current affairs from official sources with photos, background timelines, daily quiz, mistakes revision, weekly/monthly tests and revision tables. English & Hindi.`
 2. After the first upload: Test and release → App integrity → copy the **App signing key SHA-1** → add it to the Firebase Android app (SETUP.md 3.5).
 3. **Closed testing** with at least **12 testers opted in for 14 consecutive days**, then apply for production.
 
@@ -104,4 +107,4 @@ Monetize → Products → **One-time products** → Create:
 - [ ] Read 2–3 days of real digests yourself (Admin › Live), hide anything wrong
 - [ ] Privacy policy URL opens
 - [ ] Buy / restore tested with a licence tester
-- [ ] Replace the screenshots with ones showing real (not test) digests if you like — run Actions › ui-test after a few real nights
+- [ ] Never upload the owner edition (`…-owner.apk`): it is for your phone only
