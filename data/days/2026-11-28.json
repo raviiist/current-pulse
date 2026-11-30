@@ -467,12 +467,12 @@
      "आर्थिक मंदी को आमतौर पर किसी देश के सकल घरेलू उत्पाद में लगातार दो या अधिक तिमाहियों तक आने वाली गिरावट के रूप में परिभाषित किया जाता है।"
     ]
    },
+   "checks": [],
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/La_D%C3%A9fense_Juin_2025.jpg/500px-La_D%C3%A9fense_Juin_2025.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Run_on_the_Seamen%27s_Savings%27_Bank_during_the_Panic_of_1857.png/500px-Run_on_the_Seamen%27s_Savings%27_Bank_during_the_Panic_of_1857.png",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Economy_of_France"
-   },
-   "checks": []
+    "page": "https://en.wikipedia.org/wiki/List_of_recessions_in_the_United_States"
+   }
   },
   {
    "id": "un-2117cc9140c3",
@@ -712,12 +712,12 @@
      "एनएचके ट्रॉफी अंतर्राष्ट्रीय फिगर स्केटिंग कैलेंडर में एक प्रमुख आयोजन है।"
     ]
    },
+   "checks": [],
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg/500px-Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg/500px-Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Figure_skating"
-   },
-   "checks": []
+    "page": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium,_Delhi"
+   }
   },
   {
    "id": "wiki-faf99daa8ecb",
@@ -940,12 +940,12 @@
      "सैन्य तख्तापलट के बाद से म्याममार में गंभीर आंतरिक संघर्ष देखा गया है, जिसमें सैन्य सरकार और नेशनल यूनिटी गवर्नमेंट जैसे विपक्षी बलों और जातीय सशस्त्र समूहों के बीच झड़पें शामिल हैं।"
     ]
    },
+   "checks": [],
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg/500px-Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mon_State_Kyomaro_Township_bombed_2024-03-28_%28cropped%29.jpg/500px-Mon_State_Kyomaro_Township_bombed_2024-03-28_%28cropped%29.jpg",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Airstrike"
-   },
-   "checks": []
+    "page": "https://en.wikipedia.org/wiki/Myanmar_civil_war_%282021%E2%80%93present%29"
+   }
   },
   {
    "id": "wiki-08ec37104325",
@@ -1321,14 +1321,14 @@
     ],
     "context": []
    },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/500px-This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm.jpg",
-    "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
-   },
    "checks": [
     "question 1 dropped: answer index missing"
-   ]
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Destroyed_ambulance_in_the_CIty_of_Shijaiyah_in_the_Gaza_Strip.jpg/500px-Destroyed_ambulance_in_the_CIty_of_Shijaiyah_in_the_Gaza_Strip.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Israeli_war_crimes"
+   }
   },
   {
    "id": "wiki-94f2c1e9c378",
@@ -1458,14 +1458,14 @@
     ],
     "context": []
    },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Illegal_Mining%2C_Peru%2C_2017-01-20_by_Planet_Labs.jpg/500px-Illegal_Mining%2C_Peru%2C_2017-01-20_by_Planet_Labs.jpg",
-    "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Illegal_mining"
-   },
    "checks": [
     "question 1 dropped: answer index missing"
-   ]
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
   }
  ],
  "questions": [

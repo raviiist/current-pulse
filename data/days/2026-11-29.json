@@ -85,9 +85,9 @@
    },
    "checks": [],
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Navin_Ramgoolam%2C_2025.jpg/500px-Navin_Ramgoolam%2C_2025.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Entrance_to_the_head_office_building_of_Australia%27s_Department_of_Foreign_Affairs_and_Trade%2C_Canberra%2C_Australia.jpg/500px-Entrance_to_the_head_office_building_of_Australia%27s_Department_of_Foreign_Affairs_and_Trade%2C_Canberra%2C_Australia.jpg",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Navin_Ramgoolam"
+    "page": "https://en.wikipedia.org/wiki/Foreign_relations_of_Australia"
    }
   },
   {
@@ -673,12 +673,12 @@
      "पालमीरास और फ्लामेंगो इस प्रतियोगिता में सबसे सफल ब्राजीलियाई क्लब हैं।"
     ]
    },
+   "checks": [],
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/500px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/2026_Copa_Libertadores_final_%28Promotional_poster%29.jpg",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Association_football"
-   },
-   "checks": []
+    "page": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+   }
   },
   {
    "id": "wiki-ba3a883391fd",
@@ -758,12 +758,12 @@
      "रूढ़िवादी विपक्षी पीपुल्स पार्टी ने ऐतिहासिक मतदान वाले चुनाव में वर्तमान सरकार के खिलाफ मुकाबला किया।"
     ]
    },
+   "checks": [],
    "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/500px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg",
     "credit": "Wikimedia Commons",
-    "page": "https://en.wikipedia.org/wiki/Leader_of_the_Opposition_(Spain)"
-   },
-   "checks": []
+    "page": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+   }
   }
  ],
  "questions": [
