@@ -679,6 +679,91 @@
     "page": "https://en.wikipedia.org/wiki/Association_football"
    },
    "checks": []
+  },
+  {
+   "id": "wiki-ba3a883391fd",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Spain election",
+    "People's Party",
+    "Alberto Núñez Feijóo",
+    "Cortes Generales"
+   ],
+   "image_query": "Cortes Generales",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+    "published": "2026-11-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "People's Party Wins Plurality in Spain's Cortes Generales",
+    "bullets": [
+     "The conservative People's Party, led by Alberto Núñez Feijóo, won a plurality of seats in the Cortes Generales.",
+     "The election saw an historic turnout and a major defeat for the ruling coalition led by socialist Prime Minister Pedro Sánchez.",
+     "Alberto Núñez Feijóo is expected to need support from Santiago Abascal's populist right Vox in order to govern."
+    ],
+    "angle": "This event is important for General Studies Paper II (International Relations / Global Political Developments).",
+    "facts": [
+     {
+      "k": "Winning Party",
+      "v": "People's Party"
+     },
+     {
+      "k": "Party Leader",
+      "v": "Alberto Núñez Feijóo"
+     },
+     {
+      "k": "Potential Ally",
+      "v": "Vox"
+     }
+    ],
+    "context": [
+     "Spain operates under a parliamentary system with the Cortes Generales serving as its bicameral legislature.",
+     "The ruling coalition was previously led by socialist Prime Minister Pedro Sánchez.",
+     "The conservative opposition People's Party contested against the incumbent government in an election marked by historic voter turnout."
+    ]
+   },
+   "hi": {
+    "title": "पीपुल्स पार्टी ने स्पेन के कोर्ट्स जेनेrales में बहुसंख्यक सीटें जीतीं",
+    "bullets": [
+     "विपक्ष के नेता अल्बर्टो नुनेज़ फीजो के नेतृत्व में रूढ़िवादी पीपुल्स पार्टी ने कोर्ट्स जेनेrales में सीटों का बहुमत जीता।",
+     "इस चुनाव में ऐतिहासिक मतदान हुआ और सोशलिस्ट प्रधानमंत्री पेड्रो सांचेज़ के नेतृत्व वाले सत्ताधारी गठबंधन की बड़ी हार हुई।",
+     "सरकार चलाने के लिए अल्बर्टो नुनेज़ फीजो को सैंटियागो अबास्कल की लोकलुभावन दक्षिणपंथी पार्टी वॉक्स के समर्थन की आवश्यकता होने की उम्मीद है।"
+    ],
+    "angle": "यह घटना सामान्य अध्ययन प्रश्नपत्र II (अंतर्राष्ट्रीय संबंध / वैश्विक राजनीतिक विकास) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "विजेता पार्टी",
+      "v": "पीपुल्स पार्टी"
+     },
+     {
+      "k": "पार्टी नेता",
+      "v": "अल्बर्टो नुनेज़ फीजो"
+     },
+     {
+      "k": "संभावित सहयोगी",
+      "v": "वॉक्स"
+     }
+    ],
+    "context": [
+     "स्पेन एक संसदीय प्रणाली के तहत काम करता है जहाँ कोर्ट्स जेनेrales इसकी द्विसदनीय विधायिका के रूप में कार्य करती है।",
+     "सत्ताधारी गठबंधन का नेतृत्व पहले सोशलिस्ट प्रधानमंत्री पेड्रो सांचेज़ कर रहे थे।",
+     "रूढ़िवादी विपक्षी पीपुल्स पार्टी ने ऐतिहासिक मतदान वाले चुनाव में वर्तमान सरकार के खिलाफ मुकाबला किया।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/500px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Leader_of_the_Opposition_(Spain)"
+   },
+   "checks": []
   }
  ],
  "questions": [
@@ -897,7 +982,34 @@
     ],
     "explain": "पालमीरास ने खिताब जीतने के लिए अर्जेंटीना की टीम इस्टुडिएन्ट्स डी ला प्लाटा को 1-0 से हराया।"
    }
+  },
+  {
+   "id": "wiki-ba3a883391fd-q1",
+   "item": "wiki-ba3a883391fd",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which party won a plurality of seats in Spain's Cortes Generales under the leadership of Alberto Núñez Feijóo?",
+    "options": [
+     "People's Party",
+     "Vox",
+     "Socialist Party",
+     "Cortes Coalition"
+    ],
+    "explain": "The conservative People's Party, led by Alberto Núñez Feijóo, won a plurality of seats in the Cortes Generales."
+   },
+   "evidence": "Amid an historic turnout, the conservative People's Party , led by opposition leader Alberto Núñez Feijóo , wins a plurality of seats in the Cortes Generales amid a major defeat of the ruling coalition by socialist Prime Minister Pedro Sánchez .",
+   "hi": {
+    "q": "अल्बर्टो नुनेज़ फीजो के नेतृत्व में स्पेन के कोर्ट्स जेनेrales में किस पार्टी ने बहुमत सीटें जीतीं?",
+    "options": [
+     "पीपुल्स पार्टी",
+     "वॉक्स",
+     "सोशलिस्ट पार्टी",
+     "कोर्ट्स गठबंधन"
+    ],
+    "explain": "अल्बर्टो नुनेज़ फीजो के नेतृत्व में रूढ़िवादी पीपुल्स पार्टी ने कोर्ट्स जेनेrales में सीटों का बहुमत जीता।"
+   }
   }
  ],
- "generated_at": "2026-11-29T20:06:18+00:00"
+ "generated_at": "2026-11-30T01:43:08+00:00"
 }
