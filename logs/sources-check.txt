@@ -1,14 +1,14 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46336149639
-time: Mon Nov 30 01:41:29 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/46337280104
+time: Mon Nov 30 01:53:10 UTC 2026
 status: success
-..................                                                       [100%]
-18 passed in 0.24s
+...................                                                      [100%]
+19 passed in 0.23s
 Candidate feeds:
    ERR ConnectionError https://ddnews.gov.in/en/feed/
    ERR ReadTimeout https://ddnews.gov.in/feed/
    403 rss=False 919B https://www.mea.gov.in/rss/press-releases.xml  | 
    404 rss=False 236B https://www.isro.gov.in/rss.xml  | 
-   403 rss=False 382B https://www.niti.gov.in/rss.xml  | 
+   403 rss=False 384B https://www.niti.gov.in/rss.xml  | 
    ERR ConnectTimeout https://sansadtv.nic.in/feed
    ERR ConnectionError https://indiasciencewire.in/feed/
    ERR ConnectionError https://vigyanprasar.gov.in/feed/
@@ -17,10 +17,10 @@ Candidate feeds:
    ERR ReadTimeout https://newsonair.gov.in/feed/
    200 rss=True 46264B https://newsonair.gov.in/rss-feeds/  | Second group of teachers from Tamil Nadu arrives in Varanasi for Kashi Tamil San
 PIB probe:
-   probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
 === pib (Press Information Bureau (PIB)): 0 items, 0 noise  ERROR: OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError
 
