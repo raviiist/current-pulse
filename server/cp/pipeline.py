@@ -360,13 +360,20 @@ class Nightly:
                 n += 1
         return n
 
-    def backfill_photos(self, day: date, days: int = 14) -> int:
-        """Add photo links to recent days written before photos existed (no AI needed)."""
+    def backfill_photos(self, day: date, days: int = 14, redo: bool = False) -> int:
+        """Add photo links to recent days written before photos existed (no AI needed). redo=True also
+        replaces the illustrative (Wikimedia) ones, e.g. after the photo rules changed."""
         total = 0
         for i in range(days):
             p = self.day_path(day - timedelta(days=i))
             pack = read_json(p)
-            if not pack or all(it.get("image") for it in pack["items"]):
+            if not pack:
+                continue
+            if redo:
+                for it in pack["items"]:
+                    if "wikimedia" in ((it.get("image") or {}).get("credit") or "").lower():
+                        it.pop("image", None)
+            if all(it.get("image") for it in pack["items"]):
                 continue
             added = self.add_photos(pack["items"])
             if added:

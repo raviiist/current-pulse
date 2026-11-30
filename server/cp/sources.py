@@ -333,6 +333,20 @@ def pib_image(soup) -> str | None:
     return None
 
 
+_PERSON = re.compile(
+    r"\b(born|politician|diplomat|minister|president|prime minister|governor|actor|actress|singer|cricketer|"
+    r"footballer|player|athlete|boxer|wrestler|shooter|writer|author|poet|journalist|businessman|businesswoman|"
+    r"entrepreneur|economist|scientist|engineer|judge|lawyer|officer|activist|director|composer|musician|"
+    r"chief minister|civil servant|bureaucrat|monarch|king|queen|prince|princess|saint|guru|chess)\b", re.I)
+
+
+def is_person(summary: dict) -> bool:
+    """Wikipedia page about a person (photo would be a portrait)."""
+    desc = summary.get("description") or ""
+    extract = (summary.get("extract") or "")[:250]
+    return bool(_PERSON.search(desc)) or "(born " in extract or "; born " in extract
+
+
 def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
     """Lead photo of the first linked Wikipedia article that has one (Wikipedia's page summary uses the
     article's free 'page image' from Wikimedia Commons). Maps, flags and logos are skipped (not photos)."""
@@ -343,6 +357,8 @@ def wiki_image(articles: list[str], f: "Fetcher") -> dict | None:
         except Exception as e:  # noqa: BLE001
             print(f"wiki image lookup failed for {title}: {type(e).__name__} {str(e)[:120]}", flush=True)
             continue
+        if is_person(data):
+            continue                           # never a portrait: it could be the wrong person for the news
         src = (data.get("thumbnail") or {}).get("source") or ""
         low = src.lower()
         if os.environ.get("CP_DEBUG"):

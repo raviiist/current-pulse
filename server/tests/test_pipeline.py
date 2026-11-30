@@ -336,3 +336,17 @@ def test_every_item_gets_a_photo(tmp_path):
     assert a["url"].endswith("/500px-Sanchi.jpg")
     b = find_photo({"image_query": "nothing matches", "tags": [], "category": "economy"}, W(), {})
     assert "RBI.jpg" in b["url"]          # subject fallback
+
+
+def test_no_portraits():
+    from cp.sources import is_person, wiki_image
+    assert is_person({"description": "Indian diplomat", "extract": "X is an Indian diplomat."})
+    assert is_person({"description": "", "extract": "Ravi X (born 4 May 1950) is ..."})
+    assert not is_person({"description": "Regional organisation", "extract": "The Indian Ocean Rim Association is ..."})
+
+    class W:
+        def get(self, url, tries=3):
+            if "Some_Person" in url:
+                return Resp(json.dumps({"description": "Indian politician", "thumbnail": {"source": "https://upload.wikimedia.org/a/b/P.jpg/330px-P.jpg"}}))
+            return Resp(json.dumps({"description": "Port city", "thumbnail": {"source": "https://upload.wikimedia.org/a/b/Port.jpg/330px-Port.jpg"}}))
+    assert "Port.jpg" in wiki_image(["Some_Person", "Mundra_Port"], W())["url"]

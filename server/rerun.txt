@@ -1,3 +1,4 @@
 day=2026-11-29
 photos=yes
-# photos=yes: add photo links to recent days (no AI). rewrite=yes: write a day again.
+redo=yes
+# photos=yes: add photo links to recent days (no AI); redo=yes also replaces illustrative ones. rewrite=yes: write a day again.

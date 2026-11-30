@@ -58,7 +58,8 @@ def main():
     if os.environ.get("RUN_EVENT") == "push" and req.get("photos", "").lower() in ("yes", "true", "1") \
             and not rewrite:
         # Photos only (no AI): add photo links to recent days that lack them.
-        n = Nightly(store, cfg, None, DATA, run_url=run_url()).backfill_photos(day, days=14)
+        n = Nightly(store, cfg, None, DATA, run_url=run_url()).backfill_photos(
+            day, days=14, redo=req.get("redo", "").lower() in ("yes", "true", "1"))
         print(f"photos added: {n}")
         return
     st = safe_run(Nightly(store, cfg, gem, DATA, run_url=run_url()), day=day, rewrite=rewrite)
