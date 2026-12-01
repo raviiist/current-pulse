@@ -1,0 +1,1703 @@
+{
+ "schema": 1,
+ "date": "2026-12-01",
+ "items": [
+  {
+   "id": "air-c984d22a13b7",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.98,
+   "tags": [
+    "GDP",
+    "Economy",
+    "MoSPI",
+    "Manufacturing"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-retains-fastest-growing-major-economy-status-with-7-9-gdp-growth-in-q2-of-fy-2026-27/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "India retains fastest-growing major economy status with 7.9% GDP growth in Q2",
+    "bullets": [
+     "India recorded a GDP growth of 7.9 per cent in the second quarter of the current financial year (FY 2026-27).",
+     "Real GDP stood at 81.39 lakh crore rupees during the quarter, compared to 75.41 lakh crore rupees last year.",
+     "The secondary sector grew by 9.6 per cent, with manufacturing up by 9.3 per cent and construction up by 9.8 per cent.",
+     "Goods and services exports touched 580 billion in the first seven months of the current financial year."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper III: Indian Economy and growth developments).",
+    "facts": [
+     {
+      "k": "Q2 GDP Growth",
+      "v": "7.9%"
+     },
+     {
+      "k": "Real GDP Q2",
+      "v": "₹81.39 lakh crore"
+     },
+     {
+      "k": "Manufacturing Growth",
+      "v": "9.3%"
+     }
+    ],
+    "context": [
+     "India has maintained its status as the world's fastest-growing major economy through strong sectoral performances.",
+     "The Ministry of Statistics and Programme Implementation (MoSPI) regularly releases quarterly real GDP data.",
+     "Continuous focus on infrastructure, manufacturing, and construction has been a key driver for recent economic momentum."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने Q2 में 7.9% जीडीपी वृद्धि के साथ सबसे तेज बढ़ने वाली अर्थव्यवस्था का दर्जा बरकरार रखा",
+    "bullets": [
+     "भारत ने चालू वित्त वर्ष की दूसरी तिमाही में 7.9 प्रतिशत की जीडीपी वृद्धि दर्ज की है।",
+     "समीक्षाधीन तिमाही के दौरान वास्तविक सकल घरेलू उत्पाद (जीडीपी) 81.39 लाख करोड़ रुपये रहा।",
+     "द्वितीयक क्षेत्र में 9.6 प्रतिशत की वृद्धि दर्ज की गई, जिसमें विनिर्माण 9.3% और निर्माण क्षेत्र 9.8% बढ़ा।",
+     "चालू वित्त वर्ष के पहले सात महीनों में वस्तुओं और सेवाओं का निर्यात 580 अरब रहा।"
+    ],
+    "angle": "संघ लोक सेवा आयोग की परीक्षा के सामान्य अध्ययन प्रश्न पत्र-III (भारतीय अर्थव्यवस्था) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "Q2 जीडीपी वृद्धि",
+      "v": "7.9%"
+     },
+     {
+      "k": "वास्तविक जीडीपी (Q2)",
+      "v": "₹81.39 लाख करोड़"
+     },
+     {
+      "k": "विनिर्माण वृद्धि",
+      "v": "9.3%"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/MIGHTY_CHERRY_NEWTOWN_1.jpg/500px-MIGHTY_CHERRY_NEWTOWN_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Economy_of_West_Bengal"
+   }
+  },
+  {
+   "id": "air-66878613483b",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.96,
+   "tags": [
+    "GST",
+    "Tax Collection",
+    "Economy",
+    "Revenue"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indias-gross-gst-collections-rise-over-27-to-₹2-16-lakh-crore-in-november/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "India's gross GST collections rise over 27% to ₹2.16 lakh crore in November",
+    "bullets": [
+     "India's gross GST collections grew by over 27 per cent to more than 2.16 lakh crore rupees in November.",
+     "In the corresponding month last year, total gross GST revenue stood at over 1.70 lakh crore rupees.",
+     "Central GST collections stood at 40,925 crore rupees, while State GST collections amounted to 49,921 crore rupees.",
+     "Integrated GST collections for November stood at over 1.25 lakh crore rupees."
+    ],
+    "angle": "Important for economy and taxation syllabus under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "November GST Collection",
+      "v": "₹2.16 lakh crore"
+     },
+     {
+      "k": "Growth Rate",
+      "v": ">27%"
+     },
+     {
+      "k": "Central GST (November)",
+      "v": "₹40,925 crore"
+     }
+    ],
+    "context": [
+     "Goods and Services Tax (GST) collections are a key monthly indicator of economic activity and indirect tax revenue in India.",
+     "Collections are categorized into Central GST (CGST), State GST (SGST), and Integrated GST (IGST)."
+    ]
+   },
+   "hi": {
+    "title": "नवंबर में भारत का सकल जीएसटी संग्रह 27% से अधिक बढ़कर 2.16 लाख करोड़ रुपये हुआ",
+    "bullets": [
+     "नवंबर में देश का सकल वस्तु एवं सेवा कर (जीएसटी) संग्रह 27 प्रतिशत से अधिक बढ़कर 2.16 लाख करोड़ रुपये से अधिक हो गया।",
+     "पिछले वर्ष इसी माह में कुल सकल जीएसटी राजस्व 1.70 लाख करोड़ रुपये से अधिक था।",
+     "इस वर्ष नवंबर में केंद्रीय जीएसटी (CGST) संग्रह 40,925 करोड़ रुपये रहा, जबकि राज्य जीएसटी 49,921 करोड़ रुपये रहा।",
+     "एकीकृत जीएसटी (IGST) संग्रह 1.25 लाख करोड़ रुपये से अधिक रहा।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्न पत्र-III के अंतर्गत अर्थव्यवस्था और कराधान पाठ्यक्रम के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नवंबर जीएसटी संग्रह",
+      "v": "₹2.16 लाख करोड़"
+     },
+     {
+      "k": "वृद्धि दर",
+      "v": ">27%"
+     },
+     {
+      "k": "केंद्रीय जीएसटी (नवंबर)",
+      "v": "₹40,925 करोड़"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-d5798187d877",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.94,
+   "tags": [
+    "Critical Tech Atlas",
+    "Science and Technology",
+    "IISc Bengaluru",
+    "Innovation"
+   ],
+   "image_query": "Indian Institute of Science",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/principal-scientific-adviser-unveils-first-edition-of-critical-tech-atlas-2026/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Principal Scientific Adviser unveils first edition of Critical Tech Atlas 2026",
+    "bullets": [
+     "Principal Scientific Adviser Ajay Kumar Sood unveiled the Critical Tech Atlas 2026 at IISc Bengaluru.",
+     "The first edition covers 12 technology domains and 31 sub-technologies.",
+     "It is based on nearly two million scientific publications and 1.4 lakh patents published between 2003 and 2024.",
+     "The atlas maps India's research and innovation strengths and tracks the translation of research into commercial products."
+    ],
+    "angle": "Important for General Studies Paper III (Science and Technology - Awareness in IT, Space, Computers, Robotics, Nano-technology).",
+    "facts": [
+     {
+      "k": "Unveiled by",
+      "v": "Ajay Kumar Sood"
+     },
+     {
+      "k": "Coverage",
+      "v": "12 domains, 31 sub-technologies"
+     },
+     {
+      "k": "Data Source",
+      "v": "2M publications, 1.4L patents (2003-2024)"
+     }
+    ],
+    "context": [
+     "Technology Dialogue 2026 brings together government representatives, industry leaders, academia, and startups.",
+     "The event addresses emerging fields like artificial intelligence, quantum technology, cybersecurity, semiconductors, and bioeconomy."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LVM3_M3%2C_OneWeb_India-2_campaign_30.webp/500px-LVM3_M3%2C_OneWeb_India-2_campaign_30.webp",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre"
+   }
+  },
+  {
+   "id": "air-90a77235abba",
+   "category": "social",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.91,
+   "tags": [
+    "World AIDS Day",
+    "Public Health",
+    "HIV/AIDS",
+    "UNAIDS",
+    "Nasha Mukt Bharat Abhiyaan"
+   ],
+   "image_query": "World AIDS Day",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/world-aids-day-health-minister-j-p-nadda-highlights-over-89-decline-in-aids-related-deaths-since-2010/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "India Sees Over 89% Decline in AIDS-Related Deaths Since 2010: Health Minister",
+    "bullets": [
+     "Union Health Minister J P Nadda noted that India's AIDS-related deaths have dropped by 89.1 per cent since 2010.",
+     "New HIV infections in India declined by 60.6 per cent, surpassing the global reduction average.",
+     "India achieved a performance of 94.3-91.5-96.4 against the UNAIDS 95-95-95 targets.",
+     "The theme for World AIDS Day is 'Ending AIDS Starts with Access'."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper II - Health and Social Justice).",
+    "facts": [
+     {
+      "k": "AIDS-related deaths decline",
+      "v": "89.1 per cent"
+     },
+     {
+      "k": "New HIV infections decline",
+      "v": "60.6 per cent"
+     },
+     {
+      "k": "UNAIDS performance",
+      "v": "94.3-91.5-96.4"
+     }
+    ],
+    "context": [
+     "UNAIDS established the 95-95-95 targets to help end the AIDS epidemic by diagnosing 95% of all people living with HIV, providing antiretroviral therapy for 95% of those diagnosed, and achieving viral ",
+     "India has committed to ending AIDS as a public health threat by the year 2030.",
+     "Government initiatives such as the Nasha Mukt Bharat Abhiyaan and Red Ribbon Clubs support youth awareness and substance abuse prevention."
+    ]
+   },
+   "hi": {
+    "title": "AIDS से संबंधित मौतों में 2010 से 89% से अधिक की गिरावट: स्वास्थ्य मंत्री",
+    "bullets": [
+     "केंद्रीय स्वास्थ्य मंत्री जे.पी. नड्डा ने बताया कि 2010 के बाद से भारत में AIDS से जुड़ी मौतों में 89.1 प्रतिशत की कमी आई है।",
+     "भारत में नए HIV संक्रमणों में 60.6 प्रतिशत की गिरावट दर्ज की गई है, जो वैश्विक औसत से अधिक है।",
+     "भारत ने UNAIDS के 95-95-95 लक्ष्यों के मुकाबले 94.3-91.5-96.4 का प्रदर्शन हासिल किया है।",
+     "इस वर्ष के विश्व AIDS दिवस की थीम 'एंडिंग AIDS स्टार्ट्स विद एक्सेस' है।"
+    ],
+    "angle": "यह प्रश्न यूपीएससी परीक्षा के सामान्य अध्ययन प्रश्न पत्र-II (स्वास्थ्य एवं सामाजिक न्याय) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "AIDS मृत्यु दर में गिरावट",
+      "v": "89.1 प्रतिशत"
+     },
+     {
+      "k": "नए HIV संक्रमण में गिरावट",
+      "v": "60.6 प्रतिशत"
+     },
+     {
+      "k": "UNAIDS लक्ष्य प्रदर्शन",
+      "v": "94.3-91.5-96.4"
+     }
+    ],
+    "context": [
+     "UNAIDS ने 2030 तक AIDS महामारी को समाप्त करने के लिए 95-95-95 लक्ष्य निर्धारित किए हैं।",
+     "भारत ने 2030 तक सार्वजनिक स्वास्थ्य खतरे के रूप में AIDS को समाप्त करने की अपनी प्रतिबद्धता दोहराई है।",
+     "नशा मुक्त भारत अभियान और रेड रिबन क्लब युवाओं में जागरूकता और स्वास्थ्य संबंधी आदतों को बढ़ावा देते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/National_AIDS_Memorial_Grove_20181027-5680.jpg/500px-National_AIDS_Memorial_Grove_20181027-5680.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/AIDS_Memorial_Grove"
+   }
+  },
+  {
+   "id": "air-d546f126d86a",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "Global Technology Summit",
+    "New Delhi",
+    "Ministry of External Affairs",
+    "Carnegie India",
+    "Artificial Intelligence"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/global-technology-summit-2026-to-begin-tomorrow-in-new-delhi-eam-jaishankar-to-address-inaugural-session/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Global Technology Summit 2026 Begins in New Delhi with 'Pravaah' Theme",
+    "bullets": [
+     "The 10th edition of the Global Technology Summit (GTS) began in New Delhi, co-hosted by MEA and Carnegie India.",
+     "The theme for this year's summit is 'Pravaah', exploring the movement of technology, data, and ideas globally.",
+     "The event features over 350 speakers and participants from more than 20 countries across 10 closed-door and 25 public sessions.",
+     "Discussions cover four primary tracks: AI at Scale, Strategic Technology Partnerships, Security and Geopolitics, and Digital Governance and Society."
+    ],
+    "angle": "Important for UPSC Mains General Studies Paper II (International Relations and Global Technology Governance).",
+    "facts": [
+     {
+      "k": "Edition and Theme",
+      "v": "10th edition, 'Pravaah'"
+     },
+     {
+      "k": "Co-hosts",
+      "v": "MEA and Carnegie India"
+     },
+     {
+      "k": "Participation scope",
+      "v": "Over 350 speakers from 20+ countries"
+     }
+    ],
+    "context": [
+     "The Global Technology Summit is India's flagship annual dialogue on geo-technology, bringing together government, industry, and academia.",
+     "The summit focuses on international cooperation, resilience, and technology policy development.",
+     "The initiative includes the GTS Young Ambassadors programme to encourage student and young professional engagement."
+    ]
+   },
+   "hi": {
+    "title": "'प्रवाह' थीम के साथ नई दिल्ली में ग्लोबल टेक्नोलॉजी समिट 2026 की शुरुआत",
+    "bullets": [
+     "ग्लोबल टेक्नोलॉजी समिट (GTS) का 10वां संस्करण नई दिल्ली में शुरू हुआ, जिसे विदेश मंत्रालय और कार्नेगी इंडिया द्वारा सह-आयोजित किया गया है।",
+     "इस वर्ष के शिखर सम्मेलन की थीम 'प्रवाह' है, जो वैश्विक स्तर पर प्रौद्योगिकी, डेटा और विचारों के प्रवाह का पता लगाती है।",
+     "इस कार्यक्रम में 20 से अधिक देशों के 350 से अधिक वक्ता और प्रतिभागी 10 बंद कमरे के सत्रों और 25 से अधिक सार्वजनिक सत्रों में भाग ले रहे हैं।",
+     "चर्चाएं चार प्रमुख ट्रैक्स पर केंद्रित हैं: एआई एट स्केल, रणनीतिक प्रौद्योगिकी साझेदारी, सुरक्षा और भू-राजनीति, और डिजिटल शासन।"
+    ],
+    "angle": "यह प्रश्न यूपीएससी मुख्य परीक्षा के सामान्य अध्ययन प्रश्न-II (अंतर्राष्ट्रीय संबंध और वैश्विक प्रौद्योगिकी शासन) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "संस्करण और थीम",
+      "v": "10वां संस्करण, 'प्रवाह'"
+     },
+     {
+      "k": "सह-आयोजक",
+      "v": "विदेश मंत्रालय और कार्नेगी इंडिया"
+     },
+     {
+      "k": "सहभागिता का दायरा",
+      "v": "20+ देशों से 350+ वक्ता"
+     }
+    ],
+    "context": [
+     "ग्लोबल टेक्नोलॉजी समिट भू-प्रौद्योगिकी पर भारत का प्रमुख वार्षिक संवाद है, जो सरकार, उद्योग और शिक्षाविदों को एक मंच पर लाता है।",
+     "यह शिखर सम्मेलन अंतर्राष्ट्रीय सहयोग, लचीलेपन और प्रौद्योगिकी नीति विकास पर केंद्रित है।",
+     "इस पहल में छात्रों और युवा पेशेवरों की भागीदारी को बढ़ावा देने के लिए GTS यंग एंबेसडर कार्यक्रम शामिल है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "air-b5577ca1faba",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Kashi Tamil Sangamam",
+    "Civilisational Unity",
+    "Thirukkural",
+    "Pralhad Joshi",
+    "Viksit Bharat"
+   ],
+   "image_query": "Varanasi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/kashi-tamil-sangamam-reaffirms-indias-civilisational-unity-pm-modi/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Kashi Tamil Sangamam Reaffirms India's Civilisational Unity: PM Modi",
+    "bullets": [
+     "Prime Minister Narendra Modi emphasized that the Kashi Tamil Sangamam highlights India's enduring civilisational unity.",
+     "Union Education Minister Pralhad Joshi noted that the current edition brings together one thousand students.",
+     "Participants engage with the classical Tamil text 'Thirukkural' to understand its timeless wisdom on ethics and conduct.",
+     "The Sangamam aims to build a modern, confident, and united 'Viksit Bharat'."
+    ],
+    "angle": "Important for UPSC Mains General Studies Paper I (Indian Culture and Heritage).",
+    "facts": [
+     {
+      "k": "Student participants",
+      "v": "One thousand students"
+     },
+     {
+      "k": "Classical text highlighted",
+      "v": "Thirukkural"
+     }
+    ],
+    "context": [
+     "The Kashi Tamil Sangamam is designed to celebrate and rediscover the deep cultural, historical, and intellectual links between Kashi (Uttar Pradesh) and Tamil Nadu.",
+     "The initiative aligns with the vision of Ek Bharat Shreshtha Bharat to strengthen emotional bonds across regions of India.",
+     "Thirukkural is a revered classical Tamil work authored by Thiruvalluvar, focusing on virtue, wealth, and love."
+    ]
+   },
+   "hi": {
+    "title": "काशी तमिल संगमम भारत की सभ्यतागत एकता को पुनर्जीवित करता है: पीएम मोदी",
+    "bullets": [
+     "प्रधानमंत्री नरेंद्र मोदी ने कहा कि काशी तमिल संगमम भारत की गहरी सभ्यतागत और सांस्कृतिक एकता को दर्शाता है।",
+     "केंद्रीय शिक्षा मंत्री प्रह्लाद जोशी ने बताया कि इस संस्करण में एक हजार छात्र भाग ले रहे हैं।",
+     "छात्र नैतिकता और आचरण पर आधारित शास्त्रीय तमिल ग्रंथ 'तिरुक्कुरल' के माध्यम से इसके मूल्यों को समझ रहे हैं।",
+     "यह संगमम एक आधुनिक, आश्वस्त और विविधताओं में एकजुट 'विकसित भारत' के निर्माण में सहायक है।"
+    ],
+    "angle": "यह प्रश्न यूपीएससी मुख्य परीक्षा के सामान्य अध्ययन प्रश्न पत्र-I (भारतीय संस्कृति और विरासत) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "छात्र प्रतिभागी",
+      "v": "एक हजार छात्र"
+     },
+     {
+      "k": "विशेष ग्रंथ",
+      "v": "तिरुक्कुरल"
+     }
+    ],
+    "context": [
+     "काशी तमिल संगमम का उद्देश्य काशी (उत्तर प्रदेश) और तमिलनाडु के बीच प्राचीन सांस्कृतिक और ऐतिहासिक संबंधों को फिर से खोजना और जश्न मनाना है.",
+     "यह पहल 'एक भारत श्रेष्ठ भारत' की भावना के अनुरूप है जो देश के विभिन्न क्षेत्रों के बीच भावनात्मक संबंधों को मजबूत करती है.",
+     "तिरुक्कुरल तिरुवल्लुवर द्वारा रचित एक प्रसिद्ध तमिल ग्रंथ है, जो नैतिकता, धन और प्रेम पर आधारित है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg/500px-Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Varanasi"
+   }
+  },
+  {
+   "id": "air-bc099fec829c",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "Rajya Sabha",
+    "Oath Ceremony",
+    "C.P. Radhakrishnan",
+    "Parliament House",
+    "Members of Parliament"
+   ],
+   "image_query": "Parliament House New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/vice-president-administers-oath-to-ten-rajya-sabha-members/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Vice President Administers Oath to Ten Newly Elected Rajya Sabha Members",
+    "bullets": [
+     "Vice President and Rajya Sabha Chairman C. P. Radhakrishnan administered the oath to ten Rajya Sabha members.",
+     "The swearing-in ceremony took place at Parliament House in New Delhi.",
+     "The members who took the oath include representatives from Uttar Pradesh, Uttarakhand, and West Bengal belonging to the BJP."
+    ],
+    "angle": "Important for UPSC Prelims and Mains General Studies Paper II (Indian Polity and Parliament).",
+    "facts": [
+     {
+      "k": "Number of members",
+      "v": "Ten members"
+     },
+     {
+      "k": "Administering authority",
+      "v": "C. P. Radhakrishnan"
+     }
+    ],
+    "context": [
+     "The Vice President of India serves as the ex-officio Chairman of the Rajya Sabha as per Article 64 and Article 89 of the Constitution.",
+     "Newly elected or re-elected members of Parliament must make and subscribe an oath or affirmation before the President or some person appointed in that behalf by him (such as the Rajya Sabha Chairman) ",
+     "The Rajya Sabha is the Upper House of the Indian Parliament, with members elected indirectly by the elected members of State Legislative Assemblies."
+    ]
+   },
+   "hi": {
+    "title": "उपराष्ट्रपति ने दस नवनिर्वाचित राज्यसभा सदस्यों को पद की शपथ दिलाई",
+    "bullets": [
+     "उपराष्ट्रपति और राज्यसभा के सभापति सी.पी. राधाकृष्णन ने दस नवनिर्वाचित और पुन: निर्वाचित राज्यसभा सदस्यों को शपथ दिलाई।",
+     "यह शपथ ग्रहण समारोह नई दिल्ली स्थित संसद भवन में आयोजित किया गया।",
+     "शपथ लेने वाले सदस्यों में उत्तर प्रदेश, उत्तराखंड और पश्चिम बंगाल के भाजपा से संबंधित सदस्य शामिल हैं।"
+    ],
+    "angle": "यह प्रश्न यूपीएससी परीक्षा के सामान्य अध्ययन प्रश्न पत्र-II (भारतीय राजव्यवस्था और संसद) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "शपथ लेने वाले सदस्य",
+      "v": "दस सदस्य"
+     },
+     {
+      "k": "शपथ दिलाने वाले प्राधिकारी",
+      "v": "सी.पी. राधाकृष्णन"
+     }
+    ],
+    "context": [
+     "भारत के उपराष्ट्रपति संविधान के अनुच्छेद 64 और 89 के अनुसार राज्यसभा के पदेन सभापति होते हैं।",
+     "संसद के नवनिर्वाचित सदस्यों को सदन में बैठने से पहले राष्ट्रपति या उनके द्वारा नियुक्त व्यक्ति के समक्ष शपथ या प्रतिज्ञा लेनी होती है।",
+     "राज्यसभा भारतीय संसद का उच्च सदन है, जिसके सदस्यों का चुनाव राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा अप्रत्यक्ष रूप से किया जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/New_Indian_Parliament.jpg/500px-New_Indian_Parliament.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Parliament_House%2C_New_Delhi"
+   }
+  },
+  {
+   "id": "air-30e971966624",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "BSF",
+    "Raising Day",
+    "Border Security Force",
+    "leaders greetings"
+   ],
+   "image_query": "Border Security Force",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/bsf-raising-day-vice-president-pm-modi-and-other-top-leaders-extend-greetings-to-personnel/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Top Leaders Extend Greetings on BSF Raising Day",
+    "bullets": [
+     "Vice President C. P. Radhakrishnan, PM Modi, Home Minister Amit Shah and Defence Minister Rajnath Singh greeted BSF personnel.",
+     "Leaders lauded the Border Security Force for its unwavering commitment, courage, and role in safeguarding India's sovereignty.",
+     "The Prime Minister and Defence Minister highlighted the BSF's exceptional efforts during natural disasters and challenging times."
+    ],
+    "angle": "Important for General Studies Paper III (Internal Security and Security Forces) in civil services exams.",
+    "facts": [
+     {
+      "k": "Force Name",
+      "v": "Border Security Force (BSF)"
+     },
+     {
+      "k": "Leaders Involved",
+      "v": "Vice President, PM, Home Minister, Defence Minister"
+     }
+    ],
+    "context": [
+     "The Border Security Force (BSF) is India's primary border guarding organization.",
+     "Top national leaders traditionally issue messages appreciating the force's dedication on its Raising Day."
+    ]
+   },
+   "hi": {
+    "title": "शीर्ष नेताओं ने बीएसएफ स्थापना दिवस पर दी शुभकामनाएं",
+    "bullets": [
+     "उपराष्ट्रपति सी. पी. राधाकृष्णन, पीएम मोदी, गृह मंत्री अमित शाह और रक्षा मंत्री राजनाथ सिंह ने बीएसएफ कर्मियों को शुभकामनाएं दीं।",
+     "नेताओं ने भारत की संप्रभुता की रक्षा करने में सीमा सुरक्षा बल की अटूट प्रतिबद्धता, साहस और भूमिका की सराहना की।",
+     "प्रधानमंत्री और रक्षा मंत्री ने प्राकृतिक आपदाओं और चुनौतीपूर्ण समय के दौरान बीएसएफ के असाधारण प्रयासों पर प्रकाश डाला।"
+    ],
+    "angle": "सिविल सेवा परीक्षाओं में सामान्य अध्ययन पेपर III (आंतरिक सुरक्षा और सुरक्षा बल) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बल का नाम",
+      "v": "सीमा सुरक्षा बल (बीएसएफ)"
+     },
+     {
+      "k": "शामिल नेता",
+      "v": "उपराष्ट्रपति, प्रधानमंत्री, गृह मंत्री, रक्षा मंत्री"
+     }
+    ],
+    "context": [
+     "सीमा सुरक्षा बल (बीएसएफ) भारत का प्रमुख सीमा सुरक्षा संगठन है।",
+     "शीर्ष राष्ट्रीय नेता पारंपरिक रूप से अपने स्थापना दिवस पर बल के समर्पण की सराहना करते हुए संदेश जारी करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Maharashtra_Security_Force.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Maharashtra_Security_Force"
+   }
+  },
+  {
+   "id": "air-1c1cabdb0e74",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Drugs Rules 1945",
+    "homoeopathic medicines",
+    "allopathic wholesalers",
+    "Health Ministry"
+   ],
+   "image_query": "Ministry of Health and Family Welfare India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/govt-proposes-allowing-allopathic-wholesalers-to-stock-homoeopathic-medicines/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Govt Proposes Allowing Allopathic Wholesalers to Stock Homoeopathic Drugs",
+    "bullets": [
+     "The Health Ministry proposed amending the Drugs Rules, 1945, to improve the availability of homoeopathic medicines.",
+     "The move enables licensed allopathic wholesale drug dealers to stock and distribute homoeopathic medicines.",
+     "It aims to address supply-chain challenges and ensure uninterrupted supplies to allopathic retail outlets."
+    ],
+    "angle": "Useful for Governance and Health policy sections under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Rules Amended",
+      "v": "Drugs Rules, 1945"
+     },
+     {
+      "k": "Proposed Change",
+      "v": "Allopathic wholesalers to stock homoeopathic medicines"
+     }
+    ],
+    "context": [
+     "The existing regulatory framework under the Drugs Rules, 1945, restricted certain wholesale channels.",
+     "Retail allopathic outlets permitted to sell homoeopathic medicines faced distribution constraints due to limitations on allopathic wholesalers."
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने एलोपैथिक थोक विक्रेताओं को होम्योपैथिक दवाएं रखने की अनुमति देने का प्रस्ताव दिया",
+    "bullets": [
+     "स्वास्थ्य मंत्रालय ने होम्योपैथिक दवाओं की उपलब्धता में सुधार के लिए औषधि नियम, 1945 में संशोधन का प्रस्ताव रखा है।",
+     "यह कदम लाइसेंस प्राप्त एलोपैथिक थोक दवा डीलरों को होम्योपैथिक दवाएं रखने और वितरित करने में सक्षम बनाता है।",
+     "इसका उद्देश्य आपूर्ति-शृंखला की चुनौतियों का समाधान करना और एलोपैथिक खुदरा दुकानों को निरंतर आपूर्ति सुनिश्चित करना है।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर II के अंतर्गत शासन और स्वास्थ्य नीति खंडों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "संशोधित नियम",
+      "v": "औषधि नियम, 1945"
+     },
+     {
+      "k": "प्रस्तावित परिवर्तन",
+      "v": "एलोपैथिक थोक विक्रेता होम्योपैथिक दवाएं रखेंगे"
+     }
+    ],
+    "context": [
+     "औषधि नियम, 1945 के तहत मौजूदा विनियामक ढांचे ने कुछ थोक चैनलों को प्रतिबंधित किया था।",
+     "होम्योपैथिक दवाएं बेचने की अनुमति प्राप्त खुदरा एलोपैथिक दुकानों को एलोपैथिक थोक विक्रेताओं पर सीमाओं के कारण वितरण बाधाओं का सामना करना पड़ा था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Glimpse_of_the_new_Parliament_Building%2C_in_New_Delhi.jpg/500px-Glimpse_of_the_new_Parliament_Building%2C_in_New_Delhi.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+   }
+  },
+  {
+   "id": "air-f4d95e413e36",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "Tamil Nadu",
+    "CMEHIS",
+    "senior citizens",
+    "health insurance"
+   ],
+   "image_query": "Mahatma Gandhi Memorial Government Hospital Tiruchirappalli",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/tamil-nadu-cm-launches-cashless-health-insurance-scheme-for-senior-citizens/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Tamil Nadu CM Launches Cashless Health Insurance for Senior Citizens",
+    "bullets": [
+     "Chief Minister Joseph Vijay launched the Chief Minister's Senior Citizens Health Insurance Scheme (CMEHIS) in Tiruchirappalli.",
+     "The scheme covers about 38 lakh senior citizens aged 70 and above with no income ceiling, with the state bearing the premium.",
+     "It covers 2,054 specialized procedures across 2,168 empanelled government and private hospitals."
+    ],
+    "angle": "Important for Welfare Schemes and State-specific current affairs in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Scheme Name",
+      "v": "Chief Minister’s Senior Citizens Health Insurance Scheme (CMEHIS)"
+     },
+     {
+      "k": "Target Beneficiaries",
+      "v": "Approx 38 lakh senior citizens aged 70 and above"
+     },
+     {
+      "k": "Procedures Covered",
+      "v": "2,054 specialized inpatient procedures"
+     }
+    ],
+    "context": [
+     "State governments frequently introduce targeted health insurance initiatives to supplement central healthcare programs.",
+     "Universal health coverage approaches for elderly citizens have gained traction to reduce out-of-pocket medical expenses."
+    ]
+   },
+   "hi": {
+    "title": "तमिलनाडु के मुख्यमंत्री ने वरिष्ठ नागरिकों के लिए कैशलेस स्वास्थ्य बीमा शुरू किया",
+    "bullets": [
+     "मुख्यमंत्री जोसेफ विजय ने तिरुचिरापल्ली में मुख्यमंत्री वरिष्ठ नागरिक स्वास्थ्य बीमा योजना (CMEHIS) की शुरुआत की।",
+     "यह योजना बिना किसी आय सीमा के 70 वर्ष और उससे अधिक आयु के लगभग 38 लाख वरिष्ठ नागरिकों को कवर करती है, जिसका प्रीमियम राज्य वहन करेगा।",
+     "इसमें 2,168 अनुबंधित सरकारी और निजी अस्पतालों में 2,054 विशेष प्रक्रियाएं शामिल हैं।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर II में कल्याणकारी योजनाओं और राज्य-विशिष्ट करेंट अफेयर्स के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "योजना का नाम",
+      "v": "मुख्यमंत्री वरिष्ठ नागरिक स्वास्थ्य बीमा योजना (CMEHIS)"
+     },
+     {
+      "k": "लक्षित लाभार्थी",
+      "v": "70 वर्ष और उससे अधिक आयु के लगभग 38 लाख वरिष्ठ नागरिक"
+     },
+     {
+      "k": "कवर की जाने वाली प्रक्रियाएं",
+      "v": "2,054 विशेष इनपेशेंट प्रक्रियाएं"
+     }
+    ],
+    "context": [
+     "राज्य सरकारें केंद्रीय स्वास्थ्य देखभाल कार्यक्रमों के पूरक के रूप में अक्सर लक्षित स्वास्थ्य बीमा पहल शुरू करती हैं।",
+     "जेब से होने वाले चिकित्सा खर्च को कम करने के लिए बुजुर्ग नागरिकों के लिए सार्वभौमिक स्वास्थ्य कवरेज दृष्टिकोण लोकप्रिय हुआ है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/IGMC_SHIMLA.jpg/500px-IGMC_SHIMLA.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_India"
+   }
+  },
+  {
+   "id": "air-a272c6ca6d32",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Ladakh",
+    "home voting",
+    "LAHDC elections",
+    "senior citizens",
+    "PwD voters"
+   ],
+   "image_query": "Leh Ladakh",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/over-1800-senior-citizens-pwd-voters-cast-votes-through-home-voting-in-ladakh/",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Over 1,800 Senior Citizens and PwD Voters Use Home Voting in Ladakh",
+    "bullets": [
+     "A total of 1,818 senior citizens aged 80 and above and PwD voters used the home voting facility on the first day of LAHDC polls.",
+     "Eligible voters used Form 13A for door-to-door voting across regions like Leh, Kargil, Zanskar, and Nubra.",
+     "The two-day home voting drive was supervised by District Election Officers and Deputy Commissioners."
+    ],
+    "angle": "Relevant for Indian Polity and Electoral Process topics in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Total Home Voters",
+      "v": "1,818 voters"
+     },
+     {
+      "k": "Form Used",
+      "v": "Form 13A"
+     },
+     {
+      "k": "Event",
+      "v": "LAHDC General Elections, 2026"
+     }
+    ],
+    "context": [
+     "The Election Commission provides postal ballots / home voting options for senior citizens and Persons with Disabilities (PwD) to enhance inclusivity.",
+     "Ladakh Autonomous Hill Development Council (LAHDC) elections are held periodically to govern regional councils in Leh and Kargil."
+    ]
+   },
+   "hi": {
+    "title": "लद्दाख में 1,800 से अधिक वरिष्ठ नागरिकों और दिव्यांग मतदाताओं ने घर से मतदान किया",
+    "bullets": [
+     "LAHDC चुनावों के पहले दिन लद्दाख में 80 वर्ष से अधिक आयु के वरिष्ठ नागरिकों और दिव्यांग मतदाताओं सहित कुल 1,818 लोगों ने घर से मतदान किया।",
+     "पात्र मतदाताओं ने लेह, करगिल, जांस्कर और नुब्रा जैसे क्षेत्रों में फॉर्म 13A के तहत घर-घर जाकर मतदान किया।",
+     "दो दिवसीय होम वोटिंग अभियान की देखरेख जिला निर्वाचन अधिकारियों और उपायुक्तों द्वारा की गई।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर II में भारतीय राजव्यवस्था और चुनाव प्रक्रिया के विषयों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "कुल होम वोटर",
+      "v": "1,818 मतदाता"
+     },
+     {
+      "k": "इस्तेमाल किया गया फॉर्म",
+      "v": "फॉर्म 13A"
+     },
+     {
+      "k": "आयोजन",
+      "v": "LAHDC आम चुनाव, 2026"
+     }
+    ],
+    "context": [
+     "समावेशकता बढ़ाने के लिए चुनाव आयोग वरिष्ठ नागरिकों और दिव्यांग व्यक्तियों (PwD) के लिए डाक मतपत्र / घर से मतदान का विकल्प प्रदान करता है।",
+     "लेह और करगिल में क्षेत्रीय परिषदों को चलाने के लिए समय-समय पर लद्दाख स्वायत्त पहाड़ी विकास परिषद (LAHDC) के चुनाव आयोजित किए जाते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Leh_City_seen_from_Shanti_Stupa.JPG/500px-Leh_City_seen_from_Shanti_Stupa.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Leh"
+   }
+  },
+  {
+   "id": "rbi-755cdf98e3c4",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "RBI",
+    "Andhra Pradesh",
+    "Amaravati",
+    "Vijayawada"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "RBI Renames Andhra Pradesh Regional Office to Amaravati Regional Office",
+    "bullets": [
+     "The Reserve Bank of India officially renamed its Andhra Pradesh Regional Office to Amaravati Regional Office effective December 01, 2026.",
+     "The office is located in Vijayawada and is headed by Regional Director Shri Attah Omar Basheer.",
+     "The relocation to Vijayawada was previously notified through a Press Release dated June 16, 2025."
+    ],
+    "angle": "Important for Banking and Economy segments of competitive exams, specifically regarding central bank administrative changes.",
+    "facts": [
+     {
+      "k": "New Name",
+      "v": "Amaravati Regional Office"
+     },
+     {
+      "k": "Effective Date",
+      "v": "December 01, 2026"
+     },
+     {
+      "k": "Regional Director",
+      "v": "Shri Attah Omar Basheer"
+     }
+    ],
+    "context": [
+     "The Reserve Bank of India previously issued a press release on June 16, 2025, concerning the relocation of the Andhra Pradesh Regional Office to Vijayawada.",
+     "Regional offices of the RBI manage currency distribution, financial inclusion, and regulation within their respective jurisdictions across states."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने आंध्र प्रदेश क्षेत्रीय कार्यालय का नाम बदलकर अमरावती क्षेत्रीय कार्यालय किया",
+    "bullets": [
+     "भारतीय रिजर्व बैंक (RBI) ने 1 दिसंबर 2026 से अपने आंध्र प्रदेश क्षेत्रीय कार्यालय का नाम बदलकर अमरावती क्षेत्रीय कार्यालय कर दिया है।",
+     "यह क्षेत्रीय कार्यालय विजयवाड़ा में स्थित है और इसके क्षेत्रीय निदेशक श्री अट्टा उमर बशीर हैं।",
+     "विजयवाड़ा में कार्यालय के स्थानांतरण की सूचना पहले 16 जून 2025 को एक प्रेस विज्ञप्ति के माध्यम से दी गई थी।"
+    ],
+    "angle": "यह बैंकिंग और अर्थव्यवस्था से संबंधित परीक्षाओं के लिए महत्वपूर्ण है, विशेषकर केंद्रीय बैंक के प्रशासनिक परिवर्तनों के संदर्भ में।",
+    "facts": [
+     {
+      "k": "नया नाम",
+      "v": "अमरावती क्षेत्रीय कार्यालय"
+     },
+     {
+      "k": "प्रभावी तिथि",
+      "v": "1 दिसंबर 2026"
+     },
+     {
+      "k": "क्षेत्रीय निदेशक",
+      "v": "श्री अट्टा उमर बशीर"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/District_Collectorate_of_West_Godavari_%28May_2019%29_3.jpg/500px-District_Collectorate_of_West_Godavari_%28May_2019%29_3.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Eluru"
+   }
+  },
+  {
+   "id": "un-32c219dd5943",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "TPNW",
+    "Nuclear Weapons",
+    "United Nations",
+    "Disarmament"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "First Review Conference of Treaty on the Prohibition of Nuclear Weapons Opens",
+    "bullets": [
+     "The first review conference of the Treaty on the Prohibition of Nuclear Weapons (TPNW) opened at UN Headquarters in New York.",
+     "Adopted in 2017 and entered into force in 2021, the treaty currently has 75 States parties and 26 signatories.",
+     "UN Secretary-General António Guterres warned that nuclear risks are rising with over 12,000 nuclear warheads remaining globally."
+    ],
+    "angle": "Important for International Relations, Global Governance, and Security issues in UPSC GS Paper II.",
+    "facts": [
+     {
+      "k": "Treaty Name",
+      "v": "Treaty on the Prohibition of Nuclear Weapons (TPNW)"
+     },
+     {
+      "k": "States Parties Count",
+      "v": "75 States parties"
+     },
+     {
+      "k": "Remaining Warheads",
+      "v": "More than 12,000"
+     }
+    ],
+    "context": [
+     "The Treaty on the Prohibition of Nuclear Weapons (TPNW) was adopted in 2017 and formally entered into force in 2021.",
+     "The treaty prohibits developing, testing, producing, acquiring, possessing, stockpiling, using or threatening to use nuclear weapons."
+    ]
+   },
+   "hi": {
+    "title": "परमाणु हथियार प्रतिबंध संधि का पहला समीक्षा सम्मेलन शुरू हुआ",
+    "bullets": [
+     "न्यूयार्क में संयुक्त राष्ट्र मुख्यालय में परमाणु हथियार प्रतिबंध संधि (TPNW) का पहला समीक्षा सम्मेलन शुरू हुआ।",
+     "वर्ष 2017 में अपनाई गई और 2021 में लागू हुई इस संधि में वर्तमान में 75 राज्य पक्ष और 26 हस्ताक्षरकर्ता हैं।",
+     "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने चेतावनी दी है कि दुनिया भर में 12,000 से अधिक परमाणु वारहेड बचे होने के कारण परमाणु जोखिम बढ़ रहे हैं।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध, वैश्विक शासन और सुरक्षा मुद्दों से जुड़ी परीक्षाओं के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संधि का नाम",
+      "v": "परमाणु हथियार प्रतिबंध संधि (TPNW)"
+     },
+     {
+      "k": "राज्य पक्षों की संख्या",
+      "v": "75"
+     },
+     {
+      "k": "शेष परमाणु हथियार",
+      "v": "12,000 से अधिक"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  },
+  {
+   "id": "un-131dd211012e",
+   "category": "reports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "Human Trafficking",
+    "UNODC",
+    "Artificial Intelligence",
+    "Crime"
+   ],
+   "image_query": "United Nations Office on Drugs and Crime",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "UNODC Publishes 2026 Global Human Trafficking Report on Digital Exploitation",
+    "bullets": [
+     "The UN Office on Drugs and Crime (UNODC) published the 2026 Global Human Trafficking Report highlighting the use of digital tools by traffickers.",
+     "The global detection rate of girls trafficked for sexual exploitation rose by 78 per cent between 2019 and 2024.",
+     "Trafficking for sexual exploitation and forced labour accounted for 40 per cent and 38 per cent of detected cases in 2024, respectively."
+    ],
+    "angle": "Important for Internal Security, Social Issues, and International Crime trends in Civil Services exams.",
+    "facts": [
+     {
+      "k": "Reporting Agency",
+      "v": "UN Office on Drugs and Crime (UNODC)"
+     },
+     {
+      "k": "Sexual Exploitation Increase",
+      "v": "78 per cent between 2019 and 2024"
+     },
+     {
+      "k": "Common Forms",
+      "v": "Sexual exploitation (40%) and forced labour (38%)"
+     }
+    ],
+    "context": [
+     "The UNODC regularly monitors global crime patterns and publishes assessments on human trafficking trends, victim demographics, and law enforcement responses."
+    ]
+   },
+   "hi": {
+    "title": "UNODC ने डिजिटल शोषण पर 2026 वैश्विक मानव तस्करी रिपोर्ट प्रकाशित की",
+    "bullets": [
+     "संयुक्त राष्ट्र मादक पदार्थ एवं अपराध कार्यालय (UNODC) ने 2026 की वैश्विक मानव तस्करी रिपोर्ट प्रकाशित की है, जो तस्करों द्वारा डिजिटल उपकरणों के उपयोग को उजागर करती है।",
+     "यौन शोषण के लिए तस्करी की गई लड़कियों की वैश्विक पहचान दर 2019 और 2024 के बीच 78 प्रतिशत बढ़ गई है।",
+     "2024 में पाए गए मामलों में यौन शोषण और जबरन श्रम की तस्करी क्रमशः 40 प्रतिशत और 38 प्रतिशत रही।"
+    ],
+    "angle": "सिविल सेवा परीक्षाओं में आंतरिक सुरक्षा, सामाजिक मुद्दों और अंतर्राष्ट्रीय अपराध प्रवृत्तियों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "रिपोर्ट जारीकर्ता",
+      "v": "UNODC"
+     },
+     {
+      "k": "यौन शोषण में वृद्धि",
+      "v": "2019 से 2024 के बीच 78 प्रतिशत"
+     },
+     {
+      "k": "प्रमुख रूप",
+      "v": "यौन शोषण (40%) और जबरन श्रम (38%)"
+     }
+    ],
+    "context": [
+     "यूएनओडीसी (UNODC) वैश्विक अपराध पैटर्न की नियमित निगरानी करता है और मानव तस्करी के रुझानों पर रिपोर्ट प्रकाशित करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Austria_august2010_0073.jpg/500px-Austria_august2010_0073.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_Office_on_Drugs_and_Crime"
+   }
+  },
+  {
+   "id": "un-a10bbfc0a969",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Ebola",
+    "DR Congo",
+    "Myanmar",
+    "Afghanistan",
+    "WHO"
+   ],
+   "image_query": "World Health Organization",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+    "published": "2026-11-30"
+   },
+   "en": {
+    "title": "UN Reports on Myanmar Airstrikes, DR Congo Ebola Deaths, and Afghan School Blast",
+    "bullets": [
+     "The World Health Organization (WHO) confirmed that over 6,000 people have died in DR Congo due to the latest Ebola outbreak.",
+     "The current DR Congo Ebola outbreak is caused by the Bundibugyo virus and has recorded 12,254 total cases since May.",
+     "UN human rights chief Volker Türk condemned ongoing Myanmar airstrikes, while an explosion near a school in Asadabad, Afghanistan killed 11 children."
+    ],
+    "angle": "Important for International Relations, Global Health (WHO), and Conflict Zones covered in GS Paper II.",
+    "facts": [
+     {
+      "k": "DR Congo Ebola Deaths",
+      "v": "More than 6,000"
+     },
+     {
+      "k": "Virus Strain",
+      "v": "Bundibugyo virus"
+     },
+     {
+      "k": "Total Ebola Cases",
+      "v": "12,254 cases"
+     }
+    ],
+    "context": [
+     "Ebola virus disease is a severe, often fatal illness in humans, typically transmitted through direct contact with body fluids of infected people or animals.",
+     "The World Health Organization coordinates international responses to health emergencies and disease outbreaks globally."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र ने म्यांमार हवाई हमलों, कांगो में इबोला से मौतें और अफगान स्कूल विस्फोट पर रिपोर्ट दी",
+    "bullets": [
+     "विश्व स्वास्थ्य संगठन (WHO) ने पुष्टि की है कि डीआर कांगो में नवीनतम इबोला प्रकोप से 6,000 से अधिक लोगों की मौत हो चुकी है।",
+     "डीआर कांगो में इबोला का यह प्रकोप बंडीबुग्यो वायरस (Bundibugyo virus) के कारण हुआ है और मई से अब तक कुल 12,254 मामले दर्ज किए गए हैं।",
+     "संयुक्त राष्ट्र मानवाधिकार प्रमुख वोल्कर तुर्क ने म्यांमार में हवाई हमलों की निंदा की, जबकि अफगानिस्तान के असादबाद में एक स्कूल के पास हुए विस्फोट में 11 बच्चों की मौत हो गई।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध, वैश्विक स्वास्थ्य (WHO) और संघर्ष क्षेत्रों से संबंधित परीक्षाओं के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "डीआर कांगो में इबोला से मौतें",
+      "v": "6,000 से अधिक"
+     },
+     {
+      "k": "वायरस का प्रकार",
+      "v": "बंडीबुग्यो वायरस"
+     },
+     {
+      "k": "कुल इबोला मामले",
+      "v": "12,254 मामले"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/500px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/World_Health_Organization"
+   }
+  },
+  {
+   "id": "wiki-b1e80f2bddd9",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "FDA",
+    "Roche",
+    "Syphilis",
+    "Mpox"
+   ],
+   "image_query": "Food and Drug Administration",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
+    "published": "2026-11-30",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "FDA Authorizes Roche's Multiplex Test for Syphilis, HSV and Mpox",
+    "bullets": [
+     "The U.S. FDA issued an emergency use authorization for Roche's Lesion panel test.",
+     "It is designed to detect syphilis, HSV-1, HSV-2, and Mpox in humans.",
+     "This test marks the first FDA-authorized molecular test for syphilis."
+    ],
+    "angle": "This is important for General Studies Paper III (Science and Technology - Health and Biotechnology).",
+    "facts": [
+     {
+      "k": "Developer",
+      "v": "Roche"
+     },
+     {
+      "k": "Significance",
+      "v": "First FDA-authorized molecular test for syphilis"
+     }
+    ],
+    "context": [
+     "Roche is a major healthcare company that develops diagnostic tools and medical tests.",
+     "Syphilis, HSV, and Mpox are significant infectious diseases affecting global public health.",
+     "Regulatory bodies like the U.S. FDA evaluate novel diagnostic tests for emergency use authorizations during public health needs."
+    ]
+   },
+   "hi": {
+    "title": "एफडीए ने सिफलिस, एचएसवी और एमपॉक्स के लिए रोश के परीक्षण को दी मंजूरी",
+    "bullets": [
+     "यू.एस. एफडीए ने रोश के लीजन पैनल परीक्षण के लिए आपातकालीन उपयोग प्राधिकरण जारी किया।",
+     "यह मनुष्यों में सिफलिस, एचएसवी-1, एचएसवी-2 और एमपॉक्स का पता लगाने के लिए डिज़ाइन किया गया है।",
+     "यह परीक्षण सिफलिस के लिए पहला एफडीए-अधिकृत आणविक परीक्षण है।"
+    ],
+    "angle": "यह सामान्य अध्ययन पेपर III (विज्ञान और प्रौद्योगिकी - स्वास्थ्य) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "विकसक",
+      "v": "रोश"
+     },
+     {
+      "k": "महत्व",
+      "v": "सिफलिस के लिए पहला एफडीए-अधिकृत आणविक परीक्षण"
+     }
+    ],
+    "context": [
+     "रोश एक प्रमुख स्वास्थ्य सेवा कंपनी है जो नैदानिक उपकरण और चिकित्सा परीक्षण विकसित करती है।",
+     "सिफलिस, एचएसवी और एमपॉक्स वैश्विक सार्वजनिक स्वास्थ्य को प्रभावित करने वाले महत्वपूर्ण संक्रामक रोग हैं।",
+     "यू.एस. एफडीए जैसे नियामक निकाय सार्वजनिक स्वास्थ्य आवश्यकताओं के दौरान आपातकालीन उपयोग प्राधिकरण के लिए नए नैदानिक परीक्षणों का मूल्यांकन करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LVM3_M3%2C_OneWeb_India-2_campaign_30.webp/500px-LVM3_M3%2C_OneWeb_India-2_campaign_30.webp",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-c984d22a13b7-q1",
+   "item": "air-c984d22a13b7",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In FY 2026-27, what was India's GDP growth rate in the second quarter?",
+    "options": [
+     "6.5 per cent",
+     "7.9 per cent",
+     "8.2 per cent",
+     "9.6 per cent"
+    ],
+    "explain": "India recorded a GDP growth of 7.9 per cent in the second quarter of the current financial year (FY 2026-27)."
+   },
+   "evidence": "India has retained its position as the world’s fastest-growing major economy, recording GDP growth of 7.9 per cent in the second quarter of the current financial year.",
+   "hi": {
+    "q": "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की जीडीपी विकास दर क्या थी?",
+    "options": [
+     "6.5 प्रतिशत",
+     "7.9 प्रतिशत",
+     "8.2 प्रतिशत",
+     "9.6 प्रतिशत"
+    ],
+    "explain": "भारत ने चालू वित्त वर्ष की दूसरी तिमाही में 7.9 प्रतिशत की जीडीपी वृद्धि दर्ज की।"
+   }
+  },
+  {
+   "id": "air-66878613483b-q1",
+   "item": "air-66878613483b",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What was India's gross GST collection in November?",
+    "options": [
+     "₹1.70 lakh crore",
+     "₹2.16 lakh crore",
+     "₹1.25 lakh crore",
+     "₹49,921 crore"
+    ],
+    "explain": "The country’s gross Goods and Services Tax (GST) collections grew by over 27 per cent to more than 2.16 lakh crore rupees in November this year."
+   },
+   "evidence": "The country’s gross Goods and Services Tax (GST) collections grew by over 27 per cent to more than 2.16 lakh crore rupees in November this year, compared to the same month last year.",
+   "hi": {
+    "q": "नवंबर में भारत का सकल जीएसटी संग्रह कितना था?",
+    "options": [
+     "₹1.70 लाख करोड़",
+     "₹2.16 लाख करोड़",
+     "₹1.25 लाख करोड़",
+     "₹49,921 करोड़"
+    ],
+    "explain": "इस वर्ष नवंबर में देश का सकल वस्तु एवं सेवा कर (जीएसटी) संग्रह 27 प्रतिशत से अधिक बढ़कर 2.16 लाख crore रुपये से अधिक हो गया।"
+   }
+  },
+  {
+   "id": "air-d5798187d877-q1",
+   "item": "air-d5798187d877",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many technology domains are covered in the first edition of the Critical Tech Atlas 2026?",
+    "options": [
+     "8 domains",
+     "12 domains",
+     "15 domains",
+     "31 domains"
+    ],
+    "explain": "The first edition of the Critical Tech Atlas 2026 covers 12 technology domains and 31 sub-technologies."
+   },
+   "evidence": "The first edition of the Critical Tech Atlas 2026, covering 12 technology domains and 31 sub-technologies, was unveiled by Principal Scientific Adviser to the Government of India, Ajay Kumar Sood...",
+   "hi": {
+    "q": "क्रिटिकल टेक एटलस 2026 के पहले संस्करण में कितने प्रौद्योगिकी डोमेन शामिल हैं?",
+    "options": [
+     "8 डोमेन",
+     "12 डोमेन",
+     "15 डोमेन",
+     "31 डोमेन"
+    ],
+    "explain": "क्रिटिकल टेक एटलस 2026 के पहले संस्करण में 12 प्रौद्योगिकी डोमेन और 31 उप-प्रौद्योगिकियां शामिल हैं।"
+   }
+  },
+  {
+   "id": "air-90a77235abba-q1",
+   "item": "air-90a77235abba",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, what percentage decline in AIDS-related deaths since 2010 was highlighted by Union Health Minister J P Nadda?",
+    "options": [
+     "57.0 per cent",
+     "60.6 per cent",
+     "89.1 per cent",
+     "95.0 per cent"
+    ],
+    "explain": "Union Health Minister J P Nadda stated that India witnessed an 89.1 per cent decline in AIDS-related deaths since 2010."
+   },
+   "evidence": "On World AIDS Day 2026, Union Health and Family Welfare Minister Jagat Prakash Nadda highlighted India’s remarkable progress in the fight against HIV/AIDS, with AIDS-related deaths declining by 89.1 per cent since 2010, compared to a global reduction of 57 per cent.",
+   "hi": {
+    "q": "दिसंबर 2026 में, केंद्रीय स्वास्थ्य मंत्री जे.पी. नड्डा द्वारा 2010 से AIDS से संबंधित मौतों में कितने प्रतिशत गिरावट का उल्लेख किया गया?",
+    "options": [
+     "57.0 प्रतिशत",
+     "60.6 प्रतिशत",
+     "89.1 प्रतिशत",
+     "95.0 प्रतिशत"
+    ],
+    "explain": "केंद्रीय स्वास्थ्य मंत्री जे.पी. नड्डा ने बताया कि 2010 से भारत में AIDS से संबंधित मौतों में 89.1 प्रतिशत की गिरावट आई है।"
+   }
+  },
+  {
+   "id": "air-d546f126d86a-q1",
+   "item": "air-d546f126d86a",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the theme of the 10th edition of the Global Technology Summit held in New Delhi?",
+    "options": [
+     "Viksit Bharat",
+     "Pravaah",
+     "Tech-Surge",
+     "Global Nexus"
+    ],
+    "explain": "The theme of the 10th edition of the Global Technology Summit is 'Pravaah'."
+   },
+   "evidence": "The theme of the 10th edition of the summit is ‘Pravaah’.",
+   "hi": {
+    "q": "नई दिल्ली में आयोजित ग्लोबल टेक्नोलॉजी समिट के 10वें संस्करण की थीम क्या है?",
+    "options": [
+     "विकसित भारत",
+     "प्रवाह",
+     "टेक-सर्ज",
+     "ग्लोबल नेक्सस"
+    ],
+    "explain": "ग्लोबल टेक्नोलॉजी समिट के 10वें संस्करण की थीम 'प्रवाह' है।"
+   }
+  },
+  {
+   "id": "air-b5577ca1faba-q1",
+   "item": "air-b5577ca1faba",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many students are participating in the current edition of the Kashi Tamil Sangamam according to the Education Minister?",
+    "options": [
+     "Five hundred students",
+     "One thousand students",
+     "Two thousand students",
+     "Five thousand students"
+    ],
+    "explain": "The Union Education Minister highlighted that the current edition of the Kashi Tamil Sangamam brings together one thousand students."
+   },
+   "evidence": "The Minister highlighted that the current edition of the Sangamam brings together one thousand students.",
+   "hi": {
+    "q": "शिक्षा मंत्री के अनुसार काशी तमिल संगमम के वर्तमान संस्करण में कितने छात्र भाग ले रहे हैं?",
+    "options": [
+     "पाँच सौ छात्र",
+     "एक हजार छात्र",
+     "दो हजार छात्र",
+     "पाँच हजार छात्र"
+    ],
+    "explain": "केंद्रीय शिक्षा मंत्री ने बताया कि संगमम के इस संस्करण में एक हजार छात्र भाग ले रहे हैं।"
+   }
+  },
+  {
+   "id": "air-bc099fec829c-q1",
+   "item": "air-bc099fec829c",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who administered the oath to the ten newly elected and re-elected Rajya Sabha members at Parliament House in December 2026?",
+    "options": [
+     "Prime Minister Narendra Modi",
+     "Lok Sabha Speaker Om Birla",
+     "Vice President C. P. Radhakrishnan",
+     "Chief Justice of India"
+    ],
+    "explain": "Vice President and Rajya Sabha Chairman C. P. Radhakrishnan administered the oath to the ten Rajya Sabha members at Parliament House."
+   },
+   "evidence": "Vice President and Rajya Sabha Chairman C. P. Radhakrishnan administered the oath to ten newly elected and re-elected members of the Rajya Sabha at Parliament House in New Delhi.",
+   "hi": {
+    "q": "दिसंबर 2026 में संसद भवन में दस नवनिर्वाचित और पुन: निर्वाचित राज्यसभा सदस्यों को किसने शपथ दिलाई?",
+    "options": [
+     "प्रधान मंत्री नरेंद्र मोदी",
+     "लोकसभा अध्यक्ष ओम बिरला",
+     "उपराष्ट्रपति सी.पी. राधाकृष्णन",
+     "भारत के मुख्य न्यायाधीश"
+    ],
+    "explain": "उपराष्ट्रपति और राज्यसभा के सभापति सी.पी. राधाकृष्णन ने संसद भवन में दस राज्यसभा सदस्यों को शपथ दिलाई।"
+   }
+  },
+  {
+   "id": "air-30e971966624-q1",
+   "item": "air-30e971966624",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Indian security force's Raising Day was marked by greetings from top leaders including the Prime Minister and Vice President in December 2026?",
+    "options": [
+     "Central Reserve Police Force",
+     "Border Security Force",
+     "Indo-Tibetan Border Police",
+     "Central Industrial Security Force"
+    ],
+    "explain": "The text mentions greetings extended to the personnel of the Border Security Force (BSF) on its Raising Day."
+   },
+   "evidence": "Vice President C. P. Radhakrishnan, Prime Minister Narendra Modi, Union Home Minister Amit Shah and Defence Minister Rajnath Singh have extended their greetings to the personnel of the Border Security Force (BSF) on its Raising Day.",
+   "hi": {
+    "q": "दिसंबर 2026 में प्रधानमंत्री और उपराष्ट्रपति सहित शीर्ष नेताओं द्वारा किस भारतीय सुरक्षा बल के स्थापना दिवस पर शुभकामनाएं दी गईं?",
+    "options": [
+     "केंद्रीय रिजर्व पुलिस बल",
+     "सीमा सुरक्षा बल",
+     "भारत-तिब्बत सीमा पुलिस",
+     "केंद्रीय औद्योगिक सुरक्षा बल"
+    ],
+    "explain": "पाठ में सीमा सुरक्षा बल (बीएसएफ) के स्थापना दिवस पर कर्मियों को दी गई शुभकामनाओं का उल्लेख है।"
+   }
+  },
+  {
+   "id": "air-1c1cabdb0e74-q1",
+   "item": "air-1c1cabdb0e74",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which rules has the Health Ministry proposed to amend to allow allopathic wholesale dealers to stock homoeopathic medicines?",
+    "options": [
+     "Pharmacy Act, 1948",
+     "Drugs and Cosmetics Act, 1940",
+     "Drugs Rules, 1945",
+     "Clinical Establishments Act, 2010"
+    ],
+    "explain": "The Health Ministry proposed an amendment to the Drugs Rules, 1945."
+   },
+   "evidence": "The Health Ministry has proposed an amendment to the Drugs Rules, 1945, to strengthen the supply chain and improve the availability of homoeopathic medicines.",
+   "hi": {
+    "q": "स्वास्थ्य मंत्रालय ने एलोपैथिक थोक डीलरों को होम्योपैथिक दवाएं रखने की अनुमति देने के लिए किस नियम में संशोधन करने का प्रस्ताव दिया है?",
+    "options": [
+     "फार्मेसी अधिनियम, 1948",
+     "ड्रग्स एंड कॉस्मेटिक्स अधिनियम, 1940",
+     "ड्रग्स रूल्स, 1945",
+     "क्लीनिकल एस्टेब्लिशमेंट अधिनियम, 2010"
+    ],
+    "explain": "स्वास्थ्य मंत्रालय ने ड्रग्स रूल्स, 1945 में संशोधन का प्रस्ताव रखा है।"
+   }
+  },
+  {
+   "id": "air-f4d95e413e36-q1",
+   "item": "air-f4d95e413e36",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the age criterion for beneficiaries under Tamil Nadu's Chief Minister’s Senior Citizens Health Insurance Scheme (CMEHIS)?",
+    "options": [
+     "60 years and above",
+     "65 years and above",
+     "70 years and above",
+     "75 years and above"
+    ],
+    "explain": "The scheme provides cashless medical treatment to approximately 38 lakh senior citizens aged 70 and above."
+   },
+   "evidence": "The scheme provides cashless medical treatment without any income ceiling to approximately 38 lakh senior citizens aged 70 and above residing in the state.",
+   "hi": {
+    "q": "तमिलनाडु की मुख्यमंत्री वरिष्ठ नागरिक स्वास्थ्य बीमा योजना (CMEHIS) के तहत लाभार्थियों के लिए आयु मानदंड क्या है?",
+    "options": [
+     "60 वर्ष और उससे अधिक",
+     "65 वर्ष और उससे अधिक",
+     "70 वर्ष और उससे अधिक",
+     "75 वर्ष और उससे अधिक"
+    ],
+    "explain": "यह योजना 70 वर्ष और उससे अधिक आयु के लगभग 38 लाख वरिष्ठ नागरिकों को कैशलेस चिकित्सा उपचार प्रदान करती है।"
+   }
+  },
+  {
+   "id": "air-a272c6ca6d32-q1",
+   "item": "air-a272c6ca6d32",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under which form did eligible senior citizens and PwD voters opt for the home voting facility during the Ladakh Autonomous Hill Development Councils (LAHDC) General Elections, 2026?",
+    "options": [
+     "Form 12A",
+     "Form 13A",
+     "Form 17A",
+     "Form 20"
+    ],
+    "explain": "Eligible voters who opted for the facility under Form 13A cast their votes through door-to-door visits."
+   },
+   "evidence": "Eligible voters who opted for the facility under Form 13A cast their votes through door-to-door visits by designated polling teams across Leh, Kargil, Sham, Zanskar, Drass, Nubra, Changthang and Sankoo.",
+   "hi": {
+    "q": "लद्दाख स्वायत्त पहाड़ी विकास परिषद (LAHDC) आम चुनाव, 2026 के दौरान पात्र वरिष्ठ नागरिकों और PwD मतदाताओं ने किस फॉर्म के तहत घर से मतदान की सुविधा का विकल्प चुना?",
+    "options": [
+     "फॉर्म 12A",
+     "फॉर्म 13A",
+     "फॉर्म 17A",
+     "फॉर्म 20"
+    ],
+    "explain": "फॉर्म 13A के तहत सुविधा का विकल्प चुनने वाले पात्र मतदाताओं ने घर-घर जाकर वोट डाले।"
+   }
+  },
+  {
+   "id": "rbi-755cdf98e3c4-q1",
+   "item": "rbi-755cdf98e3c4",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the new name of the Andhra Pradesh Regional Office of the Reserve Bank of India as of December 2026?",
+    "options": [
+     "Amaravati Regional Office",
+     "Vijayawada Regional Office",
+     "Visakhapatnam Regional Office",
+     "Guntur Regional Office"
+    ],
+    "explain": "The RBI renamed the Andhra Pradesh Regional Office to Amaravati Regional Office effective December 1, 2026."
+   },
+   "evidence": "The Reserve Bank of India hereby notifies that the “ Andhra Pradesh Regional Office ” has been renamed as “ Amaravati Regional Office ” with effect from December 01, 2026 .",
+   "hi": {
+    "q": "दिसंबर 2026 तक भारतीय रिजर्व बैंक के आंध्र प्रदेश क्षेत्रीय कार्यालय का नया नाम क्या है?",
+    "options": [
+     "अमरावती क्षेत्रीय कार्यालय",
+     "विजयवाड़ा क्षेत्रीय कार्यालय",
+     "विशाखापत्तनम क्षेत्रीय कार्यालय",
+     "गुंटूर क्षेत्रीय कार्यालय"
+    ],
+    "explain": "आरबीआई ने 1 दिसंबर 2026 से आंध्र प्रदेश क्षेत्रीय कार्यालय का नाम बदलकर अमरावती क्षेत्रीय कार्यालय कर दिया है।"
+   }
+  },
+  {
+   "id": "un-32c219dd5943-q1",
+   "item": "un-32c219dd5943",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "When did the Treaty on the Prohibition of Nuclear Weapons (TPNW) enter into force, as noted in the UN report?",
+    "options": [
+     "2017",
+     "2021",
+     "1972",
+     "2026"
+    ],
+    "explain": "The TPNW entered into force in 2021, after being adopted in 2017."
+   },
+   "evidence": "The five-day meeting of States parties to the Treaty on the Prohibition of Nuclear Weapons ( TPNW ), which runs until 4 December, is taking stock of progress since the treaty entered into force in 2021...",
+   "hi": {
+    "q": "संयुक्त राष्ट्र की रिपोर्ट के अनुसार, परमाणु हथियार प्रतिबंध संधि (TPNW) किस वर्ष लागू हुई थी?",
+    "options": [
+     "2017",
+     "2021",
+     "1972",
+     "2026"
+    ],
+    "explain": "टीपीएडब्ल्यू (TPNW) 2017 में अपनाए जाने के बाद 2021 में लागू हुई थी।"
+   }
+  },
+  {
+   "id": "un-131dd211012e-q1",
+   "item": "un-131dd211012e",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to the 2026 Global Human Trafficking Report, which two forms of trafficking were the most common in 2024?",
+    "options": [
+     "Sexual exploitation and forced labour",
+     "Forced criminality and organ removal",
+     "Domestic servitude and forced begging",
+     "Cyber scams and illegal adoption"
+    ],
+    "explain": "Trafficking for sexual exploitation and forced labour accounted for 40 per cent and 38 per cent of detected cases in 2024."
+   },
+   "evidence": "Trafficking for sexual exploitation and forced labour remained the most common forms of trafficking detected in 2024, accounting for 40 per cent and 38 per cent, respectively, followed by trafficking for committing criminal activities.",
+   "hi": {
+    "q": "2026 की वैश्विक मानव तस्करी रिपोर्ट के अनुसार, 2024 में तस्करी के कौन से दो रूप सबसे आम थे?",
+    "options": [
+     "यौन शोषण और जबरन श्रम",
+     "जबरन अपराध और अंग निकालना",
+     "घरेलू दासता और जबरन भीख मांगना",
+     "साइबर घोटाले और अवैध गोद लेना"
+    ],
+    "explain": "2024 में यौन शोषण और जबरन श्रम के मामले क्रमशः 40% और 38% दर्ज किए गए।"
+   }
+  },
+  {
+   "id": "un-a10bbfc0a969-q1",
+   "item": "un-a10bbfc0a969",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which specific virus is responsible for the recent Ebola outbreak in the Democratic Republic of the Congo, according to WHO?",
+    "options": [
+     "Bundibugyo virus",
+     "Zaire ebolavirus",
+     "Sudan ebolavirus",
+     "Marburg virus"
+    ],
+    "explain": "The WHO confirmed that the Ebola outbreak in DR Congo is caused by the Bundibugyo virus."
+   },
+   "evidence": "The outbreak of Ebola disease caused by Bundibugyo virus has spread from Ituri province in north-eastern DR Congo to seven other provinces and 69 health zones across eastern and northern regions.",
+   "hi": {
+    "q": "डब्लूएचओ (WHO) के अनुसार, डेमोक्रेटिक रिपब्लिक ऑफ कांगो में हालिया इबोला प्रकोप के लिए कौन सा विशिष्ट वायरस जिम्मेदार है?",
+    "options": [
+     "बंडीबुग्यो वायरस",
+     "जैरे इबोलाविरस",
+     "सूडान इबोलाविरस",
+     "मार्बर्ग वायरस"
+    ],
+    "explain": "डब्ल्यूएचओ ने पुष्टि की है कि डीआर कांगो में इबोला का प्रकोप बंडीबुग्यो वायरस के कारण हुआ है।"
+   }
+  },
+  {
+   "id": "wiki-b1e80f2bddd9-q1",
+   "item": "wiki-b1e80f2bddd9",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which company developed the Lesion panel test that received emergency use authorization from the U.S. FDA?",
+    "options": [
+     "Pfizer",
+     "Roche",
+     "Moderna",
+     "Novartis"
+    ],
+    "explain": "The U.S. FDA issued an emergency use authorization for Roche's Lesion panel test."
+   },
+   "evidence": "The U.S. Food and Drug Administration issues an emergency use authorization for Roche 's Lesion panel, a novel test to detect syphilis , HSV-1 and HSV-2 , and Mpox in humans, becoming the first FDA-authorized molecular test for syphilis.",
+   "hi": {
+    "q": "किस कंपनी ने लीजन पैनल परीक्षण विकसित किया जिसे यू.एस. एफडीए से आपातकालीन उपयोग प्राधिकरण प्राप्त हुआ?",
+    "options": [
+     "फाइजर",
+     "रोश",
+     "मॉडर्ना",
+     "नोवार्टिस"
+    ],
+    "explain": "The U.S. FDA issued an emergency use authorization for Roche's Lesion panel test."
+   }
+  }
+ ],
+ "generated_at": "2026-12-01T08:36:31+00:00"
+}
