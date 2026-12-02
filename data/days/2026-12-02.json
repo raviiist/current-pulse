@@ -1,0 +1,657 @@
+{
+ "schema": 1,
+ "date": "2026-12-02",
+ "items": [
+  {
+   "id": "air-1fd21475757e",
+   "category": "appointments",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.96,
+   "tags": [
+    "DRDO",
+    "Jagannath Nayak",
+    "Appointments",
+    "Defence Ministry"
+   ],
+   "image_query": "Defence Research and Development Organisation",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/scientist-jagannath-nayak-appointed-as-drdo-chairman/",
+    "published": "2026-12-02"
+   },
+   "en": {
+    "title": "Scientist Jagannath Nayak Appointed New DRDO Chairman",
+    "bullets": [
+     "Scientist Jagannath Nayak has been appointed as the Chairman of the Defence Research and Development Organisation (DRDO).",
+     "He currently serves as the Director General (Missiles and Strategic Systems) located in Hyderabad.",
+     "The position was vacant following the completion of Samir V Kamat's extended tenure in May, with Defence Secretary Rajesh Kumar Singh holding additional charge."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper III - Defence and Security, Appointments to key posts).",
+    "facts": [
+     {
+      "k": "Appointee",
+      "v": "Jagannath Nayak"
+     },
+     {
+      "k": "Previous Role",
+      "v": "Director General (Missiles and Strategic Systems), Hyderabad"
+     }
+    ],
+    "context": [
+     "The DRDO chairmanship became vacant after Samir V Kamat completed his extended tenure in May.",
+     "Defence Secretary Rajesh Kumar Singh had been holding the additional charge of DRDO chairman and secretary of the Department of Defence Research and Development."
+    ]
+   },
+   "hi": {
+    "title": "वैज्ञानिक जगन्नाथ नायक डीआरडीओ के नए अध्यक्ष नियुक्त",
+    "bullets": [
+     "वैज्ञानिक जगन्नाथ नायक को रक्षा अनुसंधान और विकास संगठन (DRDO) का अध्यक्ष नियुक्त किया गया है।",
+     "श्री नायक वर्तमान में हैदराबाद में महानिदेशक (मिसाइल और सामरिक प्रणालियों) के रूप में कार्यरत हैं।",
+     "यह पद मई में समीर वी कामत के विस्तारित कार्यकाल के पूरा होने के बाद से खाली था, और रक्षा सचिव राजेश कुमार सिंह अतिरिक्त प्रभार संभाल रहे थे।"
+    ],
+    "angle": "संघ लोक सेवा आयोग (UPSC) की प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र III - सुरक्षा और रक्षा) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नया अध्यक्ष",
+      "v": "जगन्नाथ नायक"
+     },
+     {
+      "k": "पूर्व पद",
+      "v": "महानिदेशक (मिसाइल और सामरिक प्रणालियाँ), हैदराबाद"
+     }
+    ],
+    "context": [
+     "मई में समीर वी कामत का कार्यकाल समाप्त होने के बाद डीआरडीओ अध्यक्ष का पद रिक्त हो गया था।",
+     "रक्षा सचिव राजेश कुमार सिंह इस पद का अतिरिक्त प्रभार संभाल रहे थे।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/The_AERV_passing_through_the_Rajpath_during_the_full_dress_rehearsal_for_Republic_Day_Parade_-_2005%2C_in_New_Delhi_on_January_23%2C_2005.jpg/500px-The_AERV_passing_through_the_Rajpath_during_the_full_dress_rehearsal_for_Republic_Day_Parade_-_2005%2C_in_New_Delhi_on_January_23%2C_2005.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Armoured_Engineer_Reconnaissance_Vehicle"
+   }
+  },
+  {
+   "id": "rbi-e43f80739d57",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.91,
+   "tags": [
+    "RBI",
+    "Wilful Defaulters",
+    "Banking",
+    "Draft Directions"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+    "published": "2026-12-03"
+   },
+   "en": {
+    "title": "RBI Proposes Raising Wilful Defaulter Threshold to ₹50 Lakh",
+    "bullets": [
+     "The Reserve Bank of India has issued draft Directions for public comments on the treatment of wilful defaulters and large defaulters.",
+     "The draft proposes raising the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh, effective April 1, 2027.",
+     "It replaces the existing two-stage identification and review committee process with a streamlined one-stage process via a Competent Authority."
+    ],
+    "angle": "Important for Economy and Banking segments in UPSC Civil Services and regulatory exams (RBI Grade B).",
+    "facts": [
+     {
+      "k": "Proposed Threshold",
+      "v": "₹50 lakh"
+     },
+     {
+      "k": "Feedback Deadline",
+      "v": "December 28, 2026"
+     }
+    ],
+    "context": [
+     "The previous threshold of ₹25 lakh for classifying a borrower as a wilful defaulter had remained unchanged since a scheme was framed effective April 1, 1999.",
+     "Banks faced operational challenges in reviewing a large number of loan accounts under current rules, prompting this comprehensive review."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने ইচ্ছাকৃত चूककर्ता की सीमा ₹50 लाख करने का प्रस्ताव रखा",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने ইচ্ছাকৃত चूककर्ताओं (Wilful Defaulters) और बड़े चूककर्ताओं के उपचार पर सार्वजनिक टिप्पणियों के लिए मसौदा निर्देश जारी किए हैं।",
+     "मसौदे में ইচ্ছাকৃত चूककर्ताओं के वर्गीकरण और रिपोर्टिंग की सीमा को 1 अप्रैल, 2027 से ₹25 लाख से बढ़ाकर ₹50 लाख करने का प्रस्ताव है।",
+     "यह मौजूदा दो-चरण वाली पहचान समिति प्रक्रिया को एक सक्षम प्राधिकारी के माध्यम से सुव्यवस्थित एक-चरण प्रक्रिया से बदलता है।"
+    ],
+    "angle": "संघ लोक सेवा आयोग और बैंकिंग परीक्षाओं (RBI ग्रेड B) में अर्थव्यवस्था और बैंकिंग से जुड़े खंड के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रस्तावित सीमा",
+      "v": "₹50 लाख"
+     },
+     {
+      "k": "प्रतिक्रिया की अंतिम तिथि",
+      "v": "28 दिसंबर, 2026"
+     }
+    ],
+    "context": [
+     "1 अप्रैल, 1999 से प्रभावी योजना के समय से इच्छाधारी चूककर्ता के रूप में वर्गीकरण के लिए ₹25 लाख की सीमा अपरिवर्तित रही थी।",
+     "वर्तमान नियमों के तहत बड़ी संख्या में ऋण खातों की समीक्षा करने में बैंकों के सामने आ रही परिचालन संबंधी चुनौतियों के कारण यह समीक्षा की गई।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-5cce6587f9a1",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Strait of Hormuz",
+    "MT LEADER",
+    "Shipping",
+    "Sarbananda Sonowal"
+   ],
+   "image_query": "Strait of Hormuz",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/liberia-flagged-tanker-carrying-10-indian-seafarers-targeted-in-strait-of-hormuz-union-minister-sarbananda-sonowal/",
+    "published": "2026-12-02"
+   },
+   "en": {
+    "title": "Liberia-Flagged Tanker Carrying 10 Indian Seafarers Targeted in Strait of Hormuz",
+    "bullets": [
+     "A Liberia-flagged crude oil tanker named MT LEADER was targeted in a drone attack while exiting the Strait of Hormuz.",
+     "The vessel was carrying 10 Indian seafarers among its crew, all of whom are safe and accounted for.",
+     "Union Minister for Ports, Shipping and Waterways Sarbananda Sonowal stated that India is monitoring the situation and in touch with the ship management company."
+    ],
+    "angle": "Relevant for International Relations and Current Affairs relating to maritime security and Indian diaspora protection (GS Paper II/III).",
+    "facts": [
+     {
+      "k": "Ship Name",
+      "v": "MT LEADER"
+     },
+     {
+      "k": "Indian Nationals",
+      "v": "10 seafarers"
+     }
+    ],
+    "context": [
+     "The Strait of Hormuz is a vital international maritime choke point connecting the Persian Gulf and the Gulf of Oman.",
+     "Attacks on commercial shipping vessels in Middle Eastern waters have posed continuous security challenges to global trade and maritime personnel."
+    ]
+   },
+   "hi": {
+    "title": "होर्मुज जलडमरूमध्य में 10 भारतीय नाविकों को ले जा रहा लाइबेरियाई ध्वज वाला टैंकर निशाना बना",
+    "bullets": [
+     "होर्मुज जलडमरूमध्य से बाहर निकलते समय लाइबेरियाई ध्वज वाले कच्चे तेल के टैंकर एमटी लीडर (MT LEADER) पर ड्रोन हमले का प्रयास किया गया।",
+     "इस जहाज पर 10 भारतीय नाविक सवार थे, और मंत्री के अनुसार सभी भारतीय नागरिक और चालक दल सुरक्षित हैं।",
+     "पत्तन, पोत परिवहन और जलमार्ग मंत्री सर्बानंद सोनोवाल ने कहा कि भारत स्थिति पर नजर रखे हुए है और जहाज प्रबंधन कंपनी के संपर्क में है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और समुद्री सुरक्षा तथा भारतीय प्रवासियों की सुरक्षा से जुड़े करंट अफेयर्स (सामान्य अध्ययन प्रश्नपत्र II/III) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "जहाज का नाम",
+      "v": "एमटी लीडर"
+     },
+     {
+      "k": "भारतीय नाविक",
+      "v": "10"
+     }
+    ],
+    "context": [
+     "होर्मुज जलडमरूमध्य फारस की खाड़ी और ओमान की खाड़ी को जोड़ने वाला एक महत्वपूर्ण अंतरराष्ट्रीय समुद्री मार्ग है।",
+     "मध्य पूर्व के जलक्षेत्र में वाणिज्यिक जहाजों पर हमले वैश्विक व्यापार और समुद्री कर्मियों के लिए निरंतर सुरक्षा चुनौतियां पैदा करते रहे हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/500px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+   }
+  },
+  {
+   "id": "air-5249694d9b23",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "ssc",
+    "state_psc"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Ulf Kristersson",
+    "Sweden",
+    "Narendra Modi",
+    "Bilateral Relations"
+   ],
+   "image_query": "Ulf Kristersson",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-narendra-modi-congratulates-ulf-kristersson-on-re-election-as-swedens-prime-minister/",
+    "published": "2026-12-02"
+   },
+   "en": {
+    "title": "PM Modi Congratulates Ulf Kristersson on Re-election as Sweden's PM",
+    "bullets": [
+     "Prime Minister Narendra Modi congratulated Ulf Kristersson on his re-election as Sweden's Prime Minister.",
+     "PM Modi recalled his visit to Sweden in May, during which bilateral ties were elevated to a Strategic Partnership.",
+     "He also congratulated Alberto Núñez Feijóo on the victory of the Partido Popular in Spain's general elections."
+    ],
+    "angle": "Important for International Relations and bilateral ties with European nations in UPSC General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Swedish Prime Minister",
+      "v": "Ulf Kristersson"
+     },
+     {
+      "k": "Strategic Partnership Elevation",
+      "v": "May this year"
+     }
+    ],
+    "context": [
+     "India and Sweden share robust cooperation across trade, investment, innovation, emerging technologies, green transition, and defence.",
+     "Bilateral ties were formally elevated to a Strategic Partnership during PM Modi's visit to Sweden earlier in the year."
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री मोदी ने उफ क्रिस्टरसन को स्वीडन के प्रधानमंत्री के रूप में पुनः चुने जाने पर बधाई दी",
+    "bullets": [
+     "प्रधानमंत्री नरेंद्र मोदी ने उफ क्रिस्टरसन को स्वीडन के प्रधानमंत्री के रूप में पुनः चुने जाने पर बधाई दी।",
+     "प्रधानमंत्री ने इस वर्ष मई में स्वीडन की अपनी यात्रा को याद किया जब दोनों देशों के बीच संबंधों को रणनीतिक साझेदारी के स्तर तक उठाया गया था।",
+     "उन्होंने स्पेन के आम चुनावों में पर्टिडो पॉपुलर की जीत पर अल्बर्टो नुनेज़ फीजो को भी बधाई दी।"
+    ],
+    "angle": "संघ लोक सेवा आयोग की मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र II - अंतर्राष्ट्रीय संबंध) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्वीडन के प्रधानमंत्री",
+      "v": "उफ क्रिस्टरसन"
+     },
+     {
+      "k": "रणनीतिक साझेदारी उन्नयन",
+      "v": "इस वर्ष मई"
+     }
+    ],
+    "context": [
+     "भारत और स्वीडन व्यापार, निवेश, नवाचार, उभरती प्रौद्योगिकियों, हरित परिवर्तन और रक्षा जैसे क्षेत्रों में सहयोग साझा करते हैं।",
+     "इस वर्ष की शुरुआत में प्रधानमंत्री मोदी की स्वीडन यात्रा के दौरान दोनों देशों के संबंध रणनीतिक साझेदारी में प्रन्नत किए गए थे।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kristersson_Cabinet_in_2022.jpg/500px-Kristersson_Cabinet_in_2022.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kristersson_I_cabinet"
+   }
+  },
+  {
+   "id": "wiki-bfff41556dd8",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "United Nations",
+    "Israel",
+    "Lebanon",
+    "War Crimes"
+   ],
+   "image_query": "United Nations",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+    "published": "2026-12-01",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "UN Investigation Concludes Israel Likely Committed War Crimes in Lebanon",
+    "bullets": [
+     "A United Nations investigation concluded that Israel likely committed war crimes in Lebanon.",
+     "The alleged war crimes include murder and the forcible transfer of civilians.",
+     "The findings were reported as part of current international affairs."
+    ],
+    "angle": "Important for international relations and global governance topics in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Investigating Body",
+      "v": "United Nations"
+     },
+     {
+      "k": "Accusations",
+      "v": "Murder and forcible transfer"
+     }
+    ],
+    "context": [
+     "The United Nations regularly monitors conflict zones and investigates violations of international humanitarian law.",
+     "Tensions and armed conflicts involving Israel and Lebanon have led to significant civilian displacement and casualties over time."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र की जांच में निष्कर्ष: इज़राइल ने लेबनान में युद्ध अपराध किए",
+    "bullets": [
+     "संयुक्त राष्ट्र की एक जांच में यह निष्कर्ष निकला है कि इज़राइल ने लेबनान में संभवतः युद्ध अपराध किए हैं।",
+     "इन कथित युद्ध अपराधों में हत्या और नागरिकों का जबरन स्थानांतरण शामिल है।",
+     "यह निष्कर्ष समसामयिक अंतरराष्ट्रीय मामलों के तहत सामने आया है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्न पत्र II के तहत अंतरराष्ट्रीय संबंध और वैश्विक शासन के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "जांच निकाय",
+      "v": "संयुक्त राष्ट्र"
+     },
+     {
+      "k": "आरोप",
+      "v": "हत्या और जबरन स्थानांतरण"
+     }
+    ],
+    "context": [
+     "संयुक्त राष्ट्र नियमित रूप से संघर्ष क्षेत्रों की निगरानी करता है और अंतरराष्ट्रीय मानवीय कानून के उल्लंघन की जांच करता है।",
+     "इज़राइल और लेबनान से जुड़े संघर्षों के कारण समय-समय पर बड़े पैमाने पर नागरिकों का विस्थापन हुआ है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Malmedy_Massacre_b.jpg/500px-Malmedy_Massacre_b.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/War_crime"
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
+  },
+  {
+   "id": "wiki-d4bad88dfe95",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.81,
+   "tags": [
+    "North Korea",
+    "China",
+    "Kim Jong Un",
+    "Diplomacy"
+   ],
+   "image_query": "Beijing",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+    "published": "2026-12-01",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "North Korean Leader Kim Jong Un Arrives in Beijing for State Visit",
+    "bullets": [
+     "North Korean leader Kim Jong Un arrived in Beijing on his Taeyangho armoured train.",
+     "This marks his first state visit to China.",
+     "The visit is reported to focus on promoting economic and trade ties between North Korea and China."
+    ],
+    "angle": "Important for understanding bilateral relations and geopolitics in East Asia for international relations syllabi.",
+    "facts": [
+     {
+      "k": "Leader",
+      "v": "Kim Jong Un"
+     },
+     {
+      "k": "Destination",
+      "v": "Beijing"
+     },
+     {
+      "k": "Focus",
+      "v": "Economic and trade ties"
+     }
+    ],
+    "context": [
+     "North Korea and China share a long-standing diplomatic and economic partnership.",
+     "High-level visits between North Korean and Chinese leadership are historically significant for regional stability and trade."
+    ]
+   },
+   "hi": {
+    "title": "उत्तर कोरियाई नेता किम जोंग उन राजकीय यात्रा पर बीजिंग पहुंचे",
+    "bullets": [
+     "उत्तर कोरियाई नेता किम जोंग उन अपनी तियांगहो बख्तरबंद ट्रेन से बीजिंग पहुंचे।",
+     "यह चीन की उनकी पहली राजकीय यात्रा है।",
+     "यह यात्रा दोनों देशों के बीच आर्थिक और व्यापारिक संबंधों को बढ़ावा देने पर केंद्रित बताई जा रही है।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और पूर्वी एशिया के भू-राजनीतिक संबंधों को समझने के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नेता",
+      "v": "किम जोंग उन"
+     },
+     {
+      "k": "गंतव्य",
+      "v": "बीजिंग"
+     },
+     {
+      "k": "मुख्य उद्देश्य",
+      "v": "आर्थिक और व्यापारिक संबंध"
+     }
+    ],
+    "context": [
+     "उत्तर कोरिया और चीन के बीच लंबे समय से राजनयिक और आर्थिक साझेदारी रही है।",
+     "उत्तर कोरियाई और चीनी नेतृत्व के बीच उच्च स्तरीय बैठकें क्षेत्रीय स्थिरता और व्यापार के लिए ऐतिहासिक रूप से महत्वपूर्ण रही हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg/500px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Beijing"
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
+  },
+  {
+   "id": "un-614b564ebd1c",
+   "category": "social",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Haiti",
+    "IOM",
+    "Displacement",
+    "United Nations"
+   ],
+   "image_query": "Port-au-Prince",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+    "published": "2026-12-01"
+   },
+   "en": {
+    "title": "Record 1.5 Million Displaced in Haiti, Reports UN Migration Agency",
+    "bullets": [
+     "Roughly 1.5 million people are internally displaced across Haiti, marking a record high recorded by IOM.",
+     "Over 283,000 citizens were forcibly returned from neighbouring countries during the year.",
+     "By September, the UN agency recorded over 171,000 people returning to their communities of origin."
+    ],
+    "angle": "Relevant for General Studies Paper II (Global groupings, international organizations, and humanitarian crises).",
+    "facts": [
+     {
+      "k": "Displaced Population",
+      "v": "1.5 million"
+     },
+     {
+      "k": "Forcibly Returned",
+      "v": "283,000 citizens"
+     },
+     {
+      "k": "Returning to Communities",
+      "v": "171,000 people"
+     }
+    ],
+    "context": [
+     "Haiti has been facing severe challenges including armed violence, economic decline, political uncertainty, and natural disasters.",
+     "The International Organization for Migration (IOM) tracks displacement and supports stabilization and community recovery efforts in Haiti."
+    ]
+   },
+   "hi": {
+    "title": "हैती में रिकॉर्ड 1.5 मिलियन लोग विस्थापित, संयुक्त राष्ट्र प्रवासन एजेंसी की रिपोर्ट",
+    "bullets": [
+     "हैती में लगभग 1.5 मिलियन लोग आंतरिक रूप से विस्थापित हैं, जो IOM द्वारा दर्ज किया गया अब तक का सबसे उच्च आंकड़ा है।",
+     "इस वर्ष पड़ोसी देशों से 283,000 से अधिक नागरिकों को जबरन वापस भेजा गया।",
+     "सितंबर तक, संयुक्त राष्ट्र एजेंसी ने 171,000 से अधिक लोगों को अपने मूल समुदायों में लौटते हुए दर्ज किया।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्न पत्र II (अंतरराष्ट्रीय संगठन और मानवीय संकट) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "विस्थापित आबादी",
+      "v": "1.5 मिलियन"
+     },
+     {
+      "k": "जबरन लौटाए गए",
+      "v": "283,000 नागरिक"
+     },
+     {
+      "k": "मूल समुदायों में लौटे",
+      "v": "171,000 लोग"
+     }
+    ],
+    "context": [
+     "हैती सशस्त्र हिंसा, आर्थिक गिरावट, राजनीतिक अनिश्चितता और बार-बार आने वाली आपदाओं जैसी गंभीर चुनौतियों का सामना कर रहा है।",
+     "अंतरराष्ट्रीय प्रवासन संगठन (IOM) हैती में विस्थापन पर नजर रखता है और स्थिरीकरण तथा सामुदायिक सुधार के प्रयासों में सहायता करता है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_%28cropped2%29.jpg/500px-US_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_%28cropped2%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Port-au-Prince"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-1fd21475757e-q1",
+   "item": "air-1fd21475757e",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who has been appointed as the Chairman of the Defence Research and Development Organisation (DRDO) in December 2026?",
+    "options": [
+     "Samir V Kamat",
+     "Jagannath Nayak",
+     "Rajesh Kumar Singh",
+     "Ajit Doval"
+    ],
+    "explain": "Scientist Jagannath Nayak, who served as Director General (Missiles and Strategic Systems) in Hyderabad, was appointed as the DRDO Chairman."
+   },
+   "evidence": "Scientist Jagannath Nayak has been appointed as Chairman of the Defence Research and Development Organisation (DRDO).",
+   "hi": {
+    "q": "दिसंबर 2026 में रक्षा अनुसंधान और विकास संगठन (DRDO) के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
+    "options": [
+     "समीर वी कामत",
+     "जगन्नाथ नायक",
+     "राजेश कुमार सिंह",
+     "अजीत डोभाल"
+    ],
+    "explain": "वैज्ञानिक जगन्नाथ नायक को, जो हैदराबाद में महानिदेशक (मिसाइल और सामरिक प्रणालियाँ) के रूप में कार्यरत थे, DRDO का अध्यक्ष नियुक्त किया गया है।"
+   }
+  },
+  {
+   "id": "rbi-e43f80739d57-q1",
+   "item": "rbi-e43f80739d57",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the draft Reserve Bank of India Directions 2026, what is the proposed new threshold for classifying a borrower as a wilful defaulter?",
+    "options": [
+     "₹10 lakh",
+     "₹25 lakh",
+     "₹50 lakh",
+     "₹1 crore"
+    ],
+    "explain": "The draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh, effective April 1, 2027."
+   },
+   "evidence": "the draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh prospectively, with effect from April 1, 2027.",
+   "hi": {
+    "q": "भारतीय रिजर्व बैंक के 2026 के मसौदा निर्देशों के तहत, किसी उधारकर्ता को जानबूझकर चूककर्ता (wilful defaulter) के रूप में वर्गीकृत करने के लिए प्रस्तावित नई सीमा क्या है?",
+    "options": [
+     "₹10 लाख",
+     "₹25 लाख",
+     "₹50 लाख",
+     "₹1 करोड़"
+    ],
+    "explain": "मसौदा निर्देशों में 1 अप्रैल, 2027 से जानबूझकर चूककर्ताओं के वर्गीकरण और रिपोर्टिंग की सीमा को ₹25 लाख से बढ़ाकर ₹50 लाख करने का प्रस्ताव है।"
+   }
+  },
+  {
+   "id": "air-5cce6587f9a1-q1",
+   "item": "air-5cce6587f9a1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Liberia-flagged crude oil tanker carrying 10 Indian seafarers was targeted in a drone attack in the Strait of Hormuz in December 2026?",
+    "options": [
+     "MT LEADER",
+     "MT OCEANIC",
+     "MT VANGUARD",
+     "MT HORIZON"
+    ],
+    "explain": "A Liberia-flagged crude oil tanker MT LEADER, carrying 10 Indian seafarers, was targeted in a drone attack while exiting the Strait of Hormuz."
+   },
+   "evidence": "a Liberia-flagged crude oil tanker MT LEADER, carrying 10 Indian seafarers, was targeted in a drone attack while exiting the Strait of Hormuz.",
+   "hi": {
+    "q": "दिसंबर 2026 में होर्मुज जलडमरूमध्य में ड्रोन हमले में निशाना बनाए गए 10 भारतीय नाविकों को ले जाने वाले लाइबेरियाई ध्वज वाले क्रूड ऑयल टैंकर का नाम क्या है?",
+    "options": [
+     "एमटी लीडर (MT LEADER)",
+     "एमटी ओशेनिक",
+     "एमटी वैनगार्ड",
+     "एमटी होराइजन"
+    ],
+    "explain": "होर्मुज जलडमरूमध्य से बाहर निकलते समय 10 भारतीय नाविकों को ले जा रहे लाइबेरियाई ध्वज वाले कच्चे तेल के टैंकर एमटी लीडर (MT LEADER) को निशाना बनाया गया था।"
+   }
+  },
+  {
+   "id": "air-5249694d9b23-q1",
+   "item": "air-5249694d9b23",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which month of 2026 did Prime Minister Narendra Modi visit Sweden when bilateral ties were elevated to a Strategic Partnership?",
+    "options": [
+     "January",
+     "May",
+     "August",
+     "October"
+    ],
+    "explain": "Prime Minister Narendra Modi recalled his visit to Sweden in May this year, when the ties between the two countries were elevated to a Strategic Partnership."
+   },
+   "evidence": "Mr Modi also recalled his visit to Sweden in May this year, when the ties between the two countries were elevated to a Strategic Partnership.",
+   "hi": {
+    "q": "वर्ष 2026 के किस महीने में प्रधानमंत्री नरेंद्र मोदी ने स्वीडन का दौरा किया था जब दोनों देशों के संबंधों को रणनीतिक साझेदारी में प्रन्नत किया गया था?",
+    "options": [
+     "जनवरी",
+     "मई",
+     "अगस्त",
+     "अक्टूबर"
+    ],
+    "explain": "प्रधानमंत्री नरेंद्र मोदी ने इस वर्ष मई में स्वीडन की अपनी यात्रा को याद किया, जब दोनों देशों के बीच संबंधों को रणनीतिक साझेदारी के स्तर तक उन्नत किया गया था।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-02T15:07:42+00:00"
+}
