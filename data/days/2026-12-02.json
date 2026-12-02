@@ -541,6 +541,172 @@
     "credit": "Wikimedia Commons",
     "page": "https://en.wikipedia.org/wiki/Port-au-Prince"
    }
+  },
+  {
+   "id": "wiki-04b7db63dd71",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Parliament",
+    "Lok Sabha",
+    "legislation"
+   ],
+   "image_query": "Parliament of India",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+    "published": "2026-12-01",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Lok Sabha Passes Bill to Expand Chamber Seats from 550 to 850",
+    "bullets": [
+     "The lower house of the Indian Parliament has passed a bill to expand its chamber.",
+     "The proposed legislation seeks to increase the seat capacity from 550 to 850 seats.",
+     "Following its passage in the lower house, the bill will now proceed to the upper house for approval."
+    ],
+    "angle": "This is important for Indian Polity and Governance (Parliamentary procedures and legislative process) in UPSC GS Paper II.",
+    "facts": [
+     {
+      "k": "Target House",
+      "v": "Lower house of the Indian Parliament"
+     },
+     {
+      "k": "Seat Expansion",
+      "v": "From 550 to 850 seats"
+     },
+     {
+      "k": "Next Step",
+      "v": "Heads to the upper house"
+     }
+    ],
+    "context": [
+     "Bills in the Indian Parliament must pass through both the lower house (Lok Sabha) and the upper house (Rajya Sabha) before receiving presidential assent.",
+     "Structural expansions of parliamentary chambers are undertaken to accommodate changing populations and future delimitation exercises."
+    ]
+   },
+   "hi": {
+    "title": "लोकसभा ने कक्ष की सीटों को 550 से बढ़ाकर 850 करने का विधेयक पारित किया",
+    "bullets": [
+     "भारतीय संसद के निचले सदन ने अपने कक्ष का विस्तार करने के लिए एक विधेयक पारित किया है।",
+     "प्रस्तावित कानून का उद्देश्य सीटों की क्षमता को 550 से बढ़ाकर 850 करना है।",
+     "निचले सदन में पारित होने के बाद, यह विधेयक अब मंजूरी के लिए उच्च सदन में जाएगा।"
+    ],
+    "angle": "यह यूपीएससी जीएस पेपर II के तहत भारतीय राजव्यवस्था और शासन (संसदीय प्रक्रियाएं) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "लक्ष्य सदन",
+      "v": "भारतीय संसद का निचला सदन"
+     },
+     {
+      "k": "सीट विस्तार",
+      "v": "550 से 850 सीटें"
+     },
+     {
+      "k": "अगला चरण",
+      "v": "उच्च सदन में जाना"
+     }
+    ],
+    "context": [
+     "भारतीय संसद में विधेयकों को राष्ट्रपति की स्वीकृति मिलने से पहले दोनों सदनों (लोकसभा और राज्यसभा) से पारित होना पड़ता है।",
+     "संसदीय कक्षों का संरचनात्मक विस्तार बदलती आबादी और भविष्य परिसीमन अभ्यास को समायोजित करने के लिए किया जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/New_Indian_Parliament.jpg/500px-New_Indian_Parliament.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+   }
+  },
+  {
+   "id": "un-5df74efe346b",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Yemen",
+    "UN Security Council",
+    "humanitarian crisis",
+    "displacement"
+   ],
+   "image_query": "United Nations Security Council",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+    "published": "2026-12-02"
+   },
+   "en": {
+    "title": "UN Security Council Meets on Yemen's Renewed War and Crisis",
+    "bullets": [
+     "The UN Security Council is in session to discuss the faltering peace effort and worsening humanitarian crisis in Yemen.",
+     "Relative calm following the 2022 truce has collapsed, driven by renewed fighting, economic freefall, and shrinking aid budgets.",
+     "The crisis has resulted in record hunger and mass displacement across the country."
+    ],
+    "angle": "This is important for International Relations and global bodies (UN Security Council and humanitarian issues) in UPSC GS Paper II.",
+    "facts": [
+     {
+      "k": "Body in Session",
+      "v": "Security Council"
+     },
+     {
+      "k": "Previous Milestone",
+      "v": "2022 truce"
+     },
+     {
+      "k": "Impact",
+      "v": "Record hunger and mass displacement"
+     }
+    ],
+    "context": [
+     "Yemen experienced a period of relative calm following a truce agreed upon in 2022.",
+     "Economic collapse and shrinking international aid budgets have severely impacted humanitarian operations in Yemen.",
+     "The UN Security Council regularly convenes sessions to monitor and address faltering peace efforts and conflict-driven emergencies."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र सुरक्षा परिषद ने यमन के नए युद्ध और संकट पर बैठक की",
+    "bullets": [
+     "संयुक्त राष्ट्र सुरक्षा परिषद यमन में लड़खड़ाते शांति प्रयासों और बिगड़ते मानवीय संकट पर चर्चा करने के लिए सत्र में है।",
+     "2022 के युद्धविराम के बाद आई सापेक्ष शांति समाप्त हो गई है, जिसका कारण नए सिरे से लड़ाई, आर्थिक पतन और घटता सहायता बजट है।",
+     "इस संकट के कारण देश भर में रिकॉर्ड भूखमरी और बड़े पैमाने पर विस्थापन हुआ है।"
+    ],
+    "angle": "यह यूपीएससी जीएस पेपर II के तहत अंतर्राष्ट्रीय संबंध और वैश्विक निकायों (संयुक्त राष्ट्र सुरक्षा परिषद) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "सत्र में निकाय",
+      "v": "सुरक्षा परिषद"
+     },
+     {
+      "k": "पिछला मील का पत्थर",
+      "v": "2022 का युद्धविराम"
+     },
+     {
+      "k": "प्रभाव",
+      "v": "रिकॉर्ड भूखमरी और भारी विस्थापन"
+     }
+    ],
+    "context": [
+     "2022 में सहमत हुए युद्धविराम के बाद यमन में कुछ समय के लिए सापेक्ष शांति रही थी।",
+     "आर्थिक पतन और घटते अंतरराष्ट्रीय सहायता बजट ने यमन में मानवीय अभियानों को गंभीर रूप से प्रभावित किया है।",
+     "संयुक्त राष्ट्र सुरक्षा परिषद संघर्ष से प्रेरित आपात स्थितियों की निगरानी करने के लिए नियमित रूप से बैठकें करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/United_Nations_Security_Council.jpg/500px-United_Nations_Security_Council.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_veto_power"
+   }
   }
  ],
  "questions": [
@@ -651,7 +817,115 @@
     ],
     "explain": "प्रधानमंत्री नरेंद्र मोदी ने इस वर्ष मई में स्वीडन की अपनी यात्रा को याद किया, जब दोनों देशों के बीच संबंधों को रणनीतिक साझेदारी के स्तर तक उन्नत किया गया था।"
    }
+  },
+  {
+   "id": "wiki-04b7db63dd71-q1",
+   "item": "wiki-04b7db63dd71",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "To how many seats does the recently passed bill seek to expand the lower house chamber of the Indian Parliament?",
+    "options": [
+     "750 seats",
+     "800 seats",
+     "850 seats",
+     "900 seats"
+    ],
+    "explain": "The bill passed by the lower house of the Indian Parliament aims to expand its chamber from 550 to 850 seats."
+   },
+   "evidence": "The lower house of the Indian Parliament passes a bill to expand its chamber from 550 to 850 seats.",
+   "hi": {
+    "q": "हाल ہی में पारित विधेयक भारतीय संसद के निचले सदन के कक्ष को कितने सीटों तक विस्तारित करने का प्रयास करता है?",
+    "options": [
+     "750 सीटें",
+     "800 सीटें",
+     "850 सीटें",
+     "900 सीटें"
+    ],
+    "explain": "भारतीय संसद के निचले सदन द्वारा पारित विधेयक का उद्देश्य अपने कक्ष को 550 से बढ़ाकर 850 सीटें करना है।"
+   }
+  },
+  {
+   "id": "wiki-04b7db63dd71-q2",
+   "item": "wiki-04b7db63dd71",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "After being passed by the lower house of the Indian Parliament, where does the chamber expansion bill head next?",
+    "options": [
+     "Upper house",
+     "Supreme Court",
+     "Election Commission",
+     "President directly"
+    ],
+    "explain": "The document states that the bill now heads to the upper house for approval after passing the lower house."
+   },
+   "evidence": "The bill now heads to the upper house for approval.",
+   "hi": {
+    "q": "भारतीय संसद के निचले सदन द्वारा पारित होने के बाद, कक्ष विस्तार विधेयक आगे कहाँ जाता है?",
+    "options": [
+     "उच्च सदन",
+     "उच्चतम न्यायालय",
+     "चुनाव आयोग",
+     "सीधे राष्ट्रपति"
+    ],
+    "explain": "दस्तावेज़ में कहा गया है कि निचला सदन पार करने के बाद विधेयक अब मंजूरी के लिए उच्च सदन की ओर जाता है।"
+   }
+  },
+  {
+   "id": "un-5df74efe346b-q1",
+   "item": "un-5df74efe346b",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which previous milestone in Yemen was followed by a relative calm that has now collapsed?",
+    "options": [
+     "2020 peace accord",
+     "2022 truce",
+     "2024 ceasefire agreement",
+     "2025 diplomatic pact"
+    ],
+    "explain": "The document notes that the relative calm that followed Yemen's 2022 truce has collapsed."
+   },
+   "evidence": "The relative calm that followed Yemen’s 2022 truce has collapsed.",
+   "hi": {
+    "q": "यमन में किस पिछले मील के पत्थर के बाद सापेक्ष शांति आई थी जो अब समाप्त हो चुकी है?",
+    "options": [
+     "2020 का शांति समझौता",
+     "2022 का युद्धविराम",
+     "2024 का संघर्ष विराम समझौता",
+     "2025 का राजनयिक समझौता"
+    ],
+    "explain": "दस्तावेज़ में उल्लेख है कि यमन के 2022 के युद्धविराम के बाद की सापेक्ष शांति समाप्त हो गई है।"
+   }
+  },
+  {
+   "id": "un-5df74efe346b-q2",
+   "item": "un-5df74efe346b",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which international body is currently in session to discuss the faltering peace effort and humanitarian crisis in Yemen?",
+    "options": [
+     "General Assembly",
+     "Security Council",
+     "International Court of Justice",
+     "Human Rights Council"
+    ],
+    "explain": "The Security Council is in session to discuss the faltering peace effort and humanitarian crisis in Yemen."
+   },
+   "evidence": "The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse by the week.",
+   "hi": {
+    "q": "यमन में लड़खड़ाते शांति प्रयास और मानवीय संकट पर चर्चा करने के लिए वर्तमान में कौन सा अंतर्राष्ट्रीय निकाय सत्र में है?",
+    "options": [
+     "महासभा",
+     "सुरक्षा परिषद",
+     "अंतर्राष्ट्रीय न्यायालय",
+     "मानवाधिकार परिषद"
+    ],
+    "explain": "सुरक्षा परिषद यमन में लड़खड़ाते शांति प्रयास और मानवीय संकट पर चर्चा करने के लिए सत्र में है।"
+   }
   }
  ],
- "generated_at": "2026-12-02T15:07:42+00:00"
+ "generated_at": "2026-12-02T17:43:51+00:00"
 }
