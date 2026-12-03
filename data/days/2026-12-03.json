@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "date": "2026-12-03",
+ "items": [
+  {
+   "id": "rbi-73e904b5dd47",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "RBI",
+    "Small Finance Banks",
+    "Universal Banks",
+    "Banking"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+    "published": "2026-12-03"
+   },
+   "en": {
+    "title": "RBI issues Universal Banks Licensing Amendment Guidelines, 2026",
+    "bullets": [
+     "The RBI issued the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026.",
+     "These guidelines provide for the voluntary transition of Small Finance Banks to Universal Banks.",
+     "The updated guidelines have come into effect immediately to offer further clarity to Small Finance Banks.",
+     "It follows the earlier Universal Banks Licensing Guidelines issued by the RBI on November 28, 2025."
+    ],
+    "angle": "This is important for banking and economy sections of competitive exams, specifically under RBI regulations and structural changes in Indian banking.",
+    "facts": [
+     {
+      "k": "New Guidelines",
+      "v": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026"
+     },
+     {
+      "k": "Effective Date",
+      "v": "Immediate"
+     },
+     {
+      "k": "Previous Guidelines",
+      "v": "November 28, 2025"
+     }
+    ],
+    "context": [
+     "The norms for Small Finance Banks aspiring to become Universal Banks were originally issued on April 26, 2024.",
+     "The RBI later issued comprehensive Universal Banks Licensing Guidelines on November 28, 2025.",
+     "The Reserve Bank reviewed these guidelines to provide further clarity, leading to the 2026 amendment guidelines."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने यूनिवर्सल बैंक लाइसेंसिंग संशोधन दिशानिर्देश, 2026 जारी किए",
+    "bullets": [
+     "RBI ने रिजर्व बैंक ऑफ इंडिया (यूनिवर्सल बैंक - लाइसेंसिंग) संशोधन दिशानिर्देश, 2026 जारी किए हैं।",
+     "ये दिशानिर्देश स्मॉल फाइनेंस बैंकों (SFBs) के यूनिवर्सल बैंकों में स्वैच्छिक परिवर्तन के लिए हैं।",
+     "स्मॉल फाइनेंस बैंकों को और स्पष्टता प्रदान करने के लिए ये संशोधित दिशानिर्देश तत्काल प्रभाव से लागू हो गए हैं।",
+     "यह RBI द्वारा 28 नवंबर 2025 को जारी पिछले यूनिवर्सल बैंक लाइसेंसिंग दिशानिर्देशों का अनुवर्ती है।"
+    ],
+    "angle": "यह प्रतियोगी परीक्षाओं के बैंकिंग और अर्थव्यवस्था अनुभाग के लिए महत्वपूर्ण है, विशेष रूप से भारतीय बैंकिंग में RBI के नियमों और संरचनात्मक परिवर्तनों के तहत।",
+    "facts": [
+     {
+      "k": "नए दिशानिर्देश",
+      "v": "रिजर्व बैंक ऑफ इंडिया (यूनिवर्सल बैंक – लाइसेंसिंग) संशोधन दिशानिर्देश, 2026"
+     },
+     {
+      "k": "प्रभावी तिथि",
+      "v": "तत्काल"
+     },
+     {
+      "k": "पिछड़े दिशानिर्देश",
+      "v": "28 नवंबर, 2025"
+     }
+    ],
+    "context": [
+     "यूनिवर्सल बैंक बनने के इच्छुक स्मॉल फाइनेंस बैंकों के लिए मानदंड 26 अप्रैल 2024 को जारी किए गए थे।",
+     "RBI ने 28 नवंबर 2025 को यूनिवर्सल बैंक लाइसेंसिंग दिशानिर्देश जारी किए थे।",
+     "स्मॉल फाइनेंस बैंकों को और अधिक स्पष्टता प्रदान करने के लिए RBI ने इन दिशानिर्देशों की समीक्षा की और 2026 के संशोधन दिशानिर्देश जारी किए।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Icici-bandra_kurla_complex.jpg/500px-Icici-bandra_kurla_complex.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/ICICI_Bank"
+   }
+  },
+  {
+   "id": "rbi-2db8c9e0c5b6",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "RBI",
+    "Risk Management",
+    "Artificial Intelligence",
+    "Banking Regulation"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+    "published": "2026-12-03"
+   },
+   "en": {
+    "title": "RBI issues Guidance on Regulatory Principles for Model Risk Management, 2026",
+    "bullets": [
+     "The Reserve Bank of India has issued the final 'Guidance on Regulatory Principles for Model Risk Management, 2026'.",
+     "It follows a draft guidance issued earlier on June 24, 2026, which invited stakeholder feedback until July 24, 2026.",
+     "Modifications were made based on examined feedback, and a statement on feedback received is provided in the Annex.",
+     "The guidance sets broad regulatory expectations for managing model risks by regulated entities, including AI and third-party models."
+    ],
+    "angle": "This is important for banking and economy syllabus in civil services and regulatory exams (RBI Grade B), covering financial sector regulation and technology risks.",
+    "facts": [
+     {
+      "k": "Final Guidance",
+      "v": "Guidance on Regulatory Principles for Model Risk Management, 2026"
+     },
+     {
+      "k": "Draft Date",
+      "v": "June 24, 2026"
+     },
+     {
+      "k": "Scope",
+      "v": "Includes third-party models and Artificial Intelligence"
+     }
+    ],
+    "context": [
+     "Regulated entities increasingly rely on complex quantitative models and technologies like Artificial Intelligence for decision-making.",
+     "The RBI previously issued a draft version of the model risk management guidance on June 24, 2026.",
+     "Stakeholders were given time until July 24, 2026, to provide feedback on the draft guidelines."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने मॉडल जोखिम प्रबंधन, 2026 पर विनियामक सिद्धांतों पर मार्गदर्शन जारी किया",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने अंतिम 'मॉडल जोखिम प्रबंधन पर विनियामक सिद्धांतों पर मार्गदर्शन, 2026' जारी कर दिया है।",
+     "यह 24 जून 2026 को जारी किए गए एक मसौदे के बाद आया है, जिसमें 24 जुलाई 2026 तक हितधारकों से प्रतिक्रिया आमंत्रित की गई थी।",
+     "प्राप्त प्रतिक्रिया के आधार पर उचित संशोधन किए गए हैं, और फीडबैक पर एक बयान एनेक्सी में दिया गया है।",
+     "यह मार्गदर्शन विनियमित संस्थाओं द्वारा उपयोग किए जाने वाले मॉडल, जिसमें एआई और तीसरे पक्ष के मॉडल शामिल हैं, के जोखिम प्रबंधन की अपेक्षाएं तय करता है।"
+    ],
+    "angle": "यह बैंकिंग, अर्थव्यवस्था और विनियामक परीक्षाओं (जैसे RBI ग्रेड B) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "अंतिम मार्गदर्शन",
+      "v": "Guidance on Regulatory Principles for Model Risk Management, 2026"
+     },
+     {
+      "k": "मसौदा तिथि",
+      "v": "24 जून 2026"
+     },
+     {
+      "k": "दायरा",
+      "v": "तृतीय-पक्ष मॉडल और कृत्रिम बुद्धिमत्ता (AI) शामिल"
+     }
+    ],
+    "context": [
+     "विनियमित संस्थाएं निर्णय लेने के लिए तेजी से जटिल मात्रात्मक मॉडल और एआई जैसी तकनीकों का उपयोग कर रही हैं।",
+     "RBI ने इससे पहले 24 जून 2026 को मॉडल जोखिम प्रबंधन मार्गदर्शन का मसौदा जारी किया था।",
+     "हितधारकों को मसौदे पर प्रतिक्रिया देने के लिए 24 जुलाई 2026 तक का समय दिया गया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Marina_Bay_Financial_Centre%2C_Singapore_-_20121110.jpg/500px-Marina_Bay_Financial_Centre%2C_Singapore_-_20121110.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/DBS_Bank"
+   }
+  },
+  {
+   "id": "air-988dba250f59",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc",
+    "state_psc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Mine Buriers",
+    "BEML",
+    "Ministry of Defence",
+    "Indian Army",
+    "Aatmanirbhar Bharat"
+   ],
+   "image_query": "Bharat Earth Movers Limited",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/mod-inks-contract-with-beml-to-procure-indigenously-built-mine-buriers-for-army/",
+    "published": "2026-12-03"
+   },
+   "en": {
+    "title": "MoD signs contract with BEML to procure Self-Propelled Mine Buriers for Army",
+    "bullets": [
+     "The Ministry of Defence signed a contract with BEML for Self-Propelled Mine Buriers worth around 767 crore rupees.",
+     "The procurement falls under the ‘Buy Indian-IDDM’ category to boost domestic manufacturing capabilities.",
+     "The SPMB mechanically lays anti-tank mines to enhance counter mobility and operational effectiveness."
+    ],
+    "angle": "This topic is important for UPSC civil services and defence exams under GS Paper III (Defence acquisitions and indigenous manufacturing).",
+    "facts": [
+     {
+      "k": "Contractor",
+      "v": "Bharat Earth Movers Limited (BEML)"
+     },
+     {
+      "k": "Cost",
+      "v": "Approximately 767 crore rupees"
+     },
+     {
+      "k": "Category",
+      "v": "Buy Indian-Indigenously Designed, Developed and Manufactured"
+     }
+    ],
+    "context": [
+     "India has been continuously pushing for indigenous defence procurement to reduce import dependence.",
+     "The government promotes the ‘Aatmanirbhar Bharat’ vision in the defence sector through targeted domestic sourcing categories."
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्रालय ने सेना के लिए BEML के साथ माइन बूरियर अनुबंध पर हस्ताक्षर किए",
+    "bullets": [
+     "रक्षा मंत्रालय ने भारतीय सेना के लिए लगभग 767 करोड़ रुपये के सेल्फ-प्रोपेलिड माइन बूरियर (SPMB) की खरीद हेतु बीईएमएल के साथ अनुबंध किया है।",
+     "यह खरीद घरेलू रक्षा विनिर्माण क्षमताओं को बढ़ावा देने के लिए 'खरीदें भारतीय-स्वदेशी रूप से डिज़ाइन, विकसित और निर्मित' श्रेणी के तहत है।",
+     "एसपीएमबी को काउंटर मोबिलिटी की क्षमता को मजबूत करने और भारतीय सेना की परिचालन प्रभावशीलता बढ़ाने के लिए विकसित किया गया है।"
+    ],
+    "angle": "यह विषय यूपीएससी परीक्षा और रक्षा परीक्षाओं के जीएस पेपर III (रक्षा खरीद और स्वदेशी विनिर्माण) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "अनुबंधकर्ता",
+      "v": "भारत अर्थ मूवर्स लिमिटेड (BEML)"
+     },
+     {
+      "k": "लागत",
+      "v": "लगभग 767 करोड़ रुपये"
+     }
+    ],
+    "context": [
+     "भारत आयात निर्भरता को कम करने के लिए लगातार स्वदेशी रक्षा खरीद को बढ़ावा दे रहा है।",
+     "सरकार लक्षित घरेलू सोर्सिंग श्रेणियों के माध्यम से रक्षा क्षेत्र में 'आत्मनिर्भर भारत' के दृष्टिकोण को बढ़ावा देती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kolar_Gold_Fields_-_1913.jpg/500px-Kolar_Gold_Fields_-_1913.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields"
+   }
+  },
+  {
+   "id": "air-596b7159d637",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Atiqa Mir",
+    "FIA Girls on Track",
+    "Motorsport",
+    "Italy"
+   ],
+   "image_query": "Automobile racing",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-racer-atiqa-mir-wins-2026-fia-girls-on-track-rising-stars-programme-in-junior-category/",
+    "published": "2026-12-03"
+   },
+   "en": {
+    "title": "Indian racer Atiqa Mir wins 2026 FIA Girls on Track Rising Stars",
+    "bullets": [
+     "Indian racing driver Atiqa Mir won the 2026 FIA Girls on Track Rising Stars programme in the junior category at Cremona, Italy.",
+     "She is the first Asian to receive this prestigious honour, chosen among nine finalists worldwide in the age 12-14 category.",
+     "The FIA-backed initiative aims to identify, promote, and develop young women drivers at the global level."
+    ],
+    "angle": "Important for current affairs and sports updates in competitive exams (Paper I / General Awareness).",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "Atiqa Mir"
+     },
+     {
+      "k": "Milestone",
+      "v": "First Asian recipient"
+     }
+    ],
+    "context": [
+     "The FIA Girls on Track Rising Stars programme is an initiative backed by the Fédération Internationale de l'Automobile (FIA).",
+     "It is designed to identify, promote, and develop talented young female racing drivers around the world.",
+     "The junior category of the programme focuses on participants aged 12 to 14 years."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय रेसर अतिका मीर ने 2026 एफआईए गर्ल्स ऑन ट्रैक राइजिंग स्टार्स जीता",
+    "bullets": [
+     "भारतीय रेसिंग सनसनी अतिका मीर ने क्रोमोना, इटली में जूनियर श्रेणी में प्रतिष्ठित 2026 एफआईए गर्ल्स ऑन ट्रैक राइजिंग स्टार्स कार्यक्रम का खिताब जीता।",
+     "वह यह प्रतिष्ठित सम्मान पाने वाली पहली एशियाई हैं, जिन्हें 12-14 वर्ष की आयु वर्ग में दुनिया भर से चुने गए नौ फाइनलियनों में शामिल किया गया था।",
+     "एफआईए समर्थित इस पहल का उद्देश्य वैश्विक स्तर पर युवा महिला ड्राइवरों की पहचान करना, उन्हें बढ़ावा देना और विकसित करना है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं के सामान्य ज्ञान और खेल खंड के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "अतिका मीर"
+     },
+     {
+      "k": "उपलब्धि",
+      "v": "पहली एशियाई"
+     }
+    ],
+    "context": [
+     "एफआईए गर्ल्स ऑन ट्रैक राइजिंग स्टार्स कार्यक्रम फेडरेशन इंटरनेशनल डी ल'ऑटोमोबाइल (एफआईए) द्वारा समर्थित एक पहल है।",
+     "यह दुनिया भर की प्रतिभावान युवा महिला रेसिंग ड्राइवरों की पहचान करने, उन्हें आगे बढ़ाने और विकसित करने के लिए है।",
+     "इस कार्यक्रम की जूनियर श्रेणी 12 से 14 वर्ष की आयु के प्रतिभागियों पर केंद्रित है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Auto_sport_montage.jpg/500px-Auto_sport_montage.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Auto_racing"
+   }
+  },
+  {
+   "id": "wiki-28f885b3039c",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "Kenya",
+    "Oil Production",
+    "Turkana County",
+    "Gulf Energy"
+   ],
+   "image_query": "Turkana County",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+    "published": "2026-12-02",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Kenya launches commercial crude oil production in Turkana County",
+    "bullets": [
+     "Kenya has officially become an oil-producing country with the launch of commercial crude oil production.",
+     "The project is located in Turkana County and was launched by President William Ruto.",
+     "The Gulf Energy-operated project is initially targeting a production of 20,000 barrels daily."
+    ],
+    "angle": "Important for International Relations and global economic geography in competitive exams.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Turkana County, Kenya"
+     },
+     {
+      "k": "Initial Target",
+      "v": "20,000 barrels daily"
+     }
+    ],
+    "context": [
+     "Kenya's entry into oil production adds a new African nation to the global crude oil market.",
+     "Turkana County has been a focal point for oil exploration discoveries in East Africa over recent years.",
+     "The project is operated by Gulf Energy to boost national economic resources."
+    ]
+   },
+   "hi": {
+    "title": "कीन्या ने तुर्काना काउंटी में वाणिज्यिक कच्चे तेल के उत्पादन की शुरुआत की",
+    "bullets": [
+     "कीन्या आधिकारिक तौर पर वाणिज्यिक कच्चे तेल के उत्पादन की शुरुआत के साथ तेल उत्पादक देश बन गया है।",
+     "यह परियोजना तुर्काना काउंटी में स्थित है और इसे राष्ट्रपति विलियम रुटो द्वारा लॉन्च किया गया था।",
+     "गल्फ एनर्जी द्वारा संचालित इस परियोजना का प्रारंभिक लक्ष्य प्रतिदिन 20,000 बैरल उत्पादन का है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में अंतर्राष्ट्रीय संबंधों और वैश्विक आर्थिक भूगोल के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "तुर्काना काउंटी, कीन्या"
+     },
+     {
+      "k": "प्रारंभिक लक्ष्य",
+      "v": "प्रतिदिन 20,000 बैरल"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lake_Turkana_Central_Island.jpg/500px-Lake_Turkana_Central_Island.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Turkana_County"
+   }
+  },
+  {
+   "id": "sebi-d5342b0554d6",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "SEBI",
+    "InvIT",
+    "Regulations",
+    "Financial Market"
+   ],
+   "image_query": "Securities and Exchange Board of India",
+   "source": {
+    "name": "SEBI press releases",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+    "published": "2026-12-03"
+   },
+   "en": {
+    "title": "SEBI reviews thresholds for InvIT conversions and sponsor changes",
+    "bullets": [
+     "SEBI reviewed the threshold for unitholder approval regarding the conversion of Private Listed InvIT into Public InvIT.",
+     "The market regulator also reviewed the framework related to exit offers in case of a change in sponsor for InvITs.",
+     "Infrastructure Investment Trusts (InvITs) are regulated in India under Securities and Exchange Board of India guidelines."
+    ],
+    "angle": "Important for Banking, Finance, and Economy syllabus in competitive exams (SEBI regulations and capital markets).",
+    "facts": [
+     {
+      "k": "Subject 1",
+      "v": "Private Listed InvIT to Public InvIT conversion approval threshold"
+     },
+     {
+      "k": "Subject 2",
+      "v": "Exit offer framework on sponsor change for InvITs"
+     }
+    ],
+    "context": [
+     "Infrastructure Investment Trusts (InvITs) allow developers of infrastructure assets to monetize their assets by pooling investments.",
+     "SEBI regularly reviews regulatory frameworks to protect unitholders' interests and streamline market operations.",
+     "Changes in sponsors or conversion types require stringent governance and regulatory approvals under SEBI norms."
+    ]
+   },
+   "hi": {
+    "title": "सेबी ने InvIT रूपांतरण और प्रायोजक परिवर्तन के नियमों की समीक्षा की",
+    "bullets": [
+     "सेबी ने प्राइवेट लिस्टेड InvIT को पब्लिक InvIT में बदलने के लिए यूनिटधारकों की मंजूरी की सीमा की समीक्षा की।",
+     "बाजार नियामक ने InvITs के लिए प्रायोजक में बदलाव के मामले में निकास प्रस्ताव (exit offer) से संबंधित ढांचे की भी समीक्षा की।",
+     "इन्फ्रास्ट्रक्चर इन्वेस्टमेंट ट्रस्ट्स (InvITs) को भारत में सेबी के दिशानिर्देशों के तहत विनियमित किया जाता है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में बैंकिंग, वित्त और अर्थव्यवस्था पाठ्यक्रम (सेबी नियमों और पूंजी बाजारों) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "विषय 1",
+      "v": "प्राइवेट लिस्टेड InvIT से पब्लिक InvIT रूपांतरण"
+     },
+     {
+      "k": "विषय 2",
+      "v": "प्रायोजक परिवर्तन पर निकास प्रस्ताव ढांचा"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Securities_Exchange_Board_of_India.jpg/500px-Securities_Exchange_Board_of_India.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "rbi-73e904b5dd47-q1",
+   "item": "rbi-73e904b5dd47",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "What is the primary focus of the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026?",
+    "options": [
+     "Voluntary transition of Small Finance Banks to Universal Banks",
+     "Merger of Payment Banks with Regional Rural Banks",
+     "Conversion of Foreign Banks into Cooperative Banks",
+     "Establishment of new Local Area Banks"
+    ],
+    "explain": "The amendment guidelines specifically deal with the voluntary transition of Small Finance Banks to Universal Banks."
+   },
+   "evidence": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "hi": {
+    "q": "भारतीय रिजर्व बैंक (यूनिवर्सल बैंक – लाइसेंसिंग) संशोधन दिशानिर्देश, 2026 का मुख्य फोकस क्या है?",
+    "options": [
+     "स्मॉल फाइनेंस बैंकों का यूनिवर्सल बैंकों में स्वैच्छिक परिवर्तन",
+     "पेमेंट बैंकों का क्षेत्रीय ग्रामीण बैंकों में विलय",
+     "विदेशी बैंकों का सहकारी बैंकों में रूपांतरण",
+     "नए स्थानीय क्षेत्र बैंकों की स्थापना"
+    ],
+    "explain": "संशोधन दिशानिर्देश विशेष रूप से स्मॉल फाइनेंस बैंकों के यूनिवर्सल बैंकों में स्वैच्छिक परिवर्तन से संबंधित हैं।"
+   }
+  },
+  {
+   "id": "rbi-2db8c9e0c5b6-q1",
+   "item": "rbi-2db8c9e0c5b6",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "When did the Reserve Bank of India initially issue the draft 'Guidance on Regulatory Principles for Model Risk Management' for stakeholder feedback?",
+    "options": [
+     "June 24, 2026",
+     "July 24, 2026",
+     "January 1, 2026",
+     "December 3, 2026"
+    ],
+    "explain": "The draft guidance was issued by the RBI on June 24, 2026, inviting feedback until July 24, 2026."
+   },
+   "evidence": "The Reserve bank of India had issued the draft ‘Guidance on Regulatory Principles for Model Risk Management’ on June 24, 2026 , inviting feedback from stakeholders until July 24, 2026.",
+   "hi": {
+    "q": "भारतीय रिजर्व बैंक ने हितधारकों की प्रतिक्रिया के लिए 'मॉडल जोखिम प्रबंधन पर विनियामक सिद्धांतों पर मार्गदर्शन' का मसौदा पहली बार कब जारी किया था?",
+    "options": [
+     "24 जून 2026",
+     "24 जुलाई 2026",
+     "1 जनवरी 2026",
+     "3 दिसंबर 2026"
+    ],
+    "explain": "मसौदा मार्गदर्शन 24 जून 2026 को RBI द्वारा जारी किया गया था, जिसमें 24 जुलाई 2026 तक प्रतिक्रिया आमंत्रित की गई थी।"
+   }
+  },
+  {
+   "id": "air-988dba250f59-q1",
+   "item": "air-988dba250f59",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the approximate cost of the contract signed by the Ministry of Defence with BEML for Self-Propelled Mine Buriers?",
+    "options": [
+     "567 crore rupees",
+     "767 crore rupees",
+     "967 crore rupees",
+     "1167 crore rupees"
+    ],
+    "explain": "The Ministry of Defence signed a contract worth approximately 767 crore rupees with BEML for Self-Propelled Mine Buriers."
+   },
+   "evidence": "The Ministry of Defence today signed a contract with Bharat Earth Movers Limited (BEML) for the procurement of Self-Propelled Mine Buriers (SPMB) worth approximately 767 crore rupees for the Indian Army in New Delhi.",
+   "hi": {
+    "q": "रक्षा मंत्रालय द्वारा सेल्फ-प्रोपेलिड माइन बूरियर के लिए बीईएमएल के साथ हस्ताक्षरित अनुबंध की अनुमानित लागत क्या है?",
+    "options": [
+     "567 करोड़ रुपये",
+     "767 करोड़ रुपये",
+     "967 करोड़ रुपये",
+     "1167 करोड़ रुपये"
+    ],
+    "explain": "रक्षा मंत्रालय ने सेल्फ-प्रोपेलिड माइन बूरियर के लिए बीईएमएल के साथ लगभग 767 करोड़ रुपये के अनुबंध पर हस्ताक्षर किए।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-03T17:44:52+00:00"
+}
