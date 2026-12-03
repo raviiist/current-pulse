@@ -1,9 +1,9 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/46934205479
-time: Wed Dec  2 17:43:54 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/47165186559
+time: Thu Dec  3 17:44:55 UTC 2026
 status: unknown
 runner: oracle-india-cp (self-hosted)
-[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (14 nights in a row)
-collected 172, new 24, noise 0
-triage picks: ['air-a0d96d7c2b79', 'wiki-04b7db63dd71', 'sebi-783975a0e707', 'air-1c4487f0c2e1', 'un-5df74efe346b', 'air-816d1db0b992']
-{'day': '2026-12-02', 'collected': 172, 'new': 24, 'noise': 0, 'picked': 6, 'written': 2, 'published_items': 2, 'published_questions': 4, 'held_for_review': 0, 'dropped': 0, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 5, 'sources_failed': ['pib'], 'notes': ['air-a0d96d7c2b79: text too short', 'sebi-783975a0e707: text too short', 'air-1c4487f0c2e1: text too short', 'air-816d1db0b992: text too short']}
-AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 3}
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (15 nights in a row)
+collected 178, new 90, noise 15
+triage picks: ['rbi-73e904b5dd47', 'rbi-2db8c9e0c5b6', 'air-9b688409449e', 'sebi-be6e31d45773', 'air-988dba250f59', 'air-15f505161ecc', 'air-49b60151aa01', 'air-596b7159d637', 'un-0f2193527e16', 'air-4ed629bf69ec', 'air-cd2a25e31e00', 'wiki-28f885b3039c', 'air-37200b9e1fa2', 'air-241521db7bd5', 'air-00b87d18dc03', 'sebi-d5342b0554d6']
+{'day': '2026-12-03', 'collected': 178, 'new': 90, 'noise': 15, 'picked': 16, 'written': 8, 'published_items': 6, 'published_questions': 3, 'held_for_review': 1, 'dropped': 1, 'questions_dropped': 4, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': ['pib'], 'notes': ['air-9b688409449e: text too short', 'air-15f505161ecc: text too short', 'air-49b60151aa01: text too short', 'air-4ed629bf69ec: text too short', 'air-cd2a25e31e00: text too short', 'air-37200b9e1fa2: text too short', 'air-241521db7bd5: text too short', 'air-00b87d18dc03: text too short']}
+AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 11}
