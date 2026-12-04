@@ -1,0 +1,525 @@
+{
+ "schema": 1,
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "air-f18c8cddbfcd",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Panchayati Raj",
+    "Gram Panchayat",
+    "PAI 3.0",
+    "Governance"
+   ],
+   "image_query": "Gram Panchayat",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/government-launches-panchayat-advancement-index-3-0-portal-to-strengthen-data-driven-grassroots-governance/",
+    "published": "2026-12-04"
+   },
+   "en": {
+    "title": "Government Launches Panchayat Advancement Index 3.0 Portal in New Delhi",
+    "bullets": [
+     "Ministry of Panchayati Raj launched the Panchayat Advancement Index (PAI) 3.0 portal to strengthen data-driven grassroots governance.",
+     "The index helps Gram Panchayats assess development progress and identify gaps across nine key themes.",
+     "It aims to support evidence-based planning towards achieving Sustainable Development Goals (SDGs) and Viksit Bharat 2047.",
+     "It will also assess drinking water, sanitation, and waste management services at the village level."
+    ],
+    "angle": "Important for UPSC GS Paper-II (Panchayati Raj Institutions & Governance) and state public service exams.",
+    "facts": [
+     {
+      "k": "Portal Name",
+      "v": "Panchayat Advancement Index (PAI) 3.0"
+     },
+     {
+      "k": "Themes Assessed",
+      "v": "9 themes"
+     }
+    ],
+    "context": [
+     "The 73rd Constitutional Amendment Act, 1992, institutionalised Gram Panchayats as units of local self-government in India.",
+     "The Ministry of Panchayati Raj has been promoting digital tools and indexes to track progress against local SDGs.",
+     "PAI 3.0 represents an upgrade to enable evidence-based planning and data-driven governance at the village level."
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने नई दिल्ली में पंचायत एडवांसमेंट इंडेक्स 3.0 पोर्टल लॉन्च किया",
+    "bullets": [
+     "पंचायती राज मंत्रालय ने डेटा-आधारित ग्रामीण शासन को मजबूत करने के लिए पंचायत एडवांसमेंट इंडेक्स (PAI) 3.0 पोर्टल लॉन्च किया।",
+     "यह सूचकांक ग्राम पंचायतों को 9 प्रमुख विषयों पर विकास की प्रगति का आकलन करने और कमियों की पहचान करने में मदद करेगा।",
+     "इसका उद्देश्य सतत विकास लक्ष्यों (SDGs) और विकसित भारत 2047 के लक्ष्य को प्राप्त करने के लिए साक्ष्य-आधारित योजना का समर्थन करना है।",
+     "यह ग्राम स्तर पर पेयजल, स्वच्छता और अपशिष्ट प्रबंधन सेवाओं का भी मूल्यांकन करेगा।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर-II (पंचायती राज संस्थाएं और शासन) तथा राज्य लोक सेवा आयोग की परीक्षाओं के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "पोर्टल का नाम",
+      "v": "पंचायत एडवांसमेंट इंडेक्स (PAI) 3.0"
+     },
+     {
+      "k": "मूल्यांकन के विषय",
+      "v": "9 विषय"
+     }
+    ],
+    "context": [
+     "73वें संविधान संशोधन अधिनियम, 1992 ने भारत में ग्राम पंचायतों को स्थानीय स्वशासन की इकाइयों के रूप में संवैधानिक दर्जा दिया।",
+     "पंचायती राज मंत्रालय स्थानीय सतत विकास लक्ष्यों के आधार पर प्रगति को मापने के लिए डिजिटल पहलों को बढ़ावा दे रहा है।",
+     "PAI 3.0 का उद्देश्य ग्राम स्तर पर साक्ष्य-आधारित योजना और डिजिटल शासन को मजबूत बनाना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Grampanchayat_Raj_Bhavan%2C_Basuki_Bihari_North.jpg/500px-Grampanchayat_Raj_Bhavan%2C_Basuki_Bihari_North.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Gram_panchayat"
+   }
+  },
+  {
+   "id": "air-379e505bbc33",
+   "category": "states",
+   "exams": [
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Jammu and Kashmir",
+    "NH 44",
+    "Ramban Banihal Tunnel",
+    "NATM"
+   ],
+   "image_query": "Jammu-Srinagar National Highway",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/twin-tube-tunnel-on-jammu-srinagar-national-highway-to-open-in-third-week-of-december/",
+    "published": "2026-12-04"
+   },
+   "en": {
+    "title": "Twin-Tube Tunnel on Ramban-Banihal NH-44 Section Prepared for Opening",
+    "bullets": [
+     "A twin-tube tunnel project on the Digdol-Panthyal stretch of NH-44 in Jammu and Kashmir is set to open to traffic.",
+     "It bypasses a dangerous landslide-prone stretch on the Jammu-Srinagar National Highway.",
+     "The project has an estimated cost of Rs 866.37 crore and construction began in 2022.",
+     "Built using the New Austrian Tunnelling Method (NATM), it features a 2.6-km northbound and a 3.08-km southbound tunnel."
+    ],
+    "angle": "Important for questions related to infrastructure developments, NATM technology, and connectivity projects in Jammu & Kashmir.",
+    "facts": [
+     {
+      "k": "Project Cost",
+      "v": "Rs. 866.37 crore"
+     },
+     {
+      "k": "Tunnelling Method",
+      "v": "New Austrian Tunnelling Method (NATM)"
+     },
+     {
+      "k": "Northbound Tunnel Length",
+      "v": "2.6 km"
+     },
+     {
+      "k": "Southbound Tunnel Length",
+      "v": "3.08 km"
+     }
+    ],
+    "context": [
+     "NH-44 is the principal all-weather highway connecting the Kashmir Valley with the rest of India.",
+     "The Ramban-Banihal stretch is notoriously prone to severe landslides and shooting stones during bad weather.",
+     "The four-laning project of NH-44 includes several tunnels to improve commuter safety and ensure all-weather transport."
+    ]
+   },
+   "hi": {
+    "title": "जम्मू-श्रीनगर राष्ट्रीय राजमार्ग NH-44 पर जुड़वां सुरंग बनकर तैयार",
+    "bullets": [
+     "जम्मू और कश्मीर में NH-44 के डिगडोल-मगरकोट खंड पर जुड़वां सुरंग परियोजना यातायात के लिए खुलने जा रही है।",
+     "यह सुरंग जम्मू-श्रीनगर राष्ट्रीय राजमार्ग पर भूस्खलन संभावित खतरनाक रास्ते का बाईपास प्रदान करेगी।",
+     "इस परियोजना की अनुमानित लागत 866.37 करोड़ रुपये है और इसका निर्माण कार्य वर्ष 2022 में शुरू हुआ था।",
+     "न्यू ऑस्ट्रियन टनलिंग मेथड (NATM) का उपयोग करके निर्मित इस परियोजना में 2.6 किमी उत्तर की ओर और 3.08 किमी दक्षिण की ओर सुरंग शामिल है।"
+    ],
+    "angle": "बुनियादी ढांचा विकास, सुरंग निर्माण तकनीक (NATM) और जम्मू-कश्मीर की कनेक्टिविटी परियोजनाओं से संबंधित प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परियोजना लागत",
+      "v": "रु. 866.37 करोड़"
+     },
+     {
+      "k": "टनलिंग तकनीक",
+      "v": "न्यू ऑस्ट्रियन टनलिंग मेथड (NATM)"
+     },
+     {
+      "k": "उत्तर दिशा सुरंग लंबाई",
+      "v": "2.6 किमी"
+     },
+     {
+      "k": "दक्षिण दिशा सुरंग लंबाई",
+      "v": "3.08 किमी"
+     }
+    ],
+    "context": [
+     "NH-44 कश्मीर घाटी को भारत के बाकी हिस्सों से जोड़ने वाला मुख्य बारहमासी राजमार्ग है।",
+     "रामबन-बनिहाल खंड खराब मौसम के दौरान भूस्खलन और पत्थरों के गिरने के लिए काफी संवेदनशील माना जाता है।",
+     "NH-44 के चार-लेन चौड़ीकरण कार्य के तहत यात्रा सुरक्षा और सुगम आवाजाही के लिए कई सुरंगों का निर्माण किया जा रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/NH44.jpg/500px-NH44.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jammu%E2%80%93Srinagar_National_Highway"
+   }
+  },
+  {
+   "id": "wiki-971e2a66c809",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Austria",
+    "Military Service",
+    "Conscription",
+    "Europe Defence"
+   ],
+   "image_query": "Austria",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+    "published": "2026-12-04",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Austria to Expand Compulsory Military Service from Six to Nine Months in 2027",
+    "bullets": [
+     "Austria has announced an extension of mandatory military service for male citizens from six months to nine months.",
+     "The change will come into effect starting from January 2027.",
+     "The decision was driven by the growing threat posed by Russian military aggression in Europe."
+    ],
+    "angle": "Relevant for UPSC GS Paper-II (International Relations & European Security Dynamics).",
+    "facts": [
+     {
+      "k": "Military Service Extension",
+      "v": "6 months to 9 months"
+     },
+     {
+      "k": "Effective Date",
+      "v": "January 2027"
+     }
+    ],
+    "context": [
+     "Compulsory conscription for young men exists in several European nations as part of national defence frameworks.",
+     "Concerns over European regional security have increased following Russia's military actions in Ukraine.",
+     "Several non-NATO and NATO European countries are reconsidering their defence budgets and military draft policies."
+    ]
+   },
+   "hi": {
+    "title": "ऑस्ट्रिया वर्ष 2027 से अनिवार्य सैन्य सेवा को 6 से बढ़ाकर 9 महीने करेगा",
+    "bullets": [
+     "ऑस्ट्रिया ने अपने पुरुष नागरिकों के लिए अनिवार्य सैन्य सेवा को छह महीने से बढ़ाकर नौ महीने करने की घोषणा की है।",
+     "यह नया नियम जनवरी 2027 से लागू होगा।",
+     "ऑस्ट्रिया ने इस विस्तार का मुख्य कारण रूसी सैन्य आक्रामकता से बढ़ते खतरे को बताया है।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और यूरोपीय सुरक्षा व्यवस्था से जुड़े प्रश्नों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "सैन्य सेवा में वृद्धि",
+      "v": "6 महीने से बढ़ाकर 9 महीने"
+     },
+     {
+      "k": "लागू होने की तिथि",
+      "v": "जनवरी 2027"
+     }
+    ],
+    "context": [
+     "यूरोप के कई देशों में राष्ट्रीय रक्षा ढांचे के तहत पुरुष नागरिकों के लिए अनिवार्य सैन्य सेवा लागू है।",
+     "रूस-यूक्रेन संघर्ष के बाद से यूरोप में क्षेत्रीय सुरक्षा को लेकर चिंताएं बढ़ गई हैं।",
+     "यूरोपीय देश अपनी सैन्य तैयारियों और अनिवार्य सैन्य भर्ती नीतियों की समीक्षा कर रहे हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  },
+  {
+   "id": "wiki-85653ed40a9f",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "Denmark",
+    "France",
+    "Nuclear Deterrence",
+    "Defence"
+   ],
+   "image_query": "French Armed Forces",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+    "published": "2026-12-03",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Denmark Joins France's Nuclear Deterrence Force Agreement",
+    "bullets": [
+     "Denmark signed an agreement to join France's nuclear deterrence force.",
+     "The agreement maintains the independence of France's nuclear forces.",
+     "It respects Denmark's existing policy on nuclear weapons."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (International Relations and Bilateral Security Agreements).",
+    "facts": [
+     {
+      "k": "Agreement Partner",
+      "v": "France"
+     }
+    ],
+    "context": [
+     "France maintains an independent nuclear deterrent capability within Europe.",
+     "European nations have increasingly engaged in bilateral security agreements to strengthen deterrence."
+    ]
+   },
+   "hi": {
+    "title": "डेनमार्क फ्रांस के परमाणु निवारक बल समझौते में हुआ शामिल",
+    "bullets": [
+     "डेनमार्क ने फ्रांस के परमाणु निवारक बल में शामिल होने के समझौते पर हस्ताक्षर किए।",
+     "यह समझौता फ्रांस के परमाणु बलों की स्वतंत्रता को बनाए रखता है।",
+     "यह परमाणु हथियारों पर डेनमार्क की मौजूदा नीति का सम्मान करता है।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय संबंधों और द्विपक्षीय सुरक्षा समझौतों (UPSC GS पेपर II) के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "समझौता साझेदार",
+      "v": "फ्रांस"
+     }
+    ],
+    "context": [
+     "फ्रांस यूरोप में एक स्वतंत्र परमाणु निवारक क्षमता बनाए रखता है।",
+     "यूरोपीय देशों ने निवारक क्षमता को मजबूत करने के लिए द्विपक्षीय सुरक्षा समझौतों को बढ़ाया है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/RafaleBGascogne.jpg/500px-RafaleBGascogne.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Force_de_dissuasion"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-7b1b172af696",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "South Korea",
+    "Supreme Court",
+    "Kim Keon Hee",
+    "Bribery"
+   ],
+   "image_query": "Supreme Court of Korea",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+    "published": "2026-12-03",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "South Korea Supreme Court Upholds Prison Sentence for Ex-First Lady",
+    "bullets": [
+     "South Korea's Supreme Court upheld a five-year prison sentence for former first lady Kim Keon Hee.",
+     "Kim Keon Hee is the wife of ousted South Korean President Yoon Suk Yeol.",
+     "The sentence was imposed on charges of accepting bribery in exchange for political favors."
+    ],
+    "angle": "Relevant for International Current Affairs and Global Corruption/Governance issues.",
+    "facts": [
+     {
+      "k": "Sentence Length",
+      "v": "Five years"
+     }
+    ],
+    "context": [
+     "Kim Keon Hee served as South Korea's first lady during the presidency of Yoon Suk Yeol.",
+     "Former President Yoon Suk Yeol was ousted following legal and political turmoil."
+    ]
+   },
+   "hi": {
+    "title": "दक्षिण कोरियाई सर्वोच्च न्यायालय ने पूर्व प्रथम महिला की जेल की सजा बरकरार रखी",
+    "bullets": [
+     "दक्षिण कोरिया के सर्वोच्च न्यायालय ने पूर्व प्रथम महिला किम केयोन ही की पांच साल की जेल की सजा बरकरार रखी।",
+     "किम केयोन ही पद से हटाए गए दक्षिण कोरियाई राष्ट्रपति यून सुक योल की पत्नी हैं।",
+     "यह सजा राजनीतिक लाभ के बदले रिश्वत लेने के आरोपों के तहत दी गई है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय समसामयिकी और वैश्विक शासन संबंधी प्रश्नों के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "सजा की अवधि",
+      "v": "पांच साल"
+     }
+    ],
+    "context": [
+     "किम केयोन ही यून सुक योल के राष्ट्रपति कार्यकाल के दौरान दक्षिण कोरिया की प्रथम महिला थीं।",
+     "पूर्व राष्ट्रपति यून सुक योल को कानूनी और राजनीतिक विवादों के बाद पद से हटा दिया गया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7a/Supreme_Court_of_North_Korea.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Supreme_Court_%28North_Korea%29"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-f18c8cddbfcd-q1",
+   "item": "air-f18c8cddbfcd",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "Across how many themes does the Panchayat Advancement Index (PAI) 3.0 assess development gaps in Gram Panchayats?",
+    "options": [
+     "5 themes",
+     "7 themes",
+     "9 themes",
+     "12 themes"
+    ],
+    "explain": "The PAI 3.0 portal evaluates developmental progress and identifies gaps across nine specific themes in Gram Panchayats."
+   },
+   "evidence": "He emphasised that the index will help Panchayats identify development gaps across nine themes and work toward achieving Sustainable Development Goals.",
+   "hi": {
+    "q": "पंचायत एडवांसमेंट इंडेक्स (PAI) 3.0 ग्राम पंचायतों में कितने विषयों पर विकास अंतर (गैप) का आकलन करता है?",
+    "options": [
+     "5 विषय",
+     "7 विषय",
+     "9 विषय",
+     "12 विषय"
+    ],
+    "explain": "PAI 3.0 पोर्टल ग्राम पंचायतों में 9 विशिष्ट विषयों के तहत विकासात्मक प्रगति और कमियों का मूल्यांकन करता है।"
+   }
+  },
+  {
+   "id": "air-379e505bbc33-q1",
+   "item": "air-379e505bbc33",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which tunnelling technology was utilised in constructing the Digdol-Panthyal twin-tube tunnel on NH-44 in Jammu and Kashmir?",
+    "options": [
+     "New Austrian Tunnelling Method (NATM)",
+     "Earth Pressure Balance Method (EPBM)",
+     "Slurry Shield Tunnelling Method",
+     "Submerged Floating Tunnel Technique"
+    ],
+    "explain": "The project used the New Austrian Tunnelling Method (NATM), which is specially designed for excavation in challenging geological conditions."
+   },
+   "evidence": "The tunnels are being constructed using the New Austrian Tunnelling Method (NATM), which is suited to excavation in challenging geological conditions.",
+   "hi": {
+    "q": "जम्मू और कश्मीर में NH-44 पर डिगडोल-पंतियाल जुड़वां सुरंग के निर्माण में किस टनलिंग तकनीक का उपयोग किया गया है?",
+    "options": [
+     "न्यू ऑस्ट्रियन टनलिंग मेथड (NATM)",
+     "अर्थ प्रेशर बैलेंस मेथड (EPBM)",
+     "स्लरी शील्ड टनलिंग मेथड",
+     "सबमर्ज्ड फ्लोटिंग टनल तकनीक"
+    ],
+    "explain": "इस सुरंग का निर्माण न्यू ऑस्ट्रियन टनलिंग मेथड (NATM) तकनीक से किया गया है, जो कठिन भौगोलिक परिस्थितियों के लिए उपयुक्त है।"
+   }
+  },
+  {
+   "id": "wiki-971e2a66c809-q1",
+   "item": "wiki-971e2a66c809",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which European nation announced in December 2026 that it will extend mandatory military service for male citizens from six to nine months starting January 2027?",
+    "options": [
+     "Switzerland",
+     "Austria",
+     "Finland",
+     "Sweden"
+    ],
+    "explain": "Austria announced the extension of compulsory military service for male citizens from 6 to 9 months starting January 2027 due to security threats."
+   },
+   "evidence": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+   "hi": {
+    "q": "दिसंबर 2026 में किस यूरोपीय देश ने जनवरी 2027 से पुरुष नागरिकों के लिए अनिवार्य सैन्य सेवा को 6 महीने से बढ़ाकर 9 महीने करने की घोषणा की?",
+    "options": [
+     "स्विट्जरलैंड",
+     "ऑस्ट्रिया",
+     "फिनलैंड",
+     "स्वीडन"
+    ],
+    "explain": "ऑस्ट्रिया ने सुरक्षा कारणों का हवाला देते हुए जनवरी 2027 से पुरुषों की अनिवार्य सैन्य सेवा को 6 से 9 महीने करने की घोषणा की।"
+   }
+  },
+  {
+   "id": "wiki-85653ed40a9f-q1",
+   "item": "wiki-85653ed40a9f",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country signed an agreement to join France's nuclear deterrence force while maintaining its existing nuclear weapons policy?",
+    "options": [
+     "Denmark",
+     "Norway",
+     "Sweden",
+     "Germany"
+    ],
+    "explain": "Denmark signed an agreement to join France's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing policy."
+   },
+   "evidence": "Denmark signs an agreement to join France 's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing nuclear weapons policy.",
+   "hi": {
+    "q": "किस देश ने अपनी मौजूदा परमाणु हथियार नीति का सम्मान करते हुए फ्रांस के परमाणु निवारक बल में शामिल होने के समझौते पर हस्ताक्षर किए?",
+    "options": [
+     "डेनमार्क",
+     "नॉर्वे",
+     "स्वीडन",
+     "जर्मनी"
+    ],
+    "explain": "डेनमार्क ने फ्रांस के परमाणु निवारक बल में शामिल होने के समझौते पर हस्ताक्षर किए हैं।"
+   }
+  },
+  {
+   "id": "wiki-7b1b172af696-q1",
+   "item": "wiki-7b1b172af696",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "The Supreme Court of which country upheld a five-year prison sentence for former first lady Kim Keon Hee on bribery charges?",
+    "options": [
+     "South Korea",
+     "Japan",
+     "Philippines",
+     "Indonesia"
+    ],
+    "explain": "The Supreme Court of South Korea upheld the five-year prison sentence for former first lady Kim Keon Hee on charges of accepting bribery for political favors."
+   },
+   "evidence": "The Supreme Court of South Korea upholds a five-year prison sentence for former first lady Kim Keon Hee , the wife of ousted president Yoon Suk Yeol , on charges of accepting bribery in exchange for political favors .",
+   "hi": {
+    "q": "किस देश के सर्वोच्च न्यायालय ने रिश्वतखोरी के आरोपों में पूर्व प्रथम महिला किम केयोन ही की पांच साल की जेल की सजा बरकरार रखी?",
+    "options": [
+     "दक्षिण कोरिया",
+     "जापान",
+     "फिलीपींस",
+     "इंडोनेशिया"
+    ],
+    "explain": "दक्षिण कोरिया के सर्वोच्च न्यायालय ने राजनीतिक लाभ के बदले रिश्वत लेने के आरोपों में पूर्व प्रथम महिला किम केयोन ही की सजा बरकरार रखी।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-04T17:49:51+00:00"
+}
