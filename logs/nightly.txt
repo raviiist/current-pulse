@@ -1,9 +1,3 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/47549259422
-time: Sat Dec  5 17:48:29 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/47585312146
+time: Sat Dec  5 23:59:51 UTC 2026
 status: unknown
-runner: oracle-india-cp (self-hosted)
-[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (17 nights in a row)
-collected 165, new 92, noise 0
-triage picks: ['air-1bb64b40eb45', 'air-d63eb780c3f0', 'air-fc1335c4f432', 'air-41481c8026f7', 'air-ee4e9b448e04', 'air-0f503c6dd536', 'air-df8ce597f8a9', 'air-21933586f9d6', 'air-3bc62a874bbe', 'air-6100292aec02', 'air-4eb6217461e7', 'air-2719a06e3e4f', 'air-6bbf08c10bc1', 'air-51c05a7b25b4', 'air-675be46356f6', 'air-b20a92513d29', 'air-4348442e9c50', 'air-a947a19475c2', 'air-f52f97fbd7f7', 'wiki-44019b110566']
-{'day': '2026-12-05', 'collected': 165, 'new': 92, 'noise': 0, 'picked': 20, 'written': 10, 'published_items': 9, 'published_questions': 9, 'held_for_review': 1, 'dropped': 0, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 9, 'sources_failed': ['pib'], 'notes': ['air-1bb64b40eb45: text too short', 'air-41481c8026f7: text too short', 'air-ee4e9b448e04: text too short', 'air-0f503c6dd536: text too short', 'air-21933586f9d6: text too short', 'air-3bc62a874bbe: text too short', 'air-4eb6217461e7: text too short', 'air-2719a06e3e4f: text too short', 'air-4348442e9c50: text too short', 'air-a947a19475c2: text too short']}
-AI calls by model: {'gemini-flash-latest': 6, 'gemini-flash-lite-latest': 3}
