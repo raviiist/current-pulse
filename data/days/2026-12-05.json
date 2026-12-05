@@ -1,0 +1,987 @@
+{
+ "schema": 1,
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "air-d63eb780c3f0",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "defence"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "India-Angola",
+    "MoU",
+    "Joint Commission Meeting",
+    "Prasar Bharati"
+   ],
+   "image_query": "Ministry of External Affairs India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-angola-sign-seven-agreements-to-boost-bilateral-ties/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "India and Angola Sign Seven MoUs Across Key Sectors",
+    "bullets": [
+     "India and Angola signed seven agreements following the Joint Commission Meeting held in New Delhi.",
+     "External Affairs Minister Dr S. Jaishankar met his Angolan counterpart Tete Antonio for the bilateral discussions.",
+     "Agreements span sustainable urban development, higher education, science and technology, and public broadcasting.",
+     "Prasar Bharati partnered with the National Radio of Angola and the Public Television of Angola."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (Bilateral relations and agreements involving India).",
+    "facts": [
+     {
+      "k": "Number of MoUs signed",
+      "v": "7"
+     },
+     {
+      "k": "Foreign Minister of Angola",
+      "v": "Tete Antonio"
+     }
+    ],
+    "context": [
+     "India and Angola share historical ties dating back to Angola's liberation struggle.",
+     "Recent diplomatic engagements have sought to diversify cooperation into science, education, and broadcasting."
+    ]
+   },
+   "hi": {
+    "title": "भारत और अंगोला ने द्विपक्षीय संबंधों को बढ़ावा देने के लिए सात समझौतों पर हस्ताक्षर किए",
+    "bullets": [
+     "नई दिल्ली में आयोजित संयुक्त आयोग की बैठक के बाद भारत और अंगोला ने सात समझौतों पर हस्ताक्षर किए।",
+     "विदेश मंत्री डॉ. एस. जयशंकर ने अंगोला के विदेश मंत्री टेटे एंटोनियो के साथ द्विपक्षीय वार्ता की।",
+     "समझौते सतत शहरी विकास, उच्च शिक्षा, विज्ञान एवं प्रौद्योगिकी और प्रसारण सहयोग से संबंधित हैं।",
+     "प्रसार भारती ने अंगोला के राष्ट्रीय रेडियो और सार्वजनिक टेलीविजन के साथ सहयोग समझौते किए।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-2 (भारत से जुड़े द्विपक्षीय संबंध और समझौते) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "हस्ताक्षरित समझौतों की संख्या",
+      "v": "7"
+     },
+     {
+      "k": "अंगोला के विदेश मंत्री",
+      "v": "टेटे एंटोनियो"
+     }
+    ],
+    "context": [
+     "भारत और अंगोला के बीच संबंध अंगोला के स्वतंत्रता संग्राम के समय से रहे हैं।",
+     "हाल के राजनयिक प्रयासों का उद्देश्य विज्ञान, शिक्षा और प्रसारण जैसे विविध क्षेत्रों में सहयोग बढ़ाना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  },
+  {
+   "id": "air-fc1335c4f432",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "ASEAN",
+    "e-Visa",
+    "Tourism",
+    "Buddhist Circuit"
+   ],
+   "image_query": "Mahabodhi Temple",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-extends-free-30-day-multiple-entry-e-visas-to-citizens-of-11-asean-nations/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "India Extends Free 30-Day Multiple-Entry e-Visas to 11 ASEAN Nations",
+    "bullets": [
+     "India has introduced free 30-day multiple-entry e-Visas for citizens of all 11 ASEAN member nations.",
+     "The initiative aims to boost international tourism and expand cultural and people-to-people linkages.",
+     "The scheme will promote Buddhist pilgrimage tourism and strengthen the India-Nepal Buddhist circuit.",
+     "The circuit links Lumbini in Nepal with Indian sites such as Bodh Gaya, Sarnath, Kushinagar, and Sravasti."
+    ],
+    "angle": "Important for UPSC GS Paper II (India-ASEAN relations) and GS Paper I (Tourism and Heritage).",
+    "facts": [
+     {
+      "k": "e-Visa validity",
+      "v": "30 days (multiple-entry, free)"
+     },
+     {
+      "k": "Beneficiary grouping",
+      "v": "11 ASEAN member countries"
+     }
+    ],
+    "context": [
+     "India's 'Act East' policy focuses on strengthening economic, strategic, and cultural ties with Southeast Asia.",
+     "The India-Nepal Buddhist Circuit has been developed to attract international pilgrims to significant heritage destinations."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने 11 आसियान देशों के नागरिकों के लिए 30-दिवसीय निःशुल्क ई-वीजा की घोषणा की",
+    "bullets": [
+     "भारत ने सभी 11 आसियान सदस्य देशों के नागरिकों को 30-दिवसीय मल्टीपल-एंट्री निःशुल्क ई-वीजा देने की घोषणा की है।",
+     "इस पहल का उद्देश्य पर्यटन को बढ़ावा देना और जन-जन के आपसी संपर्क को मजबूत करना है।",
+     "यह कदम बौद्ध तीर्थ पर्यटन और भारत-नेपाल बौद्ध सर्किट को गति प्रदान करेगा।",
+     "यह सर्किट लुंबिनी को भारत के बोधगया, सारनाथ, कुशीनगर और श्रावस्ती जैसे प्रमुख स्थलों से जोड़ता है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-2 (भारत-आसियान संबंध) और प्रश्नपत्र-1 (पर्यटन एवं संस्कृति) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "ई-वीजा की अवधि",
+      "v": "30 दिन (मल्टीपल-एंट्री, निःशुल्क)"
+     },
+     {
+      "k": "लाभार्थी समूह",
+      "v": "11 आसियान सदस्य देश"
+     }
+    ],
+    "context": [
+     "भारत की 'एक्ट ईस्ट' नीति दक्षिण-पूर्व एशियाई देशों के साथ सांस्कृतिक और आर्थिक संबंधों को मजबूत करने पर केंद्रित है।",
+     "भारत-नेपाल बौद्ध सर्किट को अंतरराष्ट्रीय श्रद्धालुओं को प्रमुख धरोहर स्थलों से जोड़ने के लिए विकसित किया जा रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/500px-Mahabodhitemple.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Mahabodhi_Temple"
+   }
+  },
+  {
+   "id": "air-df8ce597f8a9",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Quantum Tech",
+    "Undergraduate Labs",
+    "Quantum Communication",
+    "Ministry of Science and Techno"
+   ],
+   "image_query": "Quantum computing",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/govt-launches-23-more-quantum-teaching-labs-across-india/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "Government Launches 23 Quantum Teaching Labs Across India",
+    "bullets": [
+     "The Government launched 23 Undergraduate Quantum Teaching Laboratories in New Delhi.",
+     "With this addition, the total number of sanctioned quantum teaching laboratories in India reached 46.",
+     "India has achieved a 1,000-kilometre quantum-secure communication network within a span of three years.",
+     "The labs are intended to build an indigenous quantum education ecosystem supporting sectors like defence."
+    ],
+    "angle": "Relevant for UPSC GS Paper III (Science and Technology: indigenisation and new technologies).",
+    "facts": [
+     {
+      "k": "Newly launched labs",
+      "v": "23"
+     },
+     {
+      "k": "Total sanctioned labs",
+      "v": "46"
+     },
+     {
+      "k": "Quantum-secure network span",
+      "v": "1,000 kilometres"
+     }
+    ],
+    "context": [
+     "India launched the National Quantum Mission to develop quantum technologies and foster indigenous research.",
+     "Establishing quantum teaching labs at the undergraduate level aims to build skilled human capital for research and defence applications."
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने देश भर में 23 अतिरिक्त क्वांटम टीचिंग लैब्स का शुभारंभ किया",
+    "bullets": [
+     "सरकार ने नई दिल्ली में 23 अतिरिक्त अंडरग्रेजुएट क्वांटम टीचिंग प्रयोगशालाओं का शुभारंभ किया।",
+     "इसके साथ ही देश भर में स्वीकृत क्वांटम प्रयोगशालाओं की कुल संख्या बढ़कर 46 हो गई है।",
+     "भारत ने मात्र तीन वर्षों में 1,000 किलोमीटर लंबा क्वांटम-सुरक्षित संचार नेटवर्क हासिल किया है।",
+     "इन प्रयोगशालाओं का उद्देश्य स्वदेशी क्वांटम शिक्षा परिवेश का निर्माण करना और रक्षा जैसे क्षेत्रों को सहयोग देना है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-3 (विज्ञान एवं प्रौद्योगिकी: स्वदेशीकरण और नई प्रौद्योगिकियां) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नई शुरू की गई प्रयोगशालाएं",
+      "v": "23"
+     },
+     {
+      "k": "स्वीकृत प्रयोगशालाओं की कुल संख्या",
+      "v": "46"
+     },
+     {
+      "k": "क्वांटम-सुरक्षित नेटवर्क का दायरा",
+      "v": "1,000 किलोमीटर"
+     }
+    ],
+    "context": [
+     "भारत ने क्वांटम प्रौद्योगिकियों के विकास और स्वदेशी अनुसंधान को बढ़ावा देने के लिए राष्ट्रीय क्वांटम मिशन शुरू किया है।",
+     "स्नातक स्तर पर क्वांटम प्रयोगशालाओं की स्थापना का उद्देश्य अनुसंधान और रणनीतिक अनुप्रयोगों के लिए कुशल मानव संसाधन तैयार करना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_2.jpg/500px-IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Quantum_computing"
+   }
+  },
+  {
+   "id": "air-6100292aec02",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "Navy Day",
+    "Gateway of India",
+    "Operation Trident",
+    "Western Naval Command"
+   ],
+   "image_query": "Gateway of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/navy-day-2026-celebrated-with-grand-ceremony-at-gateway-of-india/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "Indian Navy Celebrates Navy Day 2026 at Gateway of India",
+    "bullets": [
+     "Navy Day 2026 was celebrated with a grand ceremony organized by the Western Naval Command at Gateway of India, Mumbai.",
+     "The event featured a Beating Retreat ceremony, continuity drill, sailors' hornpipe dance, and aerial demonstrations.",
+     "Navy Day is observed annually on December 4 to mark the success of Operation Trident.",
+     "Operation Trident was executed by the Indian Navy during the 1971 India-Pakistan War."
+    ],
+    "angle": "Important for UPSC GS Paper III (Security challenges, defence forces, and military history).",
+    "facts": [
+     {
+      "k": "Date of Navy Day",
+      "v": "4th of December"
+     },
+     {
+      "k": "Commemorated military operation",
+      "v": "Operation Trident (1971)"
+     },
+     {
+      "k": "Organising command",
+      "v": "Western Naval Command"
+     }
+    ],
+    "context": [
+     "During the 1971 Indo-Pak war, the Indian Navy launched Operation Trident on the night of December 4-5, attacking Karachi harbour with missile boats.",
+     "To mark this major naval victory, December 4 is celebrated each year across India as Navy Day."
+    ]
+   },
+   "hi": {
+    "title": "गेटवे ऑफ इंडिया पर भव्य समारोह के साथ नौसेना दिवस 2026 मनाया गया",
+    "bullets": [
+     "पश्चिमी नौसेना कमान द्वारा मुंबई के गेटवे ऑफ इंडिया पर नौसेना दिवस 2026 का आयोजन किया गया।",
+     "समारोह में बीटिंग रिट्रीट, निरंतरता ड्रिल, पारंपरिक हॉर्नपाइप नृत्य और नौसैनिक विमानों का फ्लाईपास्ट शामिल था।",
+     "नौसेना दिवस हर साल 4 दिसंबर को ऑपरेशन ट्राइडेंट की सफलता की स्मृति में मनाया जाता है।",
+     "ऑपरेशन ट्राइडेंट 1971 के भारत-पाकिस्तान युद्ध के दौरान भारतीय नौसेना द्वारा संचालित किया गया था।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-3 (सुरक्षा चुनौतियां, सशस्त्र बल और सैन्य इतिहास) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नौसेना दिवस की तिथि",
+      "v": "4 दिसंबर"
+     },
+     {
+      "k": "यादगार सैन्य अभियान",
+      "v": "ऑपरेशन ट्राइडेंट (1971)"
+     },
+     {
+      "k": "आयोजक कमान",
+      "v": "पश्चिमी नौसेना कमान"
+     }
+    ],
+    "context": [
+     "1971 के भारत-पाक युद्ध में भारतीय नौसेना ने 4-5 दिसंबर की रात कराची बंदरगाह पर हमला कर 'ऑपरेशन ट्राइडेंट' को सफलतापूर्वक अंजाम दिया था।",
+     "इस निर्णायक विजय के उपलक्ष्य में प्रत्येक वर्ष 4 दिसंबर को भारत में नौसेना दिवस मनाया जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mumbai_03-2016_30_Gateway_of_India.jpg/500px-Mumbai_03-2016_30_Gateway_of_India.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Gateway_of_India"
+   }
+  },
+  {
+   "id": "air-6bbf08c10bc1",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "MT Desh Viraat",
+    "Fujairah",
+    "Maritime Security",
+    "UAE"
+   ],
+   "image_query": "Port of Fujairah",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-flagged-tanker-mt-desh-viraat-targeted-at-fujairah-anchorage-all-33-indian-crew-safe/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "Indian Tanker MT Desh Viraat Targeted off UAE Coast; All 33 Crew Safe",
+    "bullets": [
+     "Indian-flagged crude oil tanker MT Desh Viraat was targeted by an unidentified projectile attack at Fujairah Anchorage in the UAE.",
+     "All 33 Indian crew members aboard the vessel escaped unhurt with no injuries reported.",
+     "Union Minister Sarbananda Sonowal stated that the situation is being monitored and authorities are in contact with the ship management company."
+    ],
+    "angle": "Important for GS Paper II and III regarding international relations, maritime security, and safety of Indian seafarers in West Asia.",
+    "facts": [
+     {
+      "k": "Targeted Vessel",
+      "v": "MT Desh Viraat"
+     },
+     {
+      "k": "Location of Incident",
+      "v": "Fujairah Anchorage, UAE"
+     },
+     {
+      "k": "Indian Crew on Board",
+      "v": "33"
+     }
+    ],
+    "context": [
+     "Fujairah Anchorage in the UAE is a major international bunkering and crude oil shipping hub outside the Strait of Hormuz.",
+     "Maritime commercial routes in the West Asian region have faced recurring drone and projectile security threats."
+    ]
+   },
+   "hi": {
+    "title": "यूएई तट के पास भारतीय टैंकर एमटी देश विराट पर हमला; सभी 33 चालक सुरक्षित",
+    "bullets": [
+     "संयुक्त अरब अमीरात (UAE) में फुजैराह एंकरेज पर भारतीय ध्वज वाले कच्चे तेल के टैंकर एमटी देश विराट पर अज्ञात प्रोजेक्टाइल से हमला हुआ।",
+     "जहाज पर सवार सभी 33 भारतीय चालक दल के सदस्य पूरी तरह सुरक्षित हैं और कोई घायल नहीं हुआ है।",
+     "केंद्रीय मंत्री सर्बानंद सोनोवाल ने बताया कि स्थिति पर लगातार नजर रखी जा रही है और जहाज प्रबंधन कंपनी से संपर्क बना हुआ है।"
+    ],
+    "angle": "जीएस पेपर II और III के तहत अंतरराष्ट्रीय संबंधों, समुद्री सुरक्षा और भारतीय नाविकों की सुरक्षा से संबंधित।",
+    "facts": [
+     {
+      "k": "लक्षित जहाज",
+      "v": "एमटी देश विराट"
+     },
+     {
+      "k": "घटना का स्थान",
+      "v": "फुजैराह एंकरेज, यूएई"
+     },
+     {
+      "k": "सवार भारतीय चालक दल",
+      "v": "33"
+     }
+    ],
+    "context": [
+     "यूएई में फुजैराह एंकरेज होर्मुज जलडमरूमध्य के बाहर स्थित एक प्रमुख अंतरराष्ट्रीय बंकरिंग और तेल नौवहन केंद्र है।",
+     "पश्चिम एशियाई क्षेत्र में वाणिज्यिक नौवहन मार्गों को लगातार सुरक्षा चुनौतियों और हमलों का सामना करना पड़ रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ciudad_de_Fuyaira%2C_protegida_por_el_relieve_monta%C3%B1oso_de_la_cordillera_Hajar_%28cropped%29.jpg/500px-Ciudad_de_Fuyaira%2C_protegida_por_el_relieve_monta%C3%B1oso_de_la_cordillera_Hajar_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Fujairah"
+   }
+  },
+  {
+   "id": "air-675be46356f6",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.71,
+   "tags": [
+    "Agriculture",
+    "Exports",
+    "Organic Farming",
+    "NPOP",
+    "Germany"
+   ],
+   "image_query": "Chamomile",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-exports-910-kg-of-organic-chamomile-flowers-to-germany-for-first-time/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "India Exports 910 kg of Organic Chamomile Flowers to Germany for First Time",
+    "bullets": [
+     "India exported 910 kilograms of NPOP-certified dried organic chamomile flowers from Raipur to Germany for the first time.",
+     "The export fetched participating farmers over 70 percent higher returns compared to prevailing domestic market rates.",
+     "Union Commerce Minister Piyush Goyal noted that the milestone demonstrates growing international demand for sustainable Indian farm produce."
+    ],
+    "angle": "Directly links to GS Paper III (Agriculture, Agricultural Marketing, Farm Exports, and Organic Farming).",
+    "facts": [
+     {
+      "k": "Export Consignment",
+      "v": "910 kg of chamomile flowers"
+     },
+     {
+      "k": "Export Route",
+      "v": "Raipur to Germany"
+     },
+     {
+      "k": "Farmer Returns Gain",
+      "v": "Over 70% above domestic rates"
+     }
+    ],
+    "context": [
+     "The National Programme for Organic Production (NPOP) provides institutional certification for organic products exported from India.",
+     "India has been actively promoting high-value niche agricultural and herbal exports to improve farmers' incomes."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने पहली बार जर्मनी को 910 किलोग्राम जैविक कैमोमाइल फूलों का निर्यात किया",
+    "bullets": [
+     "भारत ने पहली बार रायपुर से जर्मनी को 910 किलोग्राम एनपीओपी-प्रमाणित सूखे जैविक कैमोमाइल (चमोमाइल) फूलों का निर्यात किया।",
+     "इस निर्यात से किसानों को घरेलू दरों की तुलना में 70 प्रतिशत से अधिक बेहतर मूल्य प्राप्त हुआ है।",
+     "केंद्रीय वाणिज्य एवं उद्योग मंत्री पीयूष गोयल ने कहा कि यह उपलब्धि उच्च गुणवत्ता वाले भारतीय जैविक उत्पादों की वैश्विक मांग को दर्शाती है।"
+    ],
+    "angle": "जीएस पेपर III के तहत कृषि विपणन, जैविक खेती और निर्यात संवर्धन से संबंधित।",
+    "facts": [
+     {
+      "k": "निर्यात मात्रा",
+      "v": "910 किलोग्राम कैमोमाइल फूल"
+     },
+     {
+      "k": "निर्यात मार्ग",
+      "v": "रायपुर से जर्मनी"
+     },
+     {
+      "k": "किसानों को अतिरिक्त लाभ",
+      "v": "घरेलू दरों से 70% से अधिक"
+     }
+    ],
+    "context": [
+     "जैविक उत्पादन के लिए राष्ट्रीय कार्यक्रम (NPOP) भारत से निर्यात होने वाले जैविक उत्पादों के प्रमाणन का मानक ढांचा है।",
+     "भारत सरकार किसानों की आय बढ़ाने के लिए उच्च मूल्य वाली औषधीय और सुगंधित फसलों के निर्यात को बढ़ावा दे रही है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kamomillasaunio_%28Matricaria_recutita%29.JPG/500px-Kamomillasaunio_%28Matricaria_recutita%29.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Chamomile"
+   }
+  },
+  {
+   "id": "air-b20a92513d29",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Exam Prep Karo",
+    "Ministry of Education",
+    "NCERT",
+    "Digital Education"
+   ],
+   "image_query": "Ministry of Education India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/education-ministry-launches-exam-prep-karo-portal-for-students/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "Education Ministry Launches 'Exam Prep Karo' Portal for Students",
+    "bullets": [
+     "The Ministry of Education launched the 'Exam Prep Karo' portal to provide free preparation resources for entrance and recruitment exams.",
+     "It features an NCERT aptitude test to help Class 9 and 10 students, teachers, and parents select suitable academic streams and subjects.",
+     "The platform provides a crash course for JEE Main, full-length mock tests for NEET and UGC NET, and performance analytics.",
+     "Undergraduates, research scholars, and graduates can register as volunteers to assist learners through doubt clearance and mentoring."
+    ],
+    "angle": "Important for GS Paper II under government policies, interventions in education, and digital governance initiatives.",
+    "facts": [
+     {
+      "k": "Portal Name",
+      "v": "Exam Prep Karo"
+     },
+     {
+      "k": "Aptitude Test Developer",
+      "v": "NCERT"
+     },
+     {
+      "k": "Volunteer Eligibility",
+      "v": "Undergraduates, research scholars, and graduates"
+     }
+    ],
+    "context": [
+     "Public digital education platforms aim to democratize access to quality competitive test resources and reduce dependency on expensive coaching.",
+     "Stream selection guidance at the secondary school level aligns with the National Education Policy (NEP) 2020 focus on aptitude-based learning."
+    ]
+   },
+   "hi": {
+    "title": "शिक्षा मंत्रालय ने छात्रों के लिए 'एग्जाम प्रेप करो' पोर्टल लॉन्च किया",
+    "bullets": [
+     "शिक्षा मंत्रालय ने प्रवेश और भर्ती परीक्षाओं की तैयारी कर रहे छात्रों के लिए मुफ्त संसाधन प्रदान करने हेतु 'एग्जाम प्रेप करो' पोर्टल विकसित किया है।",
+     "इस पोर्टल में कक्षा 9 और 10 के छात्रों के लिए एनसीईआरटी द्वारा विकसित एप्टीट्यूड टेस्ट शामिल है ताकि वे सही विषय और स्ट्रीम का चयन कर सकें।",
+     "पोर्टल पर जेईई मेन के लिए क्रैश कोर्स तथा नीट और यूजीसी नेट अभ्यर्थियों के लिए विस्तृत विश्लेषण सहित फुल-लेंथ मॉक टेस्ट उपलब्ध हैं।",
+     "स्नातक छात्र, शोधार्थी और उपाधिधारक स्वयंसेवक के रूप में पंजीकरण कर शंका समाधान और मेंटरशिप प्रदान कर सकते हैं।"
+    ],
+    "angle": "जीएस पेपर II के तहत सरकारी नीतियों, शिक्षा में डिजिटल पहलों और सामाजिक क्षेत्र के विकास से जुड़ा है।",
+    "facts": [
+     {
+      "k": "पोर्टल का नाम",
+      "v": "एग्जाम प्रेप करो (Exam Prep Karo)"
+     },
+     {
+      "k": "एप्टीट्यूड टेस्ट निर्माता",
+      "v": "एनसीईआरटी (NCERT)"
+     },
+     {
+      "k": "स्वयंसेवक पात्रता",
+      "v": "स्नातक छात्र, शोधार्थी और उपाधिधारक"
+     }
+    ],
+    "context": [
+     "सरकारी डिजिटल प्लेटफॉर्मों का उद्देश्य प्रतियोगी परीक्षाओं की तैयारी को सभी के लिए सुलभ बनाकर महंगी कोचिंग पर निर्भरता कम करना है।",
+     "माध्यमिक स्तर पर विषय चयन में मार्गदर्शन राष्ट्रीय शिक्षा नीति (NEP) 2020 की योग्यता-आधारित शिक्षा की सिफारिशों के अनुरूप है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pralhad_Joshi_in_2024.jpg/500px-Pralhad_Joshi_in_2024.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Minister_of_Education_%28India%29"
+   }
+  },
+  {
+   "id": "air-f52f97fbd7f7",
+   "category": "states",
+   "exams": [
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.67,
+   "tags": [
+    "Arunachal Pradesh",
+    "NH-515A",
+    "National Highway",
+    "BRO"
+   ],
+   "image_query": "Border Roads Organisation",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/akajan-likabali-bame-road-in-arunachal-pradesh-declared-national-highway/",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "Arunachal's Akajan-Likabali-Bame Road Declared National Highway NH-515A",
+    "bullets": [
+     "The strategic Akajan-Likabali-Bame road in Arunachal Pradesh has been officially declared a National Highway.",
+     "The road has been designated as NH-515A to improve regional road connectivity.",
+     "A proposal to hand over the road to the Border Roads Organisation (BRO) is under active consideration.",
+     "BRO has been instructed to take necessary measures to keep the highway traffic-worthy."
+    ],
+    "angle": "Important for infrastructure and strategic border connectivity under GS Paper III (Economy and Infrastructure).",
+    "facts": [
+     {
+      "k": "Highway Designation",
+      "v": "NH-515A"
+     },
+     {
+      "k": "Proposed Handover Agency",
+      "v": "Border Roads Organisation (BRO)"
+     }
+    ],
+    "context": [
+     "Arunachal Pradesh has prioritized upgrading strategic state routes into national highways for better regional connectivity.",
+     "State Minister Kento Jini submitted a formal request on July 1, 2026, seeking entrustment of the route to the BRO."
+    ]
+   },
+   "hi": {
+    "title": "अरुणाचल प्रदेश की अकाजन-लिकाबाली-बामे सड़क राष्ट्रीय राजमार्ग NH-515A घोषित",
+    "bullets": [
+     "अरुणाचल प्रदेश की रणनीतिक अकाजन-लिकाबाली-बामे सड़क को आधिकारिक तौर पर राष्ट्रीय राजमार्ग घोषित किया गया है।",
+     "क्षेत्रीय कनेक्टिविटी को मजबूत करने के लिए इस मार्ग को NH-515A नाम दिया गया है।",
+     "सड़क को सीमा सड़क संगठन (BRO) को सौंपने का प्रस्ताव वर्तमान में विचाराधीन है।",
+     "सड़क को यातायात योग्य बनाए रखने के लिए BRO को आवश्यक उपाय करने के निर्देश दिए गए हैं।"
+    ],
+    "angle": "जीएस पेपर III के तहत बुनियादी ढांचे और रणनीतिक सीमा कनेक्टिविटी के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "राजमार्ग पदनाम",
+      "v": "NH-515A"
+     },
+     {
+      "k": "प्रस्तावित एजेंसी",
+      "v": "सीमा सड़क संगठन (BRO)"
+     }
+    ],
+    "context": [
+     "अरुणाचल प्रदेश क्षेत्रीय कनेक्टिविटी के लिए रणनीतिक राज्य मार्गों को राष्ट्रीय राजमार्गों में बदलने पर ध्यान दे रहा है।",
+     "राज्य मंत्री केंटो जिनी ने 1 जुलाई 2026 को इस सड़क को बीआरओ को सौंपने का औपचारिक अनुरोध किया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/ICBR_Roads_in_Arunachal_Pradesh_Phase_1.png/500px-ICBR_Roads_in_Arunachal_Pradesh_Phase_1.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/India%E2%80%93China_Border_Roads"
+   }
+  },
+  {
+   "id": "wiki-44019b110566",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.66,
+   "tags": [
+    "Shiveluch",
+    "Volcano",
+    "Kamchatka",
+    "Russia"
+   ],
+   "image_query": "Shiveluch volcano",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+    "published": "2026-12-04",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Shiveluch Stratovolcano Erupts in Russia's Kamchatka Krai",
+    "bullets": [
+     "The Shiveluch stratovolcano in Kamchatka Krai, Russia, has erupted.",
+     "The eruption followed months of persistent seismic activity in the region.",
+     "It ejected an ash column reaching 10 kilometres above sea level."
+    ],
+    "angle": "Directly links to Physical Geography (Volcanism and Pacific Ring of Fire) under GS Paper I.",
+    "facts": [
+     {
+      "k": "Volcano Type",
+      "v": "Stratovolcano"
+     },
+     {
+      "k": "Ash Column Height",
+      "v": "10 kilometres above sea level"
+     },
+     {
+      "k": "Location",
+      "v": "Kamchatka Krai, Russia"
+     }
+    ],
+    "context": [
+     "Kamchatka Krai lies along the Pacific 'Ring of Fire', one of the most seismically and volcanically active zones on Earth.",
+     "Shiveluch is one of the largest and most active volcanoes on the Kamchatka Peninsula with frequent explosive eruptions."
+    ]
+   },
+   "hi": {
+    "title": "रूस के कामचटका क्राय में शिवेलुच स्ट्रैटोवोलकैनो में विस्फोट",
+    "bullets": [
+     "रूस के कामचटका क्राय में स्थित शिवेलुच स्ट्रैटोवोलकैनो (मिश्रित ज्वालामुखी) में विस्फोट हुआ।",
+     "यह विस्फोट इस क्षेत्र में महीनों की भूकंपीय गतिविधि के बाद हुआ है।",
+     "विस्फोट के कारण समुद्र तल से 10 किलोमीटर ऊपर तक राख का गुबार उठा।"
+    ],
+    "angle": "जीएस पेपर I के तहत भौतिक भूगोल (ज्वालामुखी और प्रशांत रिंग ऑफ फायर) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "ज्वालामुखी का प्रकार",
+      "v": "स्ट्रैटोवोलकैनो (Stratovolcano)"
+     },
+     {
+      "k": "राख के गुबार की ऊंचाई",
+      "v": "समुद्र तल से 10 किमी"
+     },
+     {
+      "k": "स्थान",
+      "v": "कामचटका क्राय, रूस"
+     }
+    ],
+    "context": [
+     "कामचटका प्रायद्वीप प्रशांत महासागर के 'रिंग ऑफ फायर' पर स्थित है, जो अत्यधिक ज्वालामुखी गतिविधि के लिए जाना जाता है।",
+     "शिवेलुच कामचटका के सबसे बड़े और सबसे सक्रिय ज्वालामुखियों में से एक है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Shiveluch_-_10_July_2007_-_iss015e16913_edit.jpg/500px-Shiveluch_-_10_July_2007_-_iss015e16913_edit.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Shiveluch"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-d63eb780c3f0-q1",
+   "item": "air-d63eb780c3f0",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, India signed seven Memoranda of Understanding (MoUs) across multiple sectors with which African country?",
+    "options": [
+     "Angola",
+     "Mozambique",
+     "Namibia",
+     "Nigeria"
+    ],
+    "explain": "India and Angola signed seven MoUs during the Joint Commission Meeting held in New Delhi between Dr S. Jaishankar and Tete Antonio."
+   },
+   "evidence": "India and Angola have signed seven Memoranda of Understanding and agreements to strengthen bilateral cooperation across various sectors.",
+   "hi": {
+    "q": "दिसंबर 2026 में भारत ने किस अफ्रीकी देश के साथ विभिन्न क्षेत्रों में सात समझौता ज्ञापनों (MoUs) पर हस्ताक्षर किए?",
+    "options": [
+     "अंगोला",
+     "मोजाम्बिक",
+     "नामीबिया",
+     "नाइजीरिया"
+    ],
+    "explain": "डॉ. एस. जयशंकर और टेटे एंटोनियो के बीच नई दिल्ली में आयोजित संयुक्त आयोग की बैठक के दौरान भारत और अंगोला ने सात समझौतों पर हस्ताक्षर किए।"
+   }
+  },
+  {
+   "id": "air-fc1335c4f432-q1",
+   "item": "air-fc1335c4f432",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, India extended 30-day multiple-entry free e-Visas to citizens of member nations of which regional grouping?",
+    "options": [
+     "ASEAN",
+     "BIMSTEC",
+     "SCO",
+     "GCC"
+    ],
+    "explain": "India extended 30-day multiple-entry free e-Visas to citizens of all 11 ASEAN member countries to boost tourism and cultural ties."
+   },
+   "evidence": "India has extended 30-day multiple-entry free e-Visas to citizens of all 11 ASEAN member countries to promote tourism and strengthen people-to-people ties.",
+   "hi": {
+    "q": "दिसंबर 2026 में भारत ने किस क्षेत्रीय समूह के सदस्य देशों के नागरिकों के लिए 30 दिनों का निःशुल्क मल्टीपल-एंट्री ई-वीजा शुरू किया?",
+    "options": [
+     "आसियान (ASEAN)",
+     "बिम्सटेक (BIMSTEC)",
+     "एससीओ (SCO)",
+     "जीसीसी (GCC)"
+    ],
+    "explain": "भारत ने पर्यटन और सांस्कृतिक संबंधों को मजबूत करने के लिए सभी 11 आसियान सदस्य देशों के नागरिकों को 30-दिवसीय निःशुल्क मल्टीपल-एंट्री ई-वीजा देने की घोषणा की।"
+   }
+  },
+  {
+   "id": "air-df8ce597f8a9-q1",
+   "item": "air-df8ce597f8a9",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "With the launch of 23 new Undergraduate Quantum Teaching Laboratories in December 2026, what is the total number of sanctioned quantum labs in India?",
+    "options": [
+     "35",
+     "46",
+     "52",
+     "60"
+    ],
+    "explain": "The launch of 23 additional labs took the total number of sanctioned Undergraduate Quantum Teaching Laboratories across the country to 46."
+   },
+   "evidence": "The Government has launched 23 additional Undergraduate Quantum Teaching Laboratories in New Delhi, taking the total number of sanctioned labs across the country to 46.",
+   "hi": {
+    "q": "दिसंबर 2026 में 23 नई स्नातक क्वांटम प्रयोगशालाओं के शुभारंभ के साथ, भारत में स्वीकृत क्वांटम लैब्स की कुल संख्या कितनी हो गई है?",
+    "options": [
+     "35",
+     "46",
+     "52",
+     "60"
+    ],
+    "explain": "23 अतिरिक्त प्रयोगशालाओं के शुभारंभ के साथ देश भर में स्वीकृत क्वांटम प्रयोगशालाओं की कुल संख्या बढ़कर 46 हो गई है।"
+   }
+  },
+  {
+   "id": "air-6100292aec02-q1",
+   "item": "air-6100292aec02",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Indian Navy Day is observed every year on December 4 to commemorate which historic military operation?",
+    "options": [
+     "Operation Trident",
+     "Operation Cactus",
+     "Operation Vijay",
+     "Operation Meghdoot"
+    ],
+    "explain": "Navy Day is celebrated annually on December 4 to mark the success of Operation Trident conducted during the 1971 India-Pakistan War."
+   },
+   "evidence": "Navy Day is observed every year on the 4th of December to commemorate the success of Operation Trident during the 1971 India-Pakistan War.",
+   "hi": {
+    "q": "भारतीय नौसेना दिवस प्रत्येक वर्ष 4 दिसंबर को किस ऐतिहासिक सैन्य अभियान की स्मृति में मनाया जाता है?",
+    "options": [
+     "ऑपरेशन ट्राइडेंट",
+     "ऑपरेशन कैक्टस",
+     "ऑपरेशन विजय",
+     "ऑपरेशन मेघदूत"
+    ],
+    "explain": "नौसेना दिवस प्रतिवर्ष 4 दिसंबर को 1971 के भारत-पाकिस्तान युद्ध के दौरान चलाए गए 'ऑपरेशन ट्राइडेंट' की सफलता के उपलक्ष्य में मनाया जाता है।"
+   }
+  },
+  {
+   "id": "air-6bbf08c10bc1-q1",
+   "item": "air-6bbf08c10bc1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Indian-flagged crude oil tanker was targeted by an unidentified projectile attack at Fujairah Anchorage in the UAE in December 2026?",
+    "options": [
+     "MT Desh Viraat",
+     "MT Swarna Mala",
+     "MT Jag Leela",
+     "MT Samudra Ratna"
+    ],
+    "explain": "The Indian-flagged crude oil tanker MT Desh Viraat, carrying 33 Indian crew members, was targeted at Fujairah Anchorage in the UAE."
+   },
+   "evidence": "All 33 Indian crew members aboard an Indian-flagged crude oil tanker, MT Desh Viraat, are safe after the vessel was targeted by an unidentified projectile attack at Fujairah Anchorage in the UAE today.",
+   "hi": {
+    "q": "दिसंबर 2026 में यूएई के फुजैराह एंकरेज पर किस भारतीय ध्वज वाले कच्चे तेल के टैंकर पर अज्ञात प्रोजेक्टाइल हमला हुआ?",
+    "options": [
+     "एमटी देश विराट",
+     "एमटी स्वर्ण माला",
+     "एमटी जग लीला",
+     "एमटी समुद्र रत्न"
+    ],
+    "explain": "33 भारतीय चालक दल के सदस्यों वाला भारतीय कच्चे तेल का टैंकर एमटी देश विराट यूएई के फुजैराह एंकरेज पर हमले का शिकार हुआ।"
+   }
+  },
+  {
+   "id": "air-675be46356f6-q1",
+   "item": "air-675be46356f6",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "From which Indian city was the first consignment of 910 kg of NPOP-certified organic chamomile flowers exported to Germany?",
+    "options": [
+     "Raipur",
+     "Ranchi",
+     "Bhopal",
+     "Dehradun"
+    ],
+    "explain": "The Union Commerce and Industry Ministry announced that 910 kg of NPOP-certified dried chamomile flowers were exported from Raipur to Germany for the first time."
+   },
+   "evidence": "Union Commerce and Industry Minister Piyush Goyal has informed that, for the first time, 910 kilograms of NPOP-certified dried chamomile flowers have been exported from Raipur to Germany.",
+   "hi": {
+    "q": "जर्मनी को पहली बार 910 किलोग्राम एनपीओपी-प्रमाणित जैविक कैमोमाइल फूलों की खेप किस भारतीय शहर से निर्यात की गई?",
+    "options": [
+     "रायपुर",
+     "राँची",
+     "भोपाल",
+     "देहरादून"
+    ],
+    "explain": "केंद्रीय वाणिज्य एवं उद्योग मंत्रालय के अनुसार, पहली बार रायपुर से जर्मनी को 910 किलोग्राम एनपीओपी-प्रमाणित सूखे कैमोमाइल फूलों का निर्यात किया गया।"
+   }
+  },
+  {
+   "id": "air-b20a92513d29-q1",
+   "item": "air-b20a92513d29",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which organization has developed the aptitude test featured on the Education Ministry's 'Exam Prep Karo' portal for Class 9 and 10 students?",
+    "options": [
+     "NCERT",
+     "CBSE",
+     "NTA",
+     "UGC"
+    ],
+    "explain": "The Exam Prep Karo portal features an aptitude test developed by NCERT to help students of Classes 9 and 10 make informed subject and stream selections."
+   },
+   "evidence": "The portal features an aptitude test developed by NCERT to help students of Classes 9 and 10, along with their teachers and parents, identify students’ strengths and interests and make informed decisions about subject and stream selection.",
+   "hi": {
+    "q": "शिक्षा मंत्रालय के 'एग्जाम प्रेप करो' पोर्टल पर कक्षा 9 और 10 के छात्रों के लिए उपलब्ध एप्टीट्यूड टेस्ट किस संस्था द्वारा विकसित किया गया है?",
+    "options": [
+     "एनसीईआरटी (NCERT)",
+     "सीबीएसई (CBSE)",
+     "एनटीए (NTA)",
+     "यूजीसी (UGC)"
+    ],
+    "explain": "एग्जाम प्रेप करो पोर्टल पर कक्षा 9 और 10 के छात्रों के स्ट्रीम चयन में सहायता के लिए एनसीईआरटी (NCERT) द्वारा एप्टीट्यूड टेस्ट तैयार किया गया है।"
+   }
+  },
+  {
+   "id": "air-f52f97fbd7f7-q1",
+   "item": "air-f52f97fbd7f7",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which strategic road in Arunachal Pradesh was officially declared a National Highway and designated as NH-515A?",
+    "options": [
+     "Akajan-Likabali-Bame road",
+     "Pasighat-Pangin-Along road",
+     "Tawang-Dirang-Bomdila road",
+     "Roing-Anini road"
+    ],
+    "explain": "Union Minister Nitin Gadkari conveyed that the strategic Akajan-Likabali-Bame road in Arunachal Pradesh was declared a National Highway designated as NH-515A."
+   },
+   "evidence": "The strategic Akajan-Likabali-Bame road in Arunachal Pradesh has been officially declared a National Highway and designated as NH-515A, marking a step towards strengthening road connectivity in the region.",
+   "hi": {
+    "q": "दिसंबर 2026 में, अरुणाचल प्रदेश की किस रणनीतिक सड़क को आधिकारिक तौर पर राष्ट्रीय राजमार्ग घोषित कर NH-515A नाम दिया गया?",
+    "options": [
+     "अकाजन-लिकाबाली-बामे सड़क",
+     "पासीघाट-पांगिन-अलॉन्ग सड़क",
+     "तवांग-दिरांग-बोमडिला सड़क",
+     "रोइंग-अनिनी सड़क"
+    ],
+    "explain": "केंद्रीय मंत्री नितिन गडकरी ने सूचित किया कि अरुणाचल प्रदेश की रणनीतिक अकाजन-लिकाबाली-बामे सड़क को राष्ट्रीय राजमार्ग NH-515A घोषित किया गया है।"
+   }
+  },
+  {
+   "id": "wiki-44019b110566-q1",
+   "item": "wiki-44019b110566",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "The Shiveluch stratovolcano, which erupted in December 2026 sending an ash column 10 km high, is located in which country?",
+    "options": [
+     "Russia",
+     "Japan",
+     "Indonesia",
+     "Iceland"
+    ],
+    "explain": "The Shiveluch stratovolcano is located in Kamchatka Krai, Russia."
+   },
+   "evidence": "The Shiveluch stratovolcano in Kamchatka Krai , Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
+   "hi": {
+    "q": "दिसंबर 2026 में 10 किमी ऊंचा राख का गुबार छोड़ने वाला शिवेलुच स्ट्रैटोवोलकैनो किस देश में स्थित है?",
+    "options": [
+     "रूस",
+     "जापान",
+     "इंडोनेशिया",
+     "आइसलैंड"
+    ],
+    "explain": "शिवेलुच स्ट्रैटोवोलकैनो रूस के कामचटका क्राय में स्थित है।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-05T17:48:26+00:00"
+}
