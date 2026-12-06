@@ -1,0 +1,964 @@
+{
+ "schema": 1,
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "air-e866635c2fcb",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "India-Israel",
+    "Free Trade Agreement",
+    "Bilateral Trade",
+    "Jerusalem"
+   ],
+   "image_query": "Jerusalem",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-israel-to-resume-fta-negotiations-in-jerusalem-today-focusing-on-tariff-cuts-market-access-and-services-trade/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "India and Israel Resume Free Trade Agreement Talks in Jerusalem",
+    "bullets": [
+     "India and Israel resume Free Trade Agreement (FTA) negotiations in Jerusalem following two earlier rounds held in New Delhi.",
+     "Discussions center on tariff reductions, regulatory barriers, expanding services trade, and intellectual property safeguards for high-tech sectors.",
+     "India's merchandise trade with Israel stood at $3.93 billion in the last fiscal year across petroleum, chemicals, diamonds, and electronics.",
+     "Between 2021 and 2025, Israeli goods exports to India grew by 28%, while services exports expanded by 36%."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (Bilateral Agreements) and GS Paper III (Effects of Liberalisation and External Trade).",
+    "facts": [
+     {
+      "k": "Merchandise trade volume",
+      "v": "$3.93 billion in last fiscal"
+     },
+     {
+      "k": "BIA effective date",
+      "v": "July 4, 2026"
+     },
+     {
+      "k": "Growth in Israeli exports (2021-25)",
+      "v": "Goods up 28%, services up 36%"
+     }
+    ],
+    "context": [
+     "India and Israel signed terms of reference for the Free Trade Agreement in November 2025.",
+     "Two previous negotiation rounds were conducted in New Delhi during February and July 2026.",
+     "The Bilateral Investment Agreement between India and Israel came into effect on July 4, 2026."
+    ]
+   },
+   "hi": {
+    "title": "भारत और इज़राइल ने यरुशलम में मुक्त व्यापार समझौते पर वार्ता फिर शुरू की",
+    "bullets": [
+     "नई दिल्ली में दो शुरुआती दौरों के बाद भारत और इज़राइल ने यरुशलम में मुक्त व्यापार समझौते (FTA) की वार्ता फिर शुरू की।",
+     "यह वार्ता आयात शुल्क घटाने, विनियामक बाधाएं दूर करने, सेवा व्यापार बढ़ाने और हाई-टेक क्षेत्रों के बौद्धिक संपदा संरक्षण पर केंद्रित है।",
+     "पिछले वित्त वर्ष में भारत और इज़राइल के बीच वस्तु व्यापार 3.93 अरब डॉलर रहा, जिसमें हीरे, रसायन, पेट्रोलियम और इलेक्ट्रॉनिक्स शामिल हैं।",
+     "वर्ष 2021 से 2025 के बीच भारत को होने वाला इज़राइली वस्तु निर्यात 28% और सेवा निर्यात 36% बढ़ा।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र 2 (द्विपक्षीय संबंध) और प्रश्नपत्र 3 (विदेशी व्यापार व अर्थव्यवस्था) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "वस्तु व्यापार परिमाण",
+      "v": "पिछले वित्त वर्ष में 3.93 अरब डॉलर"
+     },
+     {
+      "k": "द्विपक्षीय निवेश समझौता प्रभावी तिथि",
+      "v": "4 जुलाई, 2026"
+     },
+     {
+      "k": "इज़राइली निर्यात में वृद्धि (2021-25)",
+      "v": "वस्तुओं में 28%, सेवाओं में 36%"
+     }
+    ],
+    "context": [
+     "भारत और इज़राइल ने नवंबर 2025 में मुक्त व्यापार समझौते के लिए संदर्भ की शर्तें (Terms of Reference) तय की थीं।",
+     "फरवरी और जुलाई 2026 में नई दिल्ली में वार्ता के दो दौर आयोजित किए गए थे।",
+     "भारत और इज़राइल के बीच द्विपक्षीय निवेश समझौता (BIA) 4 जुलाई, 2026 को प्रभावी हुआ था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg/500px-Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jerusalem"
+   }
+  },
+  {
+   "id": "air-f8bd9456d1a7",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Dr BR Ambedkar",
+    "Mahaparinirvan Diwas",
+    "Constituent Assembly",
+    "Chaityabhoomi"
+   ],
+   "image_query": "Chaitya Bhoomi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/president-vice-president-pm-modi-pay-tribute-to-dr-ambedkar-on-his-mahaparinirvan-diwas/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "Nation Observes 71st Mahaparinirvan Diwas of Dr B R Ambedkar",
+    "bullets": [
+     "The nation observed the 71st Mahaparinirvan Diwas (death anniversary) of Bharat Ratna Dr B R Ambedkar on 6 December.",
+     "Leaders paid tributes at his statue at Prerna Sthal in the Parliament House Complex in New Delhi and at Chaityabhoomi in Dadar, Mumbai.",
+     "Dignitaries highlighted his pivotal role as the Chairman of the Drafting Committee of the Constituent Assembly and architect of the Indian Constitution."
+    ],
+    "angle": "Relevant for Indian Polity (Constituent Assembly and constitutional makers) and modern Indian history.",
+    "facts": [
+     {
+      "k": "Occasion",
+      "v": "71st Mahaparinirvan Diwas"
+     },
+     {
+      "k": "Constitutional Role",
+      "v": "Chairman of the Drafting Committee"
+     },
+     {
+      "k": "Memorial site in Mumbai",
+      "v": "Chaityabhoomi in Dadar"
+     }
+    ],
+    "context": [
+     "Dr B R Ambedkar passed away on 6 December 1956, and the day is commemorated across the country as Mahaparinirvan Diwas.",
+     "He served as the Chairman of the Drafting Committee of the Constituent Assembly, leading the preparation of the Constitution of India.",
+     "Chaityabhoomi in Dadar, Mumbai, serves as his resting place and a major site of pilgrimage and homage."
+    ]
+   },
+   "hi": {
+    "title": "देश ने डॉ. बी. आर. आंबेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
+    "bullets": [
+     "देशभर में 6 दिसंबर को भारत रत्न डॉ. बी. आर. आंबेडकर का 71वां महापरिनिर्वाण दिवस (पुण्यतिथि) मनाया गया।",
+     "नई दिल्ली में संसद भवन परिसर स्थित प्रेरणा स्थल और मुंबई के दादर स्थित चैत्यभूमि में गणमान्य व्यक्तियों ने उन्हें श्रद्धांजलि अर्पित की।",
+     "नेताओं ने संविधान सभा की प्रारूप समिति के अध्यक्ष और भारतीय संविधान के निर्माता के रूप में उनके योगदान को याद किया।"
+    ],
+    "angle": "भारतीय राजव्यवस्था (संविधान सभा एवं प्रमुख निर्माता) और आधुनिक भारतीय इतिहास के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अवसर",
+      "v": "71वां महापरिनिर्वाण दिवस"
+     },
+     {
+      "k": "संवैधानिक भूमिका",
+      "v": "प्रारूप समिति के अध्यक्ष"
+     },
+     {
+      "k": "मुंबई में स्मारक स्थल",
+      "v": "दादर स्थित चैत्यभूमि"
+     }
+    ],
+    "context": [
+     "डॉ. बी. आर. आंबेडकर का निधन 6 दिसंबर 1956 को हुआ था, जिसे प्रतिवर्ष महापरिनिर्वाण दिवस के रूप में मनाया जाता है।",
+     "उन्होंने संविधान सभा की प्रारूप समिति के अध्यक्ष के रूप में भारतीय संविधान के निर्माण में केंद्रीय भूमिका निभाई थी।",
+     "मुंबई के दादर में स्थित चैत्यभूमि उनका समाधि स्थल है, जहाँ हर वर्ष श्रद्धांजलि देने के लिए लाखों अनुयायी जुटते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Chaitya_Bhoomi%2C_Mumbai_%E2%80%93_Samadhi_place_of_Dr._Babasaheb_Ambedkar.jpg/500px-Chaitya_Bhoomi%2C_Mumbai_%E2%80%93_Samadhi_place_of_Dr._Babasaheb_Ambedkar.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Chaitya_Bhoomi"
+   }
+  },
+  {
+   "id": "air-06b03aaf59cf",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "India Bangladesh relations",
+    "Maitri Diwas",
+    "1971 Liberation War"
+   ],
+   "image_query": "National Martyrs Memorial Bangladesh",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-bangladesh-maitri-diwas-commemorates-historic-diplomatic-ties/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "India-Bangladesh 'Maitri Diwas' Observed on 6 December",
+    "bullets": [
+     "India and Bangladesh observe 'Maitri Diwas' on 6 December to commemorate India's official recognition of Bangladesh in 1971.",
+     "India recognized Bangladesh as an independent and sovereign nation 10 days before its victory in the Liberation War.",
+     "The day was officially designated as 'Maitri Diwas' in March 2021 to celebrate the enduring bilateral ties."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (India and its Neighborhood - Relations) and bilateral diplomatic history.",
+    "facts": [
+     {
+      "k": "Recognition of Bangladesh",
+      "v": "6 December 1971"
+     },
+     {
+      "k": "Designation of Maitri Diwas",
+      "v": "March 2021"
+     }
+    ],
+    "context": [
+     "In 1971, Bangladesh fought the Liberation War against Pakistan to establish itself as an independent nation.",
+     "India provided critical humanitarian assistance, military support, and diplomatic recognition during the conflict.",
+     "In March 2021, during the 50th anniversary of Bangladesh's independence, both nations decided to designate 6 December as Maitri Diwas."
+    ]
+   },
+   "hi": {
+    "title": "6 दिसंबर को भारत-बांग्लादेश 'मैत्री दिवस' मनाया गया",
+    "bullets": [
+     "भारत और बांग्लादेश ने 1971 में भारत द्वारा बांग्लादेश को दी गई आधिकारिक मान्यता की स्मृति में 6 दिसंबर को 'मैत्री दिवस' मनाया।",
+     "भारत ने मुक्ति संग्राम में बांग्लादेश की अंतिम जीत से 10 दिन पहले उसे एक स्वतंत्र और संप्रभु राष्ट्र के रूप में मान्यता दी थी।",
+     "दोनों देशों के बीच ऐतिहासिक संबंधों को चिह्नित करने के लिए मार्च 2021 में आधिकारिक तौर पर इस दिन को 'मैत्री दिवस' घोषित किया गया था।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर II (भारत और उसके पड़ोसी देश - संबंध) और द्विपक्षीय राजनयिक इतिहास के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "बांग्लादेश को मान्यता",
+      "v": "6 दिसंबर 1971"
+     },
+     {
+      "k": "मैत्री दिवस की घोषणा",
+      "v": "मार्च 2021"
+     }
+    ],
+    "context": [
+     "1971 में, बांग्लादेश ने एक स्वतंत्र राष्ट्र बनने के लिए मुक्ति संग्राम लड़ा था।",
+     "भारत ने संघर्ष के दौरान महत्वपूर्ण मानवीय सहायता, सैन्य सहयोग और कूटनीतिक मान्यता प्रदान की थी।",
+     "मार्च 2021 में दोनों देशों ने 6 दिसंबर को आधिकारिक तौर पर 'मैत्री दिवस' के रूप में मनाने का निर्णय लिया था।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: correct option '6 December' not supported by the source text"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/5.%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8C%E0%A6%A7.jpg/500px-5.%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8C%E0%A6%A7.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/National_Martyrs%27_Memorial"
+   }
+  },
+  {
+   "id": "air-f6f9c7886432",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "India Biennale 2026",
+    "Purana Qila",
+    "Contemporary Art",
+    "Delhi Heritage"
+   ],
+   "image_query": "Purana Qila",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-on-dec-7/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "PM Modi to Inaugurate India Biennale 2026 at Purana Qila",
+    "bullets": [
+     "India Biennale 2026 is scheduled to run for 108 days across 22 locations in Delhi, with Purana Qila as the principal venue.",
+     "The theme for the event is 'Tat Tvam Asi – You Are That', inspired by the Upanishads.",
+     "The festival explores four sub-themes: Reflection, Rejuvenation, Renewal, and Resilience.",
+     "It features over 110 exhibition projects, 145 performances, and includes participation from 10 countries."
+    ],
+    "angle": "Important for UPSC Prelims and Mains GS Paper 1 covering Indian art, architecture, and cultural heritage initiatives.",
+    "facts": [
+     {
+      "k": "Principal Venue",
+      "v": "Purana Qila, New Delhi"
+     },
+     {
+      "k": "Theme",
+      "v": "Tat Tvam Asi – You Are That"
+     },
+     {
+      "k": "Duration",
+      "v": "108 days"
+     }
+    ],
+    "context": [
+     "India has been promoting public art and cultural exhibitions through various national and international biennales.",
+     "The initiative aims to position Delhi as a global hub for art and culture while fostering heritage tourism."
+    ]
+   },
+   "hi": {
+    "title": "पीएम मोदी नई दिल्ली के पुराना किला में 'इंडिया बिएनले 2026' का उद्घाटन करेंगे",
+    "bullets": [
+     "इंडिया बिएनले 2026 दिल्ली के 22 स्थानों पर 108 दिनों तक आयोजित होगा, जिसका मुख्य स्थल पुराना किला है।",
+     "इस वर्ष का विषय (थीम) उपनिषदों से प्रेरित 'तत्त्वमसि – यू आर दैट' (Tat Tvam Asi) है।",
+     "यह आयोजन चार प्रमुख विषयों पर आधारित है: परावर्तन (Reflection), कायाकल्प (Rejuvenation), नवीकरण (Renewal) और लचीलापन (Resilience)।",
+     "इसमें 110 से अधिक प्रदर्शनी परियोजनाएं और 10 देशों के 200 से अधिक कलाकारों की भागीदारी शामिल है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र 1 - भारतीय कला और संस्कृति) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मुख्य स्थल",
+      "v": "पुराना किला, नई दिल्ली"
+     },
+     {
+      "k": "थीम",
+      "v": "तत्त्वमसि – यू आर दैट"
+     },
+     {
+      "k": "अवधि",
+      "v": "108 दिन"
+     }
+    ],
+    "context": [
+     "भारत विभिन्न राष्ट्रीय और अंतर्राष्ट्रीय आयोजनों के माध्यम से समकालीन कला और सांस्कृतिक विरासत को बढ़ावा दे रहा है।",
+     "इसका उद्देश्य दिल्ली को कला और संस्कृति के वैश्विक केंद्र के रूप में स्थापित करना और विरासत पर्यटन को प्रोत्साहित करना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Purana_Qila_01.jpg/500px-Purana_Qila_01.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Purana_Qila"
+   }
+  },
+  {
+   "id": "air-d806b74a568c",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "Guwahati Masters",
+    "Badminton",
+    "Isharani Baruah",
+    "BWF Super 100"
+   ],
+   "image_query": "Guwahati Masters",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/badminton-isharani-baruah-clinches-womens-singles-title-at-guwahati-masters/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "Isharani Baruah Wins Women's Singles Title at Guwahati Masters",
+    "bullets": [
+     "Isharani Baruah defeated compatriot Tanvi Sharma 21-15, 21-12 to win the Guwahati Masters women's singles title.",
+     "This victory marks Isharani's maiden Super 100 badminton crown.",
+     "In the men's singles category, India's Rounak Chouhan finished as runner-up after losing to France's Arnaud Merkle."
+    ],
+    "angle": "Relevant for sports-related general awareness questions in competitive exams like SSC, State PSC, and Banking.",
+    "facts": [
+     {
+      "k": "Women's Singles Winner",
+      "v": "Isharani Baruah"
+     },
+     {
+      "k": "Tournament Level",
+      "v": "Super 100"
+     },
+     {
+      "k": "Men's Singles Winner",
+      "v": "Arnaud Merkle (France)"
+     }
+    ],
+    "context": [
+     "The Guwahati Masters is a BWF Super 100 international badminton tournament held annually in Assam, India."
+    ]
+   },
+   "hi": {
+    "title": "गुवाहाटी मास्टर्स बैडमिंटन: इशारानी बरुआ ने जीता महिला एकल खिताब",
+    "bullets": [
+     "इशारानी बरुआ ने हमवतन तन्वी शर्मा को 21-15, 21-12 से हराकर गुवाहाटी मास्टर्स में महिला एकल का खिताब अपने नाम किया।",
+     "यह इशारानी का पहला सुपर 100 बैडमिंटन खिताब है।",
+     "पुरुष एकल फाइनल में भारत के रौनक चौहान फ्रांस के अरनॉड मर्कले से हारकर उपविजेता रहे।"
+    ],
+    "angle": "एसएससी, स्टेट पीएससी और बैंकिंग जैसी प्रतियोगी परीक्षाओं के खेल समसामयिकी के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "महिला एकल विजेता",
+      "v": "इशारानी बरुआ"
+     },
+     {
+      "k": "प्रतियोगिता स्तर",
+      "v": "सुपर 100"
+     },
+     {
+      "k": "पुरुष एकल विजेता",
+      "v": "अरनॉड मर्कले (फ्रांस)"
+     }
+    ],
+    "context": [
+     "गुवाहाटी मास्टर्स भारत के असम में आयोजित होने वाला एक बीडब्ल्यूएफ सुपर 100 अंतरराष्ट्रीय बैडमिंटन टूर्नामेंट है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg/500px-Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium,_Delhi"
+   }
+  },
+  {
+   "id": "air-285c4c831143",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Thirupparankundram Temple",
+    "Madurai",
+    "Pandyan Architecture",
+    "Lord Murugan"
+   ],
+   "image_query": "Thirupparankundram Murugan Temple",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-shares-article-written-by-author-t-s-krishnanon-on-historical-significance-of-thirupparankundram-temple/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "Significance of Thirupparankundram Temple Highlighted by PM Modi",
+    "bullets": [
+     "PM Modi shared an article by historian T S Krishnan on the historical and religious significance of Thirupparankundram Temple in Madurai, Tamil Nadu.",
+     "Thirupparankundram is regarded as the first of the six sacred abodes (Arupadaiveedu) of Lord Murugan.",
+     "The shrine is a multidimensional Pandyan rock-cut temple combining five traditions of worship in a single space."
+    ],
+    "angle": "Directly relevant to UPSC Art & Culture (GS Paper 1) regarding rock-cut architecture, temple styles, and Pandyan heritage.",
+    "facts": [
+     {
+      "k": "Temple Location",
+      "v": "Madurai, Tamil Nadu"
+     },
+     {
+      "k": "Architectural Type",
+      "v": "Pandyan rock-cut temple"
+     },
+     {
+      "k": "Deity and Rank",
+      "v": "First of the six sacred abodes of Lord Murugan"
+     }
+    ],
+    "context": [
+     "The Pandyan dynasty ruled parts of southern India and was known for developing distinctive rock-cut cave temples.",
+     "In Tamil culture, Lord Murugan's six abodes, known as Arupadaiveedu, hold immense religious importance."
+    ]
+   },
+   "hi": {
+    "title": "पीएम मोदी ने मदुरै के तिरुप्परनकुंद्रम मंदिर के ऐतिहासिक महत्व पर प्रकाश डाला",
+    "bullets": [
+     "पीएम मोदी ने मदुरै, तमिलनाडु के तिरुप्परनकुंद्रम मंदिर के ऐतिहासिक व धार्मिक महत्व पर इतिहासकार टी एस कृष्णन के एक लेख को साझा किया।",
+     "तिरुप्परनकुंद्रम को भगवान मुरुगन के छह पवित्र धामों (अरुपदैवीडु) में से पहला धाम माना जाता है।",
+     "यह एक बहुआयामी पांड्य रॉक-कट (शैलकृत) मंदिर है, जो एक ही स्थान पर पूजा की पांच परंपराओं को समाहित करता है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक एवं मुख्य परीक्षा (कला एवं संस्कृति, पांड्य वास्तुकला) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "मदुरै, तमिलनाडु"
+     },
+     {
+      "k": "वास्तुकला प्रकार",
+      "v": "पांड्य रॉक-कट मंदिर"
+     },
+     {
+      "k": "धार्मिक महत्व",
+      "v": "भगवान मुरुगन के छह धामों में प्रथम"
+     }
+    ],
+    "context": [
+     "पांड्य राजवंश ने दक्षिण भारत पर शासन किया और वे अपनी विशिष्ट रॉक-कट (शैलकृत) गुफा वास्तुकला के लिए जाने जाते हैं।",
+     "तमिल परंपरा में भगवान मुरुगन के छह पवित्र धामों (अरुपदैवीडु) का अत्यधिक धार्मिक महत्व है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Thiruparamkundram_%281%29.jpg/500px-Thiruparamkundram_%281%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple%2C_Thiruparankundram"
+   }
+  },
+  {
+   "id": "air-fc8cbe2f367c",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "ssc"
+   ],
+   "importance": 0.71,
+   "tags": [
+    "AIIMS Delhi",
+    "Robotic Surgery",
+    "Healthcare",
+    "Ayushman Bharat"
+   ],
+   "image_query": "AIIMS New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/aiims-delhi-achieves-significant-milestone-by-completing-2000-robotic-surgeries/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "AIIMS Delhi Completes 2,000 Robotic Surgeries and First Pancreas Transplant",
+    "bullets": [
+     "AIIMS New Delhi achieved a milestone by completing 2,000 robotic surgeries and conducting its first-ever pancreas transplant.",
+     "Over 60 per cent of outpatient attendance at the hospital comes from outside Delhi.",
+     "Financial sanction was granted to build a second OPD block on the Masjid Moth campus to unify outpatient services.",
+     "The Department of Surgical Disciplines recorded over 1,000 admissions under the Ayushman Bharat scheme this year."
+    ],
+    "angle": "Important for science and technology and health infrastructure topics in GS Paper II and III.",
+    "facts": [
+     {
+      "k": "Robotic surgeries milestone",
+      "v": "2,000"
+     },
+     {
+      "k": "Outstation outpatient share",
+      "v": "More than 60%"
+     },
+     {
+      "k": "Ayushman Bharat admissions",
+      "v": "More than 1,000"
+     }
+    ],
+    "context": [
+     "AIIMS Delhi established its dedicated Surgery Block to expand complex tertiary surgical care.",
+     "The institute has increasingly integrated advanced robotic surgical systems to handle complex interventions.",
+     "The Department of Surgical Disciplines has expanded its capacity to 10 operating theatres over the past five years."
+    ]
+   },
+   "hi": {
+    "title": "एम्स दिल्ली ने 2,000 रोबोटिक सर्जरी और पहला अग्न्याशय प्रत्यारोपण पूरा किया",
+    "bullets": [
+     "एम्स नई दिल्ली ने 2,000 रोबोटिक सर्जरी और अपना पहला अग्न्याशय प्रत्यारोपण पूरा कर एक महत्वपूर्ण उपलब्धि हासिल की।",
+     "अस्पताल के ओपीडी में आने वाले 60 प्रतिशत से अधिक मरीज दिल्ली से बाहर के होते हैं।",
+     "मस्जिद मोठ परिसर में सभी ओपीडी सेवाओं को एक छत के नीचे लाने के लिए दूसरे ओपीडी ब्लॉक के निर्माण को वित्तीय मंजूरी मिली।",
+     "सर्जिकल अनुशासन विभाग ने इस वर्ष आयुष्मान भारत योजना के तहत 1,000 से अधिक दाखिले दर्ज किए।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II और III के स्वास्थ्य एवं विज्ञान-प्रौद्योगिकी खंड के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "रोबोटिक सर्जरी की संख्या",
+      "v": "2,000"
+     },
+     {
+      "k": "दिल्ली से बाहर के ओपीडी मरीज",
+      "v": "60% से अधिक"
+     },
+     {
+      "k": "आयुष्मान भारत के तहत दाखिले",
+      "v": "1,000 से अधिक"
+     }
+    ],
+    "context": [
+     "एम्स दिल्ली ने जटिल तृतीयक सर्जिकल देखभाल का विस्तार करने के लिए सर्जरी ब्लॉक की स्थापना की थी।",
+     "संस्थान ने जटिल प्रक्रियाओं के लिए उन्नत रोबोटिक सर्जिकल प्रणालियों को शामिल किया है।",
+     "सर्जिकल अनुशासन विभाग ने पिछले पांच वर्षों में अपने बुनियादी ढांचे को 10 ऑपरेशन थिएटरों तक बढ़ाया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LVM3_M3%2C_OneWeb_India-2_campaign_30.webp/500px-LVM3_M3%2C_OneWeb_India-2_campaign_30.webp",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre"
+   }
+  },
+  {
+   "id": "air-d01d7790cb37",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "FIH",
+    "Hockey India",
+    "Hockey World Cup",
+    "Sports"
+   ],
+   "image_query": "Field hockey",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-to-bid-for-next-years-fih-junior-mens-womens-world-cups-as-well-as-2030-senior-mens-and-womens-world-cups/",
+    "published": "2026-12-06"
+   },
+   "en": {
+    "title": "India to Bid for Four Major FIH Hockey World Cups Across Junior and Senior Levels",
+    "bullets": [
+     "India will submit bids to host four FIH Hockey World Cups, covering junior and senior tournaments.",
+     "The bids include the Junior Men's and Women's World Cups in 2027 and 2029, and Senior World Cups in 2030.",
+     "Eight Indian states have expressed interest in hosting the international matches.",
+     "The final selection and awarding of hosting rights will be decided by the International Hockey Federation (FIH)."
+    ],
+    "angle": "Relevant for sports governance and international sporting events in general awareness sections.",
+    "facts": [
+     {
+      "k": "Senior World Cups bid year",
+      "v": "2030"
+     },
+     {
+      "k": "States expressing interest",
+      "v": "8"
+     }
+    ],
+    "context": [
+     "India has previously hosted multiple FIH senior and junior World Cups, including in Odisha.",
+     "Hockey India functions as the national governing body responsible for bidding and organising international hockey tournaments in India."
+    ]
+   },
+   "hi": {
+    "title": "भारत जूनियर और सीनियर स्तर पर चार एफआईएच हॉकी विश्व कप की मेजबानी के लिए बोली लगाएगा",
+    "bullets": [
+     "भारत जूनियर और सीनियर दोनों श्रेणियों में चार प्रमुख एफआईएच हॉकी विश्व कप की मेजबानी के लिए बोली लगाएगा।",
+     "इनमें 2027 और 2029 के जूनियर पुरुष और महिला विश्व कप तथा 2030 का सीनियर पुरुष और महिला विश्व कप शामिल हैं।",
+     "भारत के आठ राज्यों ने इन प्रतियोगिताओं की मेजबानी में रुचि दिखाई है।",
+     "मेजबानी देने का अंतिम निर्णय अंतरराष्ट्रीय हॉकी महासंघ (FIH) द्वारा अन्य देशों की बोलियों की समीक्षा के बाद लिया जाएगा।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं के खेल परिदृश्य और अंतरराष्ट्रीय खेल आयोजनों से संबंधित।",
+    "facts": [
+     {
+      "k": "सीनियर विश्व कप बोली वर्ष",
+      "v": "2030"
+     },
+     {
+      "k": "रुचि दिखाने वाले राज्य",
+      "v": "8"
+     }
+    ],
+    "context": [
+     "भारत इससे पहले भी ओडिशा सहित कई स्थानों पर सीनियर और जूनियर हॉकी विश्व कप का आयोजन कर चुका है।",
+     "हॉकी इंडिया देश में अंतरराष्ट्रीय हॉकी टूर्नामेंटों के लिए बोली लगाने और आयोजन का प्रबंधन करने वाला राष्ट्रीय निकाय है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg/500px-Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Field_hockey"
+   }
+  },
+  {
+   "id": "un-49bb40b4d653",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.64,
+   "tags": [
+    "United Nations",
+    "UNSC",
+    "COP31",
+    "António Guterres"
+   ],
+   "image_query": "United Nations Security Council",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+    "published": "2026-12-05"
+   },
+   "en": {
+    "title": "Geopolitical Divides Stall UN Secretary-General Selection Process",
+    "bullets": [
+     "UN chief António Guterres stated that deep divisions in the UN Security Council have stalled the election of his successor before his term ends on 31 December.",
+     "The 15-member Security Council is voting among eight candidates, consisting of five women and three men.",
+     "Guterres criticised the lack of permanent UNSC representation for African and Latin American nations, calling for reform to reflect 21st-century realities.",
+     "He cited last month's COP31 climate conference in Antalya, Türkiye, as his greatest regret due to nations' failure to unite promptly on climate change."
+    ],
+    "angle": "Relevant for International Relations (UPSC GS Paper II) regarding the structure, functioning, and proposed reforms of the United Nations Security Council.",
+    "facts": [
+     {
+      "k": "Candidates for UN Secretary-General",
+      "v": "8 candidates (5 women, 3 men)"
+     },
+     {
+      "k": "COP31 host city",
+      "v": "Antalya, Türkiye"
+     },
+     {
+      "k": "Award conferred on Guterres",
+      "v": "Doha Forum prize"
+     }
+    ],
+    "context": [
+     "The UN Secretary-General is appointed by the UN General Assembly upon the formal recommendation of the 15-member Security Council.",
+     "The Security Council has five permanent veto-wielding members (P5) and ten non-permanent members elected for two-year terms.",
+     "Developing countries have long demanded reform of the UNSC to expand permanent membership to unrepresented regions such as Africa and Latin America."
+    ]
+   },
+   "hi": {
+    "title": "भू-राजनीतिक मतभेदों के कारण नए संयुक्त राष्ट्र महासचिव के चयन की प्रक्रिया रुकी",
+    "bullets": [
+     "संयुक्त राष्ट्र प्रमुख एंटोनियो गुटेरेस ने कहा कि सुरक्षा परिषद के गहरे मतभेदों के कारण 31 दिसंबर को उनका कार्यकाल समाप्त होने से पहले नए महासचिव का चुनाव रुक गया है।",
+     "15 सदस्यीय सुरक्षा परिषद वर्तमान में आठ उम्मीदवारों (पांच महिलाएं और तीन पुरुष) के बीच मतदान कर रही है।",
+     "गुटेरेस ने सुरक्षा परिषद की स्थायी सदस्यता में अफ्रीकी और लैटिन अमेरिकी देशों की अनुपस्थिति की आलोचना की और 21वीं सदी के अनुरूप सुधारों का आह्वान किया।",
+     "उन्होंने तुर्किए के अंताल्या में आयोजित सीओपी31 (COP31) सम्मेलन में समय पर सहमति न बन पाने को अपना सबसे बड़ा अफसोस बताया।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध (यूपीएससी जीएस पेपर II) के तहत संयुक्त राष्ट्र सुरक्षा परिषद की संरचना, कार्यप्रणाली और सुधारों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "संयुक्त राष्ट्र महासचिव पद के उम्मीदवार",
+      "v": "8 उम्मीदवार (5 महिलाएं, 3 पुरुष)"
+     },
+     {
+      "k": "सीओपी31 (COP31) का आयोजन स्थल",
+      "v": "अंताल्या, तुर्किए"
+     },
+     {
+      "k": "गुटेरेस को दिया गया पुरस्कार",
+      "v": "दोहा फोरम पुरस्कार"
+     }
+    ],
+    "context": [
+     "संयुक्त राष्ट्र महासचिव की नियुक्ति 15 सदस्यीय सुरक्षा परिषद की सिफारिश पर महासभा द्वारा की जाती है।",
+     "सुरक्षा परिषद में पांच स्थायी वीटो-धारक सदस्य (P5) और दो वर्ष के कार्यकाल के लिए चुने गए दस अस्थायी सदस्य होते हैं।",
+     "विकासशील देश लंबे समय से अफ्रीका और लैटिन अमेरिका जैसे क्षेत्रों को शामिल करने के लिए स्थायी सदस्यता के विस्तार की मांग कर रहे हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-e866635c2fcb-q1",
+   "item": "air-e866635c2fcb",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "On which date did the Bilateral Investment Agreement (BIA) between India and Israel come into effect?",
+    "options": [
+     "July 4, 2026",
+     "November 15, 2025",
+     "February 10, 2026",
+     "October 2, 2026"
+    ],
+    "explain": "The Bilateral Investment Agreement (BIA) between India and Israel officially took effect on July 4, 2026."
+   },
+   "evidence": "Both sides signed terms of reference in November 2025, held talks in February and July 2026 covering areas like rules of origin, customs, and technical barriers, and saw their Bilateral Investment Agreement (BIA) take effect on July 4, 2026.",
+   "hi": {
+    "q": "भारत और इज़राइल के बीच द्विपक्षीय निवेश समझौता (BIA) किस तिथि को प्रभावी हुआ?",
+    "options": [
+     "4 जुलाई, 2026",
+     "15 नवंबर, 2025",
+     "10 फरवरी, 2026",
+     "2 अक्टूबर, 2026"
+    ],
+    "explain": "भारत और इज़राइल के बीच द्विपक्षीय निवेश समझौता (BIA) 4 जुलाई, 2026 को आधिकारिक रूप से प्रभावी हुआ।"
+   }
+  },
+  {
+   "id": "air-f8bd9456d1a7-q1",
+   "item": "air-f8bd9456d1a7",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which committee of the Constituent Assembly was chaired by Dr. B. R. Ambedkar?",
+    "options": [
+     "Drafting Committee",
+     "Union Powers Committee",
+     "Fundamental Rights Sub-Committee",
+     "States Committee"
+    ],
+    "explain": "Dr. B. R. Ambedkar was the Chairman of the Drafting Committee of the Constituent Assembly, playing an immense role in framing the Indian Constitution."
+   },
+   "evidence": "Paying tribute to Dr Ambedkar, Defence Minister Rajnath Singh noted that the Chairman of the Drafting Committee of the Constituent Assembly made an immense contribution to the framing of the Indian Constitution.",
+   "hi": {
+    "q": "डॉ. बी. आर. आंबेडकर संविधान सभा की किस समिति के अध्यक्ष थे?",
+    "options": [
+     "प्रारूप समिति (Drafting Committee)",
+     "संघ शक्ति समिति (Union Powers Committee)",
+     "मौलिक अधिकार उप-समिति (Fundamental Rights Sub-Committee)",
+     "राज्य समिति (States Committee)"
+    ],
+    "explain": "डॉ. बी. आर. आंबेडकर संविधान सभा की प्रारूप समिति के अध्यक्ष थे और उन्होंने भारतीय संविधान के निर्माण में अग्रणी योगदान दिया था।"
+   }
+  },
+  {
+   "id": "air-f6f9c7886432-q1",
+   "item": "air-f6f9c7886432",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the primary theme of the India Biennale 2026 inaugurated at Purana Qila in New Delhi?",
+    "options": [
+     "Vasudhaiva Kutumbakam",
+     "Tat Tvam Asi – You Are That",
+     "Satyam Eva Jayate",
+     "Sarve Bhavantu Sukhinah"
+    ],
+    "explain": "The theme of India Biennale 2026 is 'Tat Tvam Asi – You Are That', which draws its inspiration from the Upanishads."
+   },
+   "evidence": "The theme of this year’s Biennale is “Tat Tvam Asi – You Are That”.",
+   "hi": {
+    "q": "नई दिल्ली के पुराना किला में आयोजित 'इंडिया बिएनले 2026' का मुख्य विषय (थीम) क्या है?",
+    "options": [
+     "वसुधैव कुटुम्बकम्",
+     "तत्त्वमसि – यू आर दैट (Tat Tvam Asi)",
+     "सत्यमेव जयते",
+     "सर्वे भवन्तु सुखिनः"
+    ],
+    "explain": "इंडिया बिएनले 2026 का विषय उपनिषदों से प्रेरित 'तत्त्वमसि – यू आर दैट' है।"
+   }
+  },
+  {
+   "id": "air-d806b74a568c-q1",
+   "item": "air-d806b74a568c",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who won the women's singles title at the Guwahati Masters badminton tournament in December 2026?",
+    "options": [
+     "Tanvi Sharma",
+     "Isharani Baruah",
+     "Unnati Hooda",
+     "Anupama Upadhyaya"
+    ],
+    "explain": "Isharani Baruah defeated Tanvi Sharma 21-15, 21-12 to lift her maiden Super 100 crown at the Guwahati Masters."
+   },
+   "evidence": "In Badminton, Isharani Baruah clinched the women’s singles title at the Guwahati Masters, while Rounak Chouhan finished as the runner-up in the men’s singles category.",
+   "hi": {
+    "q": "दिसंबर 2026 में गुवाहाटी मास्टर्स बैडमिंटन टूर्नामेंट का महिला एकल खिताब किसने जीता?",
+    "options": [
+     "तन्वी शर्मा",
+     "इशारानी बरुआ",
+     "उन्नति हुड्डा",
+     "अनुपमा उपाध्याय"
+    ],
+    "explain": "इशारानी बरुआ ने तन्वी शर्मा को हराकर गुवाहाटी मास्टर्स में अपना पहला सुपर 100 खिताब जीता।"
+   }
+  },
+  {
+   "id": "air-285c4c831143-q1",
+   "item": "air-285c4c831143",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "The historic rock-cut Thirupparankundram Temple, the first of the six sacred abodes of Lord Murugan, is located in which district of Tamil Nadu?",
+    "options": [
+     "Thanjavur",
+     "Madurai",
+     "Tiruchirappalli",
+     "Kanchipuram"
+    ],
+    "explain": "Thirupparankundram Temple is located in Madurai, Tamil Nadu, and is a Pandyan rock-cut temple dedicated to Lord Murugan."
+   },
+   "evidence": "Prime Minister Narendra Modi today shared an article written by historian and author T S Krishnan on the historical and religious significance of Thirupparankundram Temple in Madurai, Tamil Nadu.",
+   "hi": {
+    "q": "भगवान मुरुगन के छह पवित्र धामों में से प्रथम माना जाने वाला ऐतिहासिक शैलकृत तिरुप्परनकुंद्रम मंदिर तमिलनाडु के किस जिले में स्थित है?",
+    "options": [
+     "तंजावुर",
+     "मदुरै",
+     "तिरुचिरापल्ली",
+     "कांचीपुरम"
+    ],
+    "explain": "तिरुप्परनकुंद्रम मंदिर तमिलनाडु के मदुरै जिले में स्थित एक पांड्य रॉक-कट मंदिर है।"
+   }
+  },
+  {
+   "id": "air-fc8cbe2f367c-q1",
+   "item": "air-fc8cbe2f367c",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which major medical milestone was achieved by the All India Institute of Medical Sciences (AIIMS), New Delhi, as announced in December 2026?",
+    "options": [
+     "Completing 2,000 robotic surgeries and its first pancreas transplant",
+     "Completing 5,000 robotic surgeries and its first lung transplant",
+     "Completing 10,000 robotic surgeries and its first liver transplant",
+     "Completing 1,000 robotic surgeries and its first heart transplant"
+    ],
+    "explain": "AIIMS New Delhi achieved the milestone of completing 2,000 robotic surgeries and performing its first-ever pancreas transplant."
+   },
+   "evidence": "All India Institute of Medical Sciences (AIIMS), New Delhi, has achieved a significant milestone by completing two thousand robotic surgeries and performing its first-ever pancreas transplant.",
+   "hi": {
+    "q": "दिसंबर 2026 में अखिल भारतीय आयुर्विज्ञान संस्थान (एम्स), नई दिल्ली द्वारा कौन सी प्रमुख चिकित्सा उपलब्धि हासिल की गई?",
+    "options": [
+     "2,000 रोबोटिक सर्जरी और पहला अग्न्याशय प्रत्यारोपण पूरा करना",
+     "5,000 रोबोटिक सर्जरी और पहला फेफड़ा प्रत्यारोपण पूरा करना",
+     "10,000 रोबोटिक सर्जरी और पहला यकृत प्रत्यारोपण पूरा करना",
+     "1,000 रोबोटिक सर्जरी और पहला हृदय प्रत्यारोपण पूरा करना"
+    ],
+    "explain": "एम्स नई दिल्ली ने 2,000 रोबोटिक सर्जरी पूरी करने और अपना पहला अग्न्याशय प्रत्यारोपण करने की महत्वपूर्ण उपलब्धि हासिल की।"
+   }
+  },
+  {
+   "id": "air-d01d7790cb37-q1",
+   "item": "air-d01d7790cb37",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "For which year is India preparing to bid to host the FIH Senior Men's and Women's Hockey World Cups?",
+    "options": [
+     "2028",
+     "2030",
+     "2032",
+     "2034"
+    ],
+    "explain": "India is preparing bids for the Junior World Cups in 2027 and 2029, and the Senior Men's and Women's World Cups in 2030."
+   },
+   "evidence": "India will bid to host four major FIH Hockey World Cups, including Junior Men’s and Women’s World Cups in 2027 and 2029, and the Senior Men’s and Women’s World Cups in 2030.",
+   "hi": {
+    "q": "भारत किस वर्ष के एफआईएच सीनियर पुरुष और महिला हॉकी विश्व कप की मेजबानी के लिए बोली लगाने की तैयारी कर रहा है?",
+    "options": [
+     "2028",
+     "2030",
+     "2032",
+     "2034"
+    ],
+    "explain": "भारत 2027 और 2029 में जूनियर विश्व कप और 2030 में सीनियर पुरुष एवं महिला विश्व कप की मेजबानी के लिए बोली लगा रहा है।"
+   }
+  },
+  {
+   "id": "un-49bb40b4d653-q1",
+   "item": "un-49bb40b4d653",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to UN Secretary-General António Guterres, in which city was the COP31 UN Climate Change Conference held in late 2026?",
+    "options": [
+     "Antalya, Türkiye",
+     "Baku, Azerbaijan",
+     "Dubai, United Arab Emirates",
+     "Sharm el-Sheikh, Egypt"
+    ],
+    "explain": "António Guterres highlighted the 31st Conference of the Parties to the Convention on Climate Change (COP31) held in Antalya, Türkiye."
+   },
+   "evidence": "When asked about his greatest regret, Mr. Guterres highlighted last month’s Conference of the Parties to the Convention on Climate Change (COP31) in Antalya, Türkiye, where the world’s nations failed to unite in a timely manner to address climate change.",
+   "hi": {
+    "q": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस के अनुसार, वर्ष 2026 के अंत में सीओपी31 (COP31) जलवायु परिवर्तन सम्मेलन किस शहर में आयोजित किया गया था?",
+    "options": [
+     "अंताल्या, तुर्किए",
+     "बाकू, अज़रबैजान",
+     "दुबई, संयुक्त अरब अमीरात",
+     "शर्म अल-शेख, मिस्र"
+    ],
+    "explain": "एंटोनियो गुटेरेस ने तुर्किए के अंताल्या में आयोजित संयुक्त राष्ट्र जलवायु परिवर्तन सम्मेलन (COP31) का उल्लेख किया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-06T17:55:22+00:00"
+}
