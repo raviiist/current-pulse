@@ -1,0 +1,1537 @@
+{
+ "schema": 1,
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "air-12c1ec3ffdcf",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "Free Trade Agreements",
+    "Piyush Goyal",
+    "Exports",
+    "IIFT"
+   ],
+   "image_query": "Indian Institute of Foreign Trade",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/ftas-with-38-countries-to-provide-indian-exporters-access-to-60-trillion-markets-piyush-goyal/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "FTAs with 38 countries to give Indian exporters access to $60 trillion markets",
+    "bullets": [
+     "Commerce and Industry Minister Piyush Goyal stated that India's recent and upcoming FTAs cover 38 countries.",
+     "These agreements offer Indian exporters preferential access to markets with a combined GDP of $60 trillion.",
+     "India aims to add another $15 trillion of GDP over the next year and a half through further trade agreements."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper 3 - Economy and International Trade).",
+    "facts": [
+     {
+      "k": "Countries covered",
+      "v": "38 countries"
+     },
+     {
+      "k": "Combined GDP",
+      "v": "$60 trillion"
+     }
+    ],
+    "context": [
+     "India has been actively pursuing bilateral and regional Free Trade Agreements (FTAs) to expand its export footprint and integrate into global value chains.",
+     "The Indian Institute of Foreign Trade (IIFT), where the announcement was made, serves as a premier institution for trade education and research in New Delhi."
+    ]
+   },
+   "hi": {
+    "title": "38 देशों के साथ एफटीए से भारतीय निर्यातकों को 60 ट्रिलियन डॉलर के बाजारों तक पहुंच मिलेगी",
+    "bullets": [
+     "वाणिज्य और उद्योग मंत्री पीयूष गोयल ने कहा कि भारत के हालिया और आगामी मुक्त व्यापार समझौतों में 38 देश शामिल हैं।",
+     "ये समझौते भारतीय निर्यातकों को 60 ट्रिलियन डॉलर के संयुक्त सकल घरेलू उत्पाद वाले बाजारों तक तरजीही पहुंच प्रदान करेंगे।",
+     "भारत का लक्ष्य अगले डेढ़ साल में और व्यापार समझौतों के माध्यम से जीडीपी में 15 ट्रिलियन डॉलर और जोड़ना है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्न पत्र 3 - अर्थव्यवस्था और अंतर्राष्ट्रीय व्यापार) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "शामिल देश",
+      "v": "38 देश"
+     },
+     {
+      "k": "संयुक्त जीडीपी",
+      "v": "60 ट्रिलियन डॉलर"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-933de798d0b5",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "S&P Global Ratings",
+    "GDP Growth",
+    "Indian Economy",
+    "Exports"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/sp-global-ratings-raises-indias-fy28-growth-forecast-to-7-2-from-7/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "S&P Global Ratings upgrades India's economic growth projection to 7.2% for FY28",
+    "bullets": [
+     "S&P Global Ratings raised India's economic growth forecast for FY28 by 20 basis points to 7.2 percent.",
+     "The agency retained its growth forecast for FY27 at 7 percent, driven by strong domestic activity.",
+     "Strong exports, public investment, household consumption, and credit growth continue to support demand."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper 3 - Growth, Development, and Economy).",
+    "facts": [
+     {
+      "k": "FY28 Growth Forecast",
+      "v": "7.2%"
+     },
+     {
+      "k": "FY27 Growth Forecast",
+      "v": "7.0%"
+     }
+    ],
+    "context": [
+     "Credit rating agencies periodically review India's economic growth projections based on macroeconomic indicators, domestic consumption, and export performance.",
+     "India's integration into global supply chains, especially in electronics, engineering goods, and chemicals, has been noted by rating agencies."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kemal_Ataturk_Avenue_2023_Nov.jpg/500px-Kemal_Ataturk_Avenue_2023_Nov.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Economy_of_Bangladesh"
+   }
+  },
+  {
+   "id": "air-5b38368e286b",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.93,
+   "tags": [
+    "Indian Air Force",
+    "Women Officers",
+    "Khushboo Gupta",
+    "Helicopter Unit"
+   ],
+   "image_query": "Indian Air Force",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+    "bullets": [
+     "Wing Commander Khushboo Gupta is the first woman officer in IAF history to command an operational flying unit.",
+     "She has officially assumed command of a frontline helicopter unit in the Indian Air Force.",
+     "Commissioned in June 2007, she has over 4,200 flying hours and is a Qualified Flying Instructor and DSSC alumnus."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper 3 - Security, Defence, and Role of Women).",
+    "facts": [
+     {
+      "k": "Officer Name",
+      "v": "Wing Commander Khushboo Gupta"
+     },
+     {
+      "k": "Commissioning Year",
+      "v": "June 2007"
+     }
+    ],
+    "context": [
+     "The Indian Air Force has progressively opened up core combat and operational leadership roles to women officers.",
+     "Wing Commander Gupta is a Qualified Flying Instructor and an alumnus of the Defence Services Staff College."
+    ]
+   },
+   "hi": {
+    "title": "विंग कमांडर खुश्बू गुप्ता IAF की परिचालन उड़ान इकाई की कमान संभालने वाली पहली महिला बनीं",
+    "bullets": [
+     "विंग कमांडर खुश्बू गुप्ता भारतीय वायुसेना (IAF) के इतिहास में किसी परिचालन उड़ान इकाई की कमान संभालने वाली पहली महिला अधिकारी बन गई हैं।",
+     "उन्होंने आधिकारिक तौर पर भारतीय वायुसेना में फ्रंटलाइन हेलीकॉप्टर इकाई की कमान संभाल ली है।",
+     "जून 2007 में कमीशन प्राप्त, उनके पास 4,200 से अधिक उड़ान घंटे हैं और वह एक योग्य उड़ान प्रशिक्षक हैं।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्न पत्र 3 - सुरक्षा, रक्षा और महिलाओं की भूमिका) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अधिकारी का नाम",
+      "v": "विंग कमांडर खुश्बू गुप्ता"
+     },
+     {
+      "k": "कमीशन वर्ष",
+      "v": "जून 2007"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/500px-Jama_Masjid_2011.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Delhi"
+   }
+  },
+  {
+   "id": "air-d63d9a7a7ca9",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Women's Reservation",
+    "Constitutional Amendment",
+    "State Assemblies",
+    "Bihar"
+   ],
+   "image_query": "Vidhan Sabha",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/state-assemblies-of-bihar-assam-manipur-mp-andhra-ratify-legislation-related-to-womens-reservation-and-delimitation/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "State Assemblies ratify legislation related to Women’s Reservation and Delimitation",
+    "bullets": [
+     "Bihar became the first state to pass a resolution supporting the 132nd Constitutional Amendment Bill in both Houses.",
+     "The resolution was passed by voice vote in Bihar's Legislative Assembly and Legislative Council.",
+     "Legislative Assemblies of Assam, Madhya Pradesh, Andhra Pradesh, and Manipur also ratified the Bill."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper 2 - Indian Polity and Federalism).",
+    "facts": [
+     {
+      "k": "First State",
+      "v": "Bihar"
+     },
+     {
+      "k": "Constitutional Amendment Bill",
+      "v": "Constitution (132nd Amendment) Bill"
+     }
+    ],
+    "context": [
+     "Constitutional amendments that impact federal structures or require state-level ratification are sent to State Legislatures after parliamentary processing.",
+     "Provisions relating to reservations for women in legislative bodies require broad-based legislative support across states."
+    ]
+   },
+   "hi": {
+    "title": "विधानसभाओं ने महिला आरक्षण और परिसीमन से संबंधित कानून का अनुसमर्थन किया",
+    "bullets": [
+     "बिहार अपने विधानमंडल के दोनों सदनों में 132वें संविधान संशोधन विधेयक का समर्थन करने वाला प्रस्ताव पारित करने वाला देश का पहला राज्य बन गया है।",
+     "यह प्रस्ताव बिहार की विधानसभा और विधान परिषद में ध्वनिमत से पारित किया गया।",
+     "असम, मध्य प्रदेश, आंध्र प्रदेश और मणिपुर की विधानसभाओं ने भी संविधान (132वां संशोधन) विधेयक का अनुसमर्थन किया।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्न पत्र 2 - भारतीय राजव्यवस्था और संघवाद) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पहला राज्य",
+      "v": "बिहार"
+     },
+     {
+      "k": "संविधान संशोधन विधेयक",
+      "v": "संविधान (132वां संशोधन) विधेयक"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/500px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Next_Indian_general_election"
+   }
+  },
+  {
+   "id": "air-4621a61fd55d",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways",
+    "state_psc"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "Wrestling",
+    "Commonwealth Championships",
+    "Aman Sehrawat",
+    "South Africa"
+   ],
+   "image_query": "Freestyle wrestling",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-win-all-30-senior-gold-medals-at-2026-commonwealth-wrestling-championships-in-south-africa/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "India Sweeps All 30 Senior Gold Medals at 2026 Commonwealth Wrestling Event",
+    "bullets": [
+     "Indian wrestlers secured all 30 senior gold medals across Greco-Roman and freestyle disciplines in Polokwane, South Africa.",
+     "India ended the senior championships with a total tally of 59 medals: 30 gold, 27 silver, and 2 bronze.",
+     "Asian Games champions Aman Sehrawat (61 kg) and Sujeet Kalkal (65 kg) won gold in men's freestyle.",
+     "India dominated women's freestyle and senior Greco-Roman, winning all 10 gold medals in each discipline."
+    ],
+    "angle": "Important for sports section questions in competitive exams, focusing on major international tournament achievements.",
+    "facts": [
+     {
+      "k": "Overall Medals Tally",
+      "v": "59 (30 Gold, 27 Silver, 2 Bronze)"
+     },
+     {
+      "k": "Host Location",
+      "v": "Polokwane, South Africa"
+     }
+    ],
+    "context": [
+     "The Commonwealth Wrestling Championships are organized periodically to bring together elite wrestlers from Commonwealth nations.",
+     "India has historically maintained strong performances in both freestyle and Greco-Roman formats at Commonwealth wrestling events."
+    ]
+   },
+   "hi": {
+    "title": "कॉमनवेल्थ कुश्ती चैंपियनशिप 2026 में भारत ने सभी 30 सीनियर स्वर्ण पदक जीते",
+    "bullets": [
+     "भारतीय पहलवानों ने दक्षिण अफ्रीका के पोलोकवेन में ग्रीको-रोमन और फ्रीस्टाइल श्रेणियों में सभी 30 सीनियर स्वर्ण पदक जीते।",
+     "भारत ने सीनियर चैंपियनशिप में कुल 59 पदकों के साथ समापन किया: 30 स्वर्ण, 27 रजत और 2 कांस्य।",
+     "एशियाई खेलों के चैंपियन अमन सहरावत (61 किग्रा) और सुजीत कलकल (65 किग्रा) ने पुरुषों की फ्रीस्टाइल में स्वर्ण पदक जीता।",
+     "भारत ने महिला फ्रीस्टाइल और सीनियर ग्रीको-रोमन स्पर्धाओं में प्रत्येक में सभी 10 स्वर्ण पदक हासिल किए।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं के खेल अनुभाग के लिए महत्वपूर्ण, विशेष रूप से अंतर्राष्ट्रीय टूर्नामेंट उपलब्धियों पर केंद्रित।",
+    "facts": [
+     {
+      "k": "कुल पदक तालिका",
+      "v": "59 (30 स्वर्ण, 27 रजत, 2 कांस्य)"
+     },
+     {
+      "k": "आयोजन स्थल",
+      "v": "पोलोकवेन, दक्षिण अफ्रीका"
+     }
+    ],
+    "context": [
+     "राष्ट्रमंडल देशों के शीर्ष पहलवानों को एक साथ लाने के लिए कॉमनवेल्थ कुश्ती चैंपियनशिप का आयोजन समय-समय पर किया जाता है।",
+     "भारत ने हमेशा राष्ट्रमंडल कुश्ती प्रतियोगिताओं में फ्रीस्टाइल और ग्रीको-रोमन दोनों प्रारूपों में उत्कृष्ट प्रदर्शन किया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/FreestyleWrestling4.jpg/500px-FreestyleWrestling4.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Freestyle_wrestling"
+   }
+  },
+  {
+   "id": "air-516d717980ed",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "India Canada",
+    "Energy Dialogue",
+    "Hardeep Singh Puri",
+    "Bilateral Relations"
+   ],
+   "image_query": "India Energy Week",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/union-minister-hardeep-singh-puri-canadian-minister-co-chair-first-meeting-of-renewed-india-canada-energy-dialogue/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "First Meeting of Renewed India-Canada Ministerial Energy Dialogue Held",
+    "bullets": [
+     "Union Minister Hardeep Singh Puri virtually co-chaired the meeting with Canadian Energy Minister Timothy Hodgson.",
+     "The renewed Dialogue was originally launched on the sidelines of India Energy Week 2026 in Goa.",
+     "Both sides highlighted the need to expand energy partnership beyond a buyer-seller model to joint ventures and technology.",
+     "Ministers agreed to enhance corporate engagement and collaborate in multilateral fora for energy transition."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (Bilateral Relations and Energy Security Partnerships).",
+    "facts": [
+     {
+      "k": "Co-Chairs",
+      "v": "Hardeep Singh Puri and Timothy Hodgson"
+     },
+     {
+      "k": "Launch Platform",
+      "v": "India Energy Week 2026 (IEW'26) in Goa"
+     }
+    ],
+    "context": [
+     "India and Canada have periodically held bilateral ministerial dialogues to enhance strategic energy security.",
+     "India Energy Week is India's flagship international energy sector conference bringing together global ministers and energy leaders."
+    ]
+   },
+   "hi": {
+    "title": "पुनरुद्धार भारत-कनाडा मंत्रिस्तरीय ऊर्जा वार्ता की पहली बैठक आयोजित",
+    "bullets": [
+     "केंद्रीय मंत्री हरदीप सिंह पूरी ने कनाडा के ऊर्जा मंत्री तिमोथी हॉजसन के साथ वस्तुतः बैठक की सह-अध्यक्षता की।",
+     "इस नवीनीकृत वार्ता की शुरुआत गोवा में इंडिया एनर्जी वीक 2026 के अवसर पर की गई थी।",
+     "दोनों पक्षों ने केवल खरीदार-विक्रेता मॉडल से आगे बढ़कर संयुक्त उद्यमों और प्रौद्योगिकी साझेदारी पर जोर दिया।",
+     "दोनों देश ऊर्जा सुरक्षा और परिवर्तन के लिए बहुपक्षीय मंचों और कंपनियों के बीच सहयोग बढ़ाने पर सहमत हुए।"
+    ],
+    "angle": "UPSC GS पेपर II (द्विपक्षीय संबंध और ऊर्जा सुरक्षा साझेदारी) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "सह-अध्यक्ष",
+      "v": "हरदीप सिंह पूरी और तिमोथी हॉजसन"
+     },
+     {
+      "k": "लॉन्च प्लेटफॉर्म",
+      "v": "गोवा में इंडिया एनर्जी वीक 2026 (IEW'26)"
+     }
+    ],
+    "context": [
+     "भारत और कनाडा रणनीतिक ऊर्जा सुरक्षा को बढ़ावा देने के लिए समय-समय पर द्विपक्षीय मंत्रिस्तरीय वार्ता आयोजित करते हैं।",
+     "इंडिया एनर्जी वीक भारत का प्रमुख अंतर्राष्ट्रीय ऊर्जा सम्मेलन है जो दुनिया भर के ऊर्जा मंत्रियों और नेताओं को जोड़ता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/IMTEX_2025_%28Bangalore_International_Exhibition_Centre%29_002.jpg/500px-IMTEX_2025_%28Bangalore_International_Exhibition_Centre%29_002.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Bangalore_International_Exhibition_Centre"
+   }
+  },
+  {
+   "id": "air-246e23efb7f2",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "Critical Minerals",
+    "India Australia",
+    "Mining",
+    "Trade Agreement"
+   ],
+   "image_query": "Kolkata",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/australia-offers-97-critical-minerals-projects-to-indian-companies-for-investment/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "Australia Offers 97 Critical Mineral Projects to Indian Firms for Investment",
+    "bullets": [
+     "Australia offered 97 critical mineral projects—including lithium, graphite, and mineral sands—to Indian companies.",
+     "The offer was announced at the 18th International Mining and Machinery Exhibition (IMME) in Kolkata.",
+     "Indian companies can invest directly in projects or sign long-term supply agreements.",
+     "The 2022 India-Australia Economic Cooperation and Trade Agreement (ECTA) eliminated tariffs on Australian mineral exports to India."
+    ],
+    "angle": "Crucial for GS Paper III (Energy Security, Mineral Supply Chains, and Bilateral Trade Agreements).",
+    "facts": [
+     {
+      "k": "Offered Mining Projects",
+      "v": "97 projects"
+     },
+     {
+      "k": "Exhibition Venue",
+      "v": "18th IMME, Kolkata, West Bengal"
+     }
+    ],
+    "context": [
+     "Critical minerals like lithium and graphite are vital inputs for electric vehicle batteries and clean energy technologies.",
+     "The India-Australia Economic Cooperation and Trade Agreement (ECTA) came into force in 2022 to enhance bilateral trade."
+    ]
+   },
+   "hi": {
+    "title": "ऑस्ट्रेलिया ने भारतीय कंपनियों को 97 महत्वपूर्ण खनिज परियोजनाओं की पेशकश की",
+    "bullets": [
+     "ऑस्ट्रेलिया ने लिथियम, ग्रेफाइट और खनिज रेत सहित 97 महत्वपूर्ण खनिज खनन परियोजनाओं की पेशकश भारतीय कंपनियों को की।",
+     "यह घोषणा कोलकाता में 18वें अंतर्राष्ट्रीय खनन और मशीनरी प्रदर्शनी (IMME) के दौरान की गई।",
+     "भारतीय कंपनियां प्रत्यक्ष निवेश कर सकती हैं या दीर्घकालिक आपूर्ति समझौतों पर हस्ताक्षर कर सकती हैं।",
+     "2022 में लागू हुए भारत-ऑस्ट्रेलिया ईसीटीए (ECTA) ने भारत में ऑस्ट्रेलियाई खनिजों पर से टैरिफ हटा दिया है।"
+    ],
+    "angle": "GS पेपर III (ऊर्जा सुरक्षा, महत्वपूर्ण खनिज आपूर्ति श्रृंखला और द्विपक्षीय व्यापार समझौतों) के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रस्तावित खनन परियोजनाएं",
+      "v": "97 परियोजनाएं"
+     },
+     {
+      "k": "प्रदर्शनी स्थल",
+      "v": "18वां IMME, कोलकाता, पश्चिम बंगाल"
+     }
+    ],
+    "context": [
+     "लिथियम और ग्रेफाइट जैसे महत्वपूर्ण खनिज इलेक्ट्रिक वाहनों और स्वच्छ ऊर्जा प्रौद्योगिकियों के निर्माण के लिए आवश्यक हैं।",
+     "भारत-ऑस्ट्रेलिया आर्थिक सहकारिता और व्यापार समझौता (ECTA) 2022 में द्विपक्षीय व्यापार को बढ़ावा देने के लिए लागू हुआ था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kolkata_maidan.jpg/500px-Kolkata_maidan.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kolkata"
+   }
+  },
+  {
+   "id": "air-7ff1b5f66285",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "railways",
+    "ssc"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "Darjeeling Himalayan Railway",
+    "Steam Locomotive",
+    "Toy Train",
+    "UNESCO World Heritage"
+   ],
+   "image_query": "Darjeeling Himalayan Railway",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/darjeeling-himalayan-railway-reintroduces-steam-locomotive-kiren-after-30-years/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "Darjeeling Himalayan Railway Reintroduces Steam Loco 'Kiren' After 30 Years",
+    "bullets": [
+     "Narrow-gauge steam locomotive B-799, named Kiren, was restored and reintroduced after a gap of 30 years.",
+     "The locomotive was flagged off on the final day of the DHR Ghum Winter Festival 2026.",
+     "Restoration work for the locomotive and a refurbished passenger coach was completed at the Tindharia workshop.",
+     "The Darjeeling Himalayan Railway, commonly known as the Toy Train, is a recognized UNESCO World Heritage Site."
+    ],
+    "angle": "Important for UPSC GS Paper I (Indian Heritage and Culture / UNESCO World Heritage Sites).",
+    "facts": [
+     {
+      "k": "Locomotive Name",
+      "v": "B-799 (Kiren)"
+     },
+     {
+      "k": "Restoration Site",
+      "v": "Tindharia workshop"
+     }
+    ],
+    "context": [
+     "The Darjeeling Himalayan Railway (DHR) built between 1879 and 1881 is a narrow-gauge railway in West Bengal.",
+     "DHR was inscribed as a UNESCO World Heritage Site in 1999 under Mountain Railways of India."
+    ]
+   },
+   "hi": {
+    "title": "दार्जिलिंग हिमालयन रेलवे ने 30 साल बाद स्टीम लोकोमोटिव 'किरेन' को फिर से पेश किया",
+    "bullets": [
+     "संकीर्ण-गेज (नेरो-गेज) स्टीम लोकोमोटिव B-799, जिसे 'किरेन' नाम दिया गया है, को 30 साल बाद बहाल कर फिर से शुरू किया गया।",
+     "इस लोकोमोटिव को DHR घूम विंटर फेस्टिवल 2026 के समापन दिवस पर हरी झंडी दिखाई गई।",
+     "लोकोमोटिव और यात्री कोच का जीर्णोद्धार तिनधरिया वर्कशॉप में किया गया।",
+     "दार्जिलिंग हिमालयन रेलवे (टॉय ट्रेन) यूनेस्को (UNESCO) की विश्व धरोहर स्थल है।"
+    ],
+    "angle": "UPSC GS पेपर I (भारतीय विरासत और संस्कृति / यूनेस्को विश्व धरोहर स्थल) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "लोकोमोटिव का नाम",
+      "v": "B-799 (किरेन)"
+     },
+     {
+      "k": "जीर्णोद्धार वर्कशॉप",
+      "v": "तिनधरिया वर्कशॉप"
+     }
+    ],
+    "context": [
+     "1879 और 1881 के बीच निर्मित दार्जिलिंग हिमालयन रेलवे (DHR) पश्चिम बंगाल में एक नेरो-गेज रेलवे है।",
+     "DHR को 1999 में यूनेस्को द्वारा भारत के पर्वतीय रेल मार्ग के तहत विश्व धरोहर स्थल घोषित किया गया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DarjeelingTrainFruitshop_%282%29.jpg/500px-DarjeelingTrainFruitshop_%282%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Darjeeling"
+   }
+  },
+  {
+   "id": "air-3876ad5e4d82",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Asian Rowing Championship",
+    "Rowing",
+    "Pune",
+    "Sports"
+   ],
+   "image_query": "College of Military Engineering",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-clinch-five-silver-and-two-bronze-medals-on-final-day-of-asian-rowing-championship/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "Asian Rowing Championship Concludes in Pune; India Secures 5 Silver, 2 Bronze Medals",
+    "bullets": [
+     "Indian rowers bagged five silver and two bronze medals on the final day of the Asian Rowing Championship in Pune.",
+     "The event took place at the Army Rowing Node of the College of Military Engineering in Pimpri, Pune from December 1 to 7.",
+     "Pune hosted this prestigious international competition after a gap of 21 years.",
+     "Over 450 rowers from 17 Asian countries participated in the Under-19 and Under-23 categories."
+    ],
+    "angle": "Relevant for UPSC Prelims and state exams covering International Sports Tournaments and Indian Venues.",
+    "facts": [
+     {
+      "k": "Host Venue",
+      "v": "Army Rowing Node, CME, Pimpri, Pune"
+     },
+     {
+      "k": "Participation",
+      "v": "Over 450 rowers from 17 Asian countries"
+     },
+     {
+      "k": "Final Day Medals for India",
+      "v": "5 Silver and 2 Bronze medals"
+     }
+    ],
+    "context": [
+     "Asian Rowing Championship is a major continental championship organised by the Asian Rowing Federation.",
+     "Pune has historically been a key center for Indian rowing, hosting events at the College of Military Engineering."
+    ]
+   },
+   "hi": {
+    "title": "पुणे में एशियाई रोइंग चैंपियनशिप संपन्न; भारत ने 5 रजत और 2 कांस्य पदक जीते",
+    "bullets": [
+     "भारतीय रोवर्स ने पुणे में एशियाई रोइंग चैंपियनशिप के अंतिम दिन पांच रजत और दो कांस्य पदक हासिल किए।",
+     "यह प्रतियोगिता 1 से 7 दिसंबर तक पिंपरी, पुणे में कॉलेज ऑफ मिलिट्री इंजीनियरिंग के आर्मी रोइंग नोड में आयोजित की गई।",
+     "पुणे ने 21 साल के अंतराल के बाद इस प्रतिष्ठित अंतरराष्ट्रीय खेल प्रतियोगिता की मेजबानी की।",
+     "17 एशियाई देशों के 450 से अधिक रोवर्स ने अंडर-19 और अंडर-23 श्रेणियों में भाग लिया।"
+    ],
+    "angle": "अंतरराष्ट्रीय खेल प्रतियोगिताओं और भारत में आयोजित आयोजनों से जुड़े प्रश्नों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "आयोजन स्थल",
+      "v": "आर्मी रोइंग नोड, सीएमई, पिंपरी, पुणे"
+     },
+     {
+      "k": "भागीदारी",
+      "v": "17 एशियाई देशों के 450 से अधिक रोवर्स"
+     },
+     {
+      "k": "अंतिम दिन भारत के पदक",
+      "v": "5 रजत और 2 कांस्य पदक"
+     }
+    ],
+    "context": [
+     "एशियाई रोइंग चैंपियनशिप एशियाई रोइंग महासंघ द्वारा आयोजित एक प्रमुख महाद्वीपीय खेल प्रतियोगिता है।",
+     "पुणे का कॉलेज ऑफ मिलिट्री इंजीनियरिंग भारत में सैन्य और राष्ट्रीय स्तर की रोइंग सुविधाओं के लिए जाना जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/College_of_Military_Engineering%2C_Pune_1993_stamp_of_India.jpg/500px-College_of_Military_Engineering%2C_Pune_1993_stamp_of_India.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/College_of_Military_Engineering%2C_Pune"
+   }
+  },
+  {
+   "id": "air-0b68f1397a17",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Litigation Management Portal",
+    "ADR",
+    "Ministry of Law and Justice",
+    "Governance"
+   ],
+   "image_query": "Ministry of Law and Justice",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-launches-litigation-management-portal-to-streamline-government-litigation/",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "Law Minister Arjun Ram Meghwal Launches Litigation Management Portal",
+    "bullets": [
+     "Union Minister of State for Law and Justice Arjun Ram Meghwal launched the Litigation Management Portal in New Delhi.",
+     "The portal was unveiled during a conference on Efficient and Effective Management of Government Litigations.",
+     "The initiative encourages government departments and PSUs to adopt Alternative Dispute Resolution (ADR) mechanisms.",
+     "It aims to resolve disputes involving entities like NTPC through arbitration, mediation, and conciliation to save time and resources."
+    ],
+    "angle": "Relevant for Polity & Governance (Judicial Reforms, Reducing Pendency in Courts, and ADR mechanisms).",
+    "facts": [
+     {
+      "k": "Portal Name",
+      "v": "Litigation Management Portal"
+     },
+     {
+      "k": "Key Approach Promoted",
+      "v": "Alternative Dispute Resolution (ADR)"
+     }
+    ],
+    "context": [
+     "The Indian government is one of the largest litigants in courts, leading to severe court pendency.",
+     "Alternative Dispute Resolution (ADR) mechanisms help resolve disputes out-of-court swiftly through mediation, conciliation, and arbitration."
+    ]
+   },
+   "hi": {
+    "title": "कानून मंत्री अर्जुन राम मेघवाल ने मुकदमेबाजी प्रबंधन पोर्टल का शुभारंभ किया",
+    "bullets": [
+     "केंद्रीय कानून एवं न्याय राज्य मंत्री अर्जुन राम मेघवाल ने नई दिल्ली में 'मुकदमेबाजी प्रबंधन पोर्टल' का शुभारंभ किया।",
+     "इस पोर्टल का शुभारंभ 'सरकारी मुकदमों के कुशल और प्रभावी प्रबंधन' सम्मेलन के दौरान किया गया।",
+     "यह पहल सार्वजनिक क्षेत्र के उपक्रमों (PSUs) और विभागों को वैकल्पिक विवाद निवारण (ADR) तंत्र अपनाने के लिए प्रोत्साहित करती है।",
+     "इसका उद्देश्य मध्यस्थता, सुलह और मध्यस्थता के माध्यम से विवादों को समयबद्ध तरीके से हल करके समय और संसाधनों की बचत करना है।"
+    ],
+    "angle": "राजव्यवस्था एवं शासन (न्यायिक सुधार, अदालतों में लंबित मामलों को कम करना और ADR तंत्र) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पोर्टल का नाम",
+      "v": "मुकदमेबाजी प्रबंधन पोर्टल (Litigation Management Portal)"
+     },
+     {
+      "k": "प्रोत्साहित मुख्य तंत्र",
+      "v": "वैकल्पिक विवाद निवारण (ADR)"
+     }
+    ],
+    "context": [
+     "भारत सरकार अदालतों में सबसे बड़े मुकदमेबाजों में से एक है, जिससे अदालतों में मामलों का बोझ बढ़ता है।",
+     "वैकल्पिक विवाद निवारण (ADR) तंत्र मध्यस्थता और सुलह के माध्यम से अदालती मुकदमों को तेजी से सुलझाने में मदद करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Arjun_Ram_Meghwal_2017_%28cropped%29.jpg/500px-Arjun_Ram_Meghwal_2017_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Minister_of_Law_and_Justice"
+   }
+  },
+  {
+   "id": "un-c6643b4331c0",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "International Humanitarian Law",
+    "United Nations",
+    "António Guterres",
+    "Autonomous Weapons"
+   ],
+   "image_query": "International Committee of the Red Cross",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "UN Chief António Guterres Calls for Treaty Banning Autonomous Weapons",
+    "bullets": [
+     "UN Secretary-General António Guterres warned of a full-scale assault on International Humanitarian Law during a conference in Jordan.",
+     "The 'Humanity in War' conference is the result of a two-year Global Initiative launched in September 2024, now joined by 133 nations.",
+     "Guterres called for a legally binding treaty banning autonomous weapons from killing without human control or accountability.",
+     "He urged robust regulatory frameworks for emerging technologies like AI to ensure compliance with humanitarian law."
+    ],
+    "angle": "Important for International Relations & Global Governance (UN, IHL, and Disarmament Treaties).",
+    "facts": [
+     {
+      "k": "Meeting Title",
+      "v": "Humanity in War"
+     },
+     {
+      "k": "Participating Nations",
+      "v": "133 countries"
+     },
+     {
+      "k": "Key Proposal",
+      "v": "Legal treaty banning autonomous weapons"
+     }
+    ],
+    "context": [
+     "The Global Initiative to Mobilize Political Commitments to International Humanitarian Law was launched in September 2024 by 7 countries and the ICRC.",
+     "International Humanitarian Law (Geneva Conventions) regulates the conduct of armed conflict and seeks to limit its effects on non-combatants."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र प्रमुख एंटोनियो गुटेरेस ने स्वायत्त हथियारों पर प्रतिबंध लगाने वाली संधि का आह्वान किया",
+    "bullets": [
+     "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने जोर्डन में आयोजित सम्मेलन के दौरान अंतरराष्ट्रीय मानवीय कानून पर हो रहे गंभीर हमलों की चेतावनी दी।",
+     "जॉर्डन में 'ह्यूमैनिटी इन वॉर' सम्मेलन सितंबर 2024 में शुरू की गई दो साल की वैश्विक पहल का परिणाम है, जिसमें अब तक 133 देश शामिल हैं।",
+     "गुटेरेस ने बिना मानवीय नियंत्रण या जवाबदेही के हत्या का फैसला लेने वाले स्वायत्त हथियारों पर प्रतिबंध लगाने वाली कानूनी संधि का आह्वान किया।",
+     "उन्होंने एआई जैसी नई तकनीकों के लिए मजबूत नियामक प्रणाली बनाने का आग्रह किया ताकि मानवीय कानूनों का पालन सुनिश्चित हो सके।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और वैश्विक शासन (संयुक्त राष्ट्र, अंतरराष्ट्रीय मानवीय कानून और निरस्त्रीकरण संधि) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बैठक का नाम",
+      "v": "ह्यूमैनिटी इन वॉर (Humanity in War)"
+     },
+     {
+      "k": "सहभागी देश",
+      "v": "133 देश"
+     },
+     {
+      "k": "मुख्य प्रस्ताव",
+      "v": "स्वायत्त हथियारों पर प्रतिबंध हेतु कानूनी संधि"
+     }
+    ],
+    "context": [
+     "अंतरराष्ट्रीय मानवीय कानून के प्रति राजनीतिक प्रतिबद्धताओं को जुटाने की वैश्विक पहल सितंबर 2024 में 7 देशों और ICRC द्वारा शुरू की गई थी।",
+     "अंतरराष्ट्रीय मानवीय कानून (जेनेवा कन्वेंशन) सशस्त्र संघर्ष के आचरण को नियंत्रित करता है और नागरिकों की सुरक्षा का प्रयास करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Campaign_to_Stop_Killer_Robots.jpg/500px-Campaign_to_Stop_Killer_Robots.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Campaign_to_Stop_Killer_Robots"
+   }
+  },
+  {
+   "id": "un-79bcf77e08da",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "banking"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "UN",
+    "OCHA",
+    "Humanitarian Aid",
+    "Global Humanitarian Overview"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "UN Launches $37 Billion Global Humanitarian Overview Appeal for 2027",
+    "bullets": [
+     "The UN and partners launched a $37 billion Global Humanitarian Overview appeal for 2027 to assist 148 million people across 41 countries.",
+     "Managed by UN OCHA, the 2027 plan includes 29 response plans, targeting 13 million more people than in 2026.",
+     "The largest appeal is $4.6 billion for the Occupied Palestinian Territory, followed by Sudan ($3.3B) and Syria ($2.9B).",
+     "In 2026, humanitarian programs reached 95 million people, but shortfalls left 31 million severely needy people without aid."
+    ],
+    "angle": "Relevant to International Relations and UN agencies in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "2027 Appeal Amount",
+      "v": "$37 billion"
+     },
+     {
+      "k": "Target Population",
+      "v": "148 million people"
+     },
+     {
+      "k": "Largest Country Appeal",
+      "v": "Occupied Palestinian Territory ($4.6 billion)"
+     }
+    ],
+    "context": [
+     "Global conflicts, climate disasters, and disease outbreaks continue to increase international humanitarian needs.",
+     "The UN Office for the Coordination of Humanitarian Affairs (OCHA) releases the Global Humanitarian Overview annually to coordinate international relief.",
+     "Under the 2026 plan, humanitarians reached 95 million people, but funding shortfalls left 31 million people with severe needs without assistance."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  },
+  {
+   "id": "wiki-6265a57b6235",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "The Gambia",
+    "Elections",
+    "Adama Barrow"
+   ],
+   "image_query": "Banjul",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+    "published": "2026-12-06",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Adama Barrow Wins Third Term as President of The Gambia",
+    "bullets": [
+     "Incumbent President Adama Barrow of the National People's Party won a third term in office in The Gambia.",
+     "Barrow defeated United Democratic Party leader Ousainou Darboe, according to the electoral commission.",
+     "The election secures the continuation of Barrow's leadership in the West African nation."
+    ],
+    "angle": "Important for International Relations and election outcomes of sovereign nations.",
+    "facts": [
+     {
+      "k": "Election Winner",
+      "v": "Adama Barrow"
+     },
+     {
+      "k": "Winning Party",
+      "v": "National People’s Party"
+     }
+    ],
+    "context": [
+     "Adama Barrow assumed office as President of The Gambia following elections in December 2016.",
+     "Presidential elections in The Gambia are conducted by its independent electoral commission."
+    ]
+   },
+   "hi": {
+    "title": "अदामा बैरो ने द गाम्बिया के राष्ट्रपति के रूप में तीसरा कार्यकाल जीता",
+    "bullets": [
+     "नेशनल पीपुल्स पार्टी के निवर्तमान राष्ट्रपति अदामा बैरो ने द गाम्बिया में राष्ट्रपति के रूप में तीसरा कार्यकाल जीता।",
+     "निर्वाचन आयोग की घोषणा के अनुसार बैरो ने यूनाइटेड डेमोक्रेटिक पार्टी के नेता ओसैनौ डारबो को हराया।",
+     "यह जीत पश्चिम अफ़्रीकी देश में बैरो के नेतृत्व की निरंतरता को सुनिश्चित करती है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंधों और विभिन्न देशों के चुनाव परिणामों के दृष्टिकोण से महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "चुनाव विजेता",
+      "v": "अदामा बैरो"
+     },
+     {
+      "k": "विजेता पार्टी",
+      "v": "नेशनल पीपुल्स पार्टी"
+     }
+    ],
+    "context": [
+     "अदामा बैरो ने दिसंबर 2016 के चुनावों के बाद द गाम्बिया के राष्ट्रपति का पद संभाला था।",
+     "द गाम्बिया में राष्ट्रपति चुनाव स्वतंत्र निर्वाचन आयोग के संचालन में होते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gambia%2C_Banjul%2C_Arch_22.jpg/500px-Gambia%2C_Banjul%2C_Arch_22.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Banjul"
+   }
+  },
+  {
+   "id": "wiki-98934a43dbae",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Formula One",
+    "Max Verstappen",
+    "Abu Dhabi GP",
+    "Red Bull Racing"
+   ],
+   "image_query": "Yas Marina Circuit",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+    "published": "2026-12-06",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Max Verstappen Wins 2026 Abu Dhabi GP, Breaks Lewis Hamilton's Record",
+    "bullets": [
+     "Red Bull Racing driver Max Verstappen won the 2026 Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+     "This marks Verstappen's sixth victory at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates.",
+     "He broke Lewis Hamilton's world record of five wins at this circuit."
+    ],
+    "angle": "Relevant to Sports Affairs and World Records in general awareness sections.",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "Max Verstappen"
+     },
+     {
+      "k": "Previous Record Holder",
+      "v": "Lewis Hamilton (5 wins)"
+     }
+    ],
+    "context": [
+     "The Abu Dhabi Grand Prix is held annually at the Yas Marina Circuit in Yas Island, UAE.",
+     "Lewis Hamilton previously held the world record for the most wins at the Yas Marina Circuit with five victories."
+    ]
+   },
+   "hi": {
+    "title": "मैक्स कार्यस्टैपेन ने 2026 अबू धाबी जीपी जीती, लुईस हैमिल्टन का रिकॉर्ड तोड़ा",
+    "bullets": [
+     "रेड बुल रेसिंग के ड्राइवर मैक्स वर्स्टैपेन ने यास मरीना सर्किट में 2026 अबू धाबी ग्रैंड प्रिक्स जीता।",
+     "अबू धाबी, संयुक्त अरब अमीरात के यास मरीना सर्किट में वर्स्टैपेन की यह छठी जीत है।",
+     "उन्होंने इस सर्किट पर लुईस हैमिल्टन के पांच जीत के विश्व रिकॉर्ड को तोड़ दिया।"
+    ],
+    "angle": "सामान्य जागरूकता परीक्षाओं के खेल और विश्व रिकॉर्ड खंड के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "मैक्स वर्स्टैपेन"
+     },
+     {
+      "k": "पूर्व रिकॉर्ड धारक",
+      "v": "लुईस हैमिल्टन (5 जीत)"
+     }
+    ],
+    "context": [
+     "अबू धाबी ग्रैंड प्रिक्स प्रतिवर्ष संयुक्त अरब अमीरात के यास आइलैंड स्थित यास मरीना सर्किट में आयोजित की जाती है।",
+     "लुईस हैमिल्टन के पास पहले यास मरीना सर्किट पर सर्वाधिक पांच जीत दर्ज करने का विश्व रिकॉर्ड था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/500px-Yas_Marina_Circuit.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
+   }
+  },
+  {
+   "id": "wiki-44a3911f10d8",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Formula One",
+    "Kimi Antonelli",
+    "Mercedes F1",
+    "Motorsport"
+   ],
+   "image_query": "Formula One",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+    "published": "2026-12-06",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Kimi Antonelli Wins 2026 Formula One World Drivers' Championship",
+    "bullets": [
+     "Mercedes driver Kimi Antonelli won the 2026 Formula One World Drivers' Championship in his second season.",
+     "He became the first Italian driver to win the World Drivers' Championship since Alberto Ascari in 1953.",
+     "Mercedes secured the 2026 World Constructors' Championship title.",
+     "Ferrari finished second in the Constructors' Championship, while Red Bull Racing placed third."
+    ],
+    "angle": "This topic is relevant for sports awards, global championships, and record-breaking sports achievements under the General Awareness section.",
+    "facts": [
+     {
+      "k": "2026 Drivers' Champion",
+      "v": "Kimi Antonelli"
+     },
+     {
+      "k": "2026 Constructors' Champion",
+      "v": "Mercedes"
+     },
+     {
+      "k": "Previous Italian Champion",
+      "v": "Alberto Ascari (1953)"
+     }
+    ],
+    "context": [
+     "Formula One is the premier global motorsport championship organized by the Fédération Internationale de l'Automobile (FIA).",
+     "Alberto Ascari was the last Italian driver to win the Formula One World Drivers' Championship back in 1953.",
+     "The World Constructors' Championship is awarded annually to the most successful F1 team based on total points scored by its drivers."
+    ]
+   },
+   "hi": {
+    "title": "किमी एंटोनेली ने 2026 फॉर्मूला वन वर्ल्ड ड्राइवर्स चैंपियनशिप जीती",
+    "bullets": [
+     "मर्सिडीज के ड्राइवर किमी एंटोनेली ने अपने दूसरे सत्र में 2026 फॉर्मूला वन वर्ल्ड ड्राइवर्स चैंपियनशिप जीती।",
+     "वह 1953 में अल्बर्टो अस्करी के बाद यह खिताब जीतने वाले पहले इतालवी ड्राइवर बन गए हैं।",
+     "मर्सिडीज ने 2026 की वर्ल्ड कंस्ट्रक्टर्स चैंपियनशिप का खिताब हासिल किया।",
+     "कंस्ट्रक्टर्स चैंपियनशिप में फेरारी दूसरे स्थान पर रही, जबकि रेड बुल रेसिंग तीसरे स्थान पर रही।"
+    ],
+    "angle": "यह विषय प्रतियोगी परीक्षाओं के सामान्य ज्ञान खंड में अंतर्राष्ट्रीय खेल आयोजनों और उपलब्धियों से संबंधित है।",
+    "facts": [
+     {
+      "k": "2026 ड्राइवर्स चैंपियन",
+      "v": "किमी एंटोनेली"
+     },
+     {
+      "k": "2026 कंस्ट्रक्टर्स चैंपियन",
+      "v": "मर्सिडीज"
+     },
+     {
+      "k": "पिछला इतालवी चैंपियन",
+      "v": "अल्बर्टो अस्करी (1953)"
+     }
+    ],
+    "context": [
+     "फॉर्मूला वन फ़ेडरेशन इंटरनेशनल डी ल'ऑटोमोबाइल (FIA) द्वारा आयोजित दुनिया की सबसे प्रमुख मोटरस्पोर्ट प्रतियोगिता है।",
+     "अल्बर्टो अस्करी 1953 में फॉर्मूला वन वर्ल्ड ड्राइवर्स चैंपियनशिप जीतने वाले आखिरी इतालवी ड्राइवर थे।",
+     "वर्ल्ड कंस्ट्रक्टर्स चैंपियनशिप हर साल पूरे सीज़न में चालकों द्वारा अर्जित कुल अंकों के आधार पर सर्वश्रेष्ठ टीम को दी जाती है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/500px-2010_Malaysian_GP_opening_lap.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Formula_One_World_Championship"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-12c1ec3ffdcf-q1",
+   "item": "air-12c1ec3ffdcf",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to Commerce and Industry Minister Piyush Goyal, India's recent and upcoming Free Trade Agreements covering how many countries will provide preferential market access to a combined GDP of $60 trillion?",
+    "options": [
+     "25 countries",
+     "38 countries",
+     "50 countries",
+     "60 countries"
+    ],
+    "explain": "Piyush Goyal stated that FTAs covering 38 countries provide access to markets with a combined GDP of 60 trillion dollars."
+   },
+   "evidence": "Commerce and Industry Minister Piyush Goyal today said that India’s recent and upcoming Free Trade Agreements covering 38 countries will provide Indian Exporters Preferential Access to Markets with a Combined GDP of 60 trillion dollars.",
+   "hi": {
+    "q": "वाणिज्य और उद्योग मंत्री पीयूष गोयल के अनुसार, कितने देशों को कवर करने वाले भारत के हालिया और आगामी मुक्त व्यापार समझौते 60 ट्रिलियन डॉलर के संयुक्त सकल घरेलू उत्पाद तक तरजीही बाजार पहुंच प्रदान करेंगे?",
+    "options": [
+     "25 देश",
+     "38 देश",
+     "50 देश",
+     "60 देश"
+    ],
+    "explain": "पीयूष गोयल ने कहा कि 38 देशों को कवर करने वाले एफटीए से 60 ट्रिलियन डॉलर के संयुक्त जीडीपी वाले बाजारों तक पहुंच मिलती है।"
+   }
+  },
+  {
+   "id": "air-933de798d0b5-q1",
+   "item": "air-933de798d0b5",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is S&P Global Ratings' upgraded economic growth forecast for India for the financial year FY28?",
+    "options": [
+     "6.8%",
+     "7.0%",
+     "7.2%",
+     "7.5%"
+    ],
+    "explain": "S&P Global Ratings raised India’s economic growth forecast for FY28 by 20 basis points to 7.2 per cent."
+   },
+   "evidence": "S&P Global Ratings has raised India’s economic growth forecast for FY28 by 20 basis points to 7.2 per cent, from 7 per cent earlier.",
+   "hi": {
+    "q": "वित्त वर्ष FY28 के लिए एसएंडपी ग्लोबल रेटिंग्स द्वारा भारत का संशोधित आर्थिक विकास अनुमान कितना है?",
+    "options": [
+     "6.8%",
+     "7.0%",
+     "7.2%",
+     "7.5%"
+    ],
+    "explain": "एसएंडपी ग्लोबल रेटिंग्स ने वित्त वर्ष 28 के लिए भारत के आर्थिक विकास के पूर्वानुमान को 20 आधार अंक बढ़ाकर 7.2 प्रतिशत कर दिया है।"
+   }
+  },
+  {
+   "id": "air-5b38368e286b-q1",
+   "item": "air-5b38368e286b",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who became the first woman officer in the history of the Indian Air Force (IAF) to command an operational flying unit?",
+    "options": [
+     "Wing Commander Khushboo Gupta",
+     "Squadron Leader Bhawana Kanth",
+     "Flight Lieutenant Avani Chaturvedi",
+     "Wing Commander Deepika Misra"
+    ],
+    "explain": "Wing Commander Khushboo Gupta has officially assumed the command of a frontline helicopter unit in the IAF, becoming the first woman to do so."
+   },
+   "evidence": "Wing Commander Khushboo Gupta has become the first woman officer in the history of the Indian Air Force (IAF) to command an operational flying unit.",
+   "hi": {
+    "q": "भारतीय वायुसेना (IAF) के इतिहास में किसी परिचालन उड़ान इकाई की कमान संभालने वाली पहली महिला अधिकारी कौन बनी हैं?",
+    "options": [
+     "विंग कमांडर खुश्बू गुप्ता",
+     "स्कॉड्रन लीडर भावना कंठ",
+     "फ्लाइट लेफ्टिनेंट अवनी चतुर्वेदी",
+     "विंग कमांडर दीपिका मिश्रा"
+    ],
+    "explain": "विंग कमांडर खुश्बू गुप्ता ने IAF में एक फ्रंटलाइन हेलीकॉप्टर यूनिट की कमान संभाली है, और ऐसा करने वाली वह पहली महिला हैं।"
+   }
+  },
+  {
+   "id": "air-d63d9a7a7ca9-q1",
+   "item": "air-d63d9a7a7ca9",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which state became the first in the country to pass a resolution supporting the 132nd Constitutional Amendment Bill in both Houses of its Legislature?",
+    "options": [
+     "Assam",
+     "Bihar",
+     "Madhya Pradesh",
+     "Manipur"
+    ],
+    "explain": "Bihar became the first state in the country to pass a resolution supporting the 132nd Constitutional Amendment Bill in both Houses of its Legislature."
+   },
+   "evidence": "Bihar has become the first state in the country to pass a resolution supporting the 132nd Constitutional Amendment Bill in both Houses of its Legislature.",
+   "hi": {
+    "q": "अपने विधानमंडल के दोनों सदनों में 132वें संविधान संशोधन विधेयक का समर्थन करने वाला प्रस्ताव पारित करने वाला देश का पहला राज्य कौन सा बन गया है?",
+    "options": [
+     "असम",
+     "बिहार",
+     "मध्य प्रदेश",
+     "मणिपुर"
+    ],
+    "explain": "बिहार अपने विधानमंडल के दोनों सदनों में 132वें संविधान संशोधन विधेयक का समर्थन करने वाला प्रस्ताव पारित करने वाला देश का पहला राज्य बन गया है।"
+   }
+  },
+  {
+   "id": "air-4621a61fd55d-q1",
+   "item": "air-4621a61fd55d",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where were the Commonwealth Wrestling Championships 2026 held, where India won all 30 senior gold medals?",
+    "options": [
+     "Polokwane, South Africa",
+     "Melbourne, Australia",
+     "Birmingham, United Kingdom",
+     "Nairobi, Kenya"
+    ],
+    "explain": "India won all 30 senior gold medals at the Commonwealth Wrestling Championships 2026 held in Polokwane, South Africa."
+   },
+   "evidence": "Indian wrestlers won all 30 senior gold medals in Greco-Roman and freestyle at the Commonwealth Wrestling Championships 2026 in Polokwane, South Africa.",
+   "hi": {
+    "q": "कॉमनवेल्थ कुश्ती चैंपियनशिप 2026 कहाँ आयोजित की गई थी, जहाँ भारत ने सभी 30 सीनियर स्वर्ण पदक जीते?",
+    "options": [
+     "पोलोकवेन, दक्षिण अफ्रीका",
+     "मेलबर्न, ऑस्ट्रेलिया",
+     "बर्मिंघम, यूनाइटेड किंगडम",
+     "नैरोबी, केन्या"
+    ],
+    "explain": "भारत ने दक्षिण अफ्रीका के पोलोकवेन में आयोजित कॉमनवेल्थ कुश्ती चैंपियनशिप 2026 में सभी 30 सीनियर स्वर्ण पदक जीते।"
+   }
+  },
+  {
+   "id": "air-516d717980ed-q1",
+   "item": "air-516d717980ed",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Where was the renewed India-Canada Ministerial Energy Dialogue originally launched?",
+    "options": [
+     "On the sidelines of India Energy Week 2026 in Goa",
+     "At the G20 Energy Transitions Summit in New Delhi",
+     "During the World Petroleum Congress in Calgary",
+     "At the COP28 Summit in Dubai"
+    ],
+    "explain": "The renewed Dialogue was launched on the sidelines of India Energy Week 2026 (IEW'26) during the participation of Canadian Minister Timothy Hodgson in Goa."
+   },
+   "evidence": "The renewed Dialogue was launched on the sidelines of India Energy Week 2026 ( IEW’26 ), during the participation of Mr Hodgson in IEW’26 in Goa."
+  },
+  {
+   "id": "air-246e23efb7f2-q1",
+   "item": "air-246e23efb7f2",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "At which event did Australia offer 97 mining projects in critical minerals to Indian companies?",
+    "options": [
+     "18th International Mining and Machinery Exhibition (IMME) in Kolkata",
+     "India International Trade Fair in New Delhi",
+     "Vibrant Gujarat Global Summit in Gandhinagar",
+     "Bengal Global Business Summit in Kolkata"
+    ],
+    "explain": "Australian Trade Commissioner Murray Spence announced the offer of 97 critical mineral mining projects on the sidelines of the 18th IMME in Kolkata."
+   },
+   "evidence": "Australian Trade and Investment Commissioner Murray Spence who is also the Consul Commercial stated this while speaking to media on the sidelines of the 18th International Mining and Machinery Exhibition (IMME) at Kolkata in West Bengal.",
+   "hi": {
+    "q": "ऑस्ट्रेलिया ने किस कार्यक्रम के दौरान भारतीय कंपनियों को 97 महत्वपूर्ण खनिज खनन परियोजनाओं की पेशकश की?",
+    "options": [
+     "कोलकाता में 18वीं अंतर्राष्ट्रीय खनन और मशीनरी प्रदर्शनी (IMME)",
+     "नई दिल्ली में भारत अंतर्राष्ट्रीय व्यापार मेला",
+     "गांधीनगर में वाइब्रेंट गुजरात ग्लोबल समिट",
+     "कोलकाता में बंगाल ग्लोबल बिजनेस समिट"
+    ],
+    "explain": "ऑस्ट्रियाई व्यापार आयुक्त मरे स्पेंस ने कोलकाता में 18वें IMME के अवसर पर भारतीय कंपनियों के लिए 97 महत्वपूर्ण खनिज परियोजनाओं की पेशकश की घोषणा की।"
+   }
+  },
+  {
+   "id": "air-7ff1b5f66285-q1",
+   "item": "air-7ff1b5f66285",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which narrow-gauge steam locomotive was reintroduced by the Darjeeling Himalayan Railway after a 30-year hiatus?",
+    "options": [
+     "B-799 (Kiren)",
+     "B-701 (Fairy Queen)",
+     "B-502 (Sherpa)",
+     "B-888 (Pawan)"
+    ],
+    "explain": "The Darjeeling Himalayan Railway reintroduced narrow-gauge steam locomotive B-799, named Kiren, after 30 years following restoration at the Tindharia workshop."
+   },
+   "evidence": "The Darjeeling Himalayan Railway’s narrow-gauge steam locomotive B-799, named Kiren, has been reintroduced after a gap of 30 years.",
+   "hi": {
+    "q": "30 वर्षों के अंतराल के बाद दार्जिलिंग हिमालयन रेलवे द्वारा किस नेरो-गेज स्टीम लोकोमोटिव को पुनः शुरू किया गया?",
+    "options": [
+     "B-799 (किरेन)",
+     "B-701 (फेयरी क्वीन)",
+     "B-502 (शेरपा)",
+     "B-888 (पवन)"
+    ],
+    "explain": "दार्जिलिंग हिमालयन रेलवे ने तिनधरिया वर्कशॉप में जीर्णोद्धार के बाद 30 साल बाद स्टीम लोकोमोटिव B-799 (किरेन) को फिर से चालू किया।"
+   }
+  },
+  {
+   "id": "air-3876ad5e4d82-q1",
+   "item": "air-3876ad5e4d82",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the Asian Rowing Championship held in December 2026?",
+    "options": [
+     "Army Rowing Node, Pimpri, Pune",
+     "Hussain Sagar Lake, Hyderabad",
+     "Bhopal Upper Lake, Bhopal",
+     "Water Sports Complex, Cuttack"
+    ],
+    "explain": "The Asian Rowing Championship was held from December 1 to 7 at the Army Rowing Node of the College of Military Engineering in Pimpri, Pune."
+   },
+   "evidence": "The championship was held from December 1 to 7 at the Army Rowing Node of the College of Military Engineering in Pimpri, Pune.",
+   "hi": {
+    "q": "दिसंबर 2026 में एशियाई रोइंग चैंपियनशिप का आयोजन कहाँ किया गया था?",
+    "options": [
+     "आर्मी रोइंग नोड, पिंपरी, पुणे",
+     "हुसैन सागर झील, हैदराबाद",
+     "भोपाल अपर लेक, भोपाल",
+     "वाटर स्पोर्ट्स कॉम्प्लेक्स, कटक"
+    ],
+    "explain": "एशियाई रोइंग चैंपियनशिप 1 से 7 दिसंबर तक पिंपरी, पुणे के कॉलेज ऑफ मिलिट्री इंजीनियरिंग स्थित आर्मी रोइंग नोड में आयोजित की गई थी।"
+   }
+  },
+  {
+   "id": "air-0b68f1397a17-q1",
+   "item": "air-0b68f1397a17",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "What is the primary mechanism encouraged by the Litigation Management Portal launched by Union Law Minister Arjun Ram Meghwal in December 2026?",
+    "options": [
+     "Alternative Dispute Resolution (ADR)",
+     "Fast-track Special Criminal Courts",
+     "Direct Judicial Review by Supreme Court",
+     "Tribunalization of Civil Suits"
+    ],
+    "explain": "The portal encourages Public Sector Undertakings and government departments to adopt Alternative Dispute Resolution (ADR) mechanisms like arbitration, mediation, and conciliation to resolve litigations."
+   },
+   "evidence": "In his address, the Minister highlighted that the government is encouraging Public Sector Undertakings and government departments to adopt Alternative Dispute Resolution ADR mechanisms, such as arbitration, mediation and conciliation, instead of engaging in prolonged legal battles.",
+   "hi": {
+    "q": "दिसंबर 2026 में केंद्रीय कानून मंत्री अर्जुन राम मेघवाल द्वारा शुरू किए गए 'मुकदमेबाजी प्रबंधन पोर्टल' द्वारा मुख्य रूप से किस तंत्र को प्रोत्साहित किया गया है?",
+    "options": [
+     "वैकल्पिक विवाद निवारण (ADR)",
+     "फास्ट-ट्रैक विशेष आपराधिक अदालतें",
+     "उच्चतम न्यायालय द्वारा प्रत्यक्ष न्यायिक समीक्षा",
+     "दीवानी मुकदमों का ट्रिब्यूनलीकरण"
+    ],
+    "explain": "यह पोर्टल मुकदमों को सुलझाने के लिए मध्यस्थता और सुलह जैसे वैकल्पिक विवाद निवारण (ADR) तंत्रों को अपनाने के लिए प्रोत्साहित करता है।"
+   }
+  },
+  {
+   "id": "un-c6643b4331c0-q1",
+   "item": "un-c6643b4331c0",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "At the 'Humanity in War' meeting in Jordan, UN Secretary-General António Guterres called for a legal treaty banning which of the following?",
+    "options": [
+     "Autonomous weapons acting without human control",
+     "Cyberwarfare in space exploration missions",
+     "Deep-sea naval blockades during peacetime",
+     "Use of satellite communication in war zones"
+    ],
+    "explain": "UN Secretary-General António Guterres called for the adoption of a legal treaty banning autonomous weapons from making decisions to kill without human control or accountability."
+   },
+   "evidence": "He also called for the adoption of a legal treaty banning autonomous weapons from making decisions to kill without human control or accountability.",
+   "hi": {
+    "q": "जॉर्डन में 'ह्यूमैनिटी इन वॉर' बैठक में, संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने निम्नलिखित में से किस पर प्रतिबंध लगाने वाली कानूनी संधि का आह्वान किया?",
+    "options": [
+     "मानवीय नियंत्रण के बिना कार्य करने वाले स्वायत्त हथियार",
+     "अंतरिक्ष अन्वेषण मिशनों में साइबर युद्ध",
+     "शांति काल के दौरान गहरे समुद्र में नौसैनिक नाकेबंदी",
+     "युद्ध क्षेत्रों में उपग्रह संचार का उपयोग"
+    ],
+    "explain": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने बिना मानवीय नियंत्रण या जवाबदेही के हत्या करने का निर्णय लेने वाले स्वायत्त हथियारों पर प्रतिबंध लगाने वाली कानूनी संधि अपनाने का आह्वान किया।"
+   }
+  },
+  {
+   "id": "un-79bcf77e08da-q1",
+   "item": "un-79bcf77e08da",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, which territory/country received the highest single funding requirement under the UN's $37 billion Global Humanitarian Overview appeal for 2027?",
+    "options": [
+     "Occupied Palestinian Territory",
+     "Sudan",
+     "Syria",
+     "Ukraine"
+    ],
+    "explain": "The Occupied Palestinian Territory received the largest funding appeal at $4.6 billion to assist three million people."
+   },
+   "evidence": "The largest appeal is for the Occupied Palestinian Territory (OPT), where $4.6 billion is required to assist some three million people.",
+   "hi": {
+    "q": "दिसंबर 2026 में, 2027 के लिए संयुक्त राष्ट्र की 37 अरब डॉलर की वैश्विक मानवीय अपील के तहत किस क्षेत्र/देश के लिए सबसे अधिक धन की आवश्यकता रखी गई?",
+    "options": [
+     "अधिकृत फिलिस्तीनी क्षेत्र",
+     "सूडान",
+     "सीरिया",
+     "यूक्रेन"
+    ],
+    "explain": "अधिकृत फिलिस्तीनी क्षेत्र के लिए सबसे बड़ी अपील $4.6 अरब की है, ताकि लगभग 30 लाख लोगों की सहायता की जा सके।"
+   }
+  },
+  {
+   "id": "wiki-6265a57b6235-q1",
+   "item": "wiki-6265a57b6235",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who was declared the winner of the presidential election in The Gambia in December 2026 to secure a third term?",
+    "options": [
+     "Adama Barrow",
+     "Ousainou Darboe",
+     "Yahya Jammeh",
+     "Macky Sall"
+    ],
+    "explain": "The electoral commission in The Gambia declared National People's Party leader Adama Barrow as the winner of a third term."
+   },
+   "evidence": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe .",
+   "hi": {
+    "q": "दिसंबर 2026 में द गाम्बिया में तीसरे कार्यकाल के लिए राष्ट्रपति चुनाव का विजेता किसे घोषित किया गया?",
+    "options": [
+     "अदामा बैरो",
+     "ओसैनौ डारबो",
+     "याह्या जाम्मे",
+     "मैकी साल"
+    ],
+    "explain": "द गाम्बिया के निर्वाचन आयोग ने नेशनल पीपुल्स पार्टी के नेता अदामा बैरो को तीसरे कार्यकाल के लिए विजेता घोषित किया।"
+   }
+  },
+  {
+   "id": "wiki-98934a43dbae-q1",
+   "item": "wiki-98934a43dbae",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In Formula One, who broke Lewis Hamilton's record by winning the Abu Dhabi Grand Prix at the Yas Marina Circuit for the sixth time in 2026?",
+    "options": [
+     "Max Verstappen",
+     "Charles Leclerc",
+     "Lando Norris",
+     "Carlos Sainz"
+    ],
+    "explain": "Red Bull Racing driver Max Verstappen won the Abu Dhabi GP for the sixth time, surpassing Lewis Hamilton's record of five wins."
+   },
+   "evidence": "In Formula One racing , Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton 's world record of five wins at the Yas Marina Circuit in Yas Island , Abu Dhabi , United Arab Emirates .",
+   "hi": {
+    "q": "फ़ॉर्मूला वन में, 2026 में यास मरीना सर्किट में छठी बार अबू धाबी ग्रैंड प्रिक्स जीतकर लुईस हैमिल्टन का रिकॉर्ड किसने तोड़ा?",
+    "options": [
+     "मैक्स वर्स्टैपेन",
+     "चार्ल्स लेक्लर",
+     "लैंडो नॉरिस",
+     "कार्लोस सैंज"
+    ],
+    "explain": "रेड बुल रेसिंग के ड्राइवर मैक्स वर्स्टैपेन ने छठी बार अबू धाबी जीपी जीतकर लुईस हैमिल्टन के पांच जीत के रिकॉर्ड को पीछे छोड़ दिया।"
+   }
+  },
+  {
+   "id": "wiki-44a3911f10d8-q1",
+   "item": "wiki-44a3911f10d8",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who won the 2026 Formula One World Drivers' Championship driving for Mercedes?",
+    "options": [
+     "Kimi Antonelli",
+     "Alberto Ascari",
+     "Charles Leclerc",
+     "Max Verstappen"
+    ],
+    "explain": "Kimi Antonelli won the 2026 Formula One World Drivers' Championship in his second season driving for Mercedes, becoming the first Italian to win it since 1953."
+   },
+   "evidence": "The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953.",
+   "hi": {
+    "q": "मर्सिडीज के लिए ड्राइविंग करते हुए 2026 फॉर्मूला वन वर्ल्ड ड्राइवर्स चैंपियनशिप किसने जीती?",
+    "options": [
+     "किमी एंटोनेली",
+     "अल्बर्टो अस्करी",
+     "चार्ल्स लेक्लर",
+     "मैक्स कार्यस्टैपेन"
+    ],
+    "explain": "किमी एंटोनेली ने मर्सिडीज के लिए खेलते हुए अपने दूसरे सत्र में 2026 फॉर्मूला वन वर्ल्ड ड्राइवर्स चैंपियनशिप जीती।"
+   }
+  },
+  {
+   "id": "wiki-44a3911f10d8-q2",
+   "item": "wiki-44a3911f10d8",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which team won the 2026 Formula One World Constructors' Championship?",
+    "options": [
+     "Mercedes",
+     "Ferrari",
+     "Red Bull Racing",
+     "McLaren"
+    ],
+    "explain": "Mercedes won the 2026 World Constructors' Championship, with Ferrari placing second and Red Bull Racing finishing third."
+   },
+   "evidence": "Mercedes also wins the World Constructors' Championship , with Ferrari placing second, and Red Bull Racing in third.",
+   "hi": {
+    "q": "किस टीम ने 2026 फॉर्मूला वन वर्ल्ड कंस्ट्रक्टर्स चैंपियनशिप जीती?",
+    "options": [
+     "मर्सिडीज",
+     "फेरारी",
+     "रेड बुल रेसिंग",
+     "मैकलारेन"
+    ],
+    "explain": "2026 में मर्सिडीज ने वर्ल्ड कंस्ट्रक्टर्स चैंपियनशिप जीती, जबकि फेरारी दूसरे और रेड बुल रेसिंग तीसरे स्थान पर रही।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-07T18:03:40+00:00"
+}
