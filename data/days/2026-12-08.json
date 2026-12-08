@@ -1,0 +1,414 @@
+{
+ "schema": 1,
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "air-40167002b9d1",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Semiconductors",
+    "Tokyo Electron",
+    "Ashwini Vaishnaw",
+    "Electronics"
+   ],
+   "image_query": "Semiconductor fabrication plant",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/tokyo-electron-keen-to-expand-its-role-in-indias-semiconductor-sector-says-it-minister-ashwini-vaishnaw/",
+    "published": "2026-12-08"
+   },
+   "en": {
+    "title": "Tokyo Electron Seeks Expanded Role in India's Semiconductor Sector",
+    "bullets": [
+     "Union IT Minister Ashwini Vaishnaw stated that Tokyo Electron is keen to participate in India's semiconductor sector.",
+     "The company recognizes India's long-term potential and is supporting the country's first semiconductor fab.",
+     "Minister Vaishnaw urged Tokyo Electron to consider a larger role in India's expanding tech ecosystem."
+    ],
+    "angle": "Relevant for GS Paper III (Economy and Technology) regarding industrial growth and domestic manufacturing capabilities in semiconductors.",
+    "facts": [
+     {
+      "k": "Minister",
+      "v": "Ashwini Vaishnaw"
+     },
+     {
+      "k": "Company Support",
+      "v": "Supporting India's first fab"
+     }
+    ],
+    "context": [
+     "India launched the India Semiconductor Mission (ISM) to build a robust semiconductor ecosystem.",
+     "The government offers financial incentives to attract global chipmakers and equipment suppliers."
+    ]
+   },
+   "hi": {
+    "title": "टोक्यो इलेक्ट्रॉन भारत के सेमीकंडक्टर क्षेत्र में अपनी भूमिका का विस्तार करने के लिए उत्सुक",
+    "bullets": [
+     "केंद्रीय आईटी मंत्री अश्विनी वैष्णव ने कहा कि टोक्यो इलेक्ट्रॉन भारत की सेमीकंडक्टर यात्रा में भाग लेने के लिए उत्सुक है।",
+     "कंपनी भारत की दीर्घकालिक क्षमता को समझती है और देश के पहले फैब का समर्थन कर रही है।",
+     "मंत्री वैष्णव ने टोक्यो इलेक्ट्रॉन से भारत में बड़ी भूमिका पर विचार करने का आग्रह किया।"
+    ],
+    "angle": "जीएस पेपर III (अर्थव्यवस्था और प्रौद्योगिकी) के तहत भारत में सेमीकंडक्टर विनिर्माण और औद्योगिक विकास के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मंत्री",
+      "v": "अश्विनी वैष्णव"
+     },
+     {
+      "k": "कंपनी का समर्थन",
+      "v": "भारत के पहले फैब का समर्थन"
+     }
+    ],
+    "context": [
+     "भारत ने सेमीकंडक्टर पारिस्थितिकी तंत्र के निर्माण के लिए इंडिया सेमीकंडक्टर मिशन (ISM) शुरू किया था।",
+     "सरकार वैश्विक चिप निर्माताओं और उपकरण आपूर्तिकर्ताओं को आकर्षित करने के लिए वित्तीय प्रोत्साहन प्रदान करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/500px-Aerial_photograph_of_Globalfoundries_Dresden.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+   }
+  },
+  {
+   "id": "un-d412e806f34c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "UN Security Council",
+    "Iran Nuclear Deal",
+    "JCPOA",
+    "IAEA"
+   ],
+   "image_query": "United Nations Security Council",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+    "published": "2026-12-07"
+   },
+   "en": {
+    "title": "UN Security Council Debates Report on Iran's Nuclear Programme",
+    "bullets": [
+     "The UN Security Council held a briefing on monitoring and verifying Iran's nuclear programme.",
+     "Ambassadors discussed the Secretary-General's report on Resolution 2231 linked to the 2015 JCPOA agreement.",
+     "The report covers June to December 2026 and summarizes recent IAEA verification activities in Iran."
+    ],
+    "angle": "Important for GS Paper II (International Relations) focusing on global security, UN resolutions, and nuclear non-proliferation treaties.",
+    "facts": [
+     {
+      "k": "Resolution",
+      "v": "Resolution 2231"
+     },
+     {
+      "k": "Monitoring Agency",
+      "v": "IAEA"
+     }
+    ],
+    "context": [
+     "The Joint Comprehensive Plan of Action (JCPOA) was established in 2015 between Iran and P5+1 powers.",
+     "UN Security Council Resolution 2231 endorsed the JCPOA to ensure peaceful nature of Iran's nuclear activities."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र सुरक्षा परिषद ने ईरान के परमाणु कार्यक्रम की रिपोर्ट पर चर्चा की",
+    "bullets": [
+     "संयुक्त राष्ट्र सुरक्षा परिषद ने ईरान के परमाणु कार्यक्रम की निगरानी और सत्यापन पर एक ब्रीफिंग आयोजित की।",
+     "राजदूतों ने 2015 के जेसीपीओए समझौते से संबंधित प्रस्ताव 2231 के कार्यान्वयन पर महासचिव की रिपोर्ट पर चर्चा की।",
+     "यह रिपोर्ट जून से दिसंबर 2026 की अवधि को कवर करती है और ईरान में आईएईए की सत्यापन गतिविधियों का सारांश देती है।"
+    ],
+    "angle": "जीएस पेपर II (अंतर्राष्ट्रीय संबंध) के तहत वैश्विक सुरक्षा, संयुक्त राष्ट्र प्रस्तावों और परमाणु अप्रसार समझौतों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "प्रस्ताव",
+      "v": "प्रस्ताव 2231"
+     },
+     {
+      "k": "निगरानी एजेंसी",
+      "v": "आई.ए.ई.ए. (IAEA)"
+     }
+    ],
+    "context": [
+     "संयुक्त व्यापक कार्य योजना (JCPOA) 2015 में ईरान और P5+1 देशों के बीच स्थापित की गई थी।",
+     "संयुक्त राष्ट्र सुरक्षा परिषद के प्रस्ताव 2231 ने ईरान की परमाणु गतिविधियों की शांतिपूर्ण प्रकृति सुनिश्चित करने के लिए जेसीपीओए का समर्थन किया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Negotiations_about_Iranian_Nuclear_Program_-_the_Ministers_of_Foreign_Affairs_and_Other_Officials_of_the_P5%2B1_and_Ministers_of_Foreign_Affairs_of_Iran_and_EU_in_Lausanne.jpg/500px-thumbnail.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Iran_nuclear_deal"
+   }
+  },
+  {
+   "id": "wiki-9594e76ecc4d",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Tokyo",
+    "Japan Meteorological Agency",
+    "Rainfall Record",
+    "Climate"
+   ],
+   "image_query": "Tokyo",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+    "published": "2026-12-08",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Central Tokyo Records Highest Annual Rainfall Since 1875",
+    "bullets": [
+     "The Japan Meteorological Agency reported that central Tokyo reached 2,230 mm of annual rainfall in 2026.",
+     "This marks Tokyo's highest annual rainfall since systematic record-keeping began in 1875.",
+     "The 2026 rainfall broke the long-standing previous annual record established in 1938."
+    ],
+    "angle": "Relevant for GS Paper I (Geography - Climate and Urban Weather Patterns) and GS Paper III (Environment).",
+    "facts": [
+     {
+      "k": "2026 Rainfall",
+      "v": "2,230 millimetres"
+     },
+     {
+      "k": "Previous Record Year",
+      "v": "1938"
+     }
+    ],
+    "context": [
+     "Systematic meteorological observations and rainfall measurements in central Tokyo began in 1875.",
+     "Extreme weather events and changing precipitation patterns have increasingly impacted global urban centers."
+    ]
+   },
+   "hi": {
+    "title": "मध्य टोक्यो में 1875 के बाद से सबसे अधिक वार्षिक वर्षा दर्ज की गई",
+    "bullets": [
+     "जापान मौसम विज्ञान एजेंसी के अनुसार, 2026 में मध्य टोक्यो में 2,230 मिलीमीटर वार्षिक वर्षा दर्ज की गई।",
+     "यह 1875 में व्यवस्थित माप शुरू होने के बाद से टोक्यो की अब तक की सबसे अधिक वार्षिक वर्षा है।",
+     "2026 में हुई वर्षा ने 1938 में बने पिछले सर्वकालिक रिकॉर्ड को तोड़ दिया।"
+    ],
+    "angle": "जीएस पेपर I (भूगोल - जलवायु और शहरी मौसम पैटर्न) तथा जीएस पेपर III (पर्यावरण) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "2026 की वर्षा",
+      "v": "2,230 मिलीमीटर"
+     },
+     {
+      "k": "पिछला रिकॉर्ड वर्ष",
+      "v": "1938"
+     }
+    ],
+    "context": [
+     "मध्य टोक्यो में व्यवस्थित मौसम विज्ञान अवलोकन और वर्षा का माप 1875 में शुरू हुआ था।",
+     "चरम मौसमी घटनाओं और वर्षा के बदलते पैटर्न ने वैश्विक शहरी केंद्रों को तेजी से प्रभावित किया है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/JMA_Toranomon_office_2020-11-24.jpg/500px-JMA_Toranomon_office_2020-11-24.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Japan_Meteorological_Agency"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-a0bc9f754583",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Marine Forest",
+    "Brazil",
+    "Current Biology",
+    "Ecosystem"
+   ],
+   "image_query": "Bahia",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+    "published": "2026-12-07",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Researchers Identify World's Largest Tropical Marine Forest in Brazil",
+    "bullets": [
+     "Brazilian researchers identified the world's largest tropical marine forest in a Current Biology study.",
+     "The underwater marine ecosystem spans at least 14,500 square kilometres (5,600 sq mi).",
+     "The forest is located off the coasts of Bahia and Espírito Santo in Brazil."
+    ],
+    "angle": "Relevant for GS Paper III (Environment, Ecology, and Marine Biodiversity).",
+    "facts": [
+     {
+      "k": "Covered Area",
+      "v": "At least 14,500 sq km"
+     },
+     {
+      "k": "Location",
+      "v": "Coasts of Bahia and Espírito Santo, Brazil"
+     }
+    ],
+    "context": [
+     "Marine forests are underwater ecosystems that play a critical role in ocean biodiversity.",
+     "Brazilian scientific teams conducted mapping studies off the eastern coast of Brazil to discover this ecosystem."
+    ]
+   },
+   "hi": {
+    "title": "शोधकर्ताओं ने ब्राजील में दुनिया के सबसे बड़े उष्णकटिबंधीय समुद्री वन की पहचान की",
+    "bullets": [
+     "ब्राजीलियाई शोधकर्ताओं ने 'करंट बायोलॉजी' में प्रकाशित एक अध्ययन में दुनिया के सबसे बड़े उष्णकटिबंधीय समुद्री वन की पहचान की है।",
+     "यह जलमग्न समुद्री पारिस्थितिकी तंत्र कम से कम 14,500 वर्ग किलोमीटर में फैला हुआ है।",
+     "यह वन ब्राजील में बाहिया और एस्पिरिटो सेंटो के तटों के पास स्थित है।"
+    ],
+    "angle": "यह प्रश्न सामान्य अध्ययन प्रश्नपत्र III (पर्यावरण, पारिस्थितिकी और समुद्री जैव विविधता) के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "क्षेत्रफल",
+      "v": "कम से कम 14,500 वर्ग किमी"
+     },
+     {
+      "k": "स्थान",
+      "v": "बाहिया और एस्पिरिटो सेंटो तट, ब्राजील"
+     }
+    ],
+    "context": [
+     "समुद्री वन जलमग्न पारिस्थितिकी तंत्र होते हैं जो समुद्री जैव विविधता के लिए अत्यंत महत्वपूर्ण हैं।",
+     "ब्राजील के वैज्ञानिकों ने ब्राजील के पूर्वी तट पर सर्वेक्षण के दौरान इस विशाल पारिस्थितिकी तंत्र की खोज की।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Acelerador_de_part%C3%ADculas_Sirius.webp/500px-Acelerador_de_part%C3%ADculas_Sirius.webp",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Science_and_technology_in_Brazil"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-40167002b9d1-q1",
+   "item": "air-40167002b9d1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which company is supporting India's first fab and expressing interest in expanding its role in India's semiconductor sector, as stated by IT Minister Ashwini Vaishnaw in December 2026?",
+    "options": [
+     "Tokyo Electron",
+     "TSMC",
+     "Intel",
+     "Samsung Electronics"
+    ],
+    "explain": "Electronics and IT Minister Ashwini Vaishnaw highlighted that Tokyo Electron is keen to participate in India's semiconductor journey and is supporting its first fab."
+   },
+   "evidence": "Electronics and Information Technology Minister Ashwini Vaishnaw said that Tokyo Electron is keen to participate in India’s semiconductor journey.",
+   "hi": {
+    "q": "दिसंबर 2026 में आईटी मंत्री अश्विनी वैष्णव के अनुसार, कौन सी कंपनी भारत के पहले फैब का समर्थन कर रही है और सेमीकंडक्टर क्षेत्र में अपनी भूमिका का विस्तार करने की इच्छुक है?",
+    "options": [
+     "टोक्यो इलेक्ट्रॉन",
+     "टीएसएमसी",
+     "इंटेल",
+     "सैमसंग इलेक्ट्रॉनिक्स"
+    ],
+    "explain": "इलेक्ट्रॉनिक्स और आईटी मंत्री अश्विनी वैष्णव ने कहा कि टोक्यो इलेक्ट्रॉन भारत की सेमीकंडक्टर यात्रा में भाग लेने के लिए उत्सुक है और भारत के पहले फैब का समर्थन कर रही है।"
+   }
+  },
+  {
+   "id": "un-d412e806f34c-q1",
+   "item": "un-d412e806f34c",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which UN Security Council resolution is associated with the implementation of the Joint Comprehensive Plan of Action (JCPOA) established in 2015 regarding Iran's nuclear programme?",
+    "options": [
+     "Resolution 2231",
+     "Resolution 1267",
+     "Resolution 1540",
+     "Resolution 242"
+    ],
+    "explain": "UN Security Council Resolution 2231 was adopted to endorse the Joint Comprehensive Plan of Action (JCPOA) established in 2015 regarding Iran's nuclear programme."
+   },
+   "evidence": "Ambassadors considered and debated the latest Secretary-General’s report on the implementation of resolution 2231 related to the Joint Comprehensive Plan of Action established in 2015.",
+   "hi": {
+    "q": "ईरान के परमाणु कार्यक्रम के संबंध में 2015 में स्थापित संयुक्त व्यापक कार्य योजना (JCPOA) के कार्यान्वयन से संयुक्त राष्ट्र सुरक्षा परिषद का कौन सा प्रस्ताव संबंधित है?",
+    "options": [
+     "प्रस्ताव 2231",
+     "प्रस्ताव 1267",
+     "प्रस्ताव 1540",
+     "प्रस्ताव 242"
+    ],
+    "explain": "संयुक्त राष्ट्र सुरक्षा परिषद का प्रस्ताव 2231 ईरान के परमाणु कार्यक्रम के 2015 के जेसीपीओए समझौते के कार्यान्वयन से संबंधित है।"
+   }
+  },
+  {
+   "id": "wiki-9594e76ecc4d-q1",
+   "item": "wiki-9594e76ecc4d",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to the Japan Meteorological Agency, how much annual rainfall did central Tokyo receive in 2026, setting a new record since measurements began in 1875?",
+    "options": [
+     "2,230 millimetres",
+     "1,850 millimetres",
+     "2,500 millimetres",
+     "1,938 millimetres"
+    ],
+    "explain": "Central Tokyo received 2,230 millimetres of rainfall in 2026, breaking its previous record set in 1938."
+   },
+   "evidence": "The Japan Meteorological Agency reports central Tokyo 's highest annual rainfall since measurements began in 1875, reaching 2,230 millimetres in 2026 and exceeding the previous record set in 1938.",
+   "hi": {
+    "q": "जापान मौसम विज्ञान एजेंसी के अनुसार, 2026 में मध्य टोक्यो में कितनी वार्षिक वर्षा हुई, जिससे 1875 के बाद से एक नया रिकॉर्ड बना?",
+    "options": [
+     "2,230 मिलीमीटर",
+     "1,850 मिलीमीटर",
+     "2,500 मिलीमीटर",
+     "1,938 मिलीमीटर"
+    ],
+    "explain": "2026 में मध्य टोक्यो में 2,230 मिलीमीटर वर्षा दर्ज की गई, जिसने 1938 में स्थापित पिछले रिकॉर्ड को तोड़ दिया।"
+   }
+  },
+  {
+   "id": "wiki-a0bc9f754583-q1",
+   "item": "wiki-a0bc9f754583",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, researchers published a study in Current Biology identifying the world's largest tropical marine forest off the coast of which country?",
+    "options": [
+     "Brazil",
+     "Australia",
+     "Indonesia",
+     "Mexico"
+    ],
+    "explain": "Brazilian researchers published a study in Current Biology identifying the world's largest tropical marine forest off the coasts of Bahia and Espírito Santo, Brazil."
+   },
+   "evidence": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo , Brazil .",
+   "hi": {
+    "q": "दिसंबर 2026 में, शोधकर्ताओं ने 'करंट बायोलॉजी' में किस देश के तट पर दुनिया के सबसे बड़े उष्णकटिबंधीय समुद्री वन की पहचान का अध्ययन प्रकाशित किया?",
+    "options": [
+     "ब्राजील",
+     "ऑस्ट्रेलिया",
+     "इंडोनेशिया",
+     "मेक्सिको"
+    ],
+    "explain": "ब्राजील के शोधकर्ताओं ने बाहिया और एस्पिरिटो सेंटो के तटों के पास दुनिया के सबसे बड़े उष्णकटिबंधीय समुद्री वन की खोज का अध्ययन प्रकाशित किया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-08T06:10:50+00:00"
+}
