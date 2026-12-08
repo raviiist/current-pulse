@@ -298,6 +298,379 @@
     "page": "https://en.wikipedia.org/wiki/Science_and_technology_in_Brazil"
    },
    "checks": []
+  },
+  {
+   "id": "rbi-7f4e45905230",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "RBI",
+    "Interest Rates",
+    "Loans",
+    "Regulated Entities"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+    "published": "2026-12-08"
+   },
+   "en": {
+    "title": "RBI Proposes Harmonised Framework for Interest Rate Disclosures on Loans",
+    "bullets": [
+     "The Reserve Bank of India issued draft Amendment Directions for disclosure of interest rates on loans by Regulated Entities.",
+     "The draft reviews existing instructions on interest rates for general and microfinance loans to create a harmonised regulatory framework.",
+     "Comments and feedback on the draft directions can be submitted by stakeholders until December 29, 2026."
+    ],
+    "angle": "Important for banking and economy segments of UPSC Civil Services and regulatory exams.",
+    "facts": [
+     {
+      "k": "Target Date",
+      "v": "December 29, 2026"
+     },
+     {
+      "k": "Issuing Body",
+      "v": "Reserve Bank of India"
+     }
+    ],
+    "context": [
+     "RBI regulates banks, NBFCs, and financial institutions in India through various master directions.",
+     "Earlier, separate instructions were issued for general bank loans and microfinance loans regarding interest rate disclosures.",
+     "The central bank periodically reviews regulatory guidelines to bring standardisation across all regulated entities."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने ऋणों पर ब्याज दरों के खुलासे के लिए मसौदा दिशा-निर्देश जारी किए",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने विनيமित संस्थाओं द्वारा ऋणों पर ब्याज दरों के खुलासे के लिए मसौदा संशोधन दिशा-निर्देश जारी किए हैं।",
+     "इस मसौदे का उद्देश्य एक सुसंगत विनियामक ढांचा तैयार करना है।",
+     "हितधारक 29 दिसंबर 2026 तक अपनी प्रतिक्रिया दे सकते हैं।"
+    ],
+    "angle": "यह यूपीएससी और बैंकिंग परीक्षाओं के अर्थव्यवस्था खंड के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "अंतिम तिथि",
+      "v": "29 दिसंबर 2026"
+     },
+     {
+      "k": "जारीकर्ता निकाय",
+      "v": "भारतीय रिजर्व बैंक"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-35a10093c068",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "NASA",
+    "Space Telescope",
+    "Astronomy",
+    "Exoplanets"
+   ],
+   "image_query": "Nancy Grace Roman Space Telescope",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/nasa-releases-first-images-of-distant-galaxies-captured-by-nancy-grace-roman-space-telescope/",
+    "published": "2026-12-08"
+   },
+   "en": {
+    "title": "NASA Releases First Images Captured by Nancy Grace Roman Space Telescope",
+    "bullets": [
+     "NASA released the first seven images from the Nancy Grace Roman Space Telescope, featuring the Milky Way and distant galaxies.",
+     "The telescope is expected to help scientists discover over one lakh additional exoplanets beyond our solar system.",
+     "It features an advanced coronagraph to block bright star light and observe faint objects like exoplanets."
+    ],
+    "angle": "Important for Science and Technology questions in competitive exams regarding space missions.",
+    "facts": [
+     {
+      "k": "Space Agency",
+      "v": "NASA"
+     },
+     {
+      "k": "Target Discovery",
+      "v": "Over 1 lakh exoplanets"
+     }
+    ],
+    "context": [
+     "NASA develops advanced space observatories to study the universe and search for habitable worlds.",
+     "Earlier missions like the Hubble Space Telescope have expanded humanity's understanding of deep space.",
+     "The search for exoplanets helps scientists look for potential signs of life beyond Earth."
+    ]
+   },
+   "hi": {
+    "title": "नासा ने नैंसी ग्रेस रोमन स्पेस टेलीस्कोप द्वारा कैप्चर की गई पहली तस्वीरें जारी कीं",
+    "bullets": [
+     "नासा ने नैंसी ग्रेस रोमन स्पेस टेलीस्कोप की पहली सात तस्वीरें जारी की हैं, जिनमें आकाशगंगा और दूर की आकाशगंगाएं शामिल हैं।",
+     "इस टेलीस्कोप से वैज्ञानिकों को एक लाख से अधिक नए एक्सोप्लैनेट खोजने में मदद मिलने की उम्मीद है।",
+     "इसमें तारों के तेज प्रकाश को रोकने के लिए एक उन्नत कोरोनाग्राफ है।"
+    ],
+    "angle": "यह प्रतियोगी परीक्षाओं के विज्ञान और प्रौद्योगिकी खंड के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "अंतरिक्ष एजेंसी",
+      "v": "नासा"
+     },
+     {
+      "k": "संभावित खोज",
+      "v": "एक लाख से अधिक एक्सोप्लैनेट"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ROMANNewModelV8RomanStill00049.png/500px-ROMANNewModelV8RomanStill00049.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+   }
+  },
+  {
+   "id": "wiki-8999892f73b5",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "Germany",
+    "Saxony-Anhalt",
+    "AfD",
+    "Politics"
+   ],
+   "image_query": "Saxony-Anhalt",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+    "published": "2026-12-08",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Ulrich Siegmund Elected Minister-President of Saxony-Anhalt",
+    "bullets": [
+     "Ulrich Siegmund of the Alternative for Germany (AfD) party has been elected as the Minister-President of Saxony-Anhalt.",
+     "He has made history by becoming the first AfD politician to lead any German state."
+    ],
+    "angle": "Important for international current affairs and global political developments in competitive exams.",
+    "facts": [
+     {
+      "k": "Leader Elected",
+      "v": "Ulrich Siegmund"
+     },
+     {
+      "k": "State/Region",
+      "v": "Saxony-Anhalt"
+     }
+    ],
+    "context": [
+     "Germany operates under a federal parliamentary system with states led by Minister-Presidents.",
+     "The Alternative for Germany (AfD) is a right-wing political party in Germany.",
+     "Prior to this, no politician from the AfD party had successfully led a German state government."
+    ]
+   },
+   "hi": {
+    "title": "उलरिख सीगमंड सेक्सनी-एनहाल्ट के मंत्री-अध्यक्ष चुने गए",
+    "bullets": [
+     "ऑल्टरनेटिव फॉर जर्मनी (AfD) के उलरिख सीगमंड को सेक्सनी-एनहाल्ट का मंत्री-अध्यक्ष चुना गया है।",
+     "वह किसी भी जर्मन राज्य का नेतृत्व करने वाले पहले AfD राजनेता बन गए हैं।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय समसामिकी और वैश्विक राजनीति से जुड़ी परीक्षाओं के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "चुने गए नेता",
+      "v": "उलरिख सीगमंड"
+     },
+     {
+      "k": "क्षेत्र",
+      "v": "सेक्सनी-एनहाल्ट"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%282026%29_AfD_Ulrich_Siegmund_160831044.jpg/500px-%282026%29_AfD_Ulrich_Siegmund_160831044.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+   }
+  },
+  {
+   "id": "air-5500d0294ce6",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Semiconductor",
+    "Gujarat",
+    "Tata Fab",
+    "Electronics"
+   ],
+   "image_query": "Dholera",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/htl-co-japan-to-set-up-facility-in-gujarat-to-support-tata-semiconductor-fab-says-union-minister-ashwini-vaishnaw/",
+    "published": "2026-12-08"
+   },
+   "en": {
+    "title": "HTL Co. Japan to Set Up Facility in Dholera, Gujarat for Tata Fab Support",
+    "bullets": [
+     "Union Minister Ashwini Vaishnaw announced that HTL Co. Japan will set up a facility in Dholera, Gujarat.",
+     "The new facility will provide support to the Tata semiconductor fab project.",
+     "The Minister urged the company to consider manufacturing critical equipment and training Indian engineers."
+    ],
+    "angle": "Important for current affairs related to 'Make in India', industrial development, and technology investments.",
+    "facts": [
+     {
+      "k": "Company",
+      "v": "HTL Co. Japan"
+     },
+     {
+      "k": "Location",
+      "v": "Dholera, Gujarat"
+     }
+    ],
+    "context": [
+     "India has been actively promoting semiconductor manufacturing through government incentives and policy support.",
+     "Tata group has been establishing semiconductor fabrication capabilities in India.",
+     "Partnering with international firms helps bring cutting-edge manufacturing technology and technical expertise to India."
+    ]
+   },
+   "hi": {
+    "title": "HTL कंपनी जापान टाटा सेमीकंडक्टर फैब के लिए गुजरात के धोलेरा में सुविधा स्थापित करेगी",
+    "bullets": [
+     "केंद्रीय मंत्री अश्विनी वैष्णव ने बताया कि जापान की HTL कंपनी गुजरात के धोलेरा में टाटा फैब का समर्थन करने के लिए एक सुविधा स्थापित करेगी।",
+     "मंत्री ने कंपनी से भारत में महत्वपूर्ण उपकरणों के निर्माण पर विचार करने का आग्रह किया।",
+     "उन्होंने इंजीनियरों के प्रशिक्षण के लिए भी सहयोग मांगा।"
+    ],
+    "angle": "यह औद्योगिक विकास, 'मेक इन इंडिया' और प्रौद्योगिकी निवेश से जुड़े करेंट अफेयर्स के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "कंपनी",
+      "v": "HTL कंपनी जापान"
+     },
+     {
+      "k": "स्थान",
+      "v": "धोलेरा, गुजरात"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Dholera_International_Airport_Phase_1_Work-in-Progress.jpg/500px-Dholera_International_Airport_Phase_1_Work-in-Progress.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Dholera_International_Airport"
+   }
+  },
+  {
+   "id": "air-2f2e7e03dda7",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "Akashvani",
+    "Kavi Sammelan",
+    "Keralam",
+    "Thiruvananthapuram"
+   ],
+   "image_query": "Kanakakkunnu Palace",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/keralam-to-host-akashvanis-71st-sarvabhasha-kavi-sammelan-for-the-first-time/",
+    "published": "2026-12-08"
+   },
+   "en": {
+    "title": "Keralam to host Akashvani's 71st Sarvabhasha Kavi Sammelan for the first time",
+    "bullets": [
+     "Keralam is hosting Akashvani's Sarvabhasha Kavi Sammelan for the first time at Kanakakkunnu Palace in Thiruvananthapuram.",
+     "The 71st edition features poets reciting 23 poems in the 22 languages listed in the Eighth Schedule of the Constitution.",
+     "Poems will be presented along with Malayalam and Hindi translations during the event.",
+     "Recordings of the Sammelan will be broadcast on Republic Day eve across the National Network and regional stations."
+    ],
+    "angle": "This cultural event relates to Indian languages under the Eighth Schedule and public broadcasting, important for General Studies and current affairs.",
+    "facts": [
+     {
+      "k": "Edition",
+      "v": "71st edition"
+     },
+     {
+      "k": "Venue",
+      "v": "Kanakakkunnu Palace, Thiruvananthapuram"
+     },
+     {
+      "k": "Languages",
+      "v": "22 languages in Eighth Schedule"
+     }
+    ],
+    "context": [
+     "Akashvani regularly organizes the Sarvabhasha Kavi Sammelan to bring together poets from different linguistic backgrounds across India.",
+     "The event showcases poetry from all 22 constitutionally recognized languages under the Eighth Schedule of the Indian Constitution.",
+     "Tradition involves broadcasting the recorded poetry sessions nationwide on the eve of Republic Day."
+    ]
+   },
+   "hi": {
+    "title": "केरल पहली बार आकाशवाणी के 71वें सर्वभाषा कवि सम्मेलन की करेगा मेजबानी",
+    "bullets": [
+     "केरल अपने इतिहास में पहली बार तिरुवनंतपुरम के कनकक्कुन्नू पैलेस में आकाशवाणी के सर्वभाषा कवि सम्मेलन की मेजबानी कर रहा है।",
+     "71वें संस्करण में संविधान की आठवीं अनुसूची की 22 भाषाओं के कवि 23 कविताएँ प्रस्तुत करेंगे।",
+     "कार्यक्रम के दौरान कविताओं का मलयालम और हिंदी अनुवाद भी प्रस्तुत किया जाएगा।",
+     "इस सम्मेलन की रिकॉर्डिंग गणतंत्र दिवस की पूर्व संध्या पर आकाशवाणी के राष्ट्रीय नेटवर्क और क्षेत्रीय स्टेशनों पर प्रसारित की जाएगी।"
+    ],
+    "angle": "यह सांस्कृतिक कार्यक्रम संविधान की आठवीं अनुसूची और भारतीय भाषाओं से संबंधित है, जो सिविल सेवा परीक्षा के कला और संस्कृति खंड के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "संस्करण",
+      "v": "71वां संस्करण"
+     },
+     {
+      "k": "स्थान",
+      "v": "कनकक्कुन्नू पैलेस, तिरुवनंतपुरम"
+     },
+     {
+      "k": "भाषाएं",
+      "v": "आठवीं अनुसूची की 22 भाषाएं"
+     }
+    ],
+    "context": [
+     "आकाशवाणी द्वारा देश भर के विभिन्न भाषाई पृष्ठभूमियों के कवियों को एक मंच पर लाने के लिए सर्वभाषा कवि सम्मेलन का आयोजन किया जाता है।",
+     "इस आयोजन में भारतीय संविधान की आठवीं अनुसूची में मान्यता प्राप्त सभी 22 भाषाओं की कविताएं प्रदर्शित की जाती हैं।",
+     "इस परंपरा के तहत रिकॉर्ड किए गए सत्रों का प्रसारण गणतंत्र दिवस की पूर्व संध्या पर पूरे देश में किया जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kanakakkunnu-palace-trivandrum.jpg/500px-Kanakakkunnu-palace-trivandrum.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kanakakkunnu_Palace"
+   }
   }
  ],
  "questions": [
@@ -408,7 +781,142 @@
     ],
     "explain": "ब्राजील के शोधकर्ताओं ने बाहिया और एस्पिरिटो सेंटो के तटों के पास दुनिया के सबसे बड़े उष्णकटिबंधीय समुद्री वन की खोज का अध्ययन प्रकाशित किया।"
    }
+  },
+  {
+   "id": "rbi-7f4e45905230-q1",
+   "item": "rbi-7f4e45905230",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the deadline for submitting feedback on the RBI's draft Amendment Directions on disclosure of interest rates issued in December 2026?",
+    "options": [
+     "December 15, 2026",
+     "December 29, 2026",
+     "January 15, 2027",
+     "January 31, 2027"
+    ],
+    "explain": "The document states that comments or feedback may be submitted on or before December 29, 2026."
+   },
+   "evidence": "The comments / feedback on the draft Amendment Directions may be submitted by the regulated entities and members of public / other stakeholders on or before December 29, 2026 through the following channels:",
+   "hi": {
+    "q": "दिसंबर 2026 में जारी ब्याज दरों के खुलासे पर RBI के मसौदे पर प्रतिक्रिया भेजने की अंतिम तिथि क्या है?",
+    "options": [
+     "15 दिसंबर 2026",
+     "29 दिसंबर 2026",
+     "15 जनवरी 2027",
+     "31 जनवरी 2027"
+    ],
+    "explain": "दस्तावेज़ के अनुसार प्रतिक्रिया 29 दिसंबर 2026 या उससे पहले जमा की जा सकती है।"
+   }
+  },
+  {
+   "id": "air-35a10093c068-q1",
+   "item": "air-35a10093c068",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many additional exoplanets is the Nancy Grace Roman Space Telescope expected to help scientists discover?",
+    "options": [
+     "More than 10,000",
+     "More than 50,000",
+     "More than one lakh",
+     "More than ten lakh"
+    ],
+    "explain": "The document states that the telescope is expected to help scientists discover more than one lakh additional exoplanets."
+   },
+   "evidence": "It is expected to help scientists discover more than one lakh additional exoplanets.",
+   "hi": {
+    "q": "नैंसी ग्रेस रोमन स्पेस टेलीस्कोप से वैज्ञानिकों को कितने अतिरिक्त एक्सोप्लैनेट खोजने की उम्मीद है?",
+    "options": [
+     "10,000 से अधिक",
+     "50,000 से अधिक",
+     "एक लाख से अधिक",
+     "दस लाख से अधिक"
+    ],
+    "explain": "दस्तावेज़ के अनुसार इस टेलीस्कोप से एक लाख से अधिक अतिरिक्त एक्सोप्लैनेट खोजने की उम्मीद है।"
+   }
+  },
+  {
+   "id": "wiki-8999892f73b5-q1",
+   "item": "wiki-8999892f73b5",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Ulrich Siegmund, who was elected Minister-President of Saxony-Anhalt, belongs to which political party?",
+    "options": [
+     "Social Democratic Party",
+     "Alternative for Germany",
+     "Christian Democratic Union",
+     "Free Democratic Party"
+    ],
+    "explain": "The document notes that Ulrich Siegmund belongs to Alternative for Germany."
+   },
+   "evidence": "Ulrich Siegmund of Alternative for Germany is elected Minister-President of Saxony-Anhalt .",
+   "hi": {
+    "q": "सेक्सनी-एनहाल्ट के मंत्री-अध्यक्ष चुने गए उलरिख सीगमंड किस राजनीतिक दल से संबंधित हैं?",
+    "options": [
+     "सोशल डेमोक्रेटिक पार्टी",
+     "ऑल्टरनेटिव फॉर जर्मनी",
+     "क्रिश्चियन डेमोक्रेटिक यूनियन",
+     "फ्री डेमोक्रेटिक पार्टी"
+    ],
+    "explain": "दस्तावेज़ के अनुसार उलरिख सीगमंड ऑल्टरनेटिव फॉर जर्मनी (AfD) से संबंधित हैं।"
+   }
+  },
+  {
+   "id": "air-5500d0294ce6-q1",
+   "item": "air-5500d0294ce6",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which place in Gujarat is HTL Co. Japan setting up a facility to support the Tata semiconductor fab?",
+    "options": [
+     "Ahmedabad",
+     "Surat",
+     "Dholera",
+     "Gandhinagar"
+    ],
+    "explain": "The document specifies that the facility is being set up in Dholera, Gujarat."
+   },
+   "evidence": "Electronics and Information Technology Minister Ashwini Vaishnaw has informed that HTL Co. Japan will be setting up a facility to support Tata Fab in Dholera, Gujarat.",
+   "hi": {
+    "q": "टाटा सेमीकंडक्टर फैब का समर्थन करने के लिए जापान की HTL कंपनी गुजरात के किस स्थान पर अपनी इकाई स्थापित कर रही है?",
+    "options": [
+     "अहमदाबाद",
+     "सूरत",
+     "धोलेरा",
+     "गांधीनगर"
+    ],
+    "explain": "दस्तावेज़ के अनुसार यह सुविधा गुजरात के धोलेरा में स्थापित की जा रही है।"
+   }
+  },
+  {
+   "id": "air-2f2e7e03dda7-q1",
+   "item": "air-2f2e7e03dda7",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "At which venue is the 71st Akashvani Sarvabhasha Kavi Sammelan scheduled to be held?",
+    "options": [
+     "Kanakakkunnu Palace",
+     "Kovalam Palace",
+     "Bolgatty Palace",
+     "Napier Museum"
+    ],
+    "explain": "The document states that the 71st edition is scheduled at Kanakakkunnu Palace in Thiruvananthapuram."
+   },
+   "evidence": "Keralam is set to host Akashvani’s Sarvabhasha Kavi Sammelan for the first time in its history, with the 71st edition scheduled at Kanakakkunnu Palace in Thiruvananthapuram tomorrow at 1 PM.",
+   "hi": {
+    "q": "71वें आकाशवाणी सर्वभाषा कवि सम्मेलन का आयोजन किस स्थान पर निर्धारित है?",
+    "options": [
+     "कनकक्कुन्नू पैलेस",
+     "कोवलम पैलेस",
+     "बोलगट्टी पैलेस",
+     "नेपियर संग्रहालय"
+    ],
+    "explain": "दस्तावेज़ के अनुसार, 71वें संस्करण का आयोजन तिरुवनंतपुरम के कनकक्कुन्नू पैलेस में निर्धारित है।"
+   }
   }
  ],
- "generated_at": "2026-12-08T06:10:50+00:00"
+ "generated_at": "2026-12-08T17:45:47+00:00"
 }
