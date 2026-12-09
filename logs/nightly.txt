@@ -1,5 +1,9 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/48222776235
-time: Wed Dec  9 03:41:41 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/48364626335
+time: Wed Dec  9 17:46:59 UTC 2026
 status: unknown
-runner: GitHub Actions 1000002095 (github-hosted)
-Already ran 9.9 h ago - skipping this late scheduled run.
+runner: oracle-india-cp (self-hosted)
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (22 nights in a row)
+collected 183, new 113, noise 9
+triage picks: ['air-6ed44e02478f', 'air-f5ccec3a7905', 'air-6ed031437458', 'air-1c66a8c1455e', 'air-d92021953448', 'air-d49447a531fd', 'air-1aae539b0efe', 'rbi-83beff22f7bc', 'air-385fccb237aa', 'air-e307b8e3a967', 'air-1a63a65e2d23', 'air-c649a1fc0ff4', 'air-33f63b25229d', 'air-42cc4769df89', 'air-5b297208f700', 'air-ad600b1af0bd', 'air-dd609574a975', 'air-94da754c8e71', 'un-0a4a9d47d802', 'wiki-33bda64b6392']
+{'day': '2026-12-09', 'collected': 183, 'new': 113, 'noise': 9, 'picked': 20, 'written': 6, 'published_items': 4, 'published_questions': 3, 'held_for_review': 2, 'dropped': 0, 'questions_dropped': 1, 'duplicates': 0, 'ai_calls': 9, 'sources_failed': ['pib'], 'notes': ['air-6ed44e02478f: text too short', 'air-6ed031437458: text too short', 'air-1c66a8c1455e: text too short', 'air-d92021953448: text too short', 'air-d49447a531fd: text too short', 'air-1aae539b0efe: text too short', 'air-385fccb237aa: text too short', 'air-e307b8e3a967: text too short', 'air-1a63a65e2d23: text too short', 'air-c649a1fc0ff4: text too short', 'air-33f63b25229d: text too short', 'air-42cc4769df89: text too short', 'air-5b297208f700: text too short', 'air-dd609574a975: text too short']}
+AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 2, 'gemini-3.5-flash': 5}
