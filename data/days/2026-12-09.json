@@ -1,0 +1,400 @@
+{
+ "schema": 1,
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "air-ad600b1af0bd",
+   "category": "defence",
+   "exams": [
+    "defence",
+    "upsc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "India Oman Relations",
+    "Indian Coast Guard",
+    "Arabian Sea Security",
+    "High Level Meeting"
+   ],
+   "image_query": "Indian Coast Guard",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-and-oman-hold-7th-coast-guard-high-level-meeting-in-new-delhi-to-strengthen-maritime-cooperation/",
+    "published": "2026-12-09"
+   },
+   "en": {
+    "title": "India and Oman Hold 7th Coast Guard High-Level Meeting in New Delhi",
+    "bullets": [
+     "India and Oman conducted the 7th ICG-Royal Oman Police Coast Guard High-Level Meeting in New Delhi.",
+     "Discussions focused on Search and Rescue, maritime law enforcement, and Arabian Sea safety.",
+     "Both sides highlighted the need to strengthen operational interoperability.",
+     "The meeting underscored joint resolve to deepen bilateral maritime security cooperation."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (Bilateral Relations) and GS Paper III (Security Challenges in Maritime Domain).",
+    "facts": [
+     {
+      "k": "Meeting Edition",
+      "v": "7th High-Level Meeting"
+     },
+     {
+      "k": "Oman Partner Agency",
+      "v": "Royal Oman Police Coast Guard"
+     },
+     {
+      "k": "Key Region Focus",
+      "v": "Arabian Sea"
+     }
+    ],
+    "context": [
+     "India and Oman share strategic maritime boundaries in the Western Indian Ocean and Arabian Sea.",
+     "The Indian Coast Guard conducts periodic bilateral meetings with regional maritime security partners to address common threats like smuggling and maritime search-and-rescue operations."
+    ]
+   },
+   "hi": {
+    "title": "भारत और ओमान ने नई दिल्ली में 7वीं तटरक्षक उच्च स्तरीय बैठक आयोजित की",
+    "bullets": [
+     "भारत और ओमान ने नई दिल्ली स्थित तटरक्षक मुख्यालय में 7वीं आईसीजी-रॉयल ओमान पुलिस तटरक्षक बैठक आयोजित की।",
+     "चर्चा में खोज एवं बचाव, समुद्री कानून प्रवर्तन और अरब सागर की सुरक्षा पर जोर दिया गया।",
+     "दोनों पक्षों ने परिचालन अंतर-संचालनीयता को मजबूत करने की आवश्यकता पर बल दिया।",
+     "बैठक ने द्विपक्षीय समुद्री सुरक्षा सहयोग को गहरा करने के साझा संकल्प को रेखांकित किया।"
+    ],
+    "angle": "यह घटनाक्रम यूपीएससी सामान्य अध्ययन पत्र II (द्विपक्षीय संबंध) और पत्र III (समुद्री सुरक्षा) के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "बैठक का संस्करण",
+      "v": "7वीं उच्च स्तरीय बैठक"
+     },
+     {
+      "k": "ओमान की संस्था",
+      "v": "रॉयल ओमान पुलिस तटरक्षक"
+     },
+     {
+      "k": "केंद्रित समुद्री क्षेत्र",
+      "v": "अरब सागर"
+     }
+    ],
+    "context": [
+     "भारत और ओमान पश्चिमी हिंद महासागर और अरब सागर क्षेत्र में महत्वपूर्ण रणनीतिक समुद्री साझेदार हैं।",
+     "भारतीय तटरक्षक बल समुद्री सुरक्षा और खोज एवं बचाव कार्यों को सुदृढ़ करने के लिए नियमित द्विपक्षीय वार्ता आयोजित करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bertholf_and_Plane_%282259190479%29.jpg/500px-Bertholf_and_Plane_%282259190479%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Coast_guard"
+   }
+  },
+  {
+   "id": "air-94da754c8e71",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways",
+    "state_psc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Gyaneshwari Yadav",
+    "Weightlifting",
+    "National Record",
+    "LA 2028 Qualifiers"
+   ],
+   "image_query": "Weightlifting",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/gyaneshwari-yadav-sets-three-national-records-in-womens-53kg-weightlifting-category-at-olympic-qualifier-in-doha/",
+    "published": "2026-12-09"
+   },
+   "en": {
+    "title": "Gyaneshwari Yadav Sets 3 National Records at Weightlifting Olympic Qualifier in Doha",
+    "bullets": [
+     "Weightlifter Gyaneshwari Yadav set three national records in the women's 53kg category in Doha.",
+     "She topped Group B at the IWF Qualifier 1 for the 2028 Los Angeles Olympics.",
+     "The 23-year-old Chhattisgarh athlete lifted a total of 203 kg (91 kg snatch, 112 kg clean & jerk).",
+     "She improved her previous total personal best of 199 kg set at the Glasgow Commonwealth Games."
+    ],
+    "angle": "Relevant for general awareness sections on sports achievements and national award candidates in competitive exams.",
+    "facts": [
+     {
+      "k": "Total Lifted Weight",
+      "v": "203 kg"
+     },
+     {
+      "k": "Snatch Record",
+      "v": "91 kg"
+     },
+     {
+      "k": "Clean & Jerk Record",
+      "v": "112 kg"
+     }
+    ],
+    "context": [
+     "Gyaneshwari Yadav is an Indian weightlifter from Chhattisgarh who previously won silver at the Asian Championships and Glasgow Commonwealth Games.",
+     "The IWF Qualifier event in Doha is part of the qualification process for the 2028 Los Angeles Olympic Games."
+    ]
+   },
+   "hi": {
+    "title": "ज्ञानेश्वरी यादव ने दोहा में भारोत्तोलन ओलंपिक क्वालीफायर में तीन राष्ट्रीय रिकॉर्ड बनाए",
+    "bullets": [
+     "भारोत्तोलक ज्ञानेश्वरी यादव ने दोहा में महिलाओं के 53 किग्रा वर्ग में तीन नए राष्ट्रीय रिकॉर्ड बनाए।",
+     "उन्होंने 2028 लॉस एंजिल्स ओलंपिक के लिए IWF क्वालीफायर 1 में ग्रुप बी में पहला स्थान हासिल किया।",
+     "छत्तीसगढ़ की 23 वर्षीय एथलीट ने कुल 203 किग्रा (स्नैच 91 किग्रा, क्लीन एंड जर्क 112 किग्रा) वजन उठाया।",
+     "उन्होंने ग्लासगो राष्ट्रमंडल खेलों में बनाए गए अपने पिछले 199 किग्रा के व्यक्तिगत सर्वश्रेष्ठ रिकॉर्ड में सुधार किया।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं के खेलकूद और प्रमुख उपलब्धियों से संबंधित प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "कुल उठाया गया भार",
+      "v": "203 किग्रा"
+     },
+     {
+      "k": "स्नैच रिकॉर्ड",
+      "v": "91 किग्रा"
+     },
+     {
+      "k": "क्लीन एंड जर्क रिकॉर्ड",
+      "v": "112 किग्रा"
+     }
+    ],
+    "context": [
+     "ज्ञानेश्वरी यादव छत्तीसगढ़ की भारतीय भारोत्तोलक हैं, जिन्होंने इससे पहले एशियाई चैम्पियनशिप और ग्लासगो राष्ट्रमंडल खेलों में रजत पदक जीता था।",
+     "दोहा में आयोजित IWF क्वालीफायर 2028 लॉस एंजिल्स ओलंपिक खेलों की क्वालीफिकेशन प्रक्रिया का हिस्सा है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: correct option 'Mirabai Chanu' not supported by the source text"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TwoDumbbells.JPG/500px-TwoDumbbells.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Weightlifting"
+   }
+  },
+  {
+   "id": "un-0a4a9d47d802",
+   "category": "reports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "World Malaria Report",
+    "WHO",
+    "Malaria",
+    "Public Health",
+    "Anopheles Stephensi"
+   ],
+   "image_query": "World Health Organization",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+    "published": "2026-12-09"
+   },
+   "en": {
+    "title": "WHO Releases World Malaria Report Highlighting Progress and Challenges",
+    "bullets": [
+     "Global efforts have saved 15 million lives and prevented 2.5 billion malaria cases since 2000.",
+     "In the latest year, an estimated 287 million cases and 634,000 deaths occurred worldwide.",
+     "The 2025 global milestones under WHO's 2016–2030 strategy were missed, reaching 64.2 cases per 1,000 people at risk.",
+     "Only $3.55 billion was available for malaria control in 2025, representing 38% of the required funding."
+    ],
+    "angle": "Relevant for GS Paper II (Public Health and International Organisations) and GS Paper III (Science & Technology).",
+    "facts": [
+     {
+      "k": "Lives saved since 2000",
+      "v": "15 million"
+     },
+     {
+      "k": "2025 Malaria Funding",
+      "v": "$3.55 billion (38% of required)"
+     },
+     {
+      "k": "Invasive Vector in Africa",
+      "v": "Anopheles stephensi (detected in 9 countries)"
+     }
+    ],
+    "context": [
+     "WHO launched the Global Technical Strategy for Malaria 2016–2030 to guide global malaria reduction goals.",
+     "Malaria endemic countries decreased from 108 in the year 2000 to 80 in recent years.",
+     "Emergence of insecticide resistance and invasive species like Anopheles stephensi has threatened control efforts.",
+     "Malaria vaccines have been introduced and rolled out across 25 countries to strengthen prevention."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/500px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/World_Health_Organization"
+   }
+  },
+  {
+   "id": "wiki-33bda64b6392",
+   "category": "appointments",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "Switzerland",
+    "Federal Council",
+    "Marco Chiesa",
+    "Guy Parmelin"
+   ],
+   "image_query": "Federal Palace of Switzerland",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+    "published": "2026-12-09",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Switzerland's Federal Assembly Elects Marco Chiesa to the Federal Council",
+    "bullets": [
+     "The United Federal Assembly of Switzerland has elected Marco Chiesa as a Federal Councillor.",
+     "Marco Chiesa is a member of the Council of States (CoS).",
+     "He replaces outgoing president Guy Parmelin on the Federal Council.",
+     "Guy Parmelin is retiring from his seat at the end of the year."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations and Political Institutions of Foreign Nations).",
+    "facts": [
+     {
+      "k": "Newly Elected Federal Councillor",
+      "v": "Marco Chiesa"
+     },
+     {
+      "k": "Retiring Councillor",
+      "v": "Guy Parmelin"
+     }
+    ],
+    "context": [
+     "The Federal Council functions as the collective head of state and government of Switzerland.",
+     "Guy Parmelin announced his retirement from his seat on the Federal Council at the end of the year.",
+     "Members of the Federal Council are elected by Switzerland's United Federal Assembly."
+    ]
+   },
+   "hi": {
+    "title": "स्विट्जरलैंड की संसद ने मार्को चीसा को फेडरल काउंसलर चुना",
+    "bullets": [
+     "स्विट्जरलैंड की यूनाइटेड फेडरल असेंबली ने मार्को चीसा को नया फेडरल काउंसलर चुना है।",
+     "मार्को चीसा काउंसिल ऑफ स्टेट्स (CoS) के सदस्य हैं।",
+     "वह फेडरल काउंसिल में निवर्तमान राष्ट्रपति गाइ पार्मेलिन का स्थान लेंगे।",
+     "गाइ पार्मेलिन वर्ष के अंत में अपने पद से सेवानिवृत्त हो रहे हैं।"
+    ],
+    "angle": "यह विषय मुख्य परीक्षा के जीएस पेपर II (अंतरराष्ट्रीय संबंध एवं विदेशी राजनीतिक संस्थान) के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "नवनिर्वाचित फेडरल काउंसलर",
+      "v": "मार्को चीसा"
+     },
+     {
+      "k": "सेवानिवृत्त हो रहे काउंसलर",
+      "v": "गाइ पार्मेलिन"
+     }
+    ],
+    "context": [
+     "फेडरल काउंसिल स्विट्जरलैंड की सामूहिक सरकार और राज्य प्रमुख के रूप में कार्य करती है।",
+     "गाइ पार्मेलिन ने वर्ष के अंत में फेडरल काउंसिल से सेवानिवृत्त होने की घोषणा की थी।",
+     "फेडरल काउंसिल के सदस्यों का चुनाव स्विट्जरलैंड की यूनाइटेड फेडरल असेंबली करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeshaus_1128.jpg/500px-Bundeshaus_1128.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Federal_Palace_of_Switzerland"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-ad600b1af0bd-q1",
+   "item": "air-ad600b1af0bd",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the 7th India Coast Guard-Royal Oman Police Coast Guard High-Level Meeting held?",
+    "options": [
+     "Muscat",
+     "New Delhi",
+     "Mumbai",
+     "Kochi"
+    ],
+    "explain": "The 7th India Coast Guard-Royal Oman Police Coast Guard High-Level Meeting was held at the Coast Guard Headquarters in New Delhi."
+   },
+   "evidence": "India and Oman conducted the 7th India Coast Guard-Royal Oman Police Coast Guard (ICG-ROPCG) High-Level Meeting (HLM) at Coast Guard Headquarters in New Delhi.",
+   "hi": {
+    "q": "7वीं भारत तटरक्षक-रॉयल ओमान पुलिस तटरक्षक उच्च स्तरीय बैठक कहाँ आयोजित की गई?",
+    "options": [
+     "मस्कट",
+     "नई दिल्ली",
+     "मुंबई",
+     "कोच्चि"
+    ],
+    "explain": "7वीं भारत तटरक्षक-रॉयल ओमान पुलिस तटरक्षक उच्च स्तरीय बैठक नई दिल्ली स्थित तटरक्षक मुख्यालय में आयोजित की गई थी।"
+   }
+  },
+  {
+   "id": "un-0a4a9d47d802-q1",
+   "item": "un-0a4a9d47d802",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to the World Health Organization's report released in December 2026, what percentage of the required funding for malaria control was available in 2025?",
+    "options": [
+     "38 per cent",
+     "48 per cent",
+     "58 per cent",
+     "68 per cent"
+    ],
+    "explain": "According to the WHO report, just $3.55 billion was available for malaria control in 2025, which represented only 38 per cent of the total required funding."
+   },
+   "evidence": "Just $3.55 billion was available for malaria control in 2025, representing only 38 per cent of the funding required.",
+   "hi": {
+    "q": "विश्व स्वास्थ्य संगठन की रिपोर्ट के अनुसार, वर्ष 2025 में मलेरिया नियंत्रण के लिए आवश्यक फंडिंग का कितना प्रतिशत ही उपलब्ध हो सका था?",
+    "options": [
+     "38 प्रतिशत",
+     "48 प्रतिशत",
+     "58 प्रतिशत",
+     "68 प्रतिशत"
+    ],
+    "explain": "डब्ल्यूएचओ रिपोर्ट के अनुसार, 2025 में मलेरिया नियंत्रण के लिए केवल 3.55 अरब डॉलर उपलब्ध थे, जो आवश्यक कुल राशि का मात्र 38 प्रतिशत था।"
+   }
+  },
+  {
+   "id": "wiki-33bda64b6392-q1",
+   "item": "wiki-33bda64b6392",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, who was elected by the United Federal Assembly of Switzerland to the Federal Council, replacing retiring president Guy Parmelin?",
+    "options": [
+     "Marco Chiesa",
+     "Ignazio Cassis",
+     "Viola Amherd",
+     "Karin Keller-Sutter"
+    ],
+    "explain": "The United Federal Assembly of Switzerland elected Council of States member Marco Chiesa as a Federal Councillor to replace outgoing president Guy Parmelin."
+   },
+   "evidence": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor , replacing president Guy Parmelin , who is retiring from his seat at the end of the year.",
+   "hi": {
+    "q": "दिसंबर 2026 में, स्विट्जरलैंड की यूनाइटेड फेडरल असेंबली ने सेवानिवृत्त हो रहे राष्ट्रपति गाइ पार्मेलिन की जगह किसे फेडरल काउंसलर चुना?",
+    "options": [
+     "मार्को चीसा",
+     "इग्नाज़ियो कासिस",
+     "वायोला अमहर्ड",
+     "कारिन केलर-सुटर"
+    ],
+    "explain": "स्विट्जरलैंड की यूनाइटेड फेडरल असेंबली ने काउंसिल ऑफ स्टेट्स के सदस्य मार्को चीसा को फेडरल काउंसलर चुना, जो गाइ पार्मेलिन का स्थान लेंगे।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-09T17:46:56+00:00"
+}
