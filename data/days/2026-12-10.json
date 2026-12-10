@@ -1,0 +1,426 @@
+{
+ "schema": 1,
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "air-98e68f9eeb69",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Constitution Amendment",
+    "Women Reservation",
+    "Chhattisgarh",
+    "Article 368"
+   ],
+   "image_query": "Chhattisgarh Legislative Assembly",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/chhattisgarh-assembly-ratifies-constitution-132nd-amendment-bill-on-womens-reservation-and-delimitation/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "Chhattisgarh Assembly Ratifies Constitution (132nd Amendment) Bill",
+    "bullets": [
+     "Chhattisgarh Legislative Assembly ratified the Constitution (132nd Amendment) Bill, 2026, on women's reservation and delimitation.",
+     "The resolution passed with 51 ruling party votes in favour and 36 opposition votes against after a 12-hour debate.",
+     "With Chhattisgarh's ratification, the Amendment Bill has now been ratified by 10 State Assemblies."
+    ],
+    "angle": "Relevant to GS-II (Constitutional Amendment Process under Article 368 and Women's Representation in Legislatures).",
+    "facts": [
+     {
+      "k": "Bill name",
+      "v": "Constitution (132nd Amendment) Bill, 2026"
+     },
+     {
+      "k": "Voting outcome",
+      "v": "51 in favour, 36 against"
+     },
+     {
+      "k": "Total states ratified",
+      "v": "10 State Assemblies"
+     }
+    ],
+    "context": [
+     "Certain constitutional amendments affecting federal provisions require ratification by at least half of the state legislatures under Article 368.",
+     "The 132nd Amendment Bill addresses women's reservation and delimitation matters across legislative bodies."
+    ]
+   },
+   "hi": {
+    "title": "छत्तीसगढ़ विधानसभा ने 132वें संविधान संशोधन विधेयक को दी मंजूरी",
+    "bullets": [
+     "छत्तीसगढ़ विधानसभा ने महिला आरक्षण और परिसीमन से संबंधित 132वें संविधान संशोधन विधेयक, 2026 को मंजूरी दी।",
+     "12 घंटे की चर्चा के बाद 51 सत्तापक्ष के सदस्यों ने इसके पक्ष में और 36 विपक्षी सदस्यों ने विरोध में मतदान किया।",
+     "छत्तीसगढ़ की पुष्टि के साथ ही अब तक 10 राज्य विधानसभाएं इस संविधान संशोधन विधेयक को पारित कर चुकी हैं।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर-II (अनुच्छेद 368 के तहत संविधान संशोधन प्रक्रिया और महिला प्रतिनिधित्व) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "विधेयक का नाम",
+      "v": "संविधान (132वां संशोधन) विधेयक, 2026"
+     },
+     {
+      "k": "मतदान परिणाम",
+      "v": "51 पक्ष में, 36 विरोध में"
+     },
+     {
+      "k": "अनुमोदन करने वाले कुल राज्य",
+      "v": "10 राज्य विधानसभाएं"
+     }
+    ],
+    "context": [
+     "संविधान के अनुच्छेद 368 के अनुसार संघीय ढांचे से जुड़े संशोधनों के लिए कम से कम आधे राज्यों की विधानसभाओं की मंजूरी आवश्यक होती है।",
+     "132वां संशोधन विधेयक विधानसभाओं और संसद में महिला आरक्षण तथा परिसीमन से संबंधित है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/500px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+   }
+  },
+  {
+   "id": "air-3317ba1cada6",
+   "category": "states",
+   "exams": [
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.63,
+   "tags": [
+    "Jammu and Kashmir",
+    "Road Safety",
+    "Infrastructure",
+    "Transport"
+   ],
+   "image_query": "Jammu Srinagar National Highway",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/jk-introduces-road-safety-scheme-mandating-investigation-into-all-fatal-and-serious-highway-accidents/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "J&K Launches Road Safety Scheme Mandating Inquiries into Serious Accidents",
+    "bullets": [
+     "Jammu & Kashmir launched the 'Causes and Analysis of Motor Vehicle Accidents and Way Amenities on Highways Scheme, 2026'.",
+     "A multi-departmental team (Transport, Police, Health, road agencies) must inspect fatal/grievous accident sites within 24 hours.",
+     "The team is required to scientifically analyse causes and submit a report within one week to departments and the UT Road Safety Cell.",
+     "The scheme also provides for roadside amenities, truck parking complexes, and permanent Traffic Aid Posts."
+    ],
+    "angle": "Relevant to GS-III (Infrastructure and Road Safety) and GS-II (Governance and Public Service Delivery).",
+    "facts": [
+     {
+      "k": "Site inspection window",
+      "v": "Within 24 hours"
+     },
+     {
+      "k": "Report submission timeline",
+      "v": "Within a week"
+     },
+     {
+      "k": "Key departments involved",
+      "v": "Transport, Police, Health, Road-owning agencies"
+     }
+    ],
+    "context": [
+     "Hilly terrains like Jammu and Kashmir face high accident severity on national and state highways.",
+     "The Union Ministry of Road Transport and Highways promotes scientific accident investigation to reduce road crash fatalities across India."
+    ]
+   },
+   "hi": {
+    "title": "जम्मू-कश्मीर ने घातक सड़क हादसों की अनिवार्य जांच हेतु नई सड़क सुरक्षा योजना शुरू की",
+    "bullets": [
+     "जम्मू-कश्मीर ने 'हाईवे पर मोटर वाहन दुर्घटनाओं के कारण, विश्लेषण और जन-सुविधाएं योजना, 2026' अधिसूचित की।",
+     "परिवहन, पुलिस, स्वास्थ्य और सड़क एजेंसियों की संयुक्त टीम को गंभीर दुर्घटना स्थल का 24 घंटे के भीतर मुआयना करना होगा।",
+     "जांच टीम को एक सप्ताह के भीतर कारणों का वैज्ञानिक विश्लेषण कर रिपोर्ट यूटी रोड सेफ्टी सेल को सौंपनी होगी।",
+     "योजना के तहत राजमार्ग सुविधाओं, ट्रक पार्किंग परिसरों और स्थायी ट्रैफिक सहायता चौकियों की स्थापना भी की जाएगी।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर-III (बुनियादी ढांचा और सड़क सुरक्षा) तथा पेपर-II (सुशासन) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "साइट निरीक्षण समयसीमा",
+      "v": "24 घंटे के भीतर"
+     },
+     {
+      "k": "रिपोर्ट जमा करने की समयसीमा",
+      "v": "एक सप्ताह के भीतर"
+     },
+     {
+      "k": "शामिल प्रमुख विभाग",
+      "v": "परिवहन, पुलिस, स्वास्थ्य और सड़क एजेंसियां"
+     }
+    ],
+    "context": [
+     "जम्मू और कश्मीर के पहाड़ी इलाकों में राष्ट्रीय और राज्य राजमार्गों पर सड़क दुर्घटनाओं की गंभीरता अधिक रहती है।",
+     "सड़क परिवहन और राजमार्ग मंत्रालय देश भर में सड़क हादसों में होने वाली मौतों को कम करने के लिए वैज्ञानिक जांच को बढ़ावा देता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/NH44.jpg/500px-NH44.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jammu%E2%80%93Srinagar_National_Highway"
+   }
+  },
+  {
+   "id": "air-01001e9d63c4",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways",
+    "banking"
+   ],
+   "importance": 0.61,
+   "tags": [
+    "Hockey5s",
+    "FIH",
+    "Sports",
+    "Cairo"
+   ],
+   "image_query": "Hockey5s",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/fih-youth-hockey5s-world-cup-indian-womens-team-wins-both-pool-matches-mens-team-defeats-bangladesh/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "India Opens Campaign at Inaugural FIH Youth Hockey5s World Cup in Cairo",
+    "bullets": [
+     "The inaugural FIH Youth Hockey5s World Cup is being held in Cairo, Egypt, from December 9 to 12.",
+     "Indian women's team won both opening pool matches, beating Brazil 4-3 and Egypt 7-0.",
+     "The Indian men's youth team registered an 8-4 victory over Bangladesh in their opening match."
+    ],
+    "angle": "Relevant to factual sports questions in State PSCs and competitive exams.",
+    "facts": [
+     {
+      "k": "Host city & country",
+      "v": "Cairo, Egypt"
+     },
+     {
+      "k": "Tournament edition",
+      "v": "Inaugural"
+     },
+     {
+      "k": "Tournament dates",
+      "v": "9th to 12th of the month"
+     }
+    ],
+    "context": [
+     "Hockey5s is a faster-paced, short-format variant of field hockey developed by the International Hockey Federation (FIH).",
+     "FIH organizes various global tournaments to promote youth participation and expand non-traditional formats."
+    ]
+   },
+   "hi": {
+    "title": "काहिरा में पहले एफआईएच यूथ हॉकी5s विश्व कप में भारत ने जीत के साथ शुरुआत की",
+    "bullets": [
+     "पहला एफआईएच यूथ हॉकी5s विश्व कप मिस्र के काहिरा में 9 से 12 तारीख तक आयोजित किया जा रहा है।",
+     "भारतीय महिला टीम ने अपने दोनों पूल मैच जीते, जिसमें ब्राजील को 4-3 और मिस्र को 7-0 से हराया।",
+     "भारतीय पुरुष टीम ने अपने शुरुआती पूल मैच में बांग्लादेश को 8-4 से मात दी।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं और राज्य सेवा परीक्षाओं में खेल परिदृश्य से संबंधित।",
+    "facts": [
+     {
+      "k": "मेजबान शहर एवं देश",
+      "v": "काहिरा, मिस्र"
+     },
+     {
+      "k": "प्रतियोगिता का संस्करण",
+      "v": "पहला (उद्घाटन)"
+     },
+     {
+      "k": "आयोजन की अवधि",
+      "v": "9 से 12 तारीख"
+     }
+    ],
+    "context": [
+     "हॉकी5s फील्ड हॉकी का एक छोटा और तेज़ प्रारूप है, जिसे अंतरराष्ट्रीय हॉकी महासंघ (FIH) द्वारा विकसित किया गया है।",
+     "एफआईएच विश्व भर में युवाओं को आकर्षित करने के लिए छोटे प्रारूपों की वैश्विक प्रतियोगिताओं का आयोजन करता है।"
+    ]
+   },
+   "checks": [
+    "question air-01001e9d63c4-q1 dropped: blind check answered 0, expected 1"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg/500px-Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Field_hockey"
+   }
+  },
+  {
+   "id": "un-a0d5b4d95c76",
+   "category": "reports",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.58,
+   "tags": [
+    "OHCHR",
+    "Ukraine",
+    "Human Rights",
+    "United Nations"
+   ],
+   "image_query": "Palais des Nations",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+    "published": "2026-12-09"
+   },
+   "en": {
+    "title": "Civilian Harm in Ukraine Reaches Highest Level Since 2022: OHCHR",
+    "bullets": [
+     "An OHCHR report found civilian casualties between June and November reached levels unseen since early 2022, with 2,087 killed in Ukrainian-controlled territory.",
+     "Civilian deaths in Ukraine-controlled areas jumped 76% compared to the same period in 2025, while glide-bomb casualties surged by 152%.",
+     "A strike on an underground school in Komyshuvakha distributing aid killed 67 civilians on 2 November, marking one of the deadliest single attacks since 2022.",
+     "OHCHR raised alarms over repeated strikes targeting energy grids and economic facilities, noting economic harm is not a valid military objective."
+    ],
+    "angle": "Relevant for International Relations and International Humanitarian Law (GS Paper II) regarding the protection of civilians and prisoners of war in conflict zones.",
+    "facts": [
+     {
+      "k": "Civilian deaths (1 June–30 Nov)",
+      "v": "At least 2,087 killed"
+     },
+     {
+      "k": "Glide bomb casualties",
+      "v": "446 killed and 2,319 injured"
+     },
+     {
+      "k": "Komyshuvakha death toll",
+      "v": "67 civilians verified killed"
+     }
+    ],
+    "context": [
+     "In February 2022, the full-scale conflict in Ukraine began, resulting in severe civilian tolls across the country.",
+     "The Office of the United Nations High Commissioner for Human Rights (OHCHR) maintains human rights monitoring missions to verify casualties and war impacts.",
+     "Escalating use of aerial glide bombs and repeated barrages on municipal power and heating networks prompted this latest reporting cycle."
+    ]
+   },
+   "hi": {
+    "title": "यूक्रेन में नागरिकों का नुकसान 2022 के बाद उच्चतम स्तर पर पहुंचा: OHCHR",
+    "bullets": [
+     "OHCHR की रिपोर्ट के अनुसार, 1 जून से 30 नवंबर के बीच यूक्रेनी नियंत्रण वाले क्षेत्र में कम से कम 2,087 नागरिक मारे गए, जो 2022 के बाद का उच्चतम स्तर है।",
+     "समान अवधि (2025) की तुलना में नागरिक मौतों में 76% की वृद्धि हुई, जबकि हवाई ग्लाइड बमों से हताहतों की संख्या में 152% की बढ़ोतरी दर्ज की गई।",
+     "2 नवंबर को कोमिशुवाखा में सहायता वितरण के दौरान भूमिगत स्कूल पर हुए हमले में 67 नागरिकों की मौत की पुष्टि हुई।",
+     "OHCHR ने ऊर्जा ग्रिड और आर्थिक बुनियादी ढांचे पर हमलों पर चिंता जताई और युद्धबंदियों के साथ मानवीय व्यवहार का आह्वान किया।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और अंतर्राष्ट्रीय मानवीय कानून (सामान्य अध्ययन प्रश्नपत्र II) के तहत संघर्ष क्षेत्रों में नागरिकों और युद्धबंदियों के संरक्षण से संबंधित।",
+    "facts": [
+     {
+      "k": "नागरिक मौतें (1 जून-30 नवंबर)",
+      "v": "कम से कम 2,087 मौतें"
+     },
+     {
+      "k": "ग्लाइड बम से हताहत",
+      "v": "446 मारे गए और 2,319 घायल"
+     },
+     {
+      "k": "कोमिशुवाखा में हताहत",
+      "v": "67 नागरिक मारे गए"
+     }
+    ],
+    "context": [
+     "फरवरी 2022 में यूक्रेन में पूर्ण पैमाने पर संघर्ष शुरू हुआ, जिससे बड़े पैमाने पर मानवीय संकट पैदा हुआ।",
+     "संयुक्त राष्ट्र मानवाधिकार कार्यालय (OHCHR) हताहतों और युद्ध के प्रभावों की पुष्टि के लिए मानवाधिकार निगरानी मिशन संचालित करता है।",
+     "हवाई ग्लाइड बमों के बढ़ते उपयोग और ऊर्जा बुनियादी ढांचे पर लगातार हमलों के कारण यह रिपोर्ट जारी की गई।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/UN_Building_A_Southern_Lawn.jpg/500px-UN_Building_A_Southern_Lawn.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Palace_of_Nations"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-98e68f9eeb69-q1",
+   "item": "air-98e68f9eeb69",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "With the ratification by Chhattisgarh in December 2026, how many State Assemblies have ratified the Constitution (132nd Amendment) Bill?",
+    "options": [
+     "8",
+     "10",
+     "12",
+     "15"
+    ],
+    "explain": "Following ratification by the Chhattisgarh Legislative Assembly, a total of 10 State Assemblies have ratified the Constitution (132nd Amendment) Bill."
+   },
+   "evidence": "With this, the Constitution (132nd Amendment) Bill has been ratified by 10 State Assemblies.",
+   "hi": {
+    "q": "दिसंबर 2026 में छत्तीसगढ़ विधानसभा द्वारा पारित किए जाने के बाद, कुल कितनी राज्य विधानसभाओं ने 132वें संविधान संशोधन विधेयक को मंजूरी दे दी है?",
+    "options": [
+     "8",
+     "10",
+     "12",
+     "15"
+    ],
+    "explain": "छत्तीसगढ़ विधानसभा द्वारा अनुमोदन के साथ ही कुल 10 राज्य विधानसभाओं ने 132वें संविधान संशोधन विधेयक को मंजूरी दे दी है।"
+   }
+  },
+  {
+   "id": "air-3317ba1cada6-q1",
+   "item": "air-3317ba1cada6",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the new highway accident analysis scheme introduced by Jammu and Kashmir in 2026, within what timeframe must the joint team inspect the accident site?",
+    "options": [
+     "Within 12 hours",
+     "Within 24 hours",
+     "Within 48 hours",
+     "Within 72 hours"
+    ],
+    "explain": "The scheme mandates that the multi-departmental team inspect the accident site within 24 hours and submit its report within a week."
+   },
+   "evidence": "It says, the team must inspect the accident site within 24 hours, scientifically analyse the causes and submit its report within a week.",
+   "hi": {
+    "q": "वर्ष 2026 में जम्मू-कश्मीर द्वारा शुरू की गई दुर्घटना विश्लेषण योजना के तहत संयुक्त टीम को कितने समय के भीतर दुर्घटना स्थल का निरीक्षण करना होगा?",
+    "options": [
+     "12 घंटे के भीतर",
+     "24 घंटे के भीतर",
+     "48 घंटे के भीतर",
+     "72 घंटे के भीतर"
+    ],
+    "explain": "योजना के अनुसार संयुक्त टीम को 24 घंटे के भीतर दुर्घटना स्थल का वैज्ञानिक निरीक्षण करना होगा और एक सप्ताह में रिपोर्ट सौंपनी होगी।"
+   }
+  },
+  {
+   "id": "un-a0d5b4d95c76-q1",
+   "item": "un-a0d5b4d95c76",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to the UN Human Rights Office (OHCHR) report released in late 2026, by what percentage did civilian deaths rise in Ukrainian-controlled territory between 1 June and 30 November compared to the same period in 2025?",
+    "options": [
+     "52 per cent",
+     "67 per cent",
+     "76 per cent",
+     "152 per cent"
+    ],
+    "explain": "The OHCHR report stated that at least 2,087 civilians were killed in Ukrainian-controlled territory between 1 June and 30 November, representing a 76% increase on the same period in 2025."
+   },
+   "evidence": "Between 1 June and 30 November, at least 2,087 civilians were killed and 12,390 injured in territory controlled by the Government of Ukraine – a 76 per cent increase on the same period in 2025.",
+   "hi": {
+    "q": "संयुक्त राष्ट्र मानवाधिकार कार्यालय (OHCHR) की 2026 की रिपोर्ट के अनुसार, 1 जून से 30 नवंबर के बीच यूक्रेनी नियंत्रण वाले क्षेत्र में 2025 की समान अवधि की तुलना में नागरिक मौतों में कितने प्रतिशत की वृद्धि हुई?",
+    "options": [
+     "52 प्रतिशत",
+     "67 प्रतिशत",
+     "76 प्रतिशत",
+     "152 प्रतिशत"
+    ],
+    "explain": "OHCHR की रिपोर्ट के अनुसार 1 जून से 30 नवंबर के बीच कम से कम 2,087 नागरिक मारे गए, जो 2025 की समान अवधि की तुलना में 76 प्रतिशत की वृद्धि है।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-10T07:38:16+00:00"
+}
