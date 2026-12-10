@@ -337,6 +337,785 @@
     "credit": "Wikimedia Commons",
     "page": "https://en.wikipedia.org/wiki/Palace_of_Nations"
    }
+  },
+  {
+   "id": "air-55358d6607bc",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.98,
+   "tags": [
+    "BBNJ Agreement",
+    "High Seas Treaty",
+    "UNCLOS",
+    "Marine Biodiversity"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/union-cabinet-approves-ratification-of-un-high-seas-treaty-for-conservation-of-marine-biodiversity-in-international-waters/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "Cabinet Approves Ratification of UN High Seas Treaty (BBNJ Agreement)",
+    "bullets": [
+     "The Union Cabinet approved the ratification of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement, known as the High Seas Treaty.",
+     "The treaty is an international legally binding instrument under the United Nations Convention on the Law of the Sea (UNCLOS).",
+     "It aims to conserve marine biodiversity in high seas, covering nearly 65% of the world's oceans beyond 200-nautical-mile Exclusive Economic Zones.",
+     "The Ministry of Earth Sciences will coordinate the implementation of the treaty in India in consultation with other ministries."
+    ],
+    "angle": "This news is relevant for UPSC GS Paper III (Environment and Biodiversity Conservation) and GS Paper II (International Treaties).",
+    "facts": [
+     {
+      "k": "Coordinating Ministry",
+      "v": "Ministry of Earth Sciences"
+     },
+     {
+      "k": "High Seas Coverage",
+      "v": "Nearly 65 per cent of world’s oceans"
+     },
+     {
+      "k": "India Signing Date",
+      "v": "September 2024"
+     }
+    ],
+    "context": [
+     "High seas cover ocean areas beyond individual countries' 200-nautical-mile EEZs, which previously lacked a comprehensive legal regime for biodiversity protection.",
+     "The BBNJ Agreement was established under UNCLOS to protect marine genetic resources and establish marine protected areas globally.",
+     "India signed the treaty in September 2024, and it entered into force internationally on January 17 following 60 ratifications."
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मंत्रिमंडल ने संयुक्त राष्ट्र हाई सीज संधि (BBNJ समझौते) के अनुसमर्थन को दी मंजूरी",
+    "bullets": [
+     "केंद्रीय मंत्रिमंडल ने राष्ट्रीय क्षेत्राधिकार से परे जैव विविधता (BBNJ) समझौते के अनुसमर्थन को मंजूरी दे दी है, जिसे हाई सीज संधि भी कहा जाता है।",
+     "यह समझौता समुद्र के कानून पर संयुक्त राष्ट्र सम्मेलन (UNCLOS) के तहत एक अंतरराष्ट्रीय कानूनी रूप से बाध्यकारी साधन है।",
+     "यह 200 समुद्री मील के विशेष आर्थिक क्षेत्रों से परे उच्च समुद्रों में समुद्री जैव विविधता का संरक्षण करता है, जो दुनिया के लगभग 65% महासागरों को कवर करते हैं।",
+     "भारत में इस समझौते के कार्यान्वयन का समन्वय पृथ्वी विज्ञान मंत्रालय अन्य संबंधित मंत्रालयों के सहयोग से करेगा।"
+    ],
+    "angle": "यह विषय UPSC GS पेपर III (पर्यावरण एवं जैव विविधता संरक्षण) और GS पेपर II (अंतर्राष्ट्रीय संधियां) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "समन्वयक मंत्रालय",
+      "v": "पृथ्वी विज्ञान मंत्रालय"
+     },
+     {
+      "k": "उच्च समुद्र का विस्तार",
+      "v": "दुनिया के महासागरों का लगभग 65 प्रतिशत"
+     },
+     {
+      "k": "भारत के हस्ताक्षर की तिथि",
+      "v": "सितंबर 2024"
+     }
+    ],
+    "context": [
+     "उच्च समुद्र किसी देश के 200 समुद्री मील के विशेष आर्थिक क्षेत्र (EEZ) से परे का क्षेत्र है, जहां जैव विविधता संरक्षण के लिए पहले एकीकृत अंतरराष्ट्रीय ढांचा सीमित था।",
+     "BBNJ समझौता UNCLOS के तहत समुद्री पारिस्थितिकी तंत्र और समुद्री अनुवांशिक संसाधनों की सुरक्षा के लिए तैयार किया गया था।",
+     "भारत ने सितंबर 2024 में इस समझौते पर हस्ताक्षर किए थे, और 60 देशों द्वारा अनुसमर्थन के बाद यह अंतर्राष्ट्रीय स्तर पर 17 जनवरी को लागू हुआ।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  },
+  {
+   "id": "rbi-ea9e6581078f",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "RBI",
+    "Artificial Intelligence",
+    "RAAI Guidance",
+    "Financial Sector"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "RBI Releases RAAI Guidance 2026 for Artificial Intelligence in Financial Sector",
+    "bullets": [
+     "The Reserve Bank of India (RBI) issued the 'Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026'.",
+     "It is a principle-based framework offering best practices for entities utilizing AI in financial products and services in India.",
+     "The guidance covers institutional AI strategy, AI lifecycle management, third-party dependencies, customer protection, and security.",
+     "This framework builds on the report submitted by the RBI-constituted FREE-AI Committee in August 2025."
+    ],
+    "angle": "Relevant for GS Paper III (Indian Economy, Regulation of Financial Markets, and Governance of Emerging Technologies).",
+    "facts": [
+     {
+      "k": "Framework Title",
+      "v": "RAAI Guidance, 2026"
+     },
+     {
+      "k": "FREE-AI Committee Setup Date",
+      "v": "December 26, 2024"
+     },
+     {
+      "k": "FREE-AI Report Date",
+      "v": "August 13, 2025"
+     }
+    ],
+    "context": [
+     "Increasing adoption of AI tools in banking and finance highlighted risks concerning data privacy, consumer security, and system resilience.",
+     "RBI set up the FREE-AI Committee on December 26, 2024, to construct an ethical and responsible AI implementation framework.",
+     "The committee submitted its report on August 13, 2025, which laid the foundation for the 2026 RAAI principle-based guidance."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने वित्तीय क्षेत्र में एआई के लिए RAAI मार्गदर्शन 2026 जारी किया",
+    "bullets": [
+     "भारतीय रिज़र्व बैंक (RBI) ने 'वित्तीय क्षेत्र में आर्टिफिशियल इंटेलिजेंस के जिम्मेदार उत्तरदायित्व पर मार्गदर्शन (RAAI Guidance), 2026' जारी किया।",
+     "यह भारत में वित्तीय उत्पादों या सेवाओं में उपयोग की जाने वाली AI प्रणालियों के लिए एक सिद्धांत-आधारित ढांचा और सर्वोत्तम प्रथाएं प्रदान करता है।",
+     "यह ढांचा संस्थागत एआई रणनीति, एआई जीवनचक्र प्रबंधन, ग्राहक सुरक्षा और स्वतंत्र पर्यवेक्षण जैसे प्रमुख पहलुओं को कवर करता है।",
+     "यह मार्गदर्शन अगस्त 2025 में FREE-AI समिति द्वारा सौंपी गई रिपोर्ट और आगे के परामर्श पर आधारित है।"
+    ],
+    "angle": "यह विषय UPSC GS पेपर III (भारतीय अर्थव्यवस्था, वित्तीय क्षेत्र का नियमन और उभरती प्रौद्योगिकियां) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "ढांचे का नाम",
+      "v": "RAAI मार्गदर्शन, 2026"
+     },
+     {
+      "k": "FREE-AI समिति का गठन",
+      "v": "26 दिसंबर 2024"
+     },
+     {
+      "k": "FREE-AI रिपोर्ट की तिथि",
+      "v": "13 अगस्त 2025"
+     }
+    ],
+    "context": [
+     "वित्तीय सेवाओं में एआई के तेजी से बढ़ते उपयोग से डेटा गोपनीयता, ग्राहक सुरक्षा और वित्तीय स्थिरता से जुड़े नए जोखिम उत्पन्न हुए।",
+     "आरबीआई ने 26 दिसंबर 2024 को वित्तीय क्षेत्र में एआई के नैतिक उपयोग के लिए FREE-AI समिति का गठन किया था।",
+     "समिति ने 13 अगस्त 2025 को अपनी रिपोर्ट सौंपी, जिसके आधार पर 2026 में यह सिद्धांत-आधारित RAAI दिशा-निर्देश तैयार किया गया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "wiki-0d08cdd31235",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "South Korea",
+    "Cho Hee-dae",
+    "Impeachment",
+    "Supreme Court"
+   ],
+   "image_query": "National Assembly (South Korea)",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+    "published": "2026-12-10",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "South Korean National Assembly Votes to Impeach Chief Justice Cho Hee-dae",
+    "bullets": [
+     "The South Korean National Assembly voted 169–4 to impeach Supreme Court Chief Justice Cho Hee-dae.",
+     "The impeachment was driven by allegations of failing to safeguard judicial independence during the 2024 martial law crisis.",
+     "Concerns were also raised regarding alleged irregularities in handling an election law case against Lee Jae Myung."
+    ],
+    "angle": "Important for GS Paper II (Comparative Constitutional Law, International Affairs, and Judicial Independence).",
+    "facts": [
+     {
+      "k": "Impeachment Vote Outcome",
+      "v": "169–4"
+     },
+     {
+      "k": "Impeached Official",
+      "v": "Chief Justice Cho Hee-dae"
+     }
+    ],
+    "context": [
+     "South Korea experienced a severe political crisis following a martial law declaration in 2024, bringing judicial conduct under public scrutiny.",
+     "Chief Justice Cho Hee-dae faced allegations concerning judicial independence and handling of high-profile political election cases.",
+     "The National Assembly subsequently introduced and passed a vote of impeachment against him."
+    ]
+   },
+   "hi": {
+    "title": "दक्षिण कोरियाई नेशनल असेंबली ने मुख्य न्यायाधीश चो ही-डे पर महाभियोग का प्रस्ताव पारित किया",
+    "bullets": [
+     "दक्षिण कोरिया की नेशनल असेंबली ने सुप्रीम कोर्ट के मुख्य न्यायाधीश चो ही-डे पर महाभियोग चलाने के लिए 169-4 से मतदान किया।",
+     "यह महाभियोग 2024 के मार्शल लॉ संकट के दौरान न्यायिक स्वतंत्रता की रक्षा करने में विफलता के आरोपों के कारण लाया गया।",
+     "इसके अतिरिक्त, तत्कालीन राष्ट्रपति पद के उम्मीदवार ली जे म्योंग के खिलाफ चुनाव कानून के मामले से निपटने में अनियमितताओं के आरोप भी शामिल थे।"
+    ],
+    "angle": "यह विषय UPSC GS पेपर II (अंतर्राष्ट्रीय मामले, तुलनात्मक संवैधानिक प्रणाली और न्यायिक स्वतंत्रता) के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "महाभियोग वोट परिणाम",
+      "v": "169–4"
+     },
+     {
+      "k": "महाभियोग की कार्यवाही का लक्ष्य",
+      "v": "मुख्य न्यायाधीश चो ही-डे"
+     }
+    ],
+    "context": [
+     "2024 में दक्षिण कोरिया में मार्शल लॉ संकट के दौरान न्यायपालिका की भूमिका और स्वतंत्रता को लेकर विवाद उत्पन्न हुआ था।",
+     "मुख्य न्यायाधीश चो ही-डे पर न्यायिक स्वतंत्रता बनाए रखने में विफल रहने और राजनीतिक चुनाव मामलों के संचालन में अनियमितता का आरोप लगा।",
+     "इसके परिणामस्वरूप संसद (नेशनल असेंबली) ने बहुमत से उनके खिलाफ महाभियोग प्रस्ताव पारित किया।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/House_of_Representatives_Votes_to_Adopt_the_Articles_of_Impeachment_Against_Donald_Trump.jpg/500px-House_of_Representatives_Votes_to_Adopt_the_Articles_of_Impeachment_Against_Donald_Trump.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Impeachment"
+   },
+   "checks": []
+  },
+  {
+   "id": "air-35875aa70507",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "Cyclone Kaani",
+    "Arabian Sea",
+    "IMD",
+    "Maldives"
+   ],
+   "image_query": "Arabian Sea",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/severe-cyclonic-storm-kaani-moves-westwards-lies-over-west-equatorial-indian-ocean-adjoining-southeast-arabian-sea/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "Severe Cyclonic Storm Kaani Tracks Westward Over Indian Ocean and Arabian Sea",
+    "bullets": [
+     "Severe Cyclonic Storm Kaani moved westwards over the West Equatorial Indian Ocean and adjoining Southeast Arabian Sea.",
+     "It is forecast to cross the Maldives close to the north of Kadhdhoo with sustained wind speeds of 110 to 120 km/h.",
+     "The India Meteorological Department (IMD) advised fishermen against venturing into affected ocean and coastal zones.",
+     "Heavy snowfall was also forecast by the IMD for Himachal Pradesh, Jammu-Kashmir, Ladakh, and Uttarakhand."
+    ],
+    "angle": "Relevant for GS Paper III (Disaster Management, Physical Geography, and Tropical Cyclones).",
+    "facts": [
+     {
+      "k": "Cyclone Name",
+      "v": "Severe Cyclonic Storm Kaani"
+     },
+     {
+      "k": "Landfall Location",
+      "v": "Maldives (close to north of Kadhdhoo)"
+     },
+     {
+      "k": "Forecasting Agency",
+      "v": "India Meteorological Department (IMD)"
+     }
+    ],
+    "context": [
+     "Tropical cyclones originating in the Equatorial Indian Ocean and Arabian Sea pose wind and storm surge threats to island nations and southern Indian coastal states.",
+     "Cyclonic Storm Kaani developed over the equatorial Indian ocean waters and tracked west-northwest towards the Maldives archipelago.",
+     "The India Meteorological Department issues alerts to guide maritime safety and coastal disaster risk reduction."
+    ]
+   },
+   "hi": {
+    "title": "गंभीर चक्रवातीय तूफान 'कानी' हिंद महासागर और अरब सागर के ऊपर पश्चिम की ओर बढ़ा",
+    "bullets": [
+     "गंभीर चक्रवातीय तूफान कानी पश्चिम की ओर बढ़ते हुए पश्चिम भूमध्यरेखीय हिंद महासागर और उससे सटे दक्षिण-पूर्वी अरब सागर के ऊपर स्थित हुआ।",
+     "इसके 110 से 120 किमी/घंटा की गति से कधधू के उत्तर के पास मालदीव को पार करने की संभावना है।",
+     "भारतीय मौसम विज्ञान विभाग (IMD) ने मछुआरों को प्रभावित समुद्री और तटीय क्षेत्रों में न जाने की सलाह दी है।",
+     "आईएमडी ने हिमाचल प्रदेश, जम्मू-कश्मीर, लद्दाख और उत्तराखंड में भारी बर्फबारी का भी अनुमान जताया है।"
+    ],
+    "angle": "यह विषय UPSC GS पेपर III (आपदा प्रबंधन, भौतिक भूगोल और चक्रवात) के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "चक्रवात का नाम",
+      "v": "गंभीर चक्रवातीय तूफान कानी"
+     },
+     {
+      "k": "संभावित प्रभाव क्षेत्र",
+      "v": "मालदीव (कधधू के उत्तर के पास)"
+     },
+     {
+      "k": "पूर्वानुमान एजेंसी",
+      "v": "भारतीय मौसम विज्ञान विभाग (IMD)"
+     }
+    ],
+    "context": [
+     "भूमध्यरेखीय हिंद महासागर में बनने वाले उष्णकटिबंधीय चक्रवात मालदीव जैसे द्वीप राष्ट्रों और दक्षिण भारत के तटीय इलाकों को प्रभावित करते हैं।",
+     "चक्रवाती तूफान 'कानी' हिंद महासागर में उत्पन्न हुआ और पश्चिम-उत्तर-पश्चिम दिशा में मालदीव की ओर बढ़ा।",
+     "तटीय क्षेत्रों और मछुआरों की सुरक्षा सुनिश्चित करने के लिए आईएमडी नियमित चेतावनियां और परामर्श जारी करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/01/Marakkar_Lion_of_the_Arabian_Sea.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Marakkar%3A_Lion_of_the_Arabian_Sea"
+   }
+  },
+  {
+   "id": "un-6d0e1f86f956",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "UNICEF",
+    "Humanitarian Appeal",
+    "Child Rights",
+    "United Nations"
+   ],
+   "image_query": "UNICEF",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "UNICEF Launches $7.63 Billion Global Humanitarian Appeal for 2027",
+    "bullets": [
+     "UNICEF has launched a $7.63 billion appeal to provide lifesaving assistance to 73 million children in 2027.",
+     "The appeal comes amidst a 35.8% drop in donor country aid flows during 2025 according to preliminary OECD data.",
+     "Sudan represents the largest country funding requirement at $1.15 billion to assist 9 million children.",
+     "Other major funding appeals include Afghanistan ($723.9 million), Palestine ($699.8 million), and Ukraine ($449.8 million)."
+    ],
+    "angle": "Important for International Relations and Global Governance topics under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "2027 Funding Appeal",
+      "v": "$7.63 billion"
+     },
+     {
+      "k": "Highest Country Requirement",
+      "v": "Sudan ($1.15 billion)"
+     },
+     {
+      "k": "OECD Donor Aid Fall",
+      "v": "35.8 per cent"
+     }
+    ],
+    "context": [
+     "UNICEF provides humanitarian and developmental aid to children globally, working alongside local partners and national services.",
+     "Conflict, climate crises, and economic disruptions have led to expanding child protection and nutrition needs worldwide.",
+     "In recent years, funding gaps have worsened as donor contributions failed to keep pace with growing humanitarian crises."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/US_Navy_100125-N-6266K-238_A_Red_Cross_worker_picks_up_a_humanitarian_box_to_give_to_an_earthquake_survivor_in_Port-au-Prince.jpg/500px-US_Navy_100125-N-6266K-238_A_Red_Cross_worker_picks_up_a_humanitarian_box_to_give_to_an_earthquake_survivor_in_Port-au-Prince.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Humanitarian_aid"
+   }
+  },
+  {
+   "id": "air-0f1923d79472",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "UNCCD",
+    "Global Land Outlook",
+    "Land Degradation",
+    "Desertification"
+   ],
+   "image_query": "United Nations Convention to Combat Desertification",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/land-degradation-desertification-and-drought-cause-878-billion-annual-economic-loss/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "UNCCD Releases 3rd Global Land Outlook Report Highlighting $878 Billion Loss",
+    "bullets": [
+     "The United Nations Convention to Combat Desertification (UNCCD) released the 3rd edition of the Global Land Outlook report.",
+     "Land degradation, desertification, and drought cause an estimated annual economic loss of $878 billion globally.",
+     "Around 1.7 billion people reside in regions affected by crop yield losses due to degraded land.",
+     "Degraded land is expanding by approximately 100 million hectares annually, equivalent to four football fields per second."
+    ],
+    "angle": "Crucial for Environment, Biodiversity, and Sustainable Development topics under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Report Title",
+      "v": "Caring for Land, Securing Our Future"
+     },
+     {
+      "k": "Annual Economic Loss",
+      "v": "$878 billion"
+     },
+     {
+      "k": "Annual Land Degradation Rate",
+      "v": "100 million hectares"
+     }
+    ],
+    "context": [
+     "UNCCD is one of the three Rio Conventions established in 1994 to focus specifically on combating desertification and land degradation.",
+     "Land degradation exacerbates climate change and biodiversity loss while threatening global food supply chains.",
+     "The Global Land Outlook report provides evidence-based analysis of land restoration and land-use policies worldwide."
+    ]
+   },
+   "hi": {
+    "title": "UNCCD ने ग्लोबल लैंड आउटलुक की तीसरी रिपोर्ट जारी की; 878 अरब डॉलर के नुकसान का अनुमान",
+    "bullets": [
+     "संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम अभिसमय (UNCCD) ने 'ग्लोबल लैंड आउटलुक' का तीसरा संस्करण जारी किया।",
+     "भूमि क्षरण, मरुस्थलीकरण और सूखे से प्रतिवर्ष अनुमानित 878 अरब अमेरिकी डॉलर का आर्थिक नुकसान होता है।",
+     "लगभग 1.7 अरब लोग ऐसे क्षेत्रों में रहते हैं जो भूमि क्षरण से प्रभावित फसल उपज हानि से ग्रस्त हैं।",
+     "प्रतिवर्ष लगभग 10 करोड़ हेक्टेयर (प्रति सेकंड 4 फुटबॉल मैदान के बराबर) खराब भूमि का विस्तार हो रहा है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III के तहत पर्यावरण, जैव विविधता और सतत विकास के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "रिपोर्ट का शीर्षक",
+      "v": "केयरिंग फॉर लैंड, सिक्योरिंग आवर फ्यूचर"
+     },
+     {
+      "k": "वार्षिक आर्थिक क्षति",
+      "v": "$878 अरब"
+     },
+     {
+      "k": "वार्षिक भूमि क्षरण दर",
+      "v": "100 मिलियन हेक्टेयर"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Global_distribution_of_dryland_subtypes_based_on_the_aridity_index.png/500px-Global_distribution_of_dryland_subtypes_based_on_the_aridity_index.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Desertification"
+   }
+  },
+  {
+   "id": "wiki-d1fb7faa6811",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "United Kingdom",
+    "Eritrea",
+    "Asylum Policy",
+    "Immigration"
+   ],
+   "image_query": "Eritrea",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+    "published": "2026-12-10",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "UK Bans Eritrean Nationals Entry Over Refusal to Accept Failed Asylum Seekers",
+    "bullets": [
+     "UK Home Secretary Shabana Mahmood has imposed a ban on Eritrean nationals entering the United Kingdom.",
+     "The ban was enacted after the Eritrean government refused to repatriate failed asylum seekers from the UK.",
+     "The decision reflects tightening immigration and deportation enforcement measures by the UK government."
+    ],
+    "angle": "Relevant for International Relations and Migration Policy topics under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Country Subject to Ban",
+      "v": "Eritrea"
+     }
+    ],
+    "context": [
+     "Countries routinely enter into bilateral diplomatic negotiations regarding the repatriation of citizens whose asylum claims have been rejected.",
+     "Strict entry restrictions or visa suspensions are sometimes employed by governments as leverage against non-cooperative countries."
+    ]
+   },
+   "hi": {
+    "title": "ब्रिटेन ने इरिट्रिया के नागरिकों के प्रवेश पर प्रतिबंध लगाया",
+    "bullets": [
+     "यूके की गृह सचिव शबाना महमूद ने इरिट्रिया के नागरिकों के ब्रिटेन में प्रवेश पर प्रतिबंध लगा दिया है।",
+     "यह फैसला इरिट्रिया सरकार द्वारा विफल शरणार्थियों को वापस लेने से इनकार करने के बाद लिया गया है।",
+     "यह कदम यूके सरकार की कड़े आव्रजन और निर्वासन नियमों की नीति को दर्शाता है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II के तहत अंतर्राष्ट्रीय संबंधों और प्रवासन नीति के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "प्रतिबंधित देश",
+      "v": "इरिट्रिया"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  },
+  {
+   "id": "rbi-48c24240970b",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "RBI",
+    "Balance of Payments",
+    "Current Account",
+    "Trade Balance"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "RBI Releases Preliminary Data on India's Balance of Payments for October 2026",
+    "bullets": [
+     "The Reserve Bank of India released preliminary data on India's Balance of Payments (BoP) for October 2026.",
+     "India's net current account deficit stood at $18.9 billion in October 2026 compared to $20.0 billion in October 2025.",
+     "Merchandise exports reached $50.4 billion against imports of $90.0 billion, resulting in a net merchandise trade deficit of $39.6 billion.",
+     "Net services receipts stood at $16.5 billion, while net transfers contributed $11.5 billion during October 2026."
+    ],
+    "angle": "Important for Indian Economy and External Sector topics under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Net Current Account (Oct 2026)",
+      "v": "-$18.9 billion"
+     },
+     {
+      "k": "Merchandise Exports (Oct 2026)",
+      "v": "$50.4 billion"
+     }
+    ],
+    "context": [
+     "The Balance of Payments records all financial transactions made between consumers, businesses, and government entities in India and the rest of the world.",
+     "The Current Account component includes net trade in merchandise and services, primary income, and secondary transfers."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने अक्टूबर 2026 के लिए भारत के भुगतान संतुलन का प्रारंभिक आंकड़ा जारी किया",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने अक्टूबर 2026 के लिए भारत के भुगतान संतुलन (BoP) का प्रारंभिक आंकड़ा जारी किया।",
+     "अक्टूबर 2026 में भारत का निवल चालू खाता घाटा 18.9 अरब डॉलर रहा, जो अक्टूबर 2025 में 20.0 अरब डॉलर था।",
+     "अक्टूबर 2026 में वस्तु निर्यात 50.4 अरब डॉलर और आयात 90.0 अरब डॉलर रहा, जिससे निवल वस्तु व्यापार घाटा 39.6 अरब डॉलर रहा।",
+     "अक्टूबर 2026 के दौरान निवल सेवा प्राप्तियां 16.5 अरब डॉलर और निवल प्रेषण/अंतरण 11.5 अरब डॉलर रहे।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III के तहत भारतीय अर्थव्यवस्था और बाह्य क्षेत्र से संबंधित।",
+    "facts": [
+     {
+      "k": "निवल चालू खाता (अक्टूबर 2026)",
+      "v": "-$18.9 अरब"
+     },
+     {
+      "k": "वस्तु निर्यात (अक्टूबर 2026)",
+      "v": "$50.4 अरब"
+     }
+    ],
+    "context": [
+     "भुगतान संतुलन (BoP) किसी देश के निवासियों और शेष विश्व के बीच सभी आर्थिक लेन-देन का विवरण रखता है।",
+     "चालू खाते में वस्तुओं और सेवाओं का व्यापार, प्राथमिक आय तथा प्रेषण (ट्रांसफर) शामिल होते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-db23e152b6e9",
+   "category": "awards",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "NRAI",
+    "CII Sports Business Awards",
+    "Navi Mumbai",
+    "Sports Awards"
+   ],
+   "image_query": "National Rifle Association of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/nrai-named-sports-federation-of-year-at-cii-sports-business-awards-2026-27/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "NRAI Named Sports Federation of Year at CII Sports Business Awards 2026-27",
+    "bullets": [
+     "The National Rifle Association of India (NRAI) was named Sports Federation of the Year at the CII Sports Business Awards 2026-27.",
+     "NRAI Secretary General Pawankumar Singh received the award at a ceremony held at Jio Institute in Ulwe, Navi Mumbai.",
+     "The event took place alongside the 11th edition of CII Scorecard 2026, CII's annual flagship conference on sports."
+    ],
+    "angle": "Relevant for competitive exams covering Sports Governance, National Sports Associations, and Awards in Current Affairs.",
+    "facts": [
+     {
+      "k": "Award Winner",
+      "v": "National Rifle Association of India (NRAI)"
+     },
+     {
+      "k": "NRAI Secretary General",
+      "v": "Pawankumar Singh"
+     },
+     {
+      "k": "Venue",
+      "v": "Jio Institute, Ulwe, Navi Mumbai"
+     }
+    ],
+    "context": [
+     "The Confederation of Indian Industry (CII) hosts the annual CII Sports Business Awards to recognize outstanding sports bodies and achievements in India.",
+     "The 11th edition of CII Scorecard 2026 served as the host platform for conferring the 2026-27 sports business awards.",
+     "NRAI serves as the national governing body for shooting sports in India."
+    ]
+   },
+   "hi": {
+    "title": "CII स्पोर्ट्स बिजनेस अवार्ड्स 2026-27 में NRAI को स्पोर्ट्स फेडरेशन ऑफ द ईयर चुना गया",
+    "bullets": [
+     "नेशनल राइफल एसोसिएशन ऑफ इंडिया (NRAI) को CII स्पोर्ट्स बिजनेस अवार्ड्स 2026-27 में 'स्पोर्ट्स फेडरेशन ऑफ द ईयर' चुना गया।",
+     "NRAI के महासचिव पवनकुमार सिंह ने उल्वे, नवी मुंबई स्थित जियो इंस्टीट्यूट में यह पुरस्कार प्राप्त किया।",
+     "यह पुरस्कार समारोह CII के खेल पर वार्षिक फ्लैगशिप सम्मेलन 'CII स्कोरकार्ड 2026' के 11वें संस्करण के दौरान आयोजित किया गया।"
+    ],
+    "angle": "खेल पुरस्कारों और राष्ट्रीय खेल निकायों से संबंधित समसामयिक प्रश्नों के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "पुरस्कार विजेता",
+      "v": "नेशनल राइफल एसोसिएशन ऑफ इंडिया (NRAI)"
+     },
+     {
+      "k": "NRAI महासचिव",
+      "v": "पवनकुमार सिंह"
+     },
+     {
+      "k": "स्थान",
+      "v": "जियो इंस्टीट्यूट, उल्वे, नवी मुंबई"
+     }
+    ],
+    "context": [
+     "भारतीय उद्योग परिसंघ (CII) भारत में खेल निकायों और खेल व्यवसाय में योगदान को सम्मानित करने के लिए वार्षिक पुरस्कारों का आयोजन करता है।",
+     "CII स्कोरकार्ड 2026 के 11वें संस्करण के दौरान इन पुरस्कारों का वितरण किया गया।",
+     "NRAI भारत में निशानेबाजी (शूटिंग) खेलों का संचालन करने वाली राष्ट्रीय संस्था है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg/500px-Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Trophy"
+   }
+  },
+  {
+   "id": "air-fdd9b0e57c7f",
+   "category": "defence",
+   "exams": [
+    "defence",
+    "upsc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "India Kenya",
+    "Defence Cooperation",
+    "New Delhi",
+    "Maritime Security"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-and-kenya-co-chair-5th-joint-defence-cooperation-committee-meeting-in-new-delhi/",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "India and Kenya Co-Chair 5th Joint Defence Cooperation Committee Meeting",
+    "bullets": [
+     "The 5th India-Kenya Joint Defence Cooperation Committee Meeting was held in New Delhi.",
+     "The meeting was co-chaired by Joint Secretary Amitabh Prasad (India) and Principal Secretary Dr. Patrick Mariru (Kenya).",
+     "Discussions covered enhanced training opportunities, deputation of training teams, and maritime security info sharing.",
+     "Deliberations also included hydrography, Joint EEZ Surveillance, and bilateral medical cooperation."
+    ],
+    "angle": "Important for International Relations and Bilateral Defence Cooperation topics in General Studies.",
+    "facts": [
+     {
+      "k": "Meeting Title",
+      "v": "5th India-Kenya Joint Defence Cooperation Committee Meeting"
+     },
+     {
+      "k": "Venue",
+      "v": "New Delhi"
+     },
+     {
+      "k": "Key Cooperation Areas",
+      "v": "Maritime security sharing, EEZ surveillance, hydrography, defence training"
+     }
+    ],
+    "context": [
+     "India and Kenya maintain bilateral defence engagement focused on Indian Ocean maritime security.",
+     "The Joint Defence Cooperation Committee (JDCC) serves as the key institutional mechanism for military collaboration between the two nations.",
+     "Key focus areas include Joint Exclusive Economic Zone (EEZ) surveillance, training, hydrography, and medical support."
+    ]
+   },
+   "hi": {
+    "title": "भारत और केन्या ने 5वीं संयुक्त रक्षा सहयोग समिति की बैठक की सह-अध्यक्षता की",
+    "bullets": [
+     "नई दिल्ली में 5वीं भारत-केन्या संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक आयोजित की गई।",
+     "बैठक की सह-अध्यक्षता भारत के संयुक्त सचिव अमिताभ प्रसाद और केन्या के प्रमुख सचिव डॉ. पैट्रिक मारिरू ने की।",
+     "चर्चा में रक्षा प्रशिक्षण के अवसर, प्रशिक्षण टीमों की प्रतिनियुक्ति और समुद्री सुरक्षा जानकारी साझा करना शामिल था।",
+     "दोनों पक्षों ने हाइड्रोग्रफी, संयुक्त अनन्य आर्थिक क्षेत्र (EEZ) निगरानी और चिकित्सा सहयोग पर भी विचार किया।"
+    ],
+    "angle": "सामान्य अध्ययन के अंतर्गत अंतर्राष्ट्रीय संबंधों और द्विपक्षीय रक्षा सहयोग विषयों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "बैठक का नाम",
+      "v": "5वीं भारत-केन्या संयुक्त रक्षा सहयोग समिति बैठक"
+     },
+     {
+      "k": "स्थान",
+      "v": "नई दिल्ली"
+     },
+     {
+      "k": "प्रमुख चर्चा क्षेत्र",
+      "v": "समुद्री सुरक्षा सूचना साझाकरण, EEZ निगरानी, हाइड्रोग्रफी, रक्षा प्रशिक्षण"
+     }
+    ],
+    "context": [
+     "भारत और केन्या हिंद महासागर सुरक्षा पर ध्यान केंद्रित करते हुए द्विपक्षीय रक्षा संबंध बनाए रखते हैं।",
+     "संयुक्त रक्षा सहयोग समिति (JDCC) दोनों देशों के बीच सैन्य सहयोग का मुख्य संस्थागत तंत्र है।",
+     "सहयोग के मुख्य विषयों में संयुक्त EEZ निगरानी, प्रशिक्षण, हाइड्रोग्रफी और चिकित्सा सहायता शामिल हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
   }
  ],
  "questions": [
@@ -420,7 +1199,277 @@
     ],
     "explain": "OHCHR की रिपोर्ट के अनुसार 1 जून से 30 नवंबर के बीच कम से कम 2,087 नागरिक मारे गए, जो 2025 की समान अवधि की तुलना में 76 प्रतिशत की वृद्धि है।"
    }
+  },
+  {
+   "id": "air-55358d6607bc-q1",
+   "item": "air-55358d6607bc",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Indian ministry will coordinate the implementation of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement?",
+    "options": [
+     "Ministry of Earth Sciences",
+     "Ministry of Environment, Forest and Climate Change",
+     "Ministry of Ports, Shipping and Waterways",
+     "Ministry of External Affairs"
+    ],
+    "explain": "The Ministry of Earth Sciences will coordinate the implementation of the BBNJ Agreement in India in consultation with other concerned ministries."
+   },
+   "evidence": "The Ministry of Earth Sciences will coordinate the implementation of the agreement in India in consultation with other concerned ministries and institutions.",
+   "hi": {
+    "q": "राष्ट्रीय क्षेत्राधिकार से परे जैव विविधता (BBNJ) समझौते के कार्यान्वयन का समन्वय भारत का कौन सा मंत्रालय करेगा?",
+    "options": [
+     "पृथ्वी विज्ञान मंत्रालय",
+     "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय",
+     "पत्तन, पोत परिवहन और जलमार्ग मंत्रालय",
+     "विदेश मंत्रालय"
+    ],
+    "explain": "पृथ्वी विज्ञान मंत्रालय अन्य संबंधित मंत्रालयों और संस्थानों के परामर्श से भारत में इस समझौते के कार्यान्वयन का समन्वय करेगा।"
+   }
+  },
+  {
+   "id": "rbi-ea9e6581078f-q1",
+   "item": "rbi-ea9e6581078f",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "On which date did the Reserve Bank of India set up the FREE-AI Committee to develop a framework for ethical AI adoption in the financial sector?",
+    "options": [
+     "December 26, 2024",
+     "August 13, 2025",
+     "September 15, 2024",
+     "January 11, 2026"
+    ],
+    "explain": "The Reserve Bank of India set up the FREE-AI Committee on December 26, 2024, which submitted its report on August 13, 2025."
+   },
+   "evidence": "The Reserve Bank of India (RBI) had set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024 .",
+   "hi": {
+    "q": "भारतीय रिज़र्व बैंक ने वित्तीय क्षेत्र में नैतिक एआई ढांचे को विकसित करने के लिए FREE-AI समिति का गठन किस तिथि को किया था?",
+    "options": [
+     "26 दिसंबर 2024",
+     "13 अगस्त 2025",
+     "15 सितंबर 2024",
+     "11 जनवरी 2026"
+    ],
+    "explain": "भारतीय रिज़र्व बैंक ने 26 दिसंबर 2024 को FREE-AI समिति का गठन किया था, जिसने 13 अगस्त 2025 को अपनी रिपोर्ट सौंपी।"
+   }
+  },
+  {
+   "id": "wiki-0d08cdd31235-q1",
+   "item": "wiki-0d08cdd31235",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "The National Assembly of which country voted 169–4 to impeach its Supreme Court Chief Justice Cho Hee-dae?",
+    "options": [
+     "South Korea",
+     "Japan",
+     "Philippines",
+     "Thailand"
+    ],
+    "explain": "The South Korean National Assembly voted 169–4 to impeach Chief Justice Cho Hee-dae over allegations related to judicial independence and election case handling."
+   },
+   "evidence": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate Lee Jae Myung .",
+   "hi": {
+    "q": "किस देश की नेशनल असेंबली ने अपने सुप्रीम कोर्ट के मुख्य न्यायाधीश चो ही-डे पर महाभियोग चलाने के लिए 169-4 से मतदान किया?",
+    "options": [
+     "दक्षिण कोरिया",
+     "जापान",
+     "फिलिपिंस",
+     "थाईलैंड"
+    ],
+    "explain": "दक्षिण कोरियाई संसद (नेशनल असेंबली) ने न्यायिक स्वतंत्रता बनाए रखने में विफलता के आरोपों पर मुख्य न्यायाधीश चो ही-डे के खिलाफ महाभियोग प्रस्ताव पारित किया।"
+   }
+  },
+  {
+   "id": "air-35875aa70507-q1",
+   "item": "air-35875aa70507",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Severe Cyclonic Storm 'Kaani' was forecast to cross which country close to the north of Kadhdhoo?",
+    "options": [
+     "Maldives",
+     "Sri Lanka",
+     "Seychelles",
+     "Madagascar"
+    ],
+    "explain": "Severe Cyclonic Storm Kaani moved across the West Equatorial Indian Ocean and was forecast to cross the Maldives close to the north of Kadhdhoo."
+   },
+   "evidence": "It is very likely to continue to move west-northwestwards, and cross the Maldives close to the north of Kadhdhoo between early hours and forenoon tomorrow with a maximum sustained wind speed of 110 to 120 kilometres per hour gusting to 130 kilometres per hour.",
+   "hi": {
+    "q": "गंभीर चक्रवातीय तूफान 'कानी' का कधधू के उत्तर के पास किस देश को पार करने का अनुमान व्यक्त किया गया था?",
+    "options": [
+     "मालदीव",
+     "श्रीलंका",
+     "सेशेल्स",
+     "मेडागास्कर"
+    ],
+    "explain": "चक्रवाती तूफान कानी के पश्चिम भूमध्यरेखीय हिंद महासागर से आगे बढ़ते हुए कधधू के पास मालदीव को पार करने की संभावना जताई गई थी।"
+   }
+  },
+  {
+   "id": "un-6d0e1f86f956-q1",
+   "item": "un-6d0e1f86f956",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country has the highest individual requirement in UNICEF's $7.63 billion funding appeal for 2027?",
+    "options": [
+     "Afghanistan",
+     "Sudan",
+     "Ukraine",
+     "Democratic Republic of the Congo"
+    ],
+    "explain": "Sudan has the highest funding requirement of $1.15 billion under UNICEF's 2027 appeal."
+   },
+   "evidence": "The top funding requirement of $1.15 billion is for Sudan, where nearly four years of war have put an entire generation of children at risk.",
+   "hi": {
+    "q": "2027 के लिए यूनिसेफ की 7.63 अरब डॉलर की अपील में किस देश की व्यक्तिगत वित्तीय आवश्यकता सबसे अधिक है?",
+    "options": [
+     "अफगानिस्तान",
+     "सूडान",
+     "यूक्रेन",
+     "कांगो लोकतांत्रिक गणराज्य"
+    ],
+    "explain": "यूनिसेफ की 2027 अपील में सूडान की सर्वाधिक $1.15 अरब की वित्तीय आवश्यकता रखी गई है।"
+   }
+  },
+  {
+   "id": "air-0f1923d79472-q1",
+   "item": "air-0f1923d79472",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which international organization published the 3rd edition of the Global Land Outlook report titled 'Caring for Land, Securing Our Future'?",
+    "options": [
+     "UNEP",
+     "UNCCD",
+     "FAO",
+     "UNDP"
+    ],
+    "explain": "The Third Edition of the Global Land Outlook was published by the United Nations Convention to Combat Desertification (UNCCD)."
+   },
+   "evidence": "The Third Edition of the Global Land Outlook, titled “Caring for Land, Securing Our Future”, was published by the United Nations Convention to Combat Desertification (UNCCD).",
+   "hi": {
+    "q": "'केयरिंग फॉर लैंड, सिक्योरिंग आवर फ्यूचर' शीर्षक वाली ग्लोबल लैंड आउटलुक रिपोर्ट का तीसरा संस्करण किस संस्था द्वारा प्रकाशित किया गया?",
+    "options": [
+     "UNEP",
+     "UNCCD",
+     "FAO",
+     "UNDP"
+    ],
+    "explain": "ग्लोबल लैंड आउटलुक का तीसरा संस्करण संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम अभिसमय (UNCCD) द्वारा जारी किया गया।"
+   }
+  },
+  {
+   "id": "wiki-d1fb7faa6811-q1",
+   "item": "wiki-d1fb7faa6811",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, the United Kingdom banned nationals of which country from entering after its government refused to accept failed asylum seekers?",
+    "options": [
+     "Sudan",
+     "Eritrea",
+     "Somalia",
+     "Ethiopia"
+    ],
+    "explain": "UK Home Secretary Shabana Mahmood banned Eritrean nationals after the Eritrean government refused to take back failed asylum seekers."
+   },
+   "evidence": "The United Kingdom 's Home Secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers .",
+   "hi": {
+    "q": "दिसंबर 2026 में, यूनाइटेड किंगडम ने किस देश के नागरिकों के प्रवेश पर प्रतिबंध लगा दिया जब उसकी सरकार ने विफल शरणार्थियों को वापस लेने से इनकार कर दिया?",
+    "options": [
+     "सूडान",
+     "इरिट्रिया",
+     "सोमालिया",
+     "इथियोपिया"
+    ],
+    "explain": "यूके की गृह सचिव शबाना महमूद ने इरिट्रियाई नागरिकों के प्रवेश पर प्रतिबंध लगाया क्योंकि इरिट्रिया सरकार ने विफल शरणार्थियों को वापस लेने से इनकार कर दिया था।"
+   }
+  },
+  {
+   "id": "rbi-48c24240970b-q1",
+   "item": "rbi-48c24240970b",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to the preliminary data released by the Reserve Bank of India, what was the net Current Account balance for October 2026?",
+    "options": [
+     "-$18.9 billion",
+     "-$20.0 billion",
+     "-$39.6 billion",
+     "-$44.5 billion"
+    ],
+    "explain": "The net Current Account balance for October 2026 was -$18.9 billion compared to -$20.0 billion in October 2025."
+   },
+   "evidence": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table.",
+   "hi": {
+    "q": "भारतीय रिजर्व बैंक द्वारा जारी प्रारंभिक आंकड़ों के अनुसार, अक्टूबर 2026 के लिए निवल चालू खाता संतुलन कितना था?",
+    "options": [
+     "-$18.9 अरब",
+     "-$20.0 अरब",
+     "-$39.6 अरब",
+     "-$44.5 अरब"
+    ],
+    "explain": "अक्टूबर 2026 के लिए निवल चालू खाता संतुलन -$18.9 अरब दर्ज किया गया।"
+   }
+  },
+  {
+   "id": "air-db23e152b6e9-q1",
+   "item": "air-db23e152b6e9",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which organization was named the 'Sports Federation of the Year' at the CII Sports Business Awards 2026-27?",
+    "options": [
+     "National Rifle Association of India",
+     "Archery Association of India",
+     "Athletics Federation of India",
+     "Boxing Federation of India"
+    ],
+    "explain": "The National Rifle Association of India (NRAI) was conferred the Sports Federation of the Year award at the CII Sports Business Awards 2026-27."
+   },
+   "evidence": "The National Rifle Association of India (NRAI) has been named the Sports Federation of the Year at the Confederation of Indian Industry (CII) Sports Business Awards 2026-27.",
+   "hi": {
+    "q": "CII स्पोर्ट्स बिजनेस अवार्ड्स 2026-27 में किस संगठन को 'स्पोर्ट्स फेडरेशन ऑफ द ईयर' का खिताब दिया गया?",
+    "options": [
+     "नेशनल राइफल एसोसिएशन ऑफ इंडिया",
+     "आर्चरी एसोसिएशन ऑफ इंडिया",
+     "एथलेटिक्स फेडरेशन ऑफ इंडिया",
+     "बॉक्सिंग फेडरेशन ऑफ इंडिया"
+    ],
+    "explain": "नेशनल राइफल एसोसिएशन ऑफ इंडिया (NRAI) को CII स्पोर्ट्स बिजनेस अवार्ड्स 2026-27 में 'स्पोर्ट्स फेडरेशन ऑफ द ईयर' चुना गया।"
+   }
+  },
+  {
+   "id": "air-fdd9b0e57c7f-q1",
+   "item": "air-fdd9b0e57c7f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the 5th India-Kenya Joint Defence Cooperation Committee Meeting held in December 2026?",
+    "options": [
+     "Nairobi",
+     "New Delhi",
+     "Mombasa",
+     "Bengaluru"
+    ],
+    "explain": "The 5th India-Kenya Joint Defence Cooperation Committee Meeting was held in New Delhi, co-chaired by officials from both countries' defence ministries."
+   },
+   "evidence": "Joint Secretary (International Cooperation), Ministry of Defence, Amitabh Prasad and Principal Secretary, Ministry of Defence of Kenya, Dr Patrick Mariru, today co-chaired the 5th India-Kenya Joint Defence Cooperation Committee Meeting in New Delhi.",
+   "hi": {
+    "q": "दिसंबर 2026 में 5वीं भारत-केन्या संयुक्त रक्षा सहयोग समिति की बैठक कहाँ आयोजित की गई?",
+    "options": [
+     "नैरोबी",
+     "नई दिल्ली",
+     "मोम्बासा",
+     "बेंगलुरु"
+    ],
+    "explain": "5वीं भारत-केन्या संयुक्त रक्षा सहयोग समिति की बैठक नई दिल्ली में आयोजित की गई थी।"
+   }
   }
  ],
- "generated_at": "2026-12-10T07:38:16+00:00"
+ "generated_at": "2026-12-10T17:55:51+00:00"
 }
