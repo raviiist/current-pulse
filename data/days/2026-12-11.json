@@ -1,0 +1,1736 @@
+{
+ "schema": 1,
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "air-9e94b0ecfc2f",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "India-Czech Republic",
+    "bilateral ties",
+    "agreements",
+    "strategic partnership"
+   ],
+   "image_query": "Prague Castle",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-czech-pm-hold-talks-in-prague-sign-seven-agreements-set-target-to-double-bilateral-trade-by-2030/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "India and Czech Republic Elevate Ties to Strategic Partnership, Sign 7 Pacts",
+    "bullets": [
+     "PM Narendra Modi and Czech PM Andrej Babiš held talks in Prague to elevate bilateral ties to a Strategic Partnership.",
+     "Both countries set a target to double bilateral trade by 2030.",
+     "Seven agreements were signed, including MoUs on nuclear energy, environment, defence industry, and railways.",
+     "A Declaration on Secure Mobility was also signed to facilitate safe movement of people."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (Bilateral relations and agreements involving India).",
+    "facts": [
+     {
+      "k": "Bilateral trade target",
+      "v": "Double by 2030"
+     },
+     {
+      "k": "Total agreements signed",
+      "v": "Seven"
+     }
+    ],
+    "context": [
+     "India and the Czech Republic have traditionally maintained cordial diplomatic and economic relations.",
+     "Bilateral interactions have expanded into high-tech, defence, and sustainable industry sectors in recent years."
+    ]
+   },
+   "hi": {
+    "title": "भारत और चेक गणराज्य ने संबंधों को रणनीतिक साझेदारी का दर्जा दिया, 7 समझौतों पर हस्ताक्षर",
+    "bullets": [
+     "प्रधानमंत्री नरेंद्र मोदी और चेक समकक्ष आंद्रेज बाबिश ने प्राग में वार्ता कर द्विपक्षीय संबंधों को रणनीतिक साझेदारी का दर्जा दिया।",
+     "दोनों देशों ने 2030 तक द्विपक्षीय व्यापार को दोगुना करने का लक्ष्य निर्धारित किया।",
+     "परमाणु ऊर्जा, पर्यावरण, रक्षा उद्योग और रेलवे जैसे क्षेत्रों में सहयोग के लिए सात समझौतों पर हस्ताक्षर किए गए।",
+     "लोगों की सुरक्षित आवाजाही की सुविधा के लिए सुरक्षित गतिशीलता पर एक घोषणापत्र पर भी हस्ताक्षर हुए।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-2 (अंतर्राष्ट्रीय संबंध और द्विपक्षीय समझौते) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "द्विपक्षीय व्यापार लक्ष्य",
+      "v": "2030 तक दोगुना"
+     },
+     {
+      "k": "हस्ताक्षरित समझौते",
+      "v": "सात"
+     }
+    ],
+    "context": [
+     "भारत और चेक गणराज्य के बीच पारंपरिक रूप से मधुर राजनयिक और आर्थिक संबंध रहे हैं।",
+     "हाल के वर्षों में दोनों देशों के बीच रक्षा, उच्च तकनीक और उद्योग क्षेत्रों में सहयोग का विस्तार हुआ है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg/500px-Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Prague_Castle"
+   }
+  },
+  {
+   "id": "wiki-c9c26044671d",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "World Chess Championship",
+    "Javokhir Sindarov",
+    "Gukesh Dommaraju",
+    "Chess"
+   ],
+   "image_query": "World Chess Championship",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+    "published": "2026-12-10",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Javokhir Sindarov Wins World Chess Championship Against Gukesh Dommaraju",
+    "bullets": [
+     "Javokhir Sindarov defeated Gukesh Dommaraju with a final score of 7½-5½ to win the World Chess Championship.",
+     "With this victory, Sindarov became the 19th undisputed chess world champion."
+    ],
+    "angle": "Important for current affairs sections in SSC, Banking, and State PSC examinations (Sports & Championships).",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "Javokhir Sindarov"
+     },
+     {
+      "k": "Score",
+      "v": "7½-5½"
+     }
+    ],
+    "context": [
+     "India's Gukesh Dommaraju had previously qualified to contest the World Chess Championship title.",
+     "The World Chess Championship is the premier international competition to determine the world champion in chess."
+    ]
+   },
+   "hi": {
+    "title": "जावोखिर सिंदारोव ने गुकेश डोमराजू को हराकर विश्व शतरंज चैम्पियनशिप जीती",
+    "bullets": [
+     "जावोखिर सिंदारोव ने गुकेश डोमराजू को 7½-5½ के स्कोर से हराकर विश्व शतरंज चैम्पियनशिप जीत ली।",
+     "इस जीत के साथ सिंदारोव 19वें निर्विवाद विश्व शतरंज चैम्पियन बन गए हैं।"
+    ],
+    "angle": "एसएससी, बैंकिंग और राज्य पीएससी परीक्षाओं के खेल खंड के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "जावोखिर सिंदारोव"
+     },
+     {
+      "k": "अंतिम स्कोर",
+      "v": "7½-5½"
+     }
+    ],
+    "context": [
+     "भारत के गुकेश डोमराजू ने विश्व शतरंज चैम्पियनशिप मुकाबले के लिए पात्रता हासिल की थी।",
+     "विश्व शतरंज चैम्पियनशिप खेल का सर्वोच्च अंतरराष्ट्रीय खिताब है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg/500px-Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium,_Delhi"
+   }
+  },
+  {
+   "id": "air-a085aa07a4ef",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "defence"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "NITI Aayog",
+    "Quantum Risk Assessment Framew",
+    "Cyber Security",
+    "Quantum Computing"
+   ],
+   "image_query": "NITI Aayog",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/niti-aayog-launches-quantum-risk-assessment-framework-to-address-cyber-security-risks/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "NITI Aayog Launches Quantum Risk Assessment Framework for Cyber Security",
+    "bullets": [
+     "NITI Aayog launched the Quantum Risk Assessment Framework in New Delhi to address quantum-related cyber threats.",
+     "The framework follows a two-tier approach: QRA-S (evaluating apps on 18 parameters, scoring 0-100) and QRA-C (for larger organisations).",
+     "Developed in collaboration with the National Quantum Mission and DST, with Data Security Council of India as knowledge partner.",
+     "Initially designed for financial and telecom sectors, it aids migration towards post-quantum cryptography."
+    ],
+    "angle": "Relevant for UPSC GS Paper III (Cyber Security, Science & Technology developments).",
+    "facts": [
+     {
+      "k": "Two-tier framework",
+      "v": "QRA-S and QRA-C"
+     },
+     {
+      "k": "Knowledge partner",
+      "v": "Data Security Council of India"
+     }
+    ],
+    "context": [
+     "India launched the National Quantum Mission to build capabilities and secure quantum-ready infrastructure.",
+     "Rapid advancements in quantum computing pose potential decryption risks to classical cryptography used in financial systems."
+    ]
+   },
+   "hi": {
+    "title": "नीति आयोग ने साइबर सुरक्षा के लिए क्वांटम रिस्क असेसमेंट फ्रेमवर्क लॉन्च किया",
+    "bullets": [
+     "नीति आयोग ने नई दिल्ली में क्वांटम कंप्यूटिंग से जुड़े साइबर सुरक्षा जोखिमों के आकलन हेतु क्वांटम रिस्क असेसमेंट फ्रेमवर्क लॉन्च किया।",
+     "यह ढांचा दो-स्तरीय दृष्टिकोण अपनाता है: QRA-S (18 मानकों पर 0-100 का स्कोर) और QRA-C (बड़े संगठनों के लिए)।",
+     "इसे राष्ट्रीय क्वांटम मिशन और विज्ञान एवं प्रौद्योगिकी विभाग के सहयोग से, डीएससीआई को नॉलेज पार्टनर बनाकर तैयार किया गया है।",
+     "प्रारंभ में इसे वित्तीय और दूरसंचार क्षेत्रों के लिए डिज़ाइन किया गया है ताकि पोस्ट-क्वांटम क्रिप्टोग्राफी की ओर बढ़ा जा सके।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-3 (साइबर सुरक्षा, विज्ञान एवं प्रौद्योगिकी) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "दो-स्तरीय प्रणाली",
+      "v": "QRA-S और QRA-C"
+     },
+     {
+      "k": "नॉलेज पार्टनर",
+      "v": "डाटा सिक्योरिटी काउंसिल ऑफ इंडिया"
+     }
+    ],
+    "context": [
+     "भारत ने क्वांटम तकनीक क्षमताओं के विकास के लिए राष्ट्रीय क्वांटम मिशन शुरू किया है।",
+     "क्वांटम कंप्यूटिंग की प्रगति से वित्तीय और बैंकिंग बुनियादी ढांचे में प्रयुक्त मौजूदा क्रिप्टोग्राफी के लिए जोखिम उत्पन्न हो रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LVM3_M3%2C_OneWeb_India-2_campaign_30.webp/500px-LVM3_M3%2C_OneWeb_India-2_campaign_30.webp",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre"
+   }
+  },
+  {
+   "id": "air-861f75400431",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Ministry of Mines",
+    "National Core Repository",
+    "Mineral Exploration",
+    "Resource Security"
+   ],
+   "image_query": "Ministry of Mines India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/mines-ministry-launches-national-core-repository-programme/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "Ministry of Mines Launches National Core Repository Programme",
+    "bullets": [
+     "MoS for Coal and Mines Satish Chandra Dubey launched the National Core Repository Programme in New Delhi.",
+     "The initiative preserves and utilises geological core samples to accelerate mineral discovery and exploration.",
+     "A programme for 'Focused Exploration in Potential Mineral Belts and Prospects Across India' was also launched.",
+     "Organised by the National Mineral Exploration and Development Trust under the Ministry of Mines."
+    ],
+    "angle": "Relevant for UPSC GS Paper III (Economic Development, Mineral Resources, and Industry).",
+    "facts": [
+     {
+      "k": "Programme launched",
+      "v": "National Core Repository Programme"
+     },
+     {
+      "k": "Organising body",
+      "v": "National Mineral Exploration and Development Trust"
+     }
+    ],
+    "context": [
+     "India seeks self-reliance in critical and strategic minerals under the Aatmanirbhar Bharat vision.",
+     "Decades of geological drilling data and core samples require systematic digital and physical preservation for re-analysis."
+    ]
+   },
+   "hi": {
+    "title": "खान मंत्रालय ने नेशनल कोर रिपोजिटरी कार्यक्रम की शुरुआत की",
+    "bullets": [
+     "कोयला एवं खान राज्य मंत्री सतीश चंद्र दुबे ने नई दिल्ली में 'नेशनल कोर रिपोजिटरी प्रोग्राम' का शुभारंभ किया।",
+     "यह पहल भूगर्भीय कोर नमूनों के व्यवस्थित संरक्षण और उपयोग के माध्यम से खनिज खोज को गति प्रदान करती है।",
+     "इसके साथ ही संभावित खनिज क्षेत्रों में केंद्रित अन्वेषण (फोकस्ड एक्सप्लोरेशन) कार्यक्रम भी शुरू किया गया।",
+     "यह सम्मेलन खान मंत्रालय के तहत राष्ट्रीय खनिज अन्वेषण और विकास ट्रस्ट द्वारा आयोजित किया गया।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-3 (संसाधन, उद्योग एवं आर्थिक विकास) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "शुरू किया गया कार्यक्रम",
+      "v": "नेशनल कोर रिपोजिटरी प्रोग्राम"
+     },
+     {
+      "k": "आयोजक संस्था",
+      "v": "नेशनल मिनरल एक्सप्लोरेशन एंड डेवलपमेंट ट्रस्ट"
+     }
+    ],
+    "context": [
+     "भारत आत्मनिर्भर भारत विजन के तहत महत्वपूर्ण और रणनीतिक खनिजों में आत्मनिर्भरता हासिल करने का प्रयास कर रहा है।",
+     "दशकों के अन्वेषण से प्राप्त भूवैज्ञानिक डेटा और कोर नमूनों का व्यवस्थित संरक्षण नए खनिज भंडारों की खोज में सहायक है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/DRC_mineral_resources_-_en_version.png/500px-DRC_mineral_resources_-_en_version.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Mining_industry_of_the_Democratic_Republic_of_the_Congo"
+   }
+  },
+  {
+   "id": "air-34b73d3d910f",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "Shilp Guru Awards",
+    "Handicrafts",
+    "President Murmu",
+    "Ministry of Textiles"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/president-confers-shilp-guru-and-national-handicrafts-awards-2025/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "President Murmu Confers Shilp Guru and National Handicrafts Awards 2025",
+    "bullets": [
+     "President Droupadi Murmu conferred the Shilp Guru and National Handicrafts Awards 2025 in New Delhi.",
+     "The awards honour excellence in craftsmanship and the promotion of India's rich handicraft heritage.",
+     "Eight out of the 27 award recipients recognized at the ceremony are women artisans.",
+     "The Shilp Guru Awards represent the highest recognition in the Indian handicrafts sector."
+    ],
+    "angle": "Important for UPSC Prelims regarding national awards, art, and culture.",
+    "facts": [
+     {
+      "k": "Total award recipients",
+      "v": "27"
+     },
+     {
+      "k": "Women recipients",
+      "v": "8"
+     }
+    ],
+    "context": [
+     "The Ministry of Textiles supports and promotes traditional artists and the handicraft sector.",
+     "Shilp Guru Awards are established as the highest recognition for master craftspersons in India."
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति मुर्मू ने शिल्प गुरु और राष्ट्रीय हस्तशिल्प पुरस्कार 2025 प्रदान किए",
+    "bullets": [
+     "राष्ट्रपति द्रौपदी मुर्मू ने नई दिल्ली में मास्टर शिल्पकारों को शिल्प गुरु और राष्ट्रीय हस्तशिल्प पुरस्कार 2025 प्रदान किए।",
+     "ये पुरस्कार शिल्प कौशल में उत्कृष्टता और भारत की समृद्ध हस्तशिल्प विरासत को बढ़ावा देने के लिए दिए जाते हैं।",
+     "समारोह में सम्मानित 27 पुरस्कार प्राप्तकर्ताओं में से आठ महिला शिल्पकार हैं।",
+     "शिल्प गुरु पुरस्कार भारतीय हस्तशिल्प क्षेत्र में सर्वोच्च मान्यता का प्रतीक हैं।"
+    ],
+    "angle": "यह यूपीएससी प्रारंभिक परीक्षा के राष्ट्रीय पुरस्कार और कला-संस्कृति खंड के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "कुल पुरस्कार विजेता",
+      "v": "27"
+     },
+     {
+      "k": "महिला विजेता",
+      "v": "8"
+     }
+    ],
+    "context": [
+     "कपड़ा मंत्रालय पारंपरिक कलाकारों और हस्तशिल्प क्षेत्र को प्रोत्साहित और समर्थन करता है।",
+     "शिल्प गुरु पुरस्कार भारत में मास्टर शिल्पकारों के लिए सर्वोच्च मान्यता के रूप में स्थापित हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "air-2ec1cb6cf318",
+   "category": "schemes",
+   "exams": [
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "CM KAMAL Yojana",
+    "Uttar Pradesh",
+    "women entrepreneurship",
+    "Yogi Adityanath"
+   ],
+   "image_query": "Uttar Pradesh Legislative Assembly",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/up-govt-launches-cm-kamal-yojana-to-promote-womens-entrepreneurship/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "UP Government Launches CM KAMAL Yojana for Women's Entrepreneurship",
+    "bullets": [
+     "The Uttar Pradesh government launched the CM KAMAL Yojana to promote women’s entrepreneurship and financial independence.",
+     "Initial financial assistance of ₹10,000 will be provided to three crore women aged between 18 and 60 years.",
+     "The second phase will offer interest-free and collateral-free bank loans ranging from ₹5 lakh to ₹10 lakh.",
+     "The first instalment is expected to be transferred before December 25, the birth anniversary of Atal Bihari Vajpayee."
+    ],
+    "angle": "Important for state-level civil services exams focusing on government welfare schemes and women empowerment.",
+    "facts": [
+     {
+      "k": "Initial financial assistance",
+      "v": "₹10,000"
+     },
+     {
+      "k": "Target beneficiaries",
+      "v": "3 crore women"
+     },
+     {
+      "k": "Loan range in phase two",
+      "v": "₹5 lakh to ₹10 lakh"
+     }
+    ],
+    "context": [
+     "The scheme targets women aged between 18 and 60 years as of January 1, 2027.",
+     "The announcement was made by Chief Minister Yogi Adityanath in the Uttar Pradesh Legislative Council ahead of the Winter Session."
+    ]
+   },
+   "hi": {
+    "title": "यूपी सरकार ने महिला उद्यमिता के लिए सीएम कमल योजना शुरू की",
+    "bullets": [
+     "उत्तर प्रदेश सरकार ने महिलाओं की उद्यमिता और वित्तीय स्वतंत्रता को बढ़ावा देने के लिए सीएम कमल योजना शुरू की है।",
+     "18 से 60 वर्ष की आयु की तीन करोड़ महिलाओं को 10,000 रुपये की शुरुआती वित्तीय सहायता प्रदान की जाएगी।",
+     "दूसरे चरण में 5 लाख रुपये से 10 लाख रुपये तक के ब्याज मुक्त और संपार्श्विक-मुक्त बैंक ऋण उपलब्ध कराए जाएंगे।",
+     "पहली किस्त पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती 25 दिसंबर से पहले स्थानांतरित होने की उम्मीद है।"
+    ],
+    "angle": "राज्य स्तरीय सिविल सेवा परीक्षाओं के लिए महत्वपूर्ण जो सरकारी कल्याणकारी योजनाओं और महिला सशक्तिकरण पर केंद्रित हैं।",
+    "facts": [
+     {
+      "k": "प्रारंभिक वित्तीय सहायता",
+      "v": "₹10,000"
+     },
+     {
+      "k": "लक्षित लाभार्थी",
+      "v": "3 करोड़ महिलाएं"
+     },
+     {
+      "k": "दूसरे चरण में ऋण सीमा",
+      "v": "₹5 लाख से ₹10 लाख"
+     }
+    ],
+    "context": [
+     "यह योजना 1 जनवरी 2027 तक 18 से 60 वर्ष की आयु की महिलाओं को कवर करेगी।",
+     "इसकी घोषणा मुख्यमंत्री योगी आदित्यनाथ ने विधान परिषद में शीतकालीन सत्र से पहले की।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Narendra_Modi_Official.png/500px-Narendra_Modi_Official.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2017_Uttar_Pradesh_Legislative_Assembly_election"
+   }
+  },
+  {
+   "id": "air-a8897a5e410f",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways",
+    "state_psc"
+   ],
+   "importance": 0.81,
+   "tags": [
+    "Khelo India Youth Games",
+    "Hyderabad",
+    "Neelamani",
+    "Telangana"
+   ],
+   "image_query": "Lal Bahadur Shastri Stadium",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "8th Khelo India Youth Games Begin in Hyderabad",
+    "bullets": [
+     "The 8th edition of the Khelo India Youth Games 2026 commenced at Lal Bahadur Stadium in Hyderabad.",
+     "Over 6,000 sportspersons are participating in competitions across 27 sports disciplines.",
+     "Softball has been introduced for the first time, while Karra Saamu and sailing are included as display events.",
+     "Matches will be held until December 22 across 19 renovated stadiums in multiple cities including Hyderabad."
+    ],
+    "angle": "Important for current affairs relating to national sports events and youth programs in competitive exams.",
+    "facts": [
+     {
+      "k": "Edition",
+      "v": "8th"
+     },
+     {
+      "k": "Mascot",
+      "v": "Neelamani"
+     },
+     {
+      "k": "Number of sports disciplines",
+      "v": "27"
+     },
+     {
+      "k": "Participating sportspersons",
+      "v": "More than 6,000"
+     }
+    ],
+    "context": [
+     "The 12-day games are hosted across various venues in Telangana including Hyderabad, Khammam, Hanamkonda, Nizamabad and Mahabubnagar.",
+     "Nineteen stadiums have been renovated specifically to host the competitions of this edition."
+    ]
+   },
+   "hi": {
+    "title": "हैदराबाद में 8वें खेलो इंडिया यूथ गेम्स की शुरुआत",
+    "bullets": [
+     "खेलो इंडिया यूथ गेम्स 2026 का 8वां संस्करण हैदराबाद के लाल बहादुर स्टेडियम में शुरू हुआ।",
+     "27 खेल विषयों में प्रतियोगिताओं में 6,000 से अधिक खिलाड़ी भाग ले रहे हैं।",
+     "सॉफ्टबॉल को पहली बार शामिल किया गया है, जबकि कर्रा साओमु और सेलिंग को प्रदर्शन खेलों के रूप में रखा गया है।",
+     "यह खेल आयोजन 22 दिसंबर तक हैदराबाद सहित कई शहरों के 19 स्टेडियमों में आयोजित किया जाएगा।"
+    ],
+    "angle": "राष्ट्रीय खेल आयोजनों और युवा कार्यक्रमों से संबंधित करेंट अफेयर्स के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संस्करण",
+      "v": "8वां"
+     },
+     {
+      "k": "शुभंकर",
+      "v": "नीलमणि"
+     },
+     {
+      "k": "खेलों की संख्या",
+      "v": "27"
+     },
+     {
+      "k": "प्रतिभागी खिलाड़ी",
+      "v": "6,000 से अधिक"
+     }
+    ],
+    "context": [
+     "यह 12 दिवसीय खेल प्रतियोगिता हैदराबाद, खम्मम, हनमकोंडा, निजामाबाद और महबूबनगर जैसे विभिन्न स्थानों पर आयोजित की जा रही है।",
+     "प्रतियोगिताओं की मेजबानी के लिए 19 स्टेडियमों का जीर्णोद्धार किया गया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lal_Bahadur_Shastri_Stadium.jpg/500px-Lal_Bahadur_Shastri_Stadium.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri_Stadium%2C_Hyderabad"
+   }
+  },
+  {
+   "id": "air-366513f7c1ab",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Bharatiya Bhasha Utsav",
+    "Ministry of Education",
+    "Subramania Bharati",
+    "Indian languages"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/education-ministry-to-host-bharatiya-bhasha-utsav-to-promote-indian-languages/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "Education Ministry Hosts Bharatiya Bhasha Utsav in New Delhi",
+    "bullets": [
+     "The Department of School Education and Literacy hosted the ‘Bharatiya Bhasha Utsav’ in New Delhi.",
+     "The event is held under the theme “Many Expressions, One Culture” to promote Indian languages.",
+     "It commemorates the birth anniversary of eminent poet and freedom fighter Mahakavi Subramania Bharati.",
+     "The festival aims to foster interest in Indian languages and strengthen national unity through cultural exchange."
+    ],
+    "angle": "Important for questions related to national education policies, cultural heritage, and linguistic diversity in exams.",
+    "facts": [
+     {
+      "k": "Theme",
+      "v": "Many Expressions, One Culture"
+     },
+     {
+      "k": "Commemoration",
+      "v": "Birth anniversary of Mahakavi Subramania Bharati"
+     },
+     {
+      "k": "Organising body",
+      "v": "Department of School Education and Literacy"
+     }
+    ],
+    "context": [
+     "The Bharatiya Bhasha Samiti showcases its initiatives and resources during the Utsav to promote Indian languages.",
+     "The programme encourages school students to learn multiple Indian languages through practical engagement."
+    ]
+   },
+   "hi": {
+    "title": "शिक्षा मंत्रालय ने नई दिल्ली में 'भारतीय भाषा उत्सव' आयोजित किया",
+    "bullets": [
+     "स्कुल शिक्षा और साक्षरता विभाग ने नई दिल्ली में 'भारतीय भाषा उत्सव' का आयोजन किया।",
+     "यह आयोजन भारतीय भाषाओं को बढ़ावा देने के लिए 'अनेक अभिव्यक्ति, एक संस्कृति' थीम के तहत किया गया।",
+     "यह कार्यक्रम प्रसिद्ध कवि और स्वतंत्रता सेनानी महाकवि सुब्रह्मण्य भारती की जयंती के अवसर पर आयोजित किया गया।",
+     "इसका उद्देश्य स्कूली छात्रों में भारतीय भाषाओं के प्रति रुचि जगाना और सांस्कृतिक आदान-प्रदान के माध्यम से राष्ट्रीय एकता को मजबूत करना है।"
+    ],
+    "angle": "राष्ट्रीय शिक्षा नीतियों, सांस्कृतिक विरासत और भाषाई विविधता से संबंधित प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "थीम",
+      "v": "अनेक अभिव्यक्ति, एक संस्कृति (Many Expressions, One Culture)"
+     },
+     {
+      "k": "किसकी जयंती",
+      "v": "महाकवि सुब्रह्मण्य भारती"
+     },
+     {
+      "k": "आयोजक निकाय",
+      "v": "स्कूल शिक्षा और साक्षरता विभाग"
+     }
+    ],
+    "context": [
+     "भारतीय भाषा समिति ने उत्सव के दौरान भारतीय भाषाओं को बढ़ावा देने के अपने संसाधनों और पहलों का प्रदर्शन किया।",
+     "यह कार्यक्रम स्कूली छात्रों को व्यावहारिक जुड़ाव के माध्यम से अन्य भारतीय भाषाएं सीखने के लिए प्रोत्साहित करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "air-b8b7751c944c",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "port capacity",
+    "maritime sector",
+    "Sarbananda Sonowal",
+    "ASSOCHAM"
+   ],
+   "image_query": "Indian ports",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indias-port-capacity-rises-to-2818-million-tonnes-in-2025-26-union-minister-sarbananda-sonowal/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "India's Port Capacity Rises to 2,818 Million Tonnes in 2025-26",
+    "bullets": [
+     "Union Minister Sarbananda Sonowal stated that India's port capacity rose to 2,818 million tonnes in 2025-26.",
+     "Cargo handling capacity increased from 973 million tonnes in 2013-14 to 1,668 million tonnes.",
+     "India registered 118 percent growth in coastal shipping over the past 12 years.",
+     "Initiatives have been launched to revitalise shipbuilding, container manufacturing, and ship recycling."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (Economy, Infrastructure, and Trade Policy).",
+    "facts": [
+     {
+      "k": "Port Capacity 2025-26",
+      "v": "2,818 million tonnes"
+     },
+     {
+      "k": "Cargo Handling Capacity",
+      "v": "1,668 million tonnes"
+     }
+    ],
+    "context": [
+     "In 2013-14, India's port capacity stood at 1,400 million tonnes with a cargo handling capacity of 973 million tonnes.",
+     "Over the past decade, various government initiatives have been undertaken to promote shipbuilding, container manufacturing, and ship recycling.",
+     "The government aims to position India as a leading global maritime nation as part of Viksit Bharat 2047."
+    ]
+   },
+   "hi": {
+    "title": "वर्ष 2025-26 में भारत की बंदरगाह क्षमता बढ़कर 2,818 मिलियन टन हुई",
+    "bullets": [
+     "केंद्रीय मंत्री सर्बानंद सोनोवाल ने बताया कि 2025-26 में भारत की बंदरगाह क्षमता बढ़कर 2,818 मिलियन टन हो गई है।",
+     "कार्गो हैंडलिंग क्षमता 2013-14 के 973 मिलियन टन से बढ़कर 1,668 मिलियन टन हो गई है।",
+     "पिछले 12 वर्षों में तटीय नौवहन (coastal shipping) में 118 प्रतिशत की वृद्धि दर्ज की गई है।",
+     "जहाज निर्माण, कंटेनर निर्माण और जहाज पुनर्चक्रण को पुनर्जीवित करने के लिए पहल शुरू की गई हैं।"
+    ],
+    "angle": "संघ लोक सेवा आयोग परीक्षा (अर्थव्यवस्था और बुनियादी ढांचा) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बंदरगाह क्षमता 2025-26",
+      "v": "2,818 मिलियन टन"
+     },
+     {
+      "k": "कार्गो हैंडलिंग क्षमता",
+      "v": "1,668 मिलियन टन"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-9be8268aa774",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways",
+    "state_psc"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "Sheetal Devi",
+    "para-archery",
+    "Dubai Para Series",
+    "gold medal"
+   ],
+   "image_query": "Archery",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/para-archer-sheetal-devi-bags-two-gold-and-one-silver-at-dubai-para-series/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "Para-Archer Sheetal Devi Wins Two Gold and One Silver at Dubai Para Series",
+    "bullets": [
+     "Jammu and Kashmir's para-archer Sheetal Devi won gold in the Para Compound Women’s Individual event at Dubai.",
+     "She defeated Kazakhstan’s Zhanat Aitimova 136–133 in the final of the 9th Fazza Dubai 2026 World Archery Para Series.",
+     "This is her second individual gold medal in the inaugural season of the World Archery Para Series, following her win in Ahmedabad.",
+     "She finished her campaign with a total of three medals, including two gold and one silver."
+    ],
+    "angle": "Important for Current Affairs questions on sports achievements in competitive exams.",
+    "facts": [
+     {
+      "k": "Event",
+      "v": "9th Fazza Dubai 2026 World Archery Para Series"
+     },
+     {
+      "k": "Final Opponent",
+      "v": "Zhanat Aitimova"
+     }
+    ],
+    "context": [
+     "Sheetal Devi previously won an individual gold medal in the inaugural season of the World Archery Para Series in Ahmedabad.",
+     "She represents Jammu and Kashmir and has achieved international recognition in para-archery."
+    ]
+   },
+   "hi": {
+    "title": "पैरा-आर्चरी खिलाड़ी शीतल देवी ने दुबई पैरा सीरीज में दो स्वर्ण और एक रजत पदक जीता",
+    "bullets": [
+     "जम्मू-कश्मीर की पैरा-आर्चरी खिलाड़ी शीतल देवी ने दुबई में पैरा कंपाउंड महिला व्यक्तिगत स्पर्धा में स्वर्ण पदक जीता।",
+     "उन्होंने 9वीं फazza दुबई 2026 विश्व तीरंदाजी पैरा सीरीज के फाइनल में कजाखस्तान की झानत आइतिमोवा को 136-133 से हराया।",
+     "अहमदाबाद में अपनी पिछली जीत के बाद विश्व तीरंदाजी पैरा सीरीज के उद्घाटन सत्र में यह शीतल का दूसरा व्यक्तिगत स्वर्ण पदक है।",
+     "उन्होंने अपने दुबई अभियान का अंत दो स्वर्ण और एक रजत सहित कुल तीन पदकों के साथ किया।"
+    ],
+    "angle": "प्रतियोगिता परीक्षाओं में खेल जगत की प्रमुख घटनाओं के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रतियोगिता",
+      "v": "9वीं फazza दुबई 2026 विश्व तीरंदाजी पैरा सीरीज"
+     },
+     {
+      "k": "फाइनल प्रतिद्वंद्वी",
+      "v": "झानत आइतिमोवा"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ArcheryGermanyEarly1980s-2.jpg/500px-ArcheryGermanyEarly1980s-2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Archery"
+   }
+  },
+  {
+   "id": "air-f2bb189910cb",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Rajasthan Assembly",
+    "Constitutional Amendment",
+    "Jogaram Patel",
+    "Bhajan Lal Sharma"
+   ],
+   "image_query": "Rajasthan Legislative Assembly",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/rajasthan-assembly-takes-up-ratification-of-132nd-constitutional-amendment/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "Rajasthan Assembly Takes Up Ratification of 132nd Constitutional Amendment",
+    "bullets": [
+     "A proposal for the ratification of the 132nd Constitutional Amendment was introduced in the Rajasthan Legislative Assembly.",
+     "Parliamentary Affairs Minister Jogaram Patel moved the proposal, calling it a historic day.",
+     "Question Hour and Zero Hour were suspended for the day, and the House functioned without a lunch break.",
+     "Chief Minister Bhajan Lal Sharma is scheduled to respond to the debate following the Leader of the Opposition's address."
+    ],
+    "angle": "Important for UPSC Polity (Constitutional Amendments and State Legislature procedures).",
+    "facts": [
+     {
+      "k": "Constitutional Amendment",
+      "v": "132nd Constitutional Amendment"
+     },
+     {
+      "k": "Parliamentary Affairs Minister",
+      "v": "Jogaram Patel"
+     }
+    ],
+    "context": [
+     "Certain Constitutional Amendments require ratification by state legislatures under Article 368 of the Constitution of India before they can take effect.",
+     "The Rajasthan Assembly suspended its routine schedule including Question Hour and Zero Hour to enable an uninterrupted discussion on the proposal."
+    ]
+   },
+   "hi": {
+    "title": "राजस्थान विधानसभा में 132वें संविधान संशोधन के अनुसमर्थन पर चर्चा शुरू",
+    "bullets": [
+     "राजस्थान विधानसभा में 132वें संविधान संशोधन के अनुसमर्थन का प्रस्ताव प्रस्तुत किया गया।",
+     "संसदीय कार्य मंत्री जोगाराम पटेल ने प्रस्ताव पेश करते हुए इसे एक ऐतिहासिक दिन बताया।",
+     "चर्चा को सुविधाजनक बनाने के लिए दिन के लिए प्रश्नकाल और शून्यकाल स्थगित कर दिए गए।",
+     "नेता प्रतिपक्ष के संबोधन के बाद मुख्यमंत्री भजनलाल शर्मा इस बहस का जवाब देंगे।"
+    ],
+    "angle": "संघ लोक सेवा आयोग परीक्षा (भारतीय राजव्यवस्था और संविधान संशोधन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संविधान संशोधन",
+      "v": "132वां संविधान संशोधन"
+     },
+     {
+      "k": "संसदीय कार्य मंत्री",
+      "v": "जोगाराम पटेल"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/PM_and_Gehlot_inaugurate_various_projects_at_Nathdwara_2023.jpg/500px-PM_and_Gehlot_inaugurate_various_projects_at_Nathdwara_2023.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2023_Rajasthan_Legislative_Assembly_election"
+   }
+  },
+  {
+   "id": "air-a5067d311171",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Cyclone Kaani",
+    "Maldives",
+    "Mohamed Muizzu",
+    "Sri Lanka floods"
+   ],
+   "image_query": "Maldives",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/cyclone-kaani-to-weaken-by-tomorrow-over-5600-evacuated-in-maldives/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "Cyclone Kaani to Weaken; Over 5,600 Evacuated in Maldives",
+    "bullets": [
+     "The centre of Cyclone Kaani crossed the Maldives, with heavy rainfall and strong winds expected to continue.",
+     "Over 5,600 people have been shifted to temporary shelters as a precautionary measure.",
+     "Maldives President Mohamed Muizzu reviewed relief operations after declaring a state of national disaster.",
+     "India has also extended humanitarian assistance to flood-affected families in Sri Lanka, including Tamil communities in Batticaloa and Kandy."
+    ],
+    "angle": "Important for International Relations and Disaster Management topics in competitive exams.",
+    "facts": [
+     {
+      "k": "Cyclone Name",
+      "v": "Cyclone Kaani"
+     },
+     {
+      "k": "Evacuees in Maldives",
+      "v": "More than 5,600 people"
+     }
+    ],
+    "context": [
+     "Maldives President Mohamed Muizzu earlier declared a state of national disaster in response to the severe weather conditions.",
+     "The highest rainfall recorded in the Maldives over a 24-hour period reached 205 millimetres.",
+     "India maintains diplomatic and regional cooperation with neighbouring island nations like the Maldives and Sri Lanka, offering assistance during natural disasters."
+    ]
+   },
+   "hi": {
+    "title": "चक्रवात 'कानी' कमजोर होगा; मालदीव में 5,600 से अधिक लोग सुरक्षित स्थानों पर पहुंचाए गए",
+    "bullets": [
+     "चक्रवात 'कानी' का केंद्र मालदीव को पार कर गया है, लेकिन भारी बारिश और तेज हवाएं जारी रहने की चेतावनी दी गई है।",
+     "एहतियाती उपाय के रूप में 5,600 से अधिक लोगों को अस्थायी आश्रयों में स्थानांतरित किया गया है।",
+     "मालदीव के राष्ट्रपति मोहम्मद मुइज़्डू ने राष्ट्रीय आपदा की स्थिति घोषित करने के बाद राहत कार्यों की समीक्षा की।",
+     "भारत ने श्रीलंका में बाढ़ से प्रभावित परिवारों को मानवीय सहायता प्रदान की है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और आपदा प्रबंधन विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "चक्रवात का नाम",
+      "v": "चक्रवात कानी"
+     },
+     {
+      "k": "मालदीव में विस्थापित लोग",
+      "v": "5,600 से अधिक लोग"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  },
+  {
+   "id": "air-c2f17e3d2bb7",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "SABA Championship",
+    "Basketball",
+    "India",
+    "Vishesh Bhriguvanshi"
+   ],
+   "image_query": "Basketball",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "India clinches seventh SABA Championship title in Chennai",
+    "bullets": [
+     "The Indian men's basketball team won the 10th SABA Championship by defeating Bhutan 121-64 in Chennai.",
+     "India won all four matches in the round-robin encounter, maintaining a record of winning every edition it has participated in.",
+     "Arjuna Awardee and former captain Vishesh Bhriguvanshi announced his retirement from international basketball after nearly two decades.",
+     "India scored over 100 points in every match and won each game by at least 50 points, starting with wins against Maldives, Bangladesh and Nepal."
+    ],
+    "angle": "This sports news is important for competitive exams under current affairs, specifically covering international sporting achievements and sports personalities for General Studies Paper I/II.",
+    "facts": [
+     {
+      "k": "Tournament",
+      "v": "10th SABA Championship"
+     },
+     {
+      "k": "Final Match Score",
+      "v": "121-64 against Bhutan"
+     },
+     {
+      "k": "Retirement",
+      "v": "Vishesh Bhriguvanshi"
+     }
+    ],
+    "context": [
+     "SABA stands for South Asia Basketball Association, which conducts regional basketball tournaments for South Asian countries.",
+     "India has maintained a dominant record in the SABA Championship, having won every edition of the tournament it has participated in.",
+     "Vishesh Bhriguvanshi served as the former captain of the Indian men's basketball team and had an international career spanning nearly two decades."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने चेन्नई में सातवां एसएबीए चैंपियनशिप खिताब जीता",
+    "bullets": [
+     "भारतीय पुरुष बास्केटबॉल टीम ने चेन्नई में अपने अंतिम राउंड-रॉबिन मुकाबले में भूटान को 121-64 से हराकर 10वीं एसएबीए चैंपियनशिप जीत ली।",
+     "भारत ने अपने सभी चार मैच जीतकर अपना सातवां एसएबीए खिताब हासिल किया और अपने प्रत्येक भाग लेने वाले संस्करण को जीतने का रिकॉर्ड बरकरार रखा।",
+     "अर्जुन पुरस्कार विजेता और पूर्व कप्तान विशेष भृगुवंशी ने लगभग दो दशकों के अपने अंतरराष्ट्रीय करियर के बाद बास्केटबॉल से संन्यास की घोषणा की।",
+     "भारत ने मालदीव, बांग्लादेश और नेपाल के खिलाफ जीत के बाद भूटान को हराया और हर मैच में 100 से अधिक अंक बनाए।"
+    ],
+    "angle": "यह खेल समाचार प्रतियोगी परीक्षाओं के लिए करंट अफेयर्स खंड के अंतर्गत महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "टूर्नामेंट",
+      "v": "10वीं एसएबीए चैंपियनशिप"
+     },
+     {
+      "k": "फाइनल स्कोर",
+      "v": "भूटान के खिलाफ 121-64"
+     },
+     {
+      "k": "संन्यास",
+      "v": "विशेष भृगुवंशी"
+     }
+    ],
+    "context": [
+     "एसएबीए (दक्षिण एशिया बास्केटबॉल एसोसिएशन) दक्षिण एशियाई देशों के लिए क्षेत्रीय बास्केटबॉल टूर्नामेंट आयोजित करता है।",
+     "भारत ने एसएबीए चैंपियनशिप में अपना दबदबा बनाए रखा है और इसमें भाग लेने वाले प्रत्येक संस्करण को जीता है।",
+     "विशेष भृगुवंशी भारतीय पुरुष बास्केटबॉल टीम के पूर्व कप्तान रहे हैं जिनका अंतरराष्ट्रीय करियर लगभग दो दशकों का रहा।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_%282751923597%29.jpg/500px-USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_%282751923597%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Basketball"
+   }
+  },
+  {
+   "id": "air-040e297a0301",
+   "category": "awards",
+   "exams": [
+    "railways",
+    "ssc"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "Railways",
+    "Ati Vishisht Rail Seva Puraska",
+    "Awards",
+    "Ashwini Vaishnaw"
+   ],
+   "image_query": "Ministry of Railways India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/railway-minister-to-present-ati-vishisht-rail-seva-puraskar-to-honour-personnel-for-outstanding-service-and-achievements/",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "Ashwini Vaishnaw to present 71st Ati Vishisht Rail Seva Puraskar in Rajasthan",
+    "bullets": [
+     "Union Minister for Railways Ashwini Vaishnaw will present the 71st Ati Vishisht Rail Seva Puraskar 2026 in Rajasthan.",
+     "The awards honour railway personnel for outstanding contributions in innovation, operational efficiency, safety, security, and sports.",
+     "Recognitions cover productivity improvements, expenditure reduction, import substitution, and curbing ticketless travel.",
+     "Achievements in completing projects within record timelines and excellence in national and international sports are also honoured."
+    ],
+    "angle": "This is important for current affairs regarding national awards and government initiatives in the railways sector, relevant for UPSC and competitive exams.",
+    "facts": [
+     {
+      "k": "Award Name",
+      "v": "Ati Vishisht Rail Seva Puraskar 2026"
+     },
+     {
+      "k": "Edition",
+      "v": "71st"
+     },
+     {
+      "k": "Venue",
+      "v": "Rajasthan"
+     },
+     {
+      "k": "Presenter",
+      "v": "Ashwini Vaishnaw"
+     }
+    ],
+    "context": [
+     "The Ministry of Railways regularly recognises railway personnel for exceptional service, dedication, and meritorious performance through annual awards.",
+     "These awards aim to motivate employees to enhance productivity, safety, security, and operational efficiency across the Indian Railways network."
+    ]
+   },
+   "hi": {
+    "title": "अश्विनी वैष्णव राजस्थान में 71वें अति विशिष्ट रेल सेवा पुरस्कार करेंगे प्रदान",
+    "bullets": [
+     "केंद्रीय रेल मंत्री अश्विनी वैष्णव कल राजस्थान में चयनित रेलवे कर्मियों को 71वां 'अति विशिष्ट रेल सेवा पुरस्कार 2026' प्रदान करेंगे।",
+     "यह पुरस्कार नवाचार, परिचालन दक्षता, सुरक्षा, संरक्षा और खेल सहित विभिन्न क्षेत्रों में रेलवे कर्मियों के उत्कृष्ट योगदान को मान्यता देते हैं।",
+     "सम्मान के दायरे में उत्पादकता में सुधार, खर्च में कमी, आयात प्रतिस्थापन और बिना टिकट यात्रा पर अंकुश लगाना शामिल है।",
+     "रिकॉर्ड समय सीमा के भीतर रेलवे परियोजनाओं को पूरा करने और राष्ट्रीय तथा अंतर्राष्ट्रीय खेल आयोजनों में उत्कृष्ट प्रदर्शन को भी सम्मानित किया जाएगा।"
+    ],
+    "angle": "यह राष्ट्रीय पुरस्कारों और रेलवे क्षेत्र से जुड़े करेंट अफेयर्स के लिए महत्वपूर्ण है, जो यूपीएससी और प्रतियोगी परीक्षाओं के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "पुरस्कार का नाम",
+      "v": "अति विशिष्ट रेल सेवा पुरस्कार 2026"
+     },
+     {
+      "k": "संस्करण",
+      "v": "71वां"
+     },
+     {
+      "k": "स्थान",
+      "v": "राजस्थान"
+     },
+     {
+      "k": "प्रस्तोता",
+      "v": "अश्विनी वैष्णव"
+     }
+    ],
+    "context": [
+     "रेल मंत्रालय वार्षिक पुरस्कारों के माध्यम से असाधारण सेवा, समर्पण और सराहनीय प्रदर्शन के लिए नियमित रूप से रेलवे कर्मियों को सम्मानित करता है।",
+     "इन पुरस्कारों का उद्देश्य कर्मचारियों को भारतीय रेलवे नेटवर्क में उत्पादकता, सुरक्षा और परिचालन दक्षता बढ़ाने के लिए प्रेरित करना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg/500px-Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Trophy"
+   }
+  },
+  {
+   "id": "un-6997c784aecd",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "South Sudan",
+    "food security",
+    "hunger",
+    "UN",
+    "famine"
+   ],
+   "image_query": "South Sudan",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+    "published": "2026-12-10"
+   },
+   "en": {
+    "title": "South Sudan Faces Record 8.7 Million People Experiencing Severe Hunger",
+    "bullets": [
+     "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year's lean season.",
+     "The warning was issued by three UN agencies: WFP, FAO, and UNICEF, following the release of the Integrated Food Security Phase Classification analysis.",
+     "Eight areas across five counties face a risk of famine under a reasonable worst-case scenario due to conflict and flooding.",
+     "Drivers of the crisis include conflict, displacement, prolonged dry spells linked to El Niño, economic instability, and declining aid."
+    ],
+    "angle": "Important for international relations and global humanitarian issues covered in UPSC General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Affected population",
+      "v": "8.7 million"
+     },
+     {
+      "k": "Counties at risk of famine",
+      "v": "5 counties"
+     },
+     {
+      "k": "Malnourished children",
+      "v": "2.2 million"
+     }
+    ],
+    "context": [
+     "South Sudan has experienced ongoing conflict and displacement which severely impact agricultural production and livelihoods.",
+     "Prolonged dry spells linked to El Niño have repeatedly wrecked harvests, leaving farming families with little to fall back on.",
+     "Declining humanitarian assistance and funding shortfalls have constrained the operations of nutrition sites in the country."
+    ]
+   },
+   "hi": {
+    "title": "दक्षिण सूडान में रिकॉर्ड 8.7 मिलियन लोग गंभीर भूख का सामना कर रहे हैं",
+    "bullets": [
+     "दक्षिण सूडान में अगले साल के दुबले मौसम के दौरान रिकॉर्ड 8.7 मिलियन लोगों को तीव्र खाद्य असुरक्षा का सामना करने का अनुमान है।",
+     "यह चेतावनी तीन संयुक्त राष्ट्र एजेंसियों WFP, FAO और UNICEF द्वारा एकीकृत खाद्य सुरक्षा चरण वर्गीकरण विश्लेषण के जारी होने के बाद दी गई है।",
+     "संघर्ष और बाढ़ के कारण उचित सबसे खराब स्थिति में पांच काउंटियों के आठ क्षेत्रों को अकाल के जोखिम का सामना करना पड़ रहा है।",
+     "इस संकट को बढ़ाने वाले कारकों में संघर्ष, विस्थापन, अल नीनो से जुड़े लंबे समय तक सूखे के दौर, आर्थिक अस्थिरता और घटती मानवीय सहायता शामिल हैं।"
+    ],
+    "angle": "संघर्ष और मानवीय संकटों से जुड़े अंतर्राष्ट्रीय संबंधों के पाठ्यक्रम के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "प्रभावित आबादी",
+      "v": "8.7 मिलियन"
+     },
+     {
+      "k": "अकाल के जोखिम वाली काउंटियां",
+      "v": "5 काउंटियां"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/No-nb_bldsa_6a019.jpg/500px-No-nb_bldsa_6a019.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Famine"
+   }
+  },
+  {
+   "id": "wiki-01f7f3504fbc",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "defence"
+   ],
+   "importance": 0.69,
+   "tags": [
+    "Canada",
+    "intelligence",
+    "foreign service",
+    "Mark Carney",
+    "CSIS"
+   ],
+   "image_query": "Canadian Security Intelligence Service",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+    "published": "2026-12-10",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Canada Establishes Its First Foreign Intelligence Service",
+    "bullets": [
+     "Canadian Prime Minister Mark Carney announced the establishment of Canada's first foreign intelligence service.",
+     "The move expands the mandate of the Canadian Security Intelligence Service to gather intelligence abroad on geopolitical and economic matters.",
+     "The initiative aims to reduce Canada's dependence on the United States' Central Intelligence Agency."
+    ],
+    "angle": "Relevant for international relations, global security architectures, and comparative intelligence agencies for competitive exams.",
+    "facts": [
+     {
+      "k": "Prime Minister",
+      "v": "Mark Carney"
+     },
+     {
+      "k": "Agency whose mandate is expanded",
+      "v": "Canadian Security Intelligence Service"
+     }
+    ],
+    "context": [
+     "Canada traditionally relied heavily on domestic intelligence frameworks and security partnerships with allies like the United States.",
+     "Growing geopolitical and economic shifts prompted Canada to seek greater autonomy in foreign intelligence gathering."
+    ]
+   },
+   "hi": {
+    "title": "कनाडा ने अपनी पहली विदेशी खुफिया सेवा की स्थापना की",
+    "bullets": [
+     "कनाडा के प्रधानमंत्री मार्क कार्नी ने कनाडा की पहली विदेशी खुफिया सेवा की स्थापना की घोषणा की।",
+     "यह कदम भू-राजनीतिक और आर्थिक मामलों पर विदेशों में खुफिया जानकारी जुटाने के लिए कैनेडियन सिक्योरिटी इंटेलिजेंस सर्विस के अधिकार क्षेत्र का विस्तार करता है।",
+     "इस पहल का उद्देश्य संयुक्त राज्य अमेरिका के सेंट्रल इंटेलिजेंस एजेंसी पर कनाडा की निर्भरता को कम करना है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और वैश्विक सुरक्षा मामलों की तैयारी के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रधानमंत्री",
+      "v": "मार्क कार्नी"
+     },
+     {
+      "k": "खुफिया एजेंसी",
+      "v": "कैनेडियन सिक्योरिटी इंटेलिजेंस सर्विस"
+     }
+    ],
+    "context": [
+     "कनाडा पारंपरिक रूप से घरेलू खुफिया ढांचे और अमेरिका जैसे सहयोगियों के साथ सुरक्षा साझेदारियों पर बहुत अधिक निर्भर रहा है।",
+     "बदलते भू-राजनीतिक और आर्थिक परिदृश्य ने कनाडा को विदेशी खुफिया जानकारी जुटाने में अधिक स्वायत्तता प्राप्त करने के लिए प्रेरित किया है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/500px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-9e94b0ecfc2f-q1",
+   "item": "air-9e94b0ecfc2f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, India and the Czech Republic agreed to elevate their bilateral ties to a Strategic Partnership and set a target to double bilateral trade by which year?",
+    "options": [
+     "2028",
+     "2030",
+     "2035",
+     "2040"
+    ],
+    "explain": "During talks in Prague, PM Narendra Modi and Czech PM Andrej Babiš agreed to set a target to double bilateral trade by 2030."
+   },
+   "evidence": "The two leaders agreed to elevate India-Czech Republic bilateral ties to the level of a Strategic Partnership and set a target to double bilateral trade by 2030.",
+   "hi": {
+    "q": "दिसंबर 2026 में, भारत और चेक गणराज्य ने द्विपक्षीय संबंधों को रणनीतिक साझेदारी का दर्जा दिया और किस वर्ष तक द्विपक्षीय व्यापार दोगुना करने का लक्ष्य रखा?",
+    "options": [
+     "2028",
+     "2030",
+     "2035",
+     "2040"
+    ],
+    "explain": "प्राग में बातचीत के दौरान, दोनों नेताओं ने 2030 तक द्विपक्षीय व्यापार को दोगुना करने का लक्ष्य निर्धारित किया।"
+   }
+  },
+  {
+   "id": "wiki-c9c26044671d-q1",
+   "item": "wiki-c9c26044671d",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who became the 19th undisputed chess world champion after defeating Gukesh Dommaraju?",
+    "options": [
+     "Magnus Carlsen",
+     "Ding Liren",
+     "Javokhir Sindarov",
+     "Alireza Firouzja"
+    ],
+    "explain": "Javokhir Sindarov defeated Gukesh Dommaraju with a score of 7½-5½ to become the 19th undisputed chess world champion."
+   },
+   "evidence": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+   "hi": {
+    "q": "गुकेश डोमराजू को हराकर 19वें निर्विवाद विश्व शतरंज चैम्पियन कौन बने?",
+    "options": [
+     "मैग्नस कार्लसन",
+     "डिंग लिरेन",
+     "जावोखिर सिंदारोव",
+     "अलीरेज़ा फिरोज़ा"
+    ],
+    "explain": "जावोखिर सिंदारोव ने गुकेश डोमराजू को 7½-5½ से हराकर 19वें निर्विवाद विश्व शतरंज चैम्पियन का खिताब जीता।"
+   }
+  },
+  {
+   "id": "air-a085aa07a4ef-q1",
+   "item": "air-a085aa07a4ef",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which organisation acted as the knowledge partner for NITI Aayog's Quantum Risk Assessment Framework?",
+    "options": [
+     "Centre for Development of Advanced Computing (C-DAC)",
+     "Data Security Council of India (DSCI)",
+     "National Informatics Centre (NIC)",
+     "Indian Cyber Crime Coordination Centre (I4C)"
+    ],
+    "explain": "The Quantum Risk Assessment Framework was developed by NITI Aayog with the National Quantum Mission and DST, with the Data Security Council of India as its knowledge partner."
+   },
+   "evidence": "The Quantum Risk Assessment Framework has been developed by NITI Aayog in collaboration with the National Quantum Mission and the Department of Science and Technology, with the Data Security Council of India as its knowledge partner.",
+   "hi": {
+    "q": "नीति आयोग के 'क्वांटम रिस्क असेसमेंट फ्रेमवर्क' के लिए नॉलेज पार्टनर के रूप में किस संगठन ने कार्य किया?",
+    "options": [
+     "सेंटर फॉर डेवलपमेंट ऑफ एडवांस्ड कंप्यूटिंग (C-DAC)",
+     "डाटा सिक्योरिटी काउंसिल ऑफ इंडिया (DSCI)",
+     "राष्ट्रीय सूचना विज्ञान केंद्र (NIC)",
+     "भारतीय साइबर अपराध समन्वय केंद्र (I4C)"
+    ],
+    "explain": "क्वांटम रिस्क असेसमेंट फ्रेमवर्क नीति आयोग, राष्ट्रीय क्वांटम मिशन और डीएसटी द्वारा डाटा सिक्योरिटी काउंसिल ऑफ इंडिया को नॉलेज पार्टनर बनाकर विकसित किया गया।"
+   }
+  },
+  {
+   "id": "air-861f75400431-q1",
+   "item": "air-861f75400431",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which ministry launched the National Core Repository Programme in December 2026?",
+    "options": [
+     "Ministry of Earth Sciences",
+     "Ministry of Mines",
+     "Ministry of Petroleum and Natural Gas",
+     "Ministry of Heavy Industries"
+    ],
+    "explain": "The Ministry of Mines launched the National Core Repository Programme during the National Conference on Mineral Exploration and Innovation in New Delhi."
+   },
+   "evidence": "Ministry of Mines launches National Core Repository Programme",
+   "hi": {
+    "q": "दिसंबर 2026 में किस मंत्रालय द्वारा 'नेशनल कोर रिपोजिटरी प्रोग्राम' शुरू किया गया?",
+    "options": [
+     "पृथ्वी विज्ञान मंत्रालय",
+     "खान मंत्रालय",
+     "पेट्रोलियम और प्राकृतिक गैस मंत्रालय",
+     "भारी उद्योग मंत्रालय"
+    ],
+    "explain": "खान मंत्रालय द्वारा नई दिल्ली में खनिज अन्वेषण और नवाचार पर राष्ट्रीय सम्मेलन के दौरान नेशनल कोर रिपोजिटरी प्रोग्राम लॉन्च किया गया।"
+   }
+  },
+  {
+   "id": "air-34b73d3d910f-q1",
+   "item": "air-34b73d3d910f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many total award recipients were honored with the Shilp Guru and National Handicrafts Awards 2025?",
+    "options": [
+     "15",
+     "27",
+     "35",
+     "50"
+    ],
+    "explain": "President Droupadi Murmu conferred the awards to 27 recipients, of whom eight were women."
+   },
+   "evidence": "The President expressed happiness that eight of the 27 award recipients are women.",
+   "hi": {
+    "q": "शिल्प गुरु और राष्ट्रीय हस्तशिल्प पुरस्कार 2025 से कुल कितने प्राप्तकर्ताओं को सम्मानित किया गया?",
+    "options": [
+     "15",
+     "27",
+     "35",
+     "50"
+    ],
+    "explain": "राष्ट्रपति द्रौपदी मुर्मू ने 27 प्राप्तकर्ताओं को पुरस्कार प्रदान किए, जिनमें से आठ महिलाएं थीं।"
+   }
+  },
+  {
+   "id": "air-2ec1cb6cf318-q1",
+   "item": "air-2ec1cb6cf318",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the amount of initial financial assistance provided to women under the newly launched CM KAMAL Yojana in Uttar Pradesh?",
+    "options": [
+     "₹5,000",
+     "₹10,000",
+     "₹50,000",
+     "₹1,00,000"
+    ],
+    "explain": "Under the CM KAMAL Yojana, initial financial assistance of ₹10,000 will be provided to three crore women."
+   },
+   "evidence": "Chief Minister Yogi Adityanath said that initial financial assistance of ₹10,000 would be provided to three crore women to help them start entrepreneurial activities.",
+   "hi": {
+    "q": "उत्तर प्रदेश में हाल ही में शुरू की गई सीएम कमल योजना के तहत महिलाओं को दी जाने वाली शुरुआती वित्तीय सहायता की राशि क्या है?",
+    "options": [
+     "₹5,000",
+     "₹10,000",
+     "₹50,000",
+     "₹1,00,000"
+    ],
+    "explain": "सीएम कमल योजना के तहत तीन करोड़ महिलाओं को 10,000 रुपये की शुरुआती वित्तीय सहायता प्रदान की जाएगी।"
+   }
+  },
+  {
+   "id": "air-a8897a5e410f-q1",
+   "item": "air-a8897a5e410f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the mascot of the 8th Khelo India Youth Games held in Hyderabad?",
+    "options": [
+     "Vijaya",
+     "Neelamani",
+     "Asha",
+     "Shera"
+    ],
+    "explain": "The mascot of the 8th Khelo India Youth Games is named ‘Neelamani’."
+   },
+   "evidence": "...while the mascot, ‘Neelamani’, will also be unveiled on the occasion.",
+   "hi": {
+    "q": "हैदराबाद में आयोजित 8वें खेलो इंडिया यूथ गेम्स का शुभंकर क्या है?",
+    "options": [
+     "विजया",
+     "नीलमणि",
+     "आशा",
+     "शेरा"
+    ],
+    "explain": "8वें खेलो इंडिया यूथ गेम्स का शुभंकर 'नीलमणि' है।"
+   }
+  },
+  {
+   "id": "air-366513f7c1ab-q1",
+   "item": "air-366513f7c1ab",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the theme of the Bharatiya Bhasha Utsav hosted by the Ministry of Education?",
+    "options": [
+     "One Nation, One Language",
+     "Many Expressions, One Culture",
+     "Bhasha Sangam, Ek Bharat",
+     "Viksit Bharat, Bhasha Bharat"
+    ],
+    "explain": "The Bharatiya Bhasha Utsav was held under the theme “Many Expressions, One Culture”."
+   },
+   "evidence": "The Department of School Education and Literacy under the Union Ministry of Education will host the ‘Bharatiya Bhasha Utsav’ in New Delhi today, with the theme “Many Expressions, One Culture”.",
+   "hi": {
+    "q": "शिक्षा मंत्रालय द्वारा आयोजित 'भारतीय भाषा उत्सव' की थीम क्या है?",
+    "options": [
+     "एक राष्ट्र, एक भाषा",
+     "अनेक अभिव्यक्ति, एक संस्कृति (Many Expressions, One Culture)",
+     "भाषा संगम, एक भारत",
+     "विकसित भारत, भाषा भारत"
+    ],
+    "explain": "भारतीय भाषा उत्सव 'अनेक अभिव्यक्ति, एक संस्कृति' (Many Expressions, One Culture) थीम के तहत आयोजित किया गया था।"
+   }
+  },
+  {
+   "id": "air-b8b7751c944c-q1",
+   "item": "air-b8b7751c944c",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "In the financial year 2025-26, what was India's total port capacity as announced by Union Minister Sarbananda Sonowal?",
+    "options": [
+     "1,400 million tonnes",
+     "1,668 million tonnes",
+     "2,818 million tonnes",
+     "3,500 million tonnes"
+    ],
+    "explain": "Union Minister Sarbananda Sonowal stated that India's port capacity had increased to 2,818 million tonnes in 2025-26."
+   },
+   "evidence": "He added that India’s port capacity had increased from 1,400 million tonnes in 2013-14 to 2,818 million tonnes in 2025-26.",
+   "hi": {
+    "q": "केंद्रीय मंत्री सर्बानंद सोनोवाल द्वारा की गई घोषणा के अनुसार, वित्तीय वर्ष 2025-26 में भारत की कुल बंदरगाह क्षमता कितनी थी?",
+    "options": [
+     "1,400 मिलियन टन",
+     "1,668 मिलियन टन",
+     "2,818 मिलियन टन",
+     "3,500 मिलियन टन"
+    ],
+    "explain": "केंद्रीय मंत्री सर्बानंद सोनोवाल ने बताया कि 2025-26 में भारत की बंदरगाह क्षमता बढ़कर 2,818 मिलियन टन हो गई है।"
+   }
+  },
+  {
+   "id": "air-9be8268aa774-q1",
+   "item": "air-9be8268aa774",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "At the 9th Fazza Dubai 2026 World Archery Para Series, Sheetal Devi defeated which opponent in the final to win the gold medal?",
+    "options": [
+     "Zhanat Aitimova",
+     "Avani Lekhara",
+     "Bhavina Patel",
+     "Pooja Jatyan"
+    ],
+    "explain": "In the final of the Para Compound Women's Individual event, Sheetal Devi defeated Kazakhstan's Zhanat Aitimova 136-133."
+   },
+   "evidence": "In the final, Sheetal defeated Kazakhstan’s Zhanat Aitimova 136–133 to secure the top position.",
+   "hi": {
+    "q": "9वीं फazza दुबई 2026 विश्व तीरंदाजी पैरा सीरीज में, शीतल देवी ने स्वर्ण पदक जीतने के लिए फाइनल में किस प्रतिद्वंद्वी को हराया?",
+    "options": [
+     "झानत आइतिमोवा",
+     "अवनी लेखरा",
+     "भाविना पटेल",
+     "पूजा जातयान"
+    ],
+    "explain": "पैरा कंपाउंड महिला व्यक्तिगत स्पर्धा के फाइनल में, शीतल देवी ने कजाखस्तान की झानत आइतिमोवा को 136-133 से हराया।"
+   }
+  },
+  {
+   "id": "air-f2bb189910cb-q1",
+   "item": "air-f2bb189910cb",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which Constitutional Amendment's ratification proposal was introduced in the Rajasthan Legislative Assembly?",
+    "options": [
+     "130th Constitutional Amendment",
+     "132nd Constitutional Amendment",
+     "135th Constitutional Amendment",
+     "140th Constitutional Amendment"
+    ],
+    "explain": "A proposal seeking ratification of the 132nd Constitutional Amendment was introduced in the Rajasthan Legislative Assembly."
+   },
+   "evidence": "A proposal seeking ratification of the 132nd Constitutional Amendment has been introduced in the Rajasthan Legislative Assembly today",
+   "hi": {
+    "q": "राजस्थान विधानसभा में किस संविधान संशोधन के अनुसमर्थन का प्रस्ताव प्रस्तुत किया गया था?",
+    "options": [
+     "130वां संविधान संशोधन",
+     "132वां संविधान संशोधन",
+     "135वां संविधान संशोधन",
+     "140वां संविधान संशोधन"
+    ],
+    "explain": "राजस्थान विधानसभा में 132वें संविधान संशोधन के अनुसमर्थन का प्रस्ताव प्रस्तुत किया गया था।"
+   }
+  },
+  {
+   "id": "air-a5067d311171-q1",
+   "item": "air-a5067d311171",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which cyclone recently crossed the Maldives, leading to the evacuation of over 5,600 people?",
+    "options": [
+     "Cyclone Kaani",
+     "Cyclone Ditwah",
+     "Cyclone Fengal",
+     "Cyclone Remal"
+    ],
+    "explain": "The centre of Cyclone Kaani crossed the Maldives, and more than 5,600 people were shifted to temporary shelters."
+   },
+   "evidence": "The centre of Cyclone Kaani has crossed the Maldives, but the Maldives Meteorological Service has warned that heavy rainfall and strong winds are expected to continue until the afternoon.",
+   "hi": {
+    "q": "हाल ही में कौन सा चक्रवात मालदीव से गुजरा, जिसके कारण 5,600 से अधिक लोगों को सुरक्षित स्थानों पर पहुंचाया गया?",
+    "options": [
+     "चक्रवात कानी",
+     "चक्रवात डिटवाह",
+     "चक्रवात फेंगल",
+     "चक्रवात रेमल"
+    ],
+    "explain": "चक्रवात कानी का केंद्र मालदीव को पार कर गया और 5,600 से अधिक लोगों को अस्थायी आश्रयों में स्थानांतरित किया गया।"
+   }
+  },
+  {
+   "id": "air-c2f17e3d2bb7-q1",
+   "item": "air-c2f17e3d2bb7",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which team did India defeat in the final round-robin encounter to win the 10th SABA Championship?",
+    "options": [
+     "Bangladesh",
+     "Bhutan",
+     "Maldives",
+     "Nepal"
+    ],
+    "explain": "India defeated Bhutan 121-64 in its final round-robin encounter in Chennai to win the title."
+   },
+   "evidence": "The Indian men’s basketball team won the 10th SABA Championship title with a commanding 121-64 victory over Bhutan in its final round-robin encounter in Chennai.",
+   "hi": {
+    "q": "10वीं एसएबीए चैंपियनशिप जीतने के लिए भारत ने अंतिम राउंड-रॉबिन मुकाबले में किस टीम को हराया?",
+    "options": [
+     "बांग्लादेश",
+     "भूटान",
+     "मालदीव",
+     "नेपाल"
+    ],
+    "explain": "भारत ने चेन्नई में अपने अंतिम राउंड-रॉबिन मुकाबले में भूटान को 121-64 से हराकर खिताब जीता।"
+   }
+  },
+  {
+   "id": "air-c2f17e3d2bb7-q2",
+   "item": "air-c2f17e3d2bb7",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which prominent Indian basketball player announced his retirement from international basketball during the tournament?",
+    "options": [
+     "Vishesh Bhriguvanshi",
+     "Amjyot Singh",
+     "Prasanna Venkatesh",
+     "Joginder Singh"
+    ],
+    "explain": "Arjuna Awardee and former captain Vishesh Bhriguvanshi announced his retirement after an international career spanning nearly two decades."
+   },
+   "evidence": "While the championship victory marked another milestone for Indian basketball, the occasion also witnessed an emotional moment as Arjuna Awardee Vishesh Bhriguvanshi announced his retirement from international basketball.",
+   "hi": {
+    "q": "टूर्नामेंट के दौरान किस प्रमुख भारतीय बास्केटबॉल खिलाड़ी ने अंतरराष्ट्रीय बास्केटबॉल से संन्यास की घोषणा की?",
+    "options": [
+     "विशेष भृगुवंशी",
+     "अमज्योत सिंह",
+     "प्रसन्ना वेंकटेश",
+     "जोगिंदर सिंह"
+    ],
+    "explain": "अर्जुन पुरस्कार विजेता और पूर्व कप्तान विशेष भृगुवंशी ने लगभग दो दशकों के अंतरराष्ट्रीय करियर के बाद संन्यास की घोषणा की।"
+   }
+  },
+  {
+   "id": "air-040e297a0301-q1",
+   "item": "air-040e297a0301",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which edition of the Ati Vishisht Rail Seva Puraskar is being presented by the Railway Minister?",
+    "options": [
+     "69th",
+     "70th",
+     "71st",
+     "72nd"
+    ],
+    "explain": "The text states that Union Minister for Railways Ashwini Vaishnaw will present the 71st Ati Vishisht Rail Seva Puraskar 2026."
+   },
+   "evidence": "Union Minister for Railways Ashwini Vaishnaw will present the 71st ‘Ati Vishisht Rail Seva Puraskar 2026’ to selected railway personnel tomorrow in Rajasthan.",
+   "hi": {
+    "q": "रेल मंत्री द्वारा कौन सा अति विशिष्ट रेल सेवा पुरस्कार प्रदान किया जा रहा है?",
+    "options": [
+     "69वां",
+     "70वां",
+     "71वां",
+     "72वां"
+    ],
+    "explain": "पाठ में कहा गया है कि केंद्रीय रेल मंत्री अश्विनी वैष्णव 71वां अति विशिष्ट रेल सेवा पुरस्कार 2026 प्रदान करेंगे।"
+   }
+  },
+  {
+   "id": "un-6997c784aecd-q1",
+   "item": "un-6997c784aecd",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many people in South Sudan are projected to face high levels of acute food insecurity during the lean season according to the UN agencies?",
+    "options": [
+     "5.2 million",
+     "8.7 million",
+     "2.2 million",
+     "11.1 million"
+    ],
+    "explain": "The text states that a record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity."
+   },
+   "evidence": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
+   "hi": {
+    "q": "संयुक्त राष्ट्र एजेंसियों के अनुसार दक्षिण सूडान में कितने लोगों को दुबले मौसम के दौरान तीव्र खाद्य असुरक्षा का सामना करना पड़ेगा?",
+    "options": [
+     "5.2 मिलियन",
+     "8.7 मिलियन",
+     "2.2 मिलियन",
+     "11.1 मिलियन"
+    ],
+    "explain": "पाठ में कहा गया है कि दक्षिण सूडान में एक रिकॉर्ड 8.7 मिलियन लोगों को तीव्र खाद्य असुरक्षा का सामना करना पड़ेगा।"
+   }
+  },
+  {
+   "id": "wiki-01f7f3504fbc-q1",
+   "item": "wiki-01f7f3504fbc",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which Canadian agency's mandate was expanded to establish Canada's first foreign intelligence service?",
+    "options": [
+     "Royal Canadian Mounted Police",
+     "Canadian Security Intelligence Service",
+     "Communications Security Establishment",
+     "Canadian Border Services Agency"
+    ],
+    "explain": "The announcement expanded the Canadian Security Intelligence Service's mandate to gather intelligence abroad."
+   },
+   "evidence": "Canadian prime minister Mark Carney announces the establishment of Canada 's first foreign intelligence service , expanding the Canadian Security Intelligence Service 's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States ' Central Intelligence Agency .",
+   "hi": {
+    "q": "कनाडा की पहली विदेशी खुफिया सेवा स्थापित करने के लिए किस कनाडाई एजेंसी के अधिकार क्षेत्र का विस्तार किया गया?",
+    "options": [
+     "रॉयल कैनेडियन माउंटेड पुलिस",
+     "कैनेडियन सिक्योरिटी इंटेलिजेंस सर्विस",
+     "कम्युनिकेशंस सिक्योरिटी एस्टेब्लिशमेंट",
+     "कैनेडियन बॉर्डर सर्विसेज एजेंसी"
+    ],
+    "explain": "इस घोषणा के तहत कैनेडियन सिक्योरिटी इंटेलिजेंस सर्विस के अधिकार क्षेत्र का विस्तार विदेशों में खुफिया जानकारी जुटाने के लिए किया गया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-11T09:16:37+00:00"
+}
