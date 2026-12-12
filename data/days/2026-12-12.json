@@ -1,0 +1,943 @@
+{
+ "schema": 1,
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "air-a8e3a77eed42",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "Matsya-6000",
+    "Samudrayaan Mission",
+    "Deep Sea Exploration",
+    "Ministry of Earth Sciences"
+   ],
+   "image_query": "Matsya 6000",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indias-indigenous-human-scientific-submersible-matsya-6000-successfully-completes-uncrewed-open-ocean-trials-in-bay-of-bengal/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "Matsya-6000 Completes Uncrewed Open-Ocean Trials in Bay of Bengal",
+    "bullets": [
+     "India's indigenous scientific submersible Matsya-6000 completed uncrewed open-ocean trials in the Bay of Bengal.",
+     "During the trials, the submersible successfully reached a depth of 503 metres.",
+     "The trials were conducted under the ambitious Samudrayaan Mission, aiming for human deep-sea exploration at 6,000 metres."
+    ],
+    "angle": "Important for UPSC GS Paper 3 (Science and Technology: indigenisation of technology and deep ocean mission).",
+    "facts": [
+     {
+      "k": "Submersible Name",
+      "v": "Matsya-6000"
+     },
+     {
+      "k": "Depth Reached in Trials",
+      "v": "503 metres"
+     },
+     {
+      "k": "Mission Name",
+      "v": "Samudrayaan Mission"
+     }
+    ],
+    "context": [
+     "India launched the Deep Ocean Mission to explore deep-sea resources and develop marine technology.",
+     "Under the Samudrayaan project, Matsya-6000 is being developed by NIOT to carry three humans to a depth of 6,000 metres."
+    ]
+   },
+   "hi": {
+    "title": "मत्स्य-6000 ने बंगाल की खाड़ी में मानवरहित ओपन-ओशन ट्रायल पूरा किया",
+    "bullets": [
+     "भारत के स्वदेशी वैज्ञानिक सबमर्सिबल मत्स्य-6000 ने बंगाल की खाड़ी में मानवरहित ओपन-ओशन परीक्षण सफलतापूर्वक पूरे किए।",
+     "परीक्षणों के दौरान इस सबमर्सिबल ने 503 मीटर की गहराई तक सफलतापूर्वक गोता लगाया।",
+     "समुद्रयान मिशन के तहत यह उपलब्धि समुद्र में 6,000 मीटर की गहराई तक मानव अन्वेषण के लक्ष्य की दिशा में अहम कदम है।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर 3 (विज्ञान एवं प्रौद्योगिकी: स्वदेशी तकनीक और डीप ओशन मिशन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सबमर्सिबल का नाम",
+      "v": "मत्स्य-6000"
+     },
+     {
+      "k": "परीक्षण में गहराई",
+      "v": "503 मीटर"
+     },
+     {
+      "k": "मिशन का नाम",
+      "v": "समुद्रयान मिशन"
+     }
+    ],
+    "context": [
+     "भारत ने गहरे समुद्र के संसाधनों और समुद्री प्रौद्योगिकी के विकास के लिए डीप ओशन मिशन शुरू किया।",
+     "समुद्रयान परियोजना के तहत मत्स्य-6000 को तीन इंसानों को 6,000 मीटर गहराई तक ले जाने के लिए विकसित किया जा रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bathyscaphe_Trieste_hoisted.jpg/500px-Bathyscaphe_Trieste_hoisted.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle"
+   }
+  },
+  {
+   "id": "air-e2ed74510538",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.93,
+   "tags": [
+    "Uniform Civil Code",
+    "Madhya Pradesh",
+    "President Assent",
+    "Article 44"
+   ],
+   "image_query": "Madhya Pradesh Legislative Assembly",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "President Assents to Madhya Pradesh Uniform Civil Code Bill, 2026",
+    "bullets": [
+     "President Droupadi Murmu gave assent to the Madhya Pradesh Uniform Civil Code (UCC) Bill, 2026.",
+     "Madhya Pradesh is the fourth state after Uttarakhand, Gujarat, and Assam to get presidential assent for a state-level UCC.",
+     "The law mandates marriage registration, bans polygamy and triple talaq, regulates live-in relationships, and exempts Scheduled Tribes."
+    ],
+    "angle": "Directly links to GS Paper 2 (Indian Polity & Constitution: Article 44, Directive Principles of State Policy, and state-level UCC enactments).",
+    "facts": [
+     {
+      "k": "State Ranking",
+      "v": "Fourth state"
+     },
+     {
+      "k": "Live-in registration window",
+      "v": "Within one month"
+     },
+     {
+      "k": "Exempted group",
+      "v": "Scheduled Tribes"
+     }
+    ],
+    "context": [
+     "Article 44 of the Indian Constitution urges the State to secure a Uniform Civil Code for citizens throughout India.",
+     "Uttarakhand became the first state in post-independence India to pass a Uniform Civil Code bill."
+    ]
+   },
+   "hi": {
+    "title": "मध्य प्रदेश समान नागरिक संहिता विधेयक, 2026 को राष्ट्रपति की मंजूरी",
+    "bullets": [
+     "राष्ट्रपति द्रौपदी मुर्मु ने मध्य प्रदेश समान नागरिक संहिता (UCC) विधेयक, 2026 को अपनी स्वीकृति प्रदान की।",
+     "उत्तराखंड, गुजरात और असम के बाद मध्य प्रदेश राज्य स्तरीय यूसीसी के लिए राष्ट्रपति की मंजूरी पाने वाला चौथा राज्य बन गया है।",
+     "यह कानून विवाह पंजीकरण अनिवार्य करता है, बहुविवाह व तीन तलाक पर रोक लगाता है तथा अनुसूचित जनजातियों को छूट देता है।"
+    ],
+    "angle": "जीएस पेपर 2 (भारतीय राजव्यवस्था: अनुच्छेद 44, नीति निदेशक तत्व एवं समान नागरिक संहिता) से संबंधित।",
+    "facts": [
+     {
+      "k": "राज्य का क्रम",
+      "v": "चौथा राज्य"
+     },
+     {
+      "k": "लिव-इन पंजीकरण अवधि",
+      "v": "शुरू होने के एक महीने के भीतर"
+     },
+     {
+      "k": "छूट प्राप्त समुदाय",
+      "v": "अनुसूचित जनजाति"
+     }
+    ],
+    "context": [
+     "भारतीय संविधान का अनुच्छेद 44 पूरे देश में समान नागरिक संहिता लागू करने का निर्देश देता है।",
+     "स्वतंत्रता के बाद उत्तराखंड राज्य स्तरीय यूसीसी विधेयक पारित करने वाला पहला राज्य बना था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/500px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+   }
+  },
+  {
+   "id": "air-bf6be1c11229",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.91,
+   "tags": [
+    "Dholavira",
+    "UNWTO",
+    "Best Tourism Village",
+    "Kutch",
+    "Gujarat"
+   ],
+   "image_query": "Dholavira",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-hails-dholaviras-recognition-as-best-tourism-village-2026-by-un-world-tourism-organisation/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "Dholavira Named Best Tourism Village 2026 by UN Tourism Body",
+    "bullets": [
+     "Dholavira in Kutch district, Gujarat, has been recognised as a Best Tourism Village 2026 by UN Tourism (UNWTO).",
+     "This follows the earlier recognition of Dhordo village in Kutch as a Best Tourism Village in 2023.",
+     "Dholavira is renowned globally as an iconic archaeological site of the ancient Harappan / Indus Valley Civilisation."
+    ],
+    "angle": "Relevant to GS Paper 1 (Art and Culture: Indus Valley Civilisation / World Heritage Sites) and GS Paper 3 (Tourism).",
+    "facts": [
+     {
+      "k": "Village Recognised",
+      "v": "Dholavira, Gujarat"
+     },
+     {
+      "k": "Awarding Body",
+      "v": "UN World Tourism Organisation"
+     },
+     {
+      "k": "Earlier Awardee (2023)",
+      "v": "Dhordo"
+     }
+    ],
+    "context": [
+     "Dholavira was inscribed as a UNESCO World Heritage Site in 2021 as a prominent Harappan city.",
+     "The UNWTO 'Best Tourism Villages' initiative honours rural destinations excelling in cultural preservation and sustainable tourism."
+    ]
+   },
+   "hi": {
+    "title": "धोलावीरा को यूएनडब्ल्यूटीओ द्वारा 'बेस्ट टूरिज्म विलेज 2026' का दर्जा",
+    "bullets": [
+     "गुजरात के कच्छ जिले में स्थित धोलावीरा को संयुक्त राष्ट्र विश्व पर्यटन संगठन (UNWTO) ने 'बेस्ट टूरिज्म विलेज 2026' घोषित किया।",
+     "इससे पहले वर्ष 2023 में कच्छ के ही धोरडो गांव को यह प्रतिष्ठित दर्जा दिया गया था।",
+     "धोलावीरा प्राचीन हड़प्पा सभ्यता के एक प्रमुख केंद्र और ऐतिहासिक धरोहर के रूप में विश्वविख्यात है।"
+    ],
+    "angle": "जीएस पेपर 1 (कला और संस्कृति: सिंधु घाटी सभ्यता/विश्व धरोहर स्थल) और जीएस पेपर 3 (पर्यटन) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "मान्यता प्राप्त गांव",
+      "v": "धोलावीरा, गुजरात"
+     },
+     {
+      "k": "संस्था",
+      "v": "संयुक्त राष्ट्र विश्व पर्यटन संगठन (UNWTO)"
+     },
+     {
+      "k": "2023 में चयनित गांव",
+      "v": "धोरडो"
+     }
+    ],
+    "context": [
+     "धोलावीरा को वर्ष 2021 में यूनेस्को विश्व धरोहर स्थल के रूप में शामिल किया गया था।",
+     "UNWTO 'बेस्ट टूरिज्म विलेज' पहल सांस्कृतिक संरक्षण और सतत पर्यटन वाले ग्रामीण स्थलों को मान्यता देती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/DHOLAVIRA_SITE_%2824%29.jpg/500px-DHOLAVIRA_SITE_%2824%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Dholavira"
+   }
+  },
+  {
+   "id": "air-c4f2c33a380b",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "Ship Recycling",
+    "Alang-Sosiya",
+    "European Commission",
+    "EU SRR"
+   ],
+   "image_query": "Alang Ship Breaking Yard",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/european-commission-approves-inclusion-of-2-indian-ship-recycling-facilities-at-alang-sosiya-gujarat-into-european-list-of-ship-recycling-facilities/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "EU Approves Two Indian Ship Recycling Yards at Alang-Sosiya",
+    "bullets": [
+     "The European Commission approved the inclusion of two Indian ship recycling facilities at Alang-Sosiya, Gujarat, into the European List.",
+     "India became the first South Asian and first non-OECD country to gain approval under the EU Ship Recycling Regulation (EU SRR).",
+     "The inclusion provides Indian ship recyclers direct access to the European market for green ship recycling."
+    ],
+    "angle": "Relevant to GS Paper 3 (Environment & Economy: sustainable industrial practices and bilateral trade).",
+    "facts": [
+     {
+      "k": "Location of Facilities",
+      "v": "Alang-Sosiya, Gujarat"
+     },
+     {
+      "k": "Milestone Achieved",
+      "v": "First non-OECD and first South Asian country"
+     },
+     {
+      "k": "List Edition",
+      "v": "16th edition"
+     }
+    ],
+    "context": [
+     "Alang-Sosiya in Gujarat is one of the world's largest ship recycling clusters.",
+     "The EU Ship Recycling Regulation requires EU-flagged vessels to be dismantled only in approved sustainable facilities."
+    ]
+   },
+   "hi": {
+    "title": "अलंग-सोसिया के 2 भारतीय जहाज रीसाइक्लिंग यार्ड्स को यूरोपीय आयोग की मंजूरी",
+    "bullets": [
+     "यूरोपीय आयोग ने गुजरात के अलंग-सोसिया स्थित दो भारतीय जहाज रीसाइक्लिंग केंद्रों को यूरोपीय सूची में शामिल करने की मंजूरी दी।",
+     "भारत यूरोपीय संघ जहाज रीसाइक्लिंग विनियमन (EU SRR) के तहत मंजूरी पाने वाला पहला दक्षिण एशियाई और पहला गैर-ओईसीडी देश बना।",
+     "इस फैसले से भारतीय जहाज रीसाइक्लिंग उद्योग को यूरोपीय बाजार तक सीधी पहुंच मिलेगी।"
+    ],
+    "angle": "जीएस पेपर 3 (पर्यावरण और अर्थव्यवस्था: सतत औद्योगिक प्रथाएं एवं भारत-यूरोपीय संघ साझेदारी) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "केंद्रों का स्थान",
+      "v": "अलंग-सोसिया, गुजरात"
+     },
+     {
+      "k": "महत्वपूर्ण उपलब्धि",
+      "v": "पहला दक्षिण एशियाई और पहला गैर-OECD देश"
+     },
+     {
+      "k": "सूची का संस्करण",
+      "v": "16वां संस्करण"
+     }
+    ],
+    "context": [
+     "गुजरात का अलंग-सोसिया दुनिया के सबसे बड़े जहाज रीसाइक्लिंग केंद्रों में से एक है।",
+     "यूरोपीय संघ विनियमन के तहत यूरोपीय जहाजों को केवल प्रमाणित टिकाऊ रीसाइक्लिंग यार्डों में ही तोड़ा जा सकता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Shipwrecking_in_Alang%2C_India%2C_2017-03-23_by_Planet_Labs.jpg/500px-Shipwrecking_in_Alang%2C_India%2C_2017-03-23_by_Planet_Labs.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Alang_Ship_Breaking_Yard"
+   }
+  },
+  {
+   "id": "air-f28c773fea3c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "India Canada Relations",
+    "Mobility Agreement",
+    "CBIC",
+    "FSSAI"
+   ],
+   "image_query": "High Commission of India Ottawa",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-canada-sign-several-agreements-to-strengthen-bilateral-cooperation-in-key-areas/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "India and Canada Sign Pacts on Mobility, Customs and Food Safety",
+    "bullets": [
+     "India and Canada signed the Mobility and Mutual Professional Arrangement along with a Letter of Intent in Ottawa.",
+     "The arrangement sets a shared framework for the movement of business professionals, entrepreneurs, skilled workers and students.",
+     "India's CBIC and the Canada Border Services Agency signed a Mutual Recognition Arrangement on Authorised Economic Operators.",
+     "FSSAI and the Canadian Food Inspection Agency signed an MoU to enhance food safety cooperation and facilitate food trade."
+    ],
+    "angle": "Important for UPSC GS Paper II (Bilateral Agreements and Indian Diaspora).",
+    "facts": [
+     {
+      "k": "Mobility Arrangement",
+      "v": "India-Canada Mobility and Mutual Professional Arrangement"
+     },
+     {
+      "k": "Customs AEO Pact",
+      "v": "Signed between CBIC and CBSA"
+     },
+     {
+      "k": "Food Safety MoU",
+      "v": "Signed between FSSAI and CFIA"
+     }
+    ],
+    "context": [
+     "The agreements advance outcomes of the Migration and Mobility Dialogue held between India and Canada in New Delhi.",
+     "The pacts aim to provide faster and simpler customs clearance for certified trusted traders between both nations."
+    ]
+   },
+   "hi": {
+    "title": "भारत और कनाडा ने आवाजाही, सीमा शुल्क और खाद्य सुरक्षा पर समझौतों पर हस्ताक्षर किए",
+    "bullets": [
+     "भारत और कनाडा ने ओटावा में मोबिलिटी एंड म्यूचुअल प्रोफेशनल अरेंजमेंट और एक आशय पत्र (LoI) पर हस्ताक्षर किए।",
+     "यह ढांचा व्यापार पेशेवरों, उद्यमियों, कुशल श्रमिकों और छात्रों की आवाजाही को सुगम बनाता है।",
+     "भारत के CBIC और कनाडा सीमा सेवा एजेंसी (CBSA) ने अधिकृत आर्थिक ऑपरेटरों (AEO) पर पारस्परिक मान्यता समझौते पर हस्ताक्षर किए।",
+     "खाद्य सुरक्षा में सहयोग और व्यापार को सुगम बनाने के लिए FSSAI और कनाडाई खाद्य निरीक्षण एजेंसी के बीच समझौता ज्ञापन हुआ।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा जीएस पेपर II (द्विपक्षीय समझौते और संबंध) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "आवाजाही समझौता",
+      "v": "भारत-कनाडा मोबिलिटी एंड म्यूचुअल प्रोफेशनल अरेंजमेंट"
+     },
+     {
+      "k": "सीमा शुल्क AEO समझौता",
+      "v": "CBIC और CBSA के बीच हस्ताक्षरित"
+     },
+     {
+      "k": "खाद्य सुरक्षा समझौता ज्ञापन",
+      "v": "FSSAI और CFIA के बीच हस्ताक्षरित"
+     }
+    ],
+    "context": [
+     "यह समझौता नई दिल्ली में आयोजित दोनों देशों के बीच प्रवासन और आवाजाही संवाद के परिणामों को आगे बढ़ाता है।",
+     "इसका उद्देश्य दोनों देशों के बीच प्रमाणित विश्वसनीय व्यापारियों के लिए सीमा शुल्क निकासी को तेज और सरल बनाना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Diplomatic_missions_of_India.PNG/500px-Diplomatic_missions_of_India.PNG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_India"
+   }
+  },
+  {
+   "id": "air-7324fa7725c1",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "India Bhutan Relations",
+    "Mithun",
+    "Livestock Breeding",
+    "Agriculture"
+   ],
+   "image_query": "Gayal",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-hands-over-five-elite-mithun-bulls-to-bhutan-to-strengthen-scientific-breeding-livestock-development/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "India Hands Over Five Elite Mithun Bulls to Bhutan",
+    "bullets": [
+     "India transferred five elite Mithun bulls to Bhutan to boost scientific breeding and livestock development.",
+     "The bulls will support controlled breeding and maintain genetic diversity at Bhutan's National Mithun Breeding Centre.",
+     "Bhutanese farmers cross Mithun bulls with native Nublang and Siri cattle to produce hybrid offspring.",
+     "The resulting hybrids, Jatsha (males) and Jatsham (females), are valued as draught animals and for milk production."
+    ],
+    "angle": "Important for UPSC GS Paper II (India-Bhutan Bilateral Cooperation) and GS Paper III (Animal Husbandry).",
+    "facts": [
+     {
+      "k": "Bulls Transferred",
+      "v": "5 elite Mithun bulls"
+     },
+     {
+      "k": "Recipient Facility",
+      "v": "National Mithun Breeding Centre, Bhutan"
+     },
+     {
+      "k": "Hybrid Offspring",
+      "v": "Jatsha (males) and Jatsham (females)"
+     }
+    ],
+    "context": [
+     "Mithun has been an integral component of Bhutan's livestock and farming system for centuries.",
+     "Bhutan's Ministry of Agriculture and Livestock requested India's support for quality breeding stock across its Dzongkhags."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने पशुधन संवर्धन के लिए भूटान को पांच उत्कृष्ट मिथुन सांड सौंपे",
+    "bullets": [
+     "भारत ने वैज्ञानिक प्रजनन और पशुधन विकास को बढ़ावा देने के लिए भूटान को पांच उत्कृष्ट मिथुन सांड सौंपे।",
+     "ये सांड भूटान के राष्ट्रीय मिथुन प्रजनन केंद्र में आनुवंशिक विविधता बनाए रखने और नियंत्रित प्रजनन में काम आएंगे।",
+     "भूटान के किसान संकर नस्ल तैयार करने के लिए मिथुन का संकरण देशी नुबलंग और सिरी मवेशियों के साथ कराते हैं।",
+     "उत्पन्न होने वाले संकर पशुओं को नर में जात्शा और मादा में जात्शम कहा जाता है, जो दूध और बोझा ढोने के लिए उपयोगी हैं।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा जीएस पेपर II (भारत-भूटान संबंध) और जीएस पेपर III (पशुपालन) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "सौंपे गए सांड",
+      "v": "5 उत्कृष्ट मिथुन सांड"
+     },
+     {
+      "k": "प्राप्तकर्ता केंद्र",
+      "v": "राष्ट्रीय मिथुन प्रजनन केंद्र, भूटान"
+     },
+     {
+      "k": "संकर नस्ल का नाम",
+      "v": "जात्शा (नर) और जात्शम (मादा)"
+     }
+    ],
+    "context": [
+     "मिथुन सदियों से भूटान की पारंपरिक पशुधन प्रणाली का एक महत्वपूर्ण हिस्सा रहा है।",
+     "भूटान के कृषि और पशुधन मंत्रालय ने विभिन्न जोंगखागों (जिलों) में गुणवत्तापूर्ण सांडों की मांग पूरी करने के लिए भारत से अनुरोध किया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Gayals_at_Gazipur_Safari_Park.jpg/500px-Gayals_at_Gazipur_Safari_Park.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Gayal"
+   }
+  },
+  {
+   "id": "air-6ba8c854dc1c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.69,
+   "tags": [
+    "India-Romania",
+    "Bilateral Relations",
+    "Innovation Year 2028",
+    "Droupadi Murmu"
+   ],
+   "image_query": "Rashtrapati Bhavan",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "2028 to be Celebrated as India-Romania Year of Innovation",
+    "bullets": [
+     "India and Romania will celebrate 2028 as the India-Romania Year of Innovation, marking 80 years of diplomatic relations.",
+     "A Romanian parliamentary delegation led by Senate President Mircea Abrudean met President Droupadi Murmu at Rashtrapati Bhavan.",
+     "President Murmu highlighted potential cooperation in pharmaceuticals, agriculture, IT, defence, and renewable energy.",
+     "Capacity-building channels like ITEC training courses and ICCR scholarships were cited as vital for deepening ties."
+    ],
+    "angle": "Important for UPSC GS Paper II (Bilateral relations and regional groupings involving India).",
+    "facts": [
+     {
+      "k": "Anniversary year",
+      "v": "2028 (80th anniversary)"
+     },
+     {
+      "k": "Designation",
+      "v": "India-Romania Year of Innovation"
+     },
+     {
+      "k": "Senate President of Romania",
+      "v": "Mircea Abrudean"
+     }
+    ],
+    "context": [
+     "Diplomatic ties between India and Romania were established in 1948."
+    ]
+   },
+   "hi": {
+    "title": "वर्ष 2028 को भारत-रोमानिया नवाचार वर्ष के रूप में मनाया जाएगा",
+    "bullets": [
+     "भारत और रोमानिया अपने राजनयिक संबंधों की 80वीं वर्षगांठ के उपलक्ष्य में 2028 को नवाचार वर्ष के रूप में मनाएंगे।",
+     "रोमानियाई सीनेट के अध्यक्ष मिर्सिया अब्रुदियन के नेतृत्व में एक संसदीय प्रतिनिधिमंडल ने राष्ट्रपति द्रौपदी मुर्मु से मुलाकात की।",
+     "राष्ट्रपति मुर्मु ने फार्मास्यूटिकल्स, कृषि, आईटी, रक्षा और नवीकरणीय ऊर्जा जैसे क्षेत्रों में सहयोग की क्षमता को रेखांकित किया।",
+     "आईटीईसी (ITEC) प्रशिक्षण पाठ्यक्रमों और आईसीसीआर (ICCR) छात्रवृत्तियों को संबंधों को प्रगाढ़ करने वाले महत्वपूर्ण माध्यम बताया।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-2 (भारत और उसके द्विपक्षीय संबंध) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "वर्षगांठ वर्ष",
+      "v": "2028 (80वीं वर्षगांठ)"
+     },
+     {
+      "k": "घोषणा",
+      "v": "भारत-रोमानिया नवाचार वर्ष"
+     },
+     {
+      "k": "रोमानियाई सीनेट के अध्यक्ष",
+      "v": "मिर्सिया अब्रुदियन"
+     }
+    ],
+    "context": [
+     "भारत और रोमानिया के बीच राजनयिक संबंध वर्ष 1948 में स्थापित हुए थे।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Rashtrapati_Nilayam.jpg/500px-Rashtrapati_Nilayam.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Rashtrapati_Nilayam"
+   }
+  },
+  {
+   "id": "wiki-24e5ca28152c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.67,
+   "tags": [
+    "Indonesia",
+    "Andi Amran Sulaiman",
+    "Vice President",
+    "Appointments"
+   ],
+   "image_query": "People's Consultative Assembly",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
+    "published": "2026-12-11",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Andi Amran Sulaiman Elected as Indonesia's Vice President",
+    "bullets": [
+     "Indonesian Agricultural Minister Andi Amran Sulaiman was elected as the Vice President of Indonesia.",
+     "He was elected to the post by the People's Consultative Assembly of Indonesia."
+    ],
+    "angle": "Relevant for general awareness and international political updates in competitive exams.",
+    "facts": [
+     {
+      "k": "Elected Vice President",
+      "v": "Andi Amran Sulaiman"
+     },
+     {
+      "k": "Electing Body",
+      "v": "People's Consultative Assembly"
+     }
+    ],
+    "context": [
+     "Andi Amran Sulaiman previously served as the Minister of Agriculture of Indonesia.",
+     "The People's Consultative Assembly (MPR) is the legislative branch of Indonesia's political system."
+    ]
+   },
+   "hi": {
+    "title": "अंदी अमरान सुलेमान इंडोनेशिया के उपराष्ट्रपति चुने गए",
+    "bullets": [
+     "इंडोनेशिया के कृषि मंत्री अंदी अमरान सुलेमान को देश का उपराष्ट्रपति चुना गया है।",
+     "उनका चुनाव इंडोनेशिया की पीपुल्स कंसल्टेटिव असेंबली द्वारा किया गया।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में अंतर्राष्ट्रीय राजनीतिक घटनाक्रम और नियुक्तियों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "निर्वाचित उपराष्ट्रपति",
+      "v": "अंदी अमरान सुलेमान"
+     },
+     {
+      "k": "निर्वाचन संस्था",
+      "v": "पीपुल्स कंसल्टेटिव असेंबली"
+     }
+    ],
+    "context": [
+     "अंदी अमरान सुलेमान इससे पहले इंडोनेशिया के कृषि मंत्री के पद पर कार्यरत थे।",
+     "पीपुल्स कंसल्टेटिव असेंबली (एमपीआर) इंडोनेशिया की संसद का अंग है।"
+    ]
+   },
+   "checks": [
+    "question wiki-24e5ca28152c-q1 dropped: blind check answered None, expected 1"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kabinet_Merah_Putih_Prabowo-Gibran_2024.jpg/500px-Kabinet_Merah_Putih_Prabowo-Gibran_2024.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Red_and_White_Cabinet"
+   }
+  },
+  {
+   "id": "un-bfb29d3d6045",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "UNICEF",
+    "Child Rights",
+    "UNICEF at 80",
+    "United Nations"
+   ],
+   "image_query": "United Nations General Assembly",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "UNICEF Marks 80th Anniversary at UN Headquarters",
+    "bullets": [
+     "UNICEF marked its 80th anniversary with the event 'UNICEF 80: Choose a Future for Children' at the UN General Assembly Hall.",
+     "Globally, under-five child mortality dropped from 1 in 11 in 1990 to 1 in 27 by 2024.",
+     "DTP vaccination coverage rose from 20% in 1980 to 85% in 2024, and secondary school enrollment for girls reached 77%.",
+     "Despite progress, over 45 million children were forcibly displaced by conflict and violence in 2025."
+    ],
+    "angle": "Important for UPSC GS Paper II (International institutions, agencies, and social justice/child welfare).",
+    "facts": [
+     {
+      "k": "Under-5 child mortality (2024)",
+      "v": "1 in 27 (down from 1 in 11 in 1990)"
+     },
+     {
+      "k": "DTP vaccination rate (2024)",
+      "v": "85% (up from 20% in 1980)"
+     },
+     {
+      "k": "Displaced children in 2025",
+      "v": "More than 45 million"
+     }
+    ],
+    "context": [
+     "UNICEF was created in December 1946 by the international community to provide relief to children after World War II.",
+     "UNICEF was awarded the Nobel Peace Prize in 1965.",
+     "In 1989, UNICEF helped adopt the UN Convention on the Rights of the Child, the most widely ratified human rights treaty."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/United_Nations_General_Assembly_in_2026.jpg/500px-United_Nations_General_Assembly_in_2026.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-a8e3a77eed42-q1",
+   "item": "air-a8e3a77eed42",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "What depth did the indigenous submersible Matsya-6000 reach during its uncrewed open-ocean trials in the Bay of Bengal?",
+    "options": [
+     "503 metres",
+     "1,200 metres",
+     "3,000 metres",
+     "6,000 metres"
+    ],
+    "explain": "During its uncrewed open-ocean trials in the Bay of Bengal under the Samudrayaan Mission, Matsya-6000 reached a depth of 503 metres."
+   },
+   "evidence": "During the trials, the submersible reached a depth of 503 metres.",
+   "hi": {
+    "q": "बंगाल की खाड़ी में मानवरहित परीक्षण के दौरान स्वदेशी सबमर्सिबल मत्स्य-6000 ने कितनी गहराई हासिल की?",
+    "options": [
+     "503 मीटर",
+     "1,200 मीटर",
+     "3,000 मीटर",
+     "6,000 मीटर"
+    ],
+    "explain": "समुद्रयान मिशन के तहत बंगाल की खाड़ी में परीक्षण के दौरान मत्स्य-6000 ने 503 मीटर की गहराई प्राप्त की।"
+   }
+  },
+  {
+   "id": "air-e2ed74510538-q1",
+   "item": "air-e2ed74510538",
+   "answer": 3,
+   "difficulty": "easy",
+   "en": {
+    "q": "Following presidential assent in late 2026, Madhya Pradesh became which state in India to receive assent for a state-level Uniform Civil Code?",
+    "options": [
+     "First",
+     "Second",
+     "Third",
+     "Fourth"
+    ],
+    "explain": "Madhya Pradesh became the fourth state to receive presidential assent for a state-level UCC, after Uttarakhand, Gujarat, and Assam."
+   },
+   "evidence": "Madhya Pradesh has become the fourth state after Uttarakhand, Gujarat, and Assam to receive the President’s assent for a state-level UCC.",
+   "hi": {
+    "q": "राष्ट्रपति की मंजूरी मिलने के बाद मध्य प्रदेश राज्य स्तरीय समान नागरिक संहिता (UCC) को मंजूरी पाने वाला भारत का कौन सा राज्य बना?",
+    "options": [
+     "पहला",
+     "दूसरा",
+     "तीसरा",
+     "चौथा"
+    ],
+    "explain": "उत्तराखंड, गुजरात और असम के बाद मध्य प्रदेश राज्य स्तरीय यूसीसी को राष्ट्रपति की मंजूरी मिलने वाला चौथा राज्य बना।"
+   }
+  },
+  {
+   "id": "air-bf6be1c11229-q1",
+   "item": "air-bf6be1c11229",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which village in Gujarat was recognised as a Best Tourism Village 2026 by the United Nations World Tourism Organisation?",
+    "options": [
+     "Dholavira",
+     "Dhordo",
+     "Modhera",
+     "Lothal"
+    ],
+    "explain": "Dholavira in Gujarat was recognised as a Best Tourism Village 2026 by the UNWTO. Dhordo was recognised earlier in 2023."
+   },
+   "evidence": "Prime Minister Narendra Modi has expressed happiness over Dholavira in Gujarat being recognised as a Best Tourism Village 2026 by the United Nations World Tourism Organisation.",
+   "hi": {
+    "q": "संयुक्त राष्ट्र विश्व पर्यटन संगठन द्वारा गुजरात के किस गांव को 'बेस्ट टूरिज्म विलेज 2026' के रूप में मान्यता दी गई?",
+    "options": [
+     "धोलावीरा",
+     "धोरडो",
+     "मोढेरा",
+     "लोथल"
+    ],
+    "explain": "गुजरात के धोलावीरा को UNWTO द्वारा 'बेस्ट टूरिज्म विलेज 2026' के रूप में मान्यता दी गई; धोरडो को 2023 में मान्यता मिली थी।"
+   }
+  },
+  {
+   "id": "air-c4f2c33a380b-q1",
+   "item": "air-c4f2c33a380b",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which is the first non-OECD and first South Asian country to gain approval under the EU Ship Recycling Regulation (EU SRR)?",
+    "options": [
+     "India",
+     "Bangladesh",
+     "Pakistan",
+     "Sri Lanka"
+    ],
+    "explain": "With the approval of two facilities in Alang-Sosiya, Gujarat, India became the first South Asian and first non-OECD country to gain approval under the EU SRR."
+   },
+   "evidence": "This marks a historic milestone, making India the first South Asian and first non-OECD country to gain approval under the EU Ship Recycling Regulation (EU SRR).",
+   "hi": {
+    "q": "यूरोपीय संघ जहाज रीसाइक्लिंग विनियमन (EU SRR) के तहत मंजूरी प्राप्त करने वाला पहला गैर-ओईसीडी (non-OECD) और पहला दक्षिण एशियाई देश कौन बना?",
+    "options": [
+     "भारत",
+     "बांग्लादेश",
+     "पाकिस्तान",
+     "श्रीलंका"
+    ],
+    "explain": "गुजरात के अलंग-सोसिया स्थित दो केंद्रों को मंजूरी मिलने के साथ भारत EU SRR के तहत स्वीकृति पाने वाला पहला दक्षिण एशियाई और पहला गैर-ओईसीडी देश बन गया।"
+   }
+  },
+  {
+   "id": "air-f28c773fea3c-q1",
+   "item": "air-f28c773fea3c",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Between which two agencies was the Mutual Recognition Arrangement on Authorised Economic Operators signed to ease customs clearance between India and Canada?",
+    "options": [
+     "Central Board of Indirect Taxes and Customs and Canada Border Services Agency",
+     "Directorate General of Foreign Trade and Global Affairs Canada",
+     "Central Board of Direct Taxes and Canada Revenue Agency",
+     "Enforcement Directorate and Royal Canadian Mounted Police"
+    ],
+    "explain": "A Mutual Recognition Arrangement on Authorised Economic Operators was signed between India’s Central Board of Indirect Taxes and Customs (CBIC) and the Canada Border Services Agency (CBSA)."
+   },
+   "evidence": "Separately, a Mutual Recognition Arrangement on Authorised Economic Operators was signed between India’s Central Board of Indirect Taxes and Customs and the Canada Border Services Agency.",
+   "hi": {
+    "q": "भारत और कनाडा के बीच सीमा शुल्क निकासी को आसान बनाने के लिए अधिकृत आर्थिक ऑपरेटरों पर पारस्परिक मान्यता समझौता किन दो एजेंसियों के बीच हस्ताक्षरित किया गया?",
+    "options": [
+     "केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड और कनाडा सीमा सेवा एजेंसी",
+     "विदेश व्यापार महानिदेशालय और ग्लोबल अफेयर्स कनाडा",
+     "केंद्रीय प्रत्यक्ष कर बोर्ड और कनाडा राजस्व एजेंसी",
+     "प्रवर्तन निदेशालय और रॉयल कैनेडियन माउंटेड पुलिस"
+    ],
+    "explain": "भारत के केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड (CBIC) और कनाडा सीमा सेवा एजेंसी (CBSA) के बीच अधिकृत आर्थिक ऑपरेटरों पर पारस्परिक मान्यता समझौता हुआ।"
+   }
+  },
+  {
+   "id": "air-7324fa7725c1-q1",
+   "item": "air-7324fa7725c1",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In Bhutan's livestock system, crossbreeding Mithun bulls with native Nublang and Siri cattle produces which of the following hybrids?",
+    "options": [
+     "Jatsha and Jatsham",
+     "Dzo and Dzomo",
+     "Chauri and Dimjo",
+     "Yak and Zebu"
+    ],
+    "explain": "Bhutanese farmers cross Mithun bulls with native Nublang and Siri cattle to produce hybrid animals known as Jatsha (males) and Jatsham (females)."
+   },
+   "evidence": "Bhutanese farmers traditionally cross Mithun bulls with native Nublang and Siri cattle to produce hybrids known as Jatsha (males) and Jatsham (females).",
+   "hi": {
+    "q": "भूटान की पशुधन प्रणाली में, देशी नुबलंग और सिरी मवेशियों के साथ मिथुन सांडों के संकरण से निम्नलिखित में से कौन सी संकर नस्लें उत्पन्न होती हैं?",
+    "options": [
+     "जात्शा और जात्शम",
+     "ड्ज़ो और ड्ज़ोमो",
+     "चौरी और दिमजो",
+     "याक और ज़ेबू"
+    ],
+    "explain": "भूटान के किसान मिथुन सांडों का संकरण देशी नुबलंग और सिरी मवेशियों के साथ कराकर जात्शा (नर) और जात्शम (मादा) नामक संकर पशु तैयार करते हैं।"
+   }
+  },
+  {
+   "id": "air-6ba8c854dc1c-q1",
+   "item": "air-6ba8c854dc1c",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which year will be observed as the 'India-Romania Year of Innovation' to mark the 80th anniversary of diplomatic ties?",
+    "options": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "explain": "President Droupadi Murmu announced that 2028 will mark the 80th anniversary of diplomatic relations and will be celebrated as the India-Romania Year of Innovation."
+   },
+   "evidence": "The President noted that India would mark the 80th anniversary of the establishment of our diplomatic relations in 2028 by celebrating it as the India-Romania Year of Innovation.",
+   "hi": {
+    "q": "राजनयिक संबंधों की 80वीं वर्षगांठ के उपलक्ष्य में किस वर्ष को 'भारत-रोमानिया नवाचार वर्ष' के रूप में मनाया जाएगा?",
+    "options": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "explain": "राष्ट्रपति द्रौपदी मुर्मु ने घोषणा की कि 2028 में दोनों देशों के राजनयिक संबंधों के 80 वर्ष पूरे होने पर इसे भारत-रोमानिया नवाचार वर्ष के रूप में मनाया जाएगा।"
+   }
+  },
+  {
+   "id": "un-bfb29d3d6045-q1",
+   "item": "un-bfb29d3d6045",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to UNICEF data, what was the global under-five child mortality rate by the year 2024?",
+    "options": [
+     "One in 11 children",
+     "One in 18 children",
+     "One in 27 children",
+     "One in 35 children"
+    ],
+    "explain": "As noted by UNICEF, global under-five mortality dropped from one in 11 in 1990 to one in 27 by 2024."
+   },
+   "evidence": "As recently as 1990, one in 11 children worldwide died before their fifth birthday. By 2024, that figure had fallen to one in 27.",
+   "hi": {
+    "q": "यूनिसेफ के आंकड़ों के अनुसार, वर्ष 2024 तक विश्व भर में पांच वर्ष से कम उम्र के बच्चों की मृत्यु दर कितनी हो गई?",
+    "options": [
+     "11 में से एक बच्चा",
+     "18 में से एक बच्चा",
+     "27 में से एक बच्चा",
+     "35 में से एक बच्चा"
+    ],
+    "explain": "यूनिसेफ के अनुसार, पांच वर्ष से कम उम्र के बच्चों की मृत्यु दर 1990 के 11 में से 1 से घटकर 2024 तक 27 में से 1 रह गई।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-12T09:34:30+00:00"
+}
