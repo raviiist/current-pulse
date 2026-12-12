@@ -719,6 +719,173 @@
     "credit": "Wikimedia Commons",
     "page": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly"
    }
+  },
+  {
+   "id": "wiki-bcad7dbdc222",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "Belgium",
+    "Bart De Wever",
+    "King Philippe",
+    "Resignation"
+   ],
+   "image_query": "Belgian Federal Parliament",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+    "published": "2026-12-12",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Belgian Prime Minister Bart De Wever Resigns Over Budget Talks",
+    "bullets": [
+     "Belgian Prime Minister Bart De Wever submitted his resignation following the failure of budget negotiations.",
+     "King Philippe accepted the resignation of Prime Minister De Wever.",
+     "De Wever will hold a caretaker position until a successor is officially appointed."
+    ],
+    "angle": "Important for International Relations and comparative constitutional studies concerning heads of government and parliamentary procedures.",
+    "facts": [
+     {
+      "k": "Prime Minister",
+      "v": "Bart De Wever"
+     },
+     {
+      "k": "Monarch",
+      "v": "King Philippe"
+     },
+     {
+      "k": "Current Role",
+      "v": "Caretaker Prime Minister"
+     }
+    ],
+    "context": [
+     "Belgium operates as a federal parliamentary constitutional monarchy where the monarch formally accepts prime ministerial resignations.",
+     "Budget negotiations in coalition governments often require consensus among multiple political parties."
+    ]
+   },
+   "hi": {
+    "title": "बेल्जियम के प्रधानमंत्री बार्ट डी वेवर ने बजट वार्ता विफल होने पर इस्तीफा दिया",
+    "bullets": [
+     "बजट वार्ता विफल होने के बाद बेल्जियम के प्रधानमंत्री बार्ट डी वेवर ने अपना इस्तीफा सौंप दिया।",
+     "किंग फिलिप ने प्रधानमंत्री डी वेवर का इस्तीफा स्वीकार कर लिया।",
+     "नए प्रधानमंत्री की नियुक्ति होने तक डी वेवर कार्यवाहक पद पर बने रहेंगे।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंधों और विभिन्न देशों की संसदीय शासन प्रणालियों के अध्ययन के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "प्रधानमंत्री",
+      "v": "बार्ट डी वेवर"
+     },
+     {
+      "k": "शासक/सम्राट",
+      "v": "किंग फिलिप"
+     },
+     {
+      "k": "वर्तमान भूमिका",
+      "v": "कार्यवाहक प्रधानमंत्री"
+     }
+    ],
+    "context": [
+     "बेल्जियम एक संघीय संसदीय संवैधानिक राजतंत्र है जहाँ सम्राट औपचारिक रूप से प्रधानमंत्री का इस्तीफा स्वीकार करते हैं।",
+     "गठबंधन सरकारों में बजट वार्ताओं के लिए विभिन्न राजनीतिक दलों के बीच सहमति आवश्यक होती है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: correct option 'Belgium' not supported by the source text"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  },
+  {
+   "id": "wiki-c3e1118663b6",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Serbia",
+    "Belgrade",
+    "Munitions Factory",
+    "Explosion"
+   ],
+   "image_query": "Belgrade Serbia",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+    "published": "2026-12-12",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Explosions at Prva Iskra Munitions Factory in Serbia",
+    "bullets": [
+     "A series of explosions took place at the Prva Iskra munitions factory in Belgrade, Serbia.",
+     "The incident occurred in the Barič settlement of the capital city.",
+     "At least 11 people were killed, over 1,600 wounded, and multiple buildings damaged."
+    ],
+    "angle": "Covers world geography, international industrial incidents, and location-based mapping questions in international current affairs.",
+    "facts": [
+     {
+      "k": "Facility",
+      "v": "Prva Iskra munitions factory"
+     },
+     {
+      "k": "Location",
+      "v": "Barič, Belgrade, Serbia"
+     },
+     {
+      "k": "Casualties",
+      "v": "At least 11 dead, over 1,600 wounded"
+     }
+    ],
+    "context": [
+     "Industrial and munitions safety regulations are key operational concerns for chemical and defense manufacturing facilities worldwide."
+    ]
+   },
+   "hi": {
+    "title": "सर्बिया की प्रर्वा इस्क्रा गोला-बारूद फैक्ट्री में सिलसिलेवार विस्फोट",
+    "bullets": [
+     "सर्बिया के बेलग्रेड स्थित प्रर्वा इस्क्रा गोला-बारूद फैक्ट्री में सिलसिलेवार विस्फोट हुए।",
+     "यह घटना राजधानी बेलग्रेड की बारिच (Barič) बस्ती में घटी।",
+     "विस्फोटों में कम से कम 11 लोगों की जान गई, 1,600 से अधिक घायल हुए और कई इमारतों को नुकसान पहुंचा।"
+    ],
+    "angle": "विश्व भूगोल, अंतरराष्ट्रीय औद्योगिक दुर्घटनाओं और करंट अफेयर्स आधारित मैपिंग प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संस्थान",
+      "v": "प्रर्वा इस्क्रा गोला-बारूद फैक्ट्री"
+     },
+     {
+      "k": "स्थान",
+      "v": "बारिच, बेलग्रेड, सर्बिया"
+     },
+     {
+      "k": "हताहत",
+      "v": "कम से कम 11 मृत, 1,600 से अधिक घायल"
+     }
+    ],
+    "context": [
+     "दुनिया भर में रासायनिक और रक्षा निर्माण संयंत्रों के लिए औद्योगिक और गोला-बारूद सुरक्षा प्रोटोकॉल महत्वपूर्ण होते हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg/500px-Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Bari%C4%8D"
+   },
+   "checks": []
   }
  ],
  "questions": [
@@ -937,7 +1104,34 @@
     ],
     "explain": "यूनिसेफ के अनुसार, पांच वर्ष से कम उम्र के बच्चों की मृत्यु दर 1990 के 11 में से 1 से घटकर 2024 तक 27 में से 1 रह गई।"
    }
+  },
+  {
+   "id": "wiki-c3e1118663b6-q1",
+   "item": "wiki-c3e1118663b6",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "The Prva Iskra munitions factory, which recently witnessed a series of deadly explosions, is located in which country?",
+    "options": [
+     "Bulgaria",
+     "Serbia",
+     "Croatia",
+     "Slovakia"
+    ],
+    "explain": "The explosions occurred at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia."
+   },
+   "evidence": "A series of explosions at the Prva Iskra munitions factory in the Barič settlement of Belgrade , Serbia , kills at least 11 people, wounds over 1600, and causes damage to several buildings.",
+   "hi": {
+    "q": "प्रर्वा इस्क्रा गोला-बारूद फैक्ट्री, जहाँ हाल ही में कई घातक विस्फोट हुए, किस देश में स्थित है?",
+    "options": [
+     "बुल्गारिया",
+     "सर्बिया",
+     "क्रोएशिया",
+     "स्लोवाकिया"
+    ],
+    "explain": "यह विस्फोट सर्बिया के बेलग्रेड स्थित बारिच बस्ती में प्रर्वा इस्क्रा गोला-बारूद फैक्ट्री में हुए।"
+   }
   }
  ],
- "generated_at": "2026-12-12T09:34:30+00:00"
+ "generated_at": "2026-12-12T17:43:26+00:00"
 }
