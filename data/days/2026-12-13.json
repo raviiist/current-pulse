@@ -1,0 +1,306 @@
+{
+ "schema": 1,
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "wiki-c7842a0712f0",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Belgium",
+    "Bart De Wever",
+    "King Philippe",
+    "Resignation"
+   ],
+   "image_query": "Federal Parliament of Belgium",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+    "published": "2026-12-12",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Belgian Prime Minister Bart De Wever Steps Down After Budget Impasse",
+    "bullets": [
+     "King Philippe of Belgium accepted the resignation of Prime Minister Bart De Wever.",
+     "The resignation came following the collapse of national budget negotiations.",
+     "De Wever will serve in a caretaker capacity until a new prime minister is appointed."
+    ],
+    "angle": "Relevant for questions on international affairs and political heads of state/government.",
+    "facts": [
+     {
+      "k": "Belgian Prime Minister",
+      "v": "Bart De Wever"
+     },
+     {
+      "k": "Monarch of Belgium",
+      "v": "King Philippe"
+     }
+    ],
+    "context": [
+     "Belgium is a federal parliamentary constitutional monarchy where the monarch formally appoints and accepts the resignation of the prime minister."
+    ]
+   },
+   "hi": {
+    "title": "बजट वार्ता विफल होने के बाद बेल्जियम के प्रधानमंत्री बार्ट डी वेवर ने इस्तीफा दिया",
+    "bullets": [
+     "बेल्जियम के राजा फिलिप ने प्रधानमंत्री बार्ट डी वेवर का इस्तीफा स्वीकार कर लिया।",
+     "यह इस्तीफा देश में बजट वार्ताओं के विफल होने के बाद दिया गया।",
+     "नए प्रधानमंत्री की नियुक्ति होने तक डी वेवर कार्यवाहक प्रधानमंत्री के रूप में पद संभालेंगे।"
+    ],
+    "angle": "अंतरराष्ट्रीय समसामयिकी और वैश्विक राजनीतिक घटनाओं के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बेल्जियम के प्रधानमंत्री",
+      "v": "बार्ट डी वेवर"
+     },
+     {
+      "k": "बेल्जियम के सम्राट",
+      "v": "राजा फिलिप"
+     }
+    ],
+    "context": [
+     "बेल्जियम एक संघीय संसदीय संवैधानिक राजतंत्र है जहां सम्राट औपचारिक रूप से प्रधानमंत्री की नियुक्ति और इस्तीफा स्वीकार करते हैं।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: correct option 'Belgium' not supported by the source text"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2025_Bart_De_Wever_%28cropped%29.jpg/500px-2025_Bart_De_Wever_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/De_Wever_government"
+   }
+  },
+  {
+   "id": "air-5991edc99fe0",
+   "category": "schemes",
+   "exams": [
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "Ladli Behna Scheme",
+    "Madhya Pradesh",
+    "Mohan Yadav",
+    "Direct Benefit Transfer"
+   ],
+   "image_query": "Singrauli",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/mp-cm-mohan-yadav-to-release-43rd-instalment-of-ladli-behna-scheme-in-singrauli/",
+    "published": "2026-12-13"
+   },
+   "en": {
+    "title": "MP CM Releases 43rd Instalment of Ladli Behna Scheme in Singrauli",
+    "bullets": [
+     "Madhya Pradesh CM Dr Mohan Yadav released the 43rd instalment of Mukhyamantri Ladli Behna Scheme in Singrauli.",
+     "Over Rs 1,831 crore was transferred directly to the bank accounts of around 1.25 crore women beneficiaries.",
+     "Eligible women receive Rs 1,500 per month under the scheme, following a Rs 250 hike in November 2025.",
+     "Cumulative transfers under the scheme have crossed Rs 70,000 crore, with over Rs 23,882 crore allocated for FY 2026-27."
+    ],
+    "angle": "Important for welfare schemes and direct benefit transfer (DBT) initiatives in state and national exams.",
+    "facts": [
+     {
+      "k": "Monthly assistance",
+      "v": "Rs 1,500"
+     },
+     {
+      "k": "Beneficiaries covered",
+      "v": "Around 1.25 crore women"
+     },
+     {
+      "k": "FY 2026-27 allocation",
+      "v": "More than Rs 23,882 crore"
+     }
+    ],
+    "context": [
+     "Madhya Pradesh launched the Mukhyamantri Ladli Behna Scheme to empower women economically through direct monthly financial support.",
+     "The monthly assistance under the scheme was increased by 250 rupees in November 2025."
+    ]
+   },
+   "hi": {
+    "title": "मध्य प्रदेश के मुख्यमंत्री ने सिंगरौली में लाडली बहना योजना की 43वीं किस्त जारी की",
+    "bullets": [
+     "मध्य प्रदेश के मुख्यमंत्री डॉ. मोहन यादव ने सिंगरौली में मुख्यमंत्री लाडली बहना योजना की 43वीं किस्त जारी की।",
+     "प्रदेश की लगभग 1.25 करोड़ महिलाओं के बैंक खातों में 1,831 करोड़ रुपये से अधिक की राशि अंतरित की गई।",
+     "योजना के तहत पात्र महिलाओं को 1,500 रुपये प्रति माह मिलते हैं, जिसे नवंबर 2025 में 250 रुपये बढ़ाया गया था।",
+     "इस योजना के तहत कुल वितरित राशि 70,000 करोड़ रुपये पार कर गई है, जबकि वित्त वर्ष 2026-27 के लिए 23,882 करोड़ रुपये से अधिक का बजट है।"
+    ],
+    "angle": "राज्य एवं राष्ट्रीय प्रतियोगी परीक्षाओं में महिला सशक्तीकरण और सरकारी कल्याणकारी योजनाओं के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मासिक वित्तीय सहायता",
+      "v": "1,500 रुपये"
+     },
+     {
+      "k": "लाभार्थी महिलाएं",
+      "v": "लगभग 1.25 करोड़"
+     },
+     {
+      "k": "वित्त वर्ष 2026-27 हेतु आवंटन",
+      "v": "23,882 करोड़ रुपये से अधिक"
+     }
+    ],
+    "context": [
+     "मध्य प्रदेश सरकार ने महिलाओं को आर्थिक रूप से सशक्त बनाने के लिए मुख्यमंत्री लाडली बहना योजना शुरू की थी।",
+     "नवंबर 2025 में योजना के तहत दी जाने वाली मासिक सहायता राशि में 250 रुपये की वृद्धि की गई थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Industry_in_deosar_tehsil.jpeg/500px-Industry_in_deosar_tehsil.jpeg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Singrauli"
+   }
+  },
+  {
+   "id": "wiki-77f213c55896",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.4,
+   "tags": [
+    "Figure Skating",
+    "ISU Grand Prix",
+    "Mao Shimada",
+    "Chongqing"
+   ],
+   "image_query": "ISU Grand Prix of Figure Skating",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+    "published": "2026-12-12",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Mao Shimada Wins Senior ISU Grand Prix Final Women's Singles Title",
+    "bullets": [
+     "Japanese skater Mao Shimada won her first senior ISU Grand Prix Final women's singles title.",
+     "The competition took place in Chongqing, China.",
+     "Shimada achieved victory with a personal best score of 247.42 points.",
+     "Compatriots Ami Nakai and Mone Chiba finished behind Shimada on the podium."
+    ],
+    "angle": "Important for sports awareness and awards sections in competitive exams like SSC, Banking, and State PSCs.",
+    "facts": [
+     {
+      "k": "Winner",
+      "v": "Mao Shimada"
+     },
+     {
+      "k": "Host City",
+      "v": "Chongqing, China"
+     },
+     {
+      "k": "Winning Score",
+      "v": "247.42 points"
+     }
+    ],
+    "context": [
+     "The ISU Grand Prix of Figure Skating Final is a premier annual figure skating competition organised by the International Skating Union.",
+     "It serves as the culminating event of the ISU Grand Prix series, featuring the season's highest-ranking skaters."
+    ]
+   },
+   "hi": {
+    "title": "माओ शिमादा ने जीता सीनियर आईएसयू ग्रां प्री फाइनल महिला एकल खिताब",
+    "bullets": [
+     "जापानी स्केटर माओ शिमादा ने अपना पहला सीनियर आईएसयू ग्रां प्री फाइनल महिला एकल खिताब जीता।",
+     "इस प्रतियोगिता का आयोजन चीन के चोंगकिंग शहर में किया गया।",
+     "शिमादा ने 247.42 अंकों के अपने व्यक्तिगत सर्वश्रेष्ठ स्कोर के साथ यह जीत हासिल की।",
+     "उनकी हमवतन अमी नाकाई और मोने चिबा पोडियम पर उनके पीछे रहीं।"
+    ],
+    "angle": "एसएससी, बैंकिंग और राज्य पीएससी परीक्षाओं के खेल एवं पुरस्कार खंड के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "विजेता",
+      "v": "माओ शिमादा"
+     },
+     {
+      "k": "मेजबान शहर",
+      "v": "चोंगकिंग, चीन"
+     },
+     {
+      "k": "विजेता स्कोर",
+      "v": "247.42 अंक"
+     }
+    ],
+    "context": [
+     "आईएसयू ग्रां प्री ऑफ फिगर स्केटिंग फाइनल इंटरनेशनल स्केटिंग यूनियन द्वारा आयोजित एक प्रतिष्ठित वार्षिक प्रतियोगिता है।",
+     "यह ग्रां प्री श्रृंखला का समापन मुकाबला होता है, जिसमें नियमित सत्र के शीर्ष प्रदर्शन करने वाले स्केटर भाग लेते हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg/500px-Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Figure_skating"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-5991edc99fe0-q1",
+   "item": "air-5991edc99fe0",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "What is the monthly financial assistance provided to eligible women under Madhya Pradesh's Mukhyamantri Ladli Behna Scheme as of December 2026?",
+    "options": [
+     "Rs 1,000",
+     "Rs 1,250",
+     "Rs 1,500",
+     "Rs 2,000"
+    ],
+    "explain": "Under the Mukhyamantri Ladli Behna Scheme, eligible women receive Rs 1,500 every month, after a Rs 250 hike was implemented in November 2025."
+   },
+   "evidence": "Under the scheme, eligible women receive financial assistance of 1,500 rupees every month.",
+   "hi": {
+    "q": "दिसंबर 2026 तक मध्य प्रदेश की मुख्यमंत्री लाडली बहना योजना के तहत पात्र महिलाओं को प्रति माह कितनी वित्तीय सहायता प्रदान की जाती है?",
+    "options": [
+     "1,000 रुपये",
+     "1,250 रुपये",
+     "1,500 रुपये",
+     "2,000 रुपये"
+    ],
+    "explain": "मुख्यमंत्री लाडली बहना योजना के तहत पात्र महिलाओं को हर महीने 1,500 रुपये की वित्तीय सहायता मिलती है, जिसे नवंबर 2025 में 250 रुपये बढ़ाया गया था।"
+   }
+  },
+  {
+   "id": "wiki-77f213c55896-q1",
+   "item": "wiki-77f213c55896",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which figure skater won the senior ISU Grand Prix Final women's singles title held in Chongqing, China?",
+    "options": [
+     "Mao Shimada",
+     "Ami Nakai",
+     "Mone Chiba",
+     "Kaori Sakamoto"
+    ],
+    "explain": "Mao Shimada won her first senior ISU Grand Prix Final women's singles title in Chongqing, China, finishing with a personal best score of 247.42 points."
+   },
+   "evidence": "In figure skating , Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing , China , with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba .",
+   "hi": {
+    "q": "दिसंबर 2026 में, चीन के चोंगकिंग में आयोजित सीनियर आईएसयू ग्रां प्री फाइनल महिला एकल खिताब किस फिगर स्केटर ने जीता?",
+    "options": [
+     "माओ शिमादा",
+     "अमी नाकाई",
+     "मोने चिबा",
+     "काओरी साकामोटो"
+    ],
+    "explain": "माओ शिमादा ने चीन के चोंगकिंग में 247.42 अंकों के अपने व्यक्तिगत सर्वश्रेष्ठ स्कोर के साथ सीनियर आईएसयू ग्रां प्री फाइनल महिला एकल खिताब जीता।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-13T07:35:40+00:00"
+}
