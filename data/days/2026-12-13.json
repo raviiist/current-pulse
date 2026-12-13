@@ -244,6 +244,539 @@
     "page": "https://en.wikipedia.org/wiki/Figure_skating"
    },
    "checks": []
+  },
+  {
+   "id": "rbi-8566db3135d5",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "RBI",
+    "Grievance Redress",
+    "Banking Regulations",
+    "Consumer Protection"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+    "published": "2026-12-11"
+   },
+   "en": {
+    "title": "RBI Issues Draft Directions on Internal Grievance Redress for Regulated Entities",
+    "bullets": [
+     "RBI released draft Amendment Directions to strengthen the internal grievance redress mechanism across all Regulated Entities (REs).",
+     "The proposed framework consolidates instructions across the complaint lifecycle from lodgement to resolution and closure.",
+     "It proposes amendments to the Directions on Responsible Business Conduct for commercial banks, RRBs, NBFCs, UCBs, and others.",
+     "Stakeholders and the public can submit feedback through the 'Connect 2 Regulate' portal by January 1, 2027."
+    ],
+    "angle": "Relevant for RBI regulations, banking reforms, and consumer protection frameworks under GS Paper III (Economy).",
+    "facts": [
+     {
+      "k": "Public comments deadline",
+      "v": "January 1, 2027"
+     },
+     {
+      "k": "Submission platform",
+      "v": "Connect 2 Regulate"
+     }
+    ],
+    "context": [
+     "RBI has historically issued periodic customer service guidelines to protect consumer rights in the financial system.",
+     "To improve consistency, existing instructions across different categories of financial entities are being unified into a single framework."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने आंतरिक शिकायत निवारण तंत्र पर मसौदा संशोधन निर्देश जारी किए",
+    "bullets": [
+     "आरबीआई ने विनियमित संस्थाओं (REs) में आंतरिक शिकायत निवारण तंत्र को मजबूत करने के लिए मसौदा संशोधन निर्देश जारी किए।",
+     "प्रस्तावित ढांचा शिकायत दर्ज करने से लेकर उसके समाधान और समापन तक के पूरे चक्र को कवर करता है।",
+     "यह वाणिज्यिक बैंकों, क्षेत्रीय ग्रामीण बैंकों, एनबीएफसी और सहकारी बैंकों के 'जिम्मेदार व्यावसायिक आचरण' निर्देशों में संशोधन का प्रस्ताव करता है।",
+     "हितधारक और आम जनता 1 जनवरी 2027 तक 'Connect 2 Regulate' के माध्यम से अपनी प्रतिक्रिया दे सकते हैं।"
+    ],
+    "angle": "यह भारतीय अर्थव्यवस्था और बैंकिंग सुधारों के अंतर्गत नियामक अनुपालन तथा उपभोक्ता संरक्षण से संबंधित है।",
+    "facts": [
+     {
+      "k": "प्रतिक्रिया की अंतिम तिथि",
+      "v": "1 जनवरी 2027"
+     },
+     {
+      "k": "प्रस्तुति पोर्टल",
+      "v": "Connect 2 Regulate"
+     }
+    ],
+    "context": [
+     "आरबीआई वित्तीय प्रणाली में ग्राहकों के विश्वास को बढ़ावा देने के लिए समय-समय पर ग्राहक सेवा निर्देश जारी करता रहा है।",
+     "विभिन्न वित्तीय संस्थानों में शिकायत निवारण में एकरूपता लाने के लिए मौजूदा निर्देशों की समीक्षा कर यह नया ढांचा तैयार किया गया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-8bca500f250d",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Raw Sugar",
+    "DGFT",
+    "Import Policy",
+    "Tariff Rate Quota"
+   ],
+   "image_query": "Sugar cane",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/govt-permits-duty-free-raw-sugar-imports-without-volume-cap-until-july-31-2027/",
+    "published": "2026-12-13"
+   },
+   "en": {
+    "title": "Government Permits Duty-Free Raw Sugar Imports Without Volume Cap Until July 2027",
+    "bullets": [
+     "The government amended the import policy to allow duty-free raw sugar imports without quantitative restrictions until July 31, 2027.",
+     "Duty-free imports are permitted through either a Tariff Rate Quota (TRQ) or a Registration Certificate mechanism.",
+     "Under the TRQ route, duty-free imports of up to 10 lakh metric tonnes of raw sugar are allowed until March 31, 2027.",
+     "Under the Registration Certificate route, imports with a Bill of Entry on or before July 31, 2027 will be permitted duty-free."
+    ],
+    "angle": "Important for trade policy, agriculture economics, and food processing topics under GS Paper III.",
+    "facts": [
+     {
+      "k": "Uncapped duty-free import deadline",
+      "v": "July 31, 2027"
+     },
+     {
+      "k": "TRQ import limit and validity",
+      "v": "10 lakh MT until March 31, 2027"
+     }
+    ],
+    "context": [
+     "India's sugar sector is regulated through production quotas, export curbs, and import tariffs to balance domestic availability and farmer prices.",
+     "The Directorate General of Foreign Trade (DGFT) issues import policy notifications under the Ministry of Commerce and Industry."
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने जुलाई 2027 तक कच्चे चीनी के शुल्क-मुक्त आयात की अनुमति दी",
+    "bullets": [
+     "सरकार ने कच्चे चीनी की आयात नीति में संशोधन कर 31 जुलाई 2027 तक बिना किसी मात्रात्मक सीमा के शुल्क-मुक्त आयात की अनुमति दी है।",
+     "यह शुल्क-मुक्त आयात टैरिफ रेट कोटा (TRQ) या पंजीकरण प्रमाणपत्र तंत्र के माध्यम से किया जा सकेगा।",
+     "TRQ तंत्र के तहत 31 मार्च 2027 तक 10 लाख मीट्रिक टन तक कच्चे चीनी के शुल्क-मुक्त आयात की अनुमति है।",
+     "पंजीकरण प्रमाणपत्र के तहत 31 जुलाई 2027 तक के बिल ऑफ एंट्री वाले आयातों को शुल्क-मुक्त अनुमति मिलेगी।"
+    ],
+    "angle": "जीएस पेपर III के तहत भारत की व्यापार नीति, कृषि अर्थशास्त्र और खाद्य आपूर्ति श्रृंखला से संबंधित।",
+    "facts": [
+     {
+      "k": "शुल्क-मुक्त आयात की अंतिम तिथि",
+      "v": "31 जुलाई 2027"
+     },
+     {
+      "k": "TRQ सीमा और समय-सीमा",
+      "v": "10 लाख मीट्रिक टन, 31 मार्च 2027 तक"
+     }
+    ],
+    "context": [
+     "भारत में चीनी क्षेत्र को घरेलू उपलब्धता और कीमतों को नियंत्रित करने के लिए आयात-निर्यात नीतियों के माध्यम से विनियमित किया जाता है।",
+     "विदेश व्यापार महानिदेशालय (DGFT) वाणिज्य और उद्योग मंत्रालय के तहत ऐसी आयात नीतियों को अधिसूचित करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Saccharum_officinarum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-125.jpg/500px-Saccharum_officinarum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-125.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Sugarcane"
+   }
+  },
+  {
+   "id": "air-8ab1e076745d",
+   "category": "defence",
+   "exams": [
+    "defence",
+    "upsc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Indian Air Force",
+    "AN-32",
+    "Kanpur BRD",
+    "Aatmanirbharta"
+   ],
+   "image_query": "Antonov An-32",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/overhauled-an-32-transport-aircraft-handed-over-to-indian-air-force-in-kanpur/",
+    "published": "2026-12-13"
+   },
+   "en": {
+    "title": "Overhauled AN-32 Transport Aircraft Handed Over to Indian Air Force in Kanpur",
+    "bullets": [
+     "An overhauled AN-32 transport aircraft was formally handed over to the IAF at 1 Base Repair Depot, Air Force Station Kanpur.",
+     "Defence Minister Rajnath Singh attended the handover, highlighting partnerships with private industry to advance defence capabilities.",
+     "The event marked a milestone in strengthening indigenous maintenance, repair, and overhaul (MRO) capabilities.",
+     "The initiative aligns with the vision of Aatmanirbharta in defence by building a robust domestic ecosystem."
+    ],
+    "angle": "Pertains to defence indigenisation, MRO capabilities, and self-reliance initiatives under GS Paper III (Defence/Security).",
+    "facts": [
+     {
+      "k": "Aircraft model",
+      "v": "AN-32 transport aircraft"
+     },
+     {
+      "k": "Location",
+      "v": "1 Base Repair Depot, Air Force Station Kanpur, Uttar Pradesh"
+     }
+    ],
+    "context": [
+     "The AN-32 is a workhorse tactical transport aircraft widely operated by the Indian Air Force for cargo and troop movement.",
+     "India has been actively developing domestic Maintenance, Repair, and Overhaul (MRO) facilities to reduce dependency on foreign suppliers."
+    ]
+   },
+   "hi": {
+    "title": "कानपुर में ओवरहॉल किया गया AN-32 परिवहन विमान भारतीय वायुसेना को सौंपा गया",
+    "bullets": [
+     "1 बेस रिपेयर डिपो, वायुसेना स्टेशन कानपुर (उत्तर प्रदेश) में ओवरहॉल किया गया AN-32 विमान औपचारिक रूप से भारतीय वायुसेना को सौंपा गया।",
+     "रक्षा मंत्री राजनाथ सिंह ने निजी उद्योग के साथ रणनीतिक साझेदारी और रक्षा क्षमताओं को बढ़ाने पर जोर दिया।",
+     "यह कदम स्वदेशी रखरखाव, मरम्मत और ओवरहॉल (MRO) क्षमताओं को मजबूत करने में एक महत्वपूर्ण मील का पत्थर है।",
+     "यह पहल रक्षा क्षेत्र में 'आत्मनिर्भरता' और विदेशी स्रोतों पर निर्भरता कम करने के लक्ष्य से जुड़ी है।"
+    ],
+    "angle": "जीएस पेपर III के तहत रक्षा स्वदेशीकरण, एमआरओ क्षमताओं और सुरक्षा तंत्र से संबंधित।",
+    "facts": [
+     {
+      "k": "विमान मॉडल",
+      "v": "AN-32 परिवहन विमान"
+     },
+     {
+      "k": "स्थान",
+      "v": "1 बेस रिपेयर डिपो, वायुसेना स्टेशन कानपुर, उत्तर प्रदेश"
+     }
+    ],
+    "context": [
+     "AN-32 भारतीय वायुसेना का एक प्रमुख सामरिक परिवहन विमान है जिसका उपयोग माल और सैनिकों की आवाजाही के लिए किया जाता है।",
+     "भारत विदेशी आपूर्तिकर्ताओं पर निर्भरता कम करने के लिए घरेलू स्तर पर एमआरओ (MRO) तंत्र को तेजी से विकसित कर रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/AirMark_Antonov_An-32_Spijkers-2.jpg/500px-AirMark_Antonov_An-32_Spijkers-2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Antonov_An-32"
+   }
+  },
+  {
+   "id": "air-6dcb949a389c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Interpol",
+    "Deportation",
+    "Narcotics",
+    "Internal Security"
+   ],
+   "image_query": "Interpol",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-secures-deportation-of-two-wanted-narco-traffickers-from-thailand-amit-shah/",
+    "published": "2026-12-13"
+   },
+   "en": {
+    "title": "India Secures Deportation of Two Wanted Narco-Traffickers From Thailand",
+    "bullets": [
+     "Indian agencies deported two fugitive narco-traffickers, Musthafa Panikkarakath and Muhammad Rayees Keettukandy, from Thailand.",
+     "The deportation is part of the mission to achieve a drug-free India by December 31, 2029.",
+     "The offenders were implicated in smuggling over 11 kg of hydroponic weed through Nepal into Goa.",
+     "The return was accomplished by revoking their passports and issuing INTERPOL Red Notices."
+    ],
+    "angle": "Relevant to internal security, cross-border crime, extradition, and drug control initiatives under GS Paper III (Internal Security).",
+    "facts": [
+     {
+      "k": "Target date for drug-free India",
+      "v": "December 31, 2029"
+     },
+     {
+      "k": "Key mechanism used",
+      "v": "Revoking passports and INTERPOL Red Notices"
+     }
+    ],
+    "context": [
+     "India faces narcotics challenges due to its geographic proximity to major illicit opium and drug transit corridors.",
+     "Law enforcement agencies use INTERPOL Red Notices and passport revocations to track and deport absconding criminals."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने थाईलैंड से दो वांछित मादक पदार्थ तस्करों का प्रत्यर्पण सुनिश्चित किया",
+    "bullets": [
+     "भारतीय एजेंसियों ने थाईलैंड से दो भगोड़े नशा तस्करों, मुस्तफा पणिक्करकथ और मुहम्मद रईस किट्टुकंडी को डिपोर्ट करवाया।",
+     "यह कार्रवाई 31 दिसंबर 2029 तक 'नशामुक्त भारत' के लक्ष्य के तहत संचालित अभियान का हिस्सा है।",
+     "ये तस्कर नेपाल के रास्ते गोवा में 11 किलोग्राम से अधिक हाइड्रोपोनिक वीड की तस्करी में शामिल थे।",
+     "भारतीय एजेंसियों ने उनके पासपोर्ट रद्द करके और इंटरपोल रेड नोटिस जारी करके उनका प्रत्यर्पण संभव बनाया।"
+    ],
+    "angle": "जीएस पेपर III के तहत आंतरिक सुरक्षा, सीमा पार संगठित अपराध और कानून प्रवर्तन से संबंधित।",
+    "facts": [
+     {
+      "k": "नशामुक्त भारत का लक्ष्य वर्ष",
+      "v": "31 दिसंबर 2029"
+     },
+     {
+      "k": "प्रयुक्त तंत्र",
+      "v": "पासपोर्ट रद्द करना और इंटरपोल रेड नोटिस"
+     }
+    ],
+    "context": [
+     "भारत भौगोलिक रूप से प्रमुख ड्रग तस्करी मार्गों के पास स्थित होने के कारण नशीले पदार्थों की तस्करी की चुनौतियों का सामना करता है।",
+     "भारतीय कानून प्रवर्तन एजेंसियां भगोड़े अपराधियों को वापस लाने के लिए इंटरपोल रेड नोटिस और राजनयिक समन्वय का सहारा लेती हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/MX_TV_INTERPOL_CDMX_%2830164465558%29.jpg/500px-MX_TV_INTERPOL_CDMX_%2830164465558%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Interpol_%28band%29"
+   }
+  },
+  {
+   "id": "air-ccc7ca5bc6ae",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Parliament attack",
+    "national security",
+    "terrorism",
+    "memorial"
+   ],
+   "image_query": "Parliament of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/nation-pays-tribute-to-parliament-attack-martyrs-pm-reaffirms-resolve-to-combat-terrorism-in-all-its-forms-and-manifestations/",
+    "published": "2026-12-13"
+   },
+   "en": {
+    "title": "Nation Marks 25th Anniversary of 2001 Parliament Attack",
+    "bullets": [
+     "India commemorated 25 years since the terrorist attack on the Indian Parliament on 13 December 2001.",
+     "Floral tributes were paid at Parliament House by Rajya Sabha Chairman, Lok Sabha Speaker, Union Ministers, and the Leader of Opposition.",
+     "The Prime Minister reaffirmed the country's resolve to combat terrorism in all its forms and manifestations."
+    ],
+    "angle": "Relevant for Internal Security and Polity sections covering historical terror attacks and India's counter-terrorism stance.",
+    "facts": [
+     {
+      "k": "Date of Parliament attack",
+      "v": "13 December 2001"
+     },
+     {
+      "k": "Milestone anniversary",
+      "v": "25 years"
+     }
+    ],
+    "context": [
+     "On 13 December 2001, terrorists attacked the Parliament House complex in New Delhi.",
+     "Security personnel laid down their lives to thwart the attackers and protect lawmakers inside.",
+     "Annual tributes are paid to honor the martyrs and reaffirm national counter-terrorism commitments."
+    ]
+   },
+   "hi": {
+    "title": "2001 के संसद हमले की 25वीं बरसी पर देश ने शहीदों को श्रद्धांजलि दी",
+    "bullets": [
+     "13 दिसंबर 2001 को संसद भवन पर हुए आतंकवादी हमले की 25वीं वर्षगांठ पर देश ने शहीदों को श्रद्धांजलि अर्पित की।",
+     "संसद भवन में राज्यसभा के सभापति, लोकसभा अध्यक्ष, केंद्रीय मंत्रियों और विपक्ष के नेता ने पुष्पांजलि अर्पित की।",
+     "प्रधानमंत्री ने आतंकवाद के सभी रूपों और अभिव्यक्तियों से मुकाबला करने के संकल्प को दोहराया।"
+    ],
+    "angle": "आंतरिक सुरक्षा और राजव्यवस्था के दृष्टिकोण से महत्वपूर्ण, विशेषकर भारत की आतंकवाद-रोधी नीति के संदर्भ में।",
+    "facts": [
+     {
+      "k": "संसद हमले की तिथि",
+      "v": "13 दिसंबर 2001"
+     },
+     {
+      "k": "वर्षगांठ",
+      "v": "25 वर्ष"
+     }
+    ],
+    "context": [
+     "13 दिसंबर 2001 को नई दिल्ली स्थित संसद भवन परिसर पर आतंकवादियों ने हमला किया था।",
+     "सुरक्षाकर्मियों ने आतंकवादियों को नाकाम कर सांसदों की रक्षा करते हुए सर्वोच्च बलिदान दिया था।",
+     "शहीदों के सम्मान में प्रतिवर्ष श्रद्धांजलि अर्पित कर आतंकवाद के खिलाफ संकल्प दोहराया जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/500px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Member_of_Parliament_%28India%29"
+   }
+  },
+  {
+   "id": "wiki-e2e10241a383",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Strait of Hormuz",
+    "oil tanker",
+    "maritime security",
+    "Iran"
+   ],
+   "image_query": "Strait of Hormuz",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+    "published": "2026-12-12",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Supertanker Catches Fire After Mine Strike in Strait of Hormuz",
+    "bullets": [
+     "A supertanker carrying over two million barrels of crude oil struck a naval mine in the southern Strait of Hormuz.",
+     "According to the Iranian Islamic Revolutionary Guard Corps (IRGC), the vessel took an unauthorized route.",
+     "The ship caught fire and sustained heavy engine room damage, forcing the crew to abandon the vessel."
+    ],
+    "angle": "Important for Geography and International Relations concerning major global maritime chokepoints and energy transit routes.",
+    "facts": [
+     {
+      "k": "Location of incident",
+      "v": "Southern Strait of Hormuz"
+     },
+     {
+      "k": "Cargo volume",
+      "v": "More than 2 million barrels of crude oil"
+     }
+    ],
+    "context": [
+     "The Strait of Hormuz is one of the world's most critical maritime chokepoints for global oil transit.",
+     "Naval tensions and security threats involving mines and vessel seizures frequently disrupt shipping in the Persian Gulf region."
+    ]
+   },
+   "hi": {
+    "title": "हॉर्मुज जलडमरूमध्य में नौसैनिक खदान से टकराने के बाद सुपरटैंकर में लगी आग",
+    "bullets": [
+     "दो मिलियन बैरल से अधिक कच्चे तेल ले जा रहा एक सुपरटैंकर दक्षिणी हॉर्मुज जलडमरूमध्य में नौसैनिक खदान से टकरा गया।",
+     "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) के अनुसार, जहाज अनधिकृत मार्ग से जा रहा था।",
+     "जहाज में आग लग गई और इंजन कक्ष को भारी नुकसान पहुंचा, जिसके बाद जहाज को खाली कर दिया गया।"
+    ],
+    "angle": "भूगोल और अंतर्राष्ट्रीय संबंधों के अंतर्गत प्रमुख समुद्री चोकपॉइंट्स और ऊर्जा व्यापार मार्गों से संबंधित।",
+    "facts": [
+     {
+      "k": "घटना स्थल",
+      "v": "दक्षिणी हॉर्मुज जलडमरूमध्य"
+     },
+     {
+      "k": "कार्गो की मात्रा",
+      "v": "2 मिलियन बैरल से अधिक कच्चा तेल"
+     }
+    ],
+    "context": [
+     "हॉर्मुज जलडमरूमध्य वैश्विक तेल पारगमन के लिए दुनिया के सबसे महत्वपूर्ण समुद्री चोकपॉइंट्स में से एक है।",
+     "फारस की खाड़ी क्षेत्र में नौसैनिक तनाव और सुरक्षा खतरों के कारण वाणिज्यिक शिपिंग अक्सर प्रभावित होती है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Supertanker_AbQaiq.jpg/500px-Supertanker_AbQaiq.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Supertanker"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-b68e77445d83",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "Transnistria",
+    "Moldova",
+    "elections",
+    "Eastern Europe"
+   ],
+   "image_query": "Transnistria",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+    "published": "2026-12-13",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Breakaway Transnistria Region Holds Presidential Elections",
+    "bullets": [
+     "Moldova's unrecognized separatist region of Transnistria conducted presidential elections.",
+     "The elections were organized and managed by the Sheriff conglomerate.",
+     "Only two approved candidates contested: Deputy Prime Minister Vitali Neagu and MP Vadim Kravchuk."
+    ],
+    "angle": "Important for International Relations topics regarding geopolitical frozen conflicts and breakaway territories in Eastern Europe.",
+    "facts": [
+     {
+      "k": "Country of origin",
+      "v": "Moldova"
+     },
+     {
+      "k": "Contesting candidates",
+      "v": "Vitali Neagu and Vadim Kravchuk"
+     }
+    ],
+    "context": [
+     "Transnistria is an internationally unrecognized separatist region that broke away from Moldova following the collapse of the Soviet Union.",
+     "The region maintains a pro-Russian stance and is economically dominated by the Sheriff corporation."
+    ]
+   },
+   "hi": {
+    "title": "मोल्दोवा के अलगाववादी क्षेत्र ट्रांसनिस्ट्रिया में राष्ट्रपति चुनाव आयोजित",
+    "bullets": [
+     "मोल्दोवा के गैर-मान्यता प्राप्त अलगाववादी क्षेत्र ट्रांसनिस्ट्रिया ने राष्ट्रपति चुनाव आयोजित किए।",
+     "इन चुनावों का प्रबंधन व्यापारिक समूह 'शेरिफ' द्वारा किया गया।",
+     "चुनाव में केवल दो स्वीकृत उम्मीदवार थे: उप प्रधानमंत्री विटाली नेआगु और सांसद वादिम क्रावचुक।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंधों में पूर्वी यूरोप के भू-राजनीतिक संघर्षों और अलगाववादी क्षेत्रों से संबंधित।",
+    "facts": [
+     {
+      "k": "मूल देश",
+      "v": "मोल्दोवा"
+     },
+     {
+      "k": "उम्मीदवार",
+      "v": "विटाली नेआगु और वादिम क्रावचुक"
+     }
+    ],
+    "context": [
+     "ट्रांसनिस्ट्रिया एक अंतरराष्ट्रीय स्तर पर गैर-मान्यता प्राप्त क्षेत्र है जो सोवियत संघ के विघटन के बाद मोल्दोवा से अलग हुआ था।",
+     "इस क्षेत्र की राजनीति और अर्थव्यवस्था पर काफी हद तक शेरिफ समूह का प्रभुत्व माना जाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bender_1992.jpg/500px-Bender_1992.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Transnistrian_War"
+   }
   }
  ],
  "questions": [
@@ -300,7 +833,196 @@
     ],
     "explain": "माओ शिमादा ने चीन के चोंगकिंग में 247.42 अंकों के अपने व्यक्तिगत सर्वश्रेष्ठ स्कोर के साथ सीनियर आईएसयू ग्रां प्री फाइनल महिला एकल खिताब जीता।"
    }
+  },
+  {
+   "id": "rbi-8566db3135d5-q1",
+   "item": "rbi-8566db3135d5",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "By which date has the Reserve Bank of India invited comments from stakeholders on the draft Amendment Directions on 'Internal Grievance Redress Mechanism' issued in December 2026?",
+    "options": [
+     "December 31, 2026",
+     "January 1, 2027",
+     "January 31, 2027",
+     "March 31, 2027"
+    ],
+    "explain": "The RBI stated that comments and feedback on the draft Amendment Directions may be submitted by stakeholders on or before January 1, 2027."
+   },
+   "evidence": "The comments / feedback on the draft Amendment Directions may be submitted by the regulated entities and members of public / other stakeholders on or before January 1, 2027, through the following channels:",
+   "hi": {
+    "q": "दिसंबर 2026 में जारी 'आंतरिक शिकायत निवारण तंत्र' पर मसौदा संशोधन निर्देशों पर भारतीय रिजर्व बैंक ने हितधारकों से किस तारीख तक टिप्पणियां आमंत्रित की हैं?",
+    "options": [
+     "31 दिसंबर 2026",
+     "1 जनवरी 2027",
+     "31 जनवरी 2027",
+     "31 मार्च 2027"
+    ],
+    "explain": "आरबीआई ने कहा कि मसौदा संशोधन निर्देशों पर प्रतिक्रियाएं और टिप्पणियां 1 जनवरी 2027 तक या उससे पहले प्रस्तुत की जा सकती हैं।"
+   }
+  },
+  {
+   "id": "air-8bca500f250d-q1",
+   "item": "air-8bca500f250d",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the amended raw sugar import policy announced by the DGFT in December 2026, what is the maximum volume allowed duty-free under the Tariff Rate Quota (TRQ) mechanism until March 31, 2027?",
+    "options": [
+     "5 lakh metric tonnes",
+     "10 lakh metric tonnes",
+     "15 lakh metric tonnes",
+     "20 lakh metric tonnes"
+    ],
+    "explain": "Under the TRQ mechanism, duty-free imports of up to 10 lakh metric tonnes (MT) of raw sugar are permitted until March 31st, 2027."
+   },
+   "evidence": "Under the TRQ mechanism, duty-free imports of up to 10 lakh metric tonnes (MT) of raw sugar will be permitted until March 31st, 2027, in accordance with the existing notification, as amended.",
+   "hi": {
+    "q": "दिसंबर 2026 में DGFT द्वारा संशोधित कच्ची चीनी आयात नीति के तहत, टैरिफ रेट कोटा (TRQ) तंत्र के तहत 31 मार्च 2027 तक अधिकतम कितनी मात्रा में शुल्क-मुक्त आयात की अनुमति दी गई है?",
+    "options": [
+     "5 लाख मीट्रिक टन",
+     "10 लाख मीट्रिक टन",
+     "15 लाख मीट्रिक टन",
+     "20 लाख मीट्रिक टन"
+    ],
+    "explain": "TRQ तंत्र के तहत 31 मार्च 2027 तक 10 लाख मीट्रिक टन (MT) तक कच्ची चीनी के शुल्क-मुक्त आयात की अनुमति दी गई है।"
+   }
+  },
+  {
+   "id": "air-8ab1e076745d-q1",
+   "item": "air-8ab1e076745d",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "At which facility was the overhauled AN-32 transport aircraft formally handed over to the Indian Air Force in December 2026?",
+    "options": [
+     "3 Base Repair Depot, Chandigarh",
+     "1 Base Repair Depot, Air Force Station Kanpur",
+     "5 Base Repair Depot, Sulur",
+     "11 Base Repair Depot, Ojhar"
+    ],
+    "explain": "The overhauled AN-32 aircraft was handed over to the IAF during the Defence Minister's visit to 1 Base Repair Depot, Air Force Station Kanpur in Uttar Pradesh."
+   },
+   "evidence": "An overhauled AN-32 transport aircraft was formally handed over to the Indian Air Force (IAF) in the presence of Defence Minister Rajnath Singh during his visit to 1 Base Repair Depot, Air Force Station Kanpur in Uttar Pradesh today.",
+   "hi": {
+    "q": "दिसंबर 2026 में ओवरहॉल किया गया AN-32 परिवहन विमान भारतीय वायुसेना को किस केंद्र पर औपचारिक रूप से सौंपा गया?",
+    "options": [
+     "3 बेस रिपेयर डिपो, चंडीगढ़",
+     "1 बेस रिपेयर डिपो, वायुसेना स्टेशन कानपुर",
+     "5 बेस रिपेयर डिपो, सुलूर",
+     "11 बेस रिपेयर डिपो, ओझर"
+    ],
+    "explain": "ओवरहॉल किया गया AN-32 विमान उत्तर प्रदेश के 1 बेस रिपेयर डिपो, वायुसेना स्टेशन कानपुर में भारतीय वायुसेना को सौंपा गया।"
+   }
+  },
+  {
+   "id": "air-6dcb949a389c-q1",
+   "item": "air-6dcb949a389c",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "What is the target deadline for the mission to achieve a drug-free India, as mentioned by the Union Home Minister regarding the deportation of wanted traffickers in December 2026?",
+    "options": [
+     "August 15, 2027",
+     "December 31, 2028",
+     "December 31, 2029",
+     "December 31, 2030"
+    ],
+    "explain": "The Union Home Minister stated that the deportation was executed under the mission for a drug-free India by 31st December 2029."
+   },
+   "evidence": "In a social media post, Mr Shah said, the agencies secured the deportation of wanted narco-offenders Musthafa Panikkarakath and Muhammad Rayees Keettukandy from Thailand under the mission for a drug-free India by 31st December 2029.",
+   "hi": {
+    "q": "दिसंबर 2026 में वांछित नशा तस्करों के प्रत्यर्पण के संदर्भ में केंद्रीय गृह मंत्री द्वारा उल्लिखित 'नशामुक्त भारत' मिशन का लक्ष्य वर्ष क्या है?",
+    "options": [
+     "15 अगस्त 2027",
+     "31 दिसंबर 2028",
+     "31 दिसंबर 2029",
+     "31 दिसंबर 2030"
+    ],
+    "explain": "गृह मंत्री ने बताया कि यह प्रत्यर्पण 31 दिसंबर 2029 तक नशामुक्त भारत के मिशन के तहत सुनिश्चित किया गया।"
+   }
+  },
+  {
+   "id": "air-ccc7ca5bc6ae-q1",
+   "item": "air-ccc7ca5bc6ae",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "On which date did the terrorist attack on the Indian Parliament take place, whose 25th anniversary was observed in December 2026?",
+    "options": [
+     "13 December 2001",
+     "26 November 2008",
+     "14 February 2019",
+     "11 September 2001"
+    ],
+    "explain": "The terrorist attack on the Indian Parliament took place on 13 December 2001, marking 25 years in December 2026."
+   },
+   "evidence": "The nation today pays tribute to the security personnel and victims who lost their lives while defending the Parliament during a terrorist attack 25 years ago on 13th December 2001.",
+   "hi": {
+    "q": "भारतीय संसद पर आतंकवादी हमला किस तिथि को हुआ था, जिसकी 25वीं वर्षगांठ दिसंबर 2026 में मनाई गई?",
+    "options": [
+     "13 दिसंबर 2001",
+     "26 नवंबर 2008",
+     "14 फरवरी 2019",
+     "11 सितंबर 2001"
+    ],
+    "explain": "भारतीय संसद पर आतंकवादी हमला 13 दिसंबर 2001 को हुआ था, जिसके 25 वर्ष दिसंबर 2026 में पूरे हुए।"
+   }
+  },
+  {
+   "id": "wiki-e2e10241a383-q1",
+   "item": "wiki-e2e10241a383",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, an oil supertanker was abandoned after hitting a naval mine in which strategic maritime passage?",
+    "options": [
+     "Strait of Hormuz",
+     "Strait of Malacca",
+     "Bab-el-Mandeb",
+     "Suez Canal"
+    ],
+    "explain": "The Iranian Islamic Revolutionary Guard Corps reported that the supertanker struck a naval mine in the southern Strait of Hormuz."
+   },
+   "evidence": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+   "hi": {
+    "q": "दिसंबर 2026 में, एक तेल सुपरटैंकर किस रणनीतिक समुद्री जलमार्ग में नौसैनिक खदान से टकराने के बाद क्षतिग्रस्त होकर छोड़ दिया गया?",
+    "options": [
+     "हॉर्मुज जलडमरूमध्य",
+     "मलक्का जलडमरूमध्य",
+     "बाब-अल-मंडेब",
+     "स्वेज नहर"
+    ],
+    "explain": "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स ने बताया कि सुपरटैंकर दक्षिणी हॉर्मुज जलडमरूमध्य में एक नौसैनिक खदान से टकराया था।"
+   }
+  },
+  {
+   "id": "wiki-b68e77445d83-q1",
+   "item": "wiki-b68e77445d83",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Transnistria, which held presidential elections in December 2026, is an unrecognized separatist region of which European country?",
+    "options": [
+     "Moldova",
+     "Georgia",
+     "Ukraine",
+     "Belarus"
+    ],
+    "explain": "Transnistria is an internationally unrecognized breakaway/separatist region of Moldova."
+   },
+   "evidence": "Moldova 's unrecognized separatist region of Transnistria holds presidential elections that are managed by Sheriff .",
+   "hi": {
+    "q": "ट्रांसनिस्ट्रिया, जहां दिसंबर 2026 में राष्ट्रपति चुनाव आयोजित किए गए, किस यूरोपीय देश का एक गैर-मान्यता प्राप्त अलगाववादी क्षेत्र है?",
+    "options": [
+     "मोल्दोवा",
+     "जॉर्जिया",
+     "यूक्रेन",
+     "बेलारूस"
+    ],
+    "explain": "ट्रांसनिस्ट्रिया मोल्दोवा का एक अंतरराष्ट्रीय स्तर पर गैर-मान्यता प्राप्त अलगाववादी क्षेत्र है।"
+   }
   }
  ],
- "generated_at": "2026-12-13T07:35:40+00:00"
+ "generated_at": "2026-12-13T17:44:58+00:00"
 }
