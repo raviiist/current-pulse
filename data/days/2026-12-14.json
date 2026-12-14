@@ -1219,6 +1219,97 @@
     "credit": "Wikimedia Commons",
     "page": "https://en.wikipedia.org/wiki/Aden_Adde_International_Airport"
    }
+  },
+  {
+   "id": "air-f1990390d83f",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Matsya 6000",
+    "Samudrayaan Mission",
+    "Deep Ocean Mission",
+    "Submersible"
+   ],
+   "image_query": "Matsya 6000",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indigenous-submersible-matsya-6000-completes-uncrewed-sea-trials-at-503-metres/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "Matsya 6000 Completes Uncrewed Sea Trials at 503 Metres",
+    "bullets": [
+     "Indigenous submersible 'Matsya 6000' successfully completed uncrewed sea trials, reaching 503 metres depth.",
+     "The trials were conducted in the Bay of Bengal under the Samudrayaan Mission.",
+     "The achievement is a milestone under India's Deep Ocean Mission to harness unexplored ocean resources."
+    ],
+    "angle": "Relevant for UPSC GS-3 (Science & Technology, Indigenisation of Technology, and Ocean Resources).",
+    "facts": [
+     {
+      "k": "Submersible Name",
+      "v": "Matsya 6000"
+     },
+     {
+      "k": "Depth Reached",
+      "v": "503 metres"
+     },
+     {
+      "k": "Trial Location",
+      "v": "Bay of Bengal"
+     },
+     {
+      "k": "Mission",
+      "v": "Samudrayaan Mission"
+     }
+    ],
+    "context": [
+     "India approved the Deep Ocean Mission to develop technologies for deep-sea exploration and sustainable ocean resource use.",
+     "Under the Samudrayaan initiative, Matsya 6000 is being developed as a manned submersible capable of diving up to 6,000 metres."
+    ]
+   },
+   "hi": {
+    "title": "स्वदेशी सबमर्सिबल 'मत्स्य 6000' ने 503 मीटर गहराई पर मानवरहित समुद्री परीक्षण पूरा किया",
+    "bullets": [
+     "स्वदेशी सबमर्सिबल 'मत्स्य 6000' ने 503 मीटर की गहराई तक पहुंचकर मानवरहित समुद्री परीक्षण सफलतापूर्वक पूरा किया।",
+     "यह परीक्षण समुद्रयान मिशन के तहत बंगाल की खाड़ी में आयोजित किया गया।",
+     "यह सफलता भारत के 'डीप ओशन मिशन' के तहत अप्रयुक्त समुद्री संसाधनों की खोज की दिशा में एक प्रमुख कदम है।"
+    ],
+    "angle": "UPSC GS-3 (विज्ञान एवं प्रौद्योगिकी, स्वदेशी तकनीक और समुद्री संसाधन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सबमर्सिबल का नाम",
+      "v": "मत्स्य 6000"
+     },
+     {
+      "k": "प्राप्त गहराई",
+      "v": "503 मीटर"
+     },
+     {
+      "k": "परीक्षण स्थल",
+      "v": "बंगाल की खाड़ी"
+     },
+     {
+      "k": "मिशन",
+      "v": "समुद्रयान मिशन"
+     }
+    ],
+    "context": [
+     "भारत सरकार ने गहरे समुद्र में संसाधनों की खोज और समुद्री प्रौद्योगिकी विकसित करने के लिए 'डीप ओशन मिशन' शुरू किया था।",
+     "समुद्रयान मिशन के तहत 'मत्स्य 6000' को 6,000 मीटर की गहराई तक मानव ले जाने में सक्षम सबमर्सिबल के रूप में विकसित किया जा रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bathyscaphe_Trieste_hoisted.jpg/500px-Bathyscaphe_Trieste_hoisted.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle"
+   }
   }
  ],
  "questions": [
@@ -1599,7 +1690,34 @@
     ],
     "explain": "सोमाली एयरलाइंस ने 1991 में अपना संचालन बंद कर दिया था, जिस वर्ष देश की केंद्र सरकार का पतन हुआ था।"
    }
+  },
+  {
+   "id": "air-f1990390d83f-q1",
+   "item": "air-f1990390d83f",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Under which mission did the indigenous submersible 'Matsya 6000' complete uncrewed sea trials at a depth of 503 metres in the Bay of Bengal?",
+    "options": [
+     "Samudrayaan Mission",
+     "Sagarmala Mission",
+     "Gaganyaan Mission",
+     "Project Mausam"
+    ],
+    "explain": "Indigenous submersible 'Matsya 6000' completed its uncrewed sea trials at 503 metres in the Bay of Bengal under the Samudrayaan Mission, which is part of the Deep Ocean Mission."
+   },
+   "evidence": "Science and Technology Minister Dr Jitendra Singh has informed that the indigenous submersible ‘Matsya 6000’ has successfully completed uncrewed sea trials, reaching a depth of 503 metres in the Bay of Bengal under the Samudrayaan Mission.",
+   "hi": {
+    "q": "स्वदेशी सबमर्सिबल 'मत्स्य 6000' ने बंगाल की खाड़ी में 503 मीटर की गहराई पर मानवरहित समुद्री परीक्षण किस मिशन के तहत पूरा किया?",
+    "options": [
+     "समुद्रयान मिशन",
+     "सागरमाला मिशन",
+     "गगनयान मिशन",
+     "प्रोजेक्ट मौसम"
+    ],
+    "explain": "स्वदेशी सबमर्सिबल 'मत्स्य 6000' ने समुद्रयान मिशन के तहत बंगाल की खाड़ी में 503 मीटर की गहराई पर मानवरहित समुद्री परीक्षण पूरा किया।"
+   }
   }
  ],
- "generated_at": "2026-12-14T07:55:26+00:00"
+ "generated_at": "2026-12-14T17:50:25+00:00"
 }
