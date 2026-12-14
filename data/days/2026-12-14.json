@@ -1,0 +1,1605 @@
+{
+ "schema": 1,
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "air-8528281dd198",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "defence"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "G20 Summit",
+    "Miami",
+    "Narendra Modi",
+    "Global South"
+   ],
+   "image_query": "G20 summit",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/g20-leaders-summit-begins-in-miami-pm-modi-to-address-all-three-plenary-sessions/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "G20 Leaders' Summit Begins in Miami Under US Presidency",
+    "bullets": [
+     "A two-day G20 Leaders' Summit commenced in Miami under the presidency of the United States.",
+     "The summit's theme is 'Unleashing Prosperity, Delivering Real Results', focusing on deregulation, energy abundance, and innovation.",
+     "PM Narendra Modi will address all three plenary sessions, highlighting inclusive growth and the priorities of the Global South.",
+     "Participants include G20 member countries, the African Union, the European Union, and 16 invited guest nations."
+    ],
+    "angle": "Important for UPSC GS Paper II (International Relations, Bilateral and Multilateral Groupings) and current affairs.",
+    "facts": [
+     {
+      "k": "Host City",
+      "v": "Miami, USA"
+     },
+     {
+      "k": "Summit Theme",
+      "v": "Unleashing Prosperity, Delivering Real Results"
+     },
+     {
+      "k": "Invited Guests",
+      "v": "16 guest nations"
+     }
+    ],
+    "context": [
+     "The G20 was founded in 1999 as a forum for finance ministers and central bank governors, later upgraded to a leaders' summit in 2008.",
+     "India hosted the 18th G20 Summit in New Delhi in 2023 under the theme 'Vasudhaiva Kutumbakam', where the African Union was inducted as a permanent member."
+    ]
+   },
+   "hi": {
+    "title": "अमेरिकी अध्यक्षता में मियामी में G20 शिखर सम्मेलन शुरू",
+    "bullets": [
+     "अमेरिकी अध्यक्षता में मियामी में दो दिवसीय G20 नेताओं का शिखर सम्मेलन शुरू हुआ।",
+     "इस वर्ष के शिखर सम्मेलन का विषय 'समृद्धि को बढ़ावा देना, वास्तविक परिणाम देना' (Unleashing Prosperity, Delivering Real Results) है।",
+     "प्रधानमंत्री नरेंद्र मोदी सभी तीन पूर्ण सत्रों को संबोधित करेंगे और ग्लोबल साउथ की प्राथमिकताओं को रेखांकित करेंगे।",
+     "सम्मेलन में G20 सदस्य देश, अफ्रीकी संघ, यूरोपीय संघ और 16 आमंत्रित अतिथि राष्ट्र शामिल हुए हैं।"
+    ],
+    "angle": "UPSC मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र 2 (अंतर्राष्ट्रीय संबंध एवं महत्वपूर्ण समूह) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "आयोजक शहर",
+      "v": "मियामी, अमेरिका"
+     },
+     {
+      "k": "शिखर सम्मेलन का विषय",
+      "v": "Unleashing Prosperity, Delivering Real Results"
+     },
+     {
+      "k": "आमंत्रित अतिथि देश",
+      "v": "16 देश"
+     }
+    ],
+    "context": [
+     "G20 की स्थापना 1999 में वित्त मंत्रियों और केंद्रीय बैंक गवर्नरों के मंच के रूप में हुई थी, जिसे 2008 में शिखर सम्मेलन स्तर पर उन्नत किया गया।",
+     "भारत ने 2023 में 'वसुधैव कुटुम्बकम्' विषय के तहत नई दिल्ली में 18वें G20 शिखर सम्मेलन की मेजबानी की थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2025_G20_Johannesburg_summit_Family_Photo.jpg/500px-2025_G20_Johannesburg_summit_Family_Photo.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/G20"
+   }
+  },
+  {
+   "id": "air-0eeea2808667",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Guru Tegh Bahadur",
+    "Shaheedi Divas",
+    "Sikh History",
+    "Red Fort"
+   ],
+   "image_query": "Gurdwara Sis Ganj Sahib",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/350th-shaheedi-divas-of-guru-tegh-bahadur-observed-across-country/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "350th Shaheedi Divas of Guru Tegh Bahadur Observed Across India",
+    "bullets": [
+     "The country observed the 350th Shaheedi Divas (Martyrdom Day) of Guru Tegh Bahadur, the ninth Sikh Guru.",
+     "Guru Tegh Bahadur sacrificed his life in the year 1675 to defend human values, religion, and ideals.",
+     "A three-day Special Gurmat Samagam was organized at the Red Fort by the Delhi Government and the Delhi Sikh Gurdwara Management Committee.",
+     "The Delhi Government declared a public holiday across all its offices and public sector undertakings to commemorate the anniversary."
+    ],
+    "angle": "Relevant for Art and Culture / Medieval Indian History sections across UPSC Prelims and state PSC examinations.",
+    "facts": [
+     {
+      "k": "Sikh Guru Sequence",
+      "v": "Ninth Sikh Guru"
+     },
+     {
+      "k": "Year of Martyrdom",
+      "v": "1675"
+     },
+     {
+      "k": "Anniversary",
+      "v": "350th"
+     }
+    ],
+    "context": [
+     "Guru Tegh Bahadur was martyred in Delhi in 1675 under Mughal Emperor Aurangzeb's reign for resisting forced religious conversions.",
+     "Gurdwara Sis Ganj Sahib in Chandni Chowk marks the site of Guru Tegh Bahadur's martyrdom, while Gurdwara Rakab Ganj Sahib marks the site of his cremation."
+    ]
+   },
+   "hi": {
+    "title": "देशभर में मनाया गया गुरु तेग बहादुर का 350वां शहीदी दिवस",
+    "bullets": [
+     "सिखों के नौवें गुरु, गुरु तेग बहादुर का 350वां शहीदी दिवस देशभर में मनाया गया।",
+     "गुरु तेग बहादुर ने धर्म, मानवीय मूल्यों और सिद्धांतों की रक्षा के लिए वर्ष 1675 में अपने प्राणों की आहुति दी थी।",
+     "दिल्ली सरकार और दिल्ली सिख गुरुद्वारा प्रबंधक कमेटी द्वारा लाल किले पर तीन दिवसीय विशेष गुरमत समागम आयोजित किया गया।",
+     "इस अवसर पर दिल्ली सरकार ने अपने सभी कार्यालयों और सार्वजनिक उपक्रमों में सार्वजनिक अवकाश घोषित किया।"
+    ],
+    "angle": "UPSC प्रारंभिक परीक्षा और राज्य सेवा परीक्षाओं के कला एवं संस्कृति तथा मध्यकालीन इतिहास के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सिख गुरु का क्रम",
+      "v": "नौवें सिख गुरु"
+     },
+     {
+      "k": "शहादत का वर्ष",
+      "v": "1675"
+     },
+     {
+      "k": "शहीदी वर्षगांठ",
+      "v": "350वीं"
+     }
+    ],
+    "context": [
+     "गुरु तेग बहादुर को 1675 में मुगल बादशाह औरंगजेब के शासनकाल में दिल्ली में जबरन धर्म परिवर्तन के विरोध में शहीद किया गया था।",
+     "चांदनी चौक स्थित गुरुद्वारा सीस गंज साहिब उनकी शहादत के स्थल को चिह्नित करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sisganj_GUrudwara_in_Old_Delhi.jpg4.jpg/500px-Sisganj_GUrudwara_in_Old_Delhi.jpg4.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Gurdwara_Sis_Ganj_Sahib"
+   }
+  },
+  {
+   "id": "air-513f41f1721b",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "India Canada CEPA",
+    "Free Trade Agreement",
+    "Piyush Goyal",
+    "Exports"
+   ],
+   "image_query": "Ministry of Commerce and Industry",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-canada-cepa-to-create-opportunities-for-farmers-msmes-youth-and-women-union-minister-piyush-goyal/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "India-Canada CEPA to Create Wide Economic Opportunities: Union Minister",
+    "bullets": [
+     "Union Commerce and Industry Minister Piyush Goyal announced the conclusion of the India-Canada CEPA.",
+     "The agreement is described as a historic milestone for expanding and diversifying India's global trade partnerships.",
+     "CEPA aims to deliver benefits to farmers, fisherfolk, MSMEs, youth, and women.",
+     "It covers mobility provisions for students and professionals, investment attraction, and the Make in India initiative."
+    ],
+    "angle": "Directly linked to UPSC GS Paper III (Indian Economy, Trade Agreements) and GS Paper II (Bilateral Relations).",
+    "facts": [
+     {
+      "k": "Agreement Name",
+      "v": "India-Canada CEPA"
+     },
+     {
+      "k": "Union Minister",
+      "v": "Piyush Goyal"
+     }
+    ],
+    "context": [
+     "India and Canada initiated discussions on a Comprehensive Economic Partnership Agreement (CEPA) more than a decade ago to lower tariffs and expand services trade.",
+     "A Comprehensive Economic Partnership Agreement (CEPA) is a broader trade pact than a free trade agreement, often covering services, investments, and trade facilitation."
+    ]
+   },
+   "hi": {
+    "title": "भारत-कनाडा CEPA से किसानों, एमएसएमई और युवाओं के लिए खुलेंगे नए अवसर: पीयूष गोयल",
+    "bullets": [
+     "केंद्रीय वाणिज्य एवं उद्योग मंत्री पीयूष गोयल ने भारत-कनाडा व्यापक आर्थिक भागीदारी समझौते (CEPA) के संपन्न होने की घोषणा की।",
+     "इस समझौते को भारत की वैश्विक व्यापार साझेदारी के विविधीकरण में एक ऐतिहासिक मील का पत्थर बताया गया।",
+     "यह समझौता किसानों, मछुआरों, एमएसएमई, युवाओं और महिलाओं के लिए व्यापक अवसर सृजित करेगा।",
+     "यह छात्रों और पेशेवरों के लिए गतिशीलता (मोबिलिटी), सेवा प्रावधानों और 'मेक इन इंडिया' को बढ़ावा देने के अवसर प्रदान करता है।"
+    ],
+    "angle": "UPSC मुख्य परीक्षा GS पेपर III (भारतीय अर्थव्यवस्था, द्विपक्षीय व्यापार समझौते) के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "समझौते का नाम",
+      "v": "भारत-कनाडा CEPA"
+     },
+     {
+      "k": "केंद्रीय वाणिज्य मंत्री",
+      "v": "पीयूष गोयल"
+     }
+    ],
+    "context": [
+     "भारत और कनाडा ने द्विपक्षीय व्यापार और निवेश को बढ़ावा देने के लिए एक व्यापक आर्थिक भागीदारी समझौते (CEPA) पर बातचीत शुरू की थी।",
+     "CEPA एक मुक्त व्यापार समझौते की तुलना में सेवाओं, निवेश और बौद्धिक संपदा जैसे अधिक व्यापक क्षेत्रों को कवर करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Keizaisangyosho1.jpg/500px-Keizaisangyosho1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ministry_of_Trade_and_Industry"
+   }
+  },
+  {
+   "id": "air-fa91f798e140",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "India US Relations",
+    "Trade Agreement",
+    "Mission 500",
+    "Donald Trump"
+   ],
+   "image_query": "White House",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/us-president-says-india-us-trade-deal-negotiations-are-nearing-completion/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "India-US Bilateral Trade Agreement Negotiations Nearing Completion",
+    "bullets": [
+     "US President Donald Trump stated that negotiations for the proposed India-US bilateral trade agreement are nearing completion.",
+     "Negotiations for the Bilateral Trade Agreement (BTA) were launched on 13 February 2025.",
+     "Under 'Mission 500', the agreement aims to more than double bilateral trade to 500 billion dollars by 2030.",
+     "US Secretary of State Marco Rubio highlighted positive bilateral engagements in 2026, including Quad cooperation."
+    ],
+    "angle": "Important for UPSC GS Paper II (Bilateral Relations between India and Developed Countries) and GS Paper III (Foreign Trade).",
+    "facts": [
+     {
+      "k": "BTA Launch Date",
+      "v": "13 February 2025"
+     },
+     {
+      "k": "Mission 500 Target",
+      "v": "500 billion dollars by 2030"
+     }
+    ],
+    "context": [
+     "The United States is one of India's largest trading partners, with bilateral trade crossing $100 billion in goods and services in recent years.",
+     "India and the US also collaborate through multilateral and plurilateral frameworks including the Quad, IPEF, and high-level 2+2 Ministerial Dialogues."
+    ]
+   },
+   "hi": {
+    "title": "भारत-अमेरिका द्विपक्षीय व्यापार समझौते पर बातचीत अंतिम चरण में",
+    "bullets": [
+     "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा कि भारत-अमेरिका प्रस्तावित द्विपक्षीय व्यापार समझौते पर बातचीत पूरी होने के करीब है।",
+     "द्विपक्षीय व्यापार समझौते (BTA) के लिए बातचीत 13 फरवरी 2025 को शुरू की गई थी।",
+     "'मिशन 500' के तहत 2030 तक द्विपक्षीय व्यापार को दोगुने से अधिक बढ़ाकर 500 अरब डॉलर करने का लक्ष्य रखा गया है।",
+     "अमेरिकी विदेश मंत्री मार्को रुबियो ने 2026 में उच्च स्तरीय यात्राओं और क्वाड सहयोग सहित सकारात्मक संबंधों का उल्लेख किया।"
+    ],
+    "angle": "UPSC मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र 2 (भारत-अमेरिका संबंध) और प्रश्नपत्र 3 (विदेशी व्यापार) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "BTA वार्ता की शुरुआत",
+      "v": "13 फरवरी 2025"
+     },
+     {
+      "k": "मिशन 500 का लक्ष्य",
+      "v": "2030 तक 500 अरब डॉलर"
+     }
+    ],
+    "context": [
+     "अमेरिका भारत के सबसे बड़े व्यापारिक साझेदारों में से एक है, दोनों देशों के बीच द्विपक्षीय व्यापार हाल के वर्षों में 100 अरब डॉलर को पार कर गया है।",
+     "भारत और अमेरिका क्वाड तथा उच्च स्तरीय 2+2 मंत्रिस्तरीय वार्ता जैसे मंचों के माध्यम से भी सहयोग करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/White_House_Down_poster_with_billing_block.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/White_House_Down"
+   }
+  },
+  {
+   "id": "air-f078eb836ff5",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "International Gita Mahotsav",
+    "Kurukshetra",
+    "Haryana",
+    "Culture"
+   ],
+   "image_query": "Brahma Sarovar",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/mauritius-president-to-inaugurate-main-events-of-international-gita-mahotsav-in-haryana/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "International Gita Mahotsav Inaugurated at Brahma Sarovar in Kurukshetra",
+    "bullets": [
+     "Mauritius President Dharambeer Gokhool inaugurated the main events of the International Gita Mahotsav (IGM) at Brahma Sarovar in Kurukshetra, Haryana.",
+     "Haryana Governor Prof. Asim Kumar Ghosh, Chief Minister Nayab Singh Saini, and the Tourism Minister of West Bengal attended the event.",
+     "Dignitaries visited state pavilions representing Haryana, Delhi, and West Bengal.",
+     "The festival brings together saints, scholars, and spiritual leaders to deliberate on Sanatan values and India's saintly traditions."
+    ],
+    "angle": "Important for art and culture topics relating to national and international cultural festivals in General Studies Paper I.",
+    "facts": [
+     {
+      "k": "Chief Guest",
+      "v": "Mauritius President Dharambeer Gokhool"
+     },
+     {
+      "k": "Venue",
+      "v": "Brahma Sarovar, Kurukshetra"
+     }
+    ],
+    "context": [
+     "International Gita Mahotsav is celebrated annually in Kurukshetra to commemorate the teachings of the Bhagavad Gita.",
+     "The festival has expanded globally over recent years with partner countries and states participating in cultural exchanges."
+    ]
+   },
+   "hi": {
+    "title": "कुरुक्षेत्र के ब्रह्म सरोवर में अंतर्राष्ट्रीय गीता महोत्सव का उद्घाटन",
+    "bullets": [
+     "मॉरीशस के राष्ट्रपति धरमबीर गोखूल ने हरियाणा के कुरुक्षेत्र स्थित ब्रह्म सरोवर में अंतर्राष्ट्रीय गीता महोत्सव (IGM) के मुख्य कार्यक्रमों का उद्घाटन किया।",
+     "हरियाणा के राज्यपाल प्रो. असीम कुमार घोष, मुख्यमंत्री नायब सिंह सैनी और पश्चिम बंगाल के पर्यटन मंत्री कार्यक्रम में शामिल हुए।",
+     "अतिथियों ने हरियाणा, दिल्ली और पश्चिम बंगाल के पवेलियनों का दौरा किया।",
+     "महोत्सव में संत, विद्वान और आध्यात्मिक नेता सनातन मूल्यों और संत परंपराओं पर चर्चा करने के लिए एकत्रित हुए हैं।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र 1 के कला और संस्कृति खंड से संबंधित प्रमुख सांस्कृतिक उत्सव।",
+    "facts": [
+     {
+      "k": "मुख्य अतिथि",
+      "v": "मॉरीशस के राष्ट्रपति धरमबीर गोखूल"
+     },
+     {
+      "k": "स्थान",
+      "v": "ब्रह्म सरोवर, कुरुक्षेत्र"
+     }
+    ],
+    "context": [
+     "श्रीमद्भगवद्गीता के उपदेशों के स्मरणोत्सव के रूप में प्रतिवर्ष कुरुक्षेत्र में गीता महोत्सव का आयोजन किया जाता है।",
+     "हाल के वर्षों में विभिन्न सहभागी देशों और राज्यों की भागीदारी के साथ इसका अंतर्राष्ट्रीय स्तर पर विस्तार हुआ है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Holy_pic_kkr.jpg/500px-Holy_pic_kkr.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Brahma_Sarovar"
+   }
+  },
+  {
+   "id": "air-95a1e3ee8fc7",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "PMAY-G",
+    "Tripura",
+    "Rural Development",
+    "Housing Scheme"
+   ],
+   "image_query": "Pradhan Mantri Gramin Awaas Yojana",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/centre-approves-29976-houses-for-tripura-under-pmay-g-for-2026-27/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "Centre Approves 29,976 Houses for Tripura Under PMAY-G for 2026-27",
+    "bullets": [
+     "Union Ministry of Rural Development approved a target of 29,976 houses for Tripura under PMAY-G for FY 2026-27.",
+     "Beneficiaries will be allotted houses based on the recently completed Awaas+ 2024 survey.",
+     "The estimated expenditure for these houses stands at Rs 389.69 crore, funded jointly by the Centre and the state.",
+     "Tripura has completed 3,73,944 houses out of 3,76,171 sanctioned houses since the scheme's launch."
+    ],
+    "angle": "Important for welfare schemes and rural development initiatives under General Studies Paper II and III.",
+    "facts": [
+     {
+      "k": "Sanctioned Target (2026-27)",
+      "v": "29,976 houses"
+     },
+     {
+      "k": "Estimated Expenditure",
+      "v": "Rs 389.69 crore"
+     },
+     {
+      "k": "PMAY-G Launch Date",
+      "v": "1 April 2016"
+     }
+    ],
+    "context": [
+     "Pradhan Mantri Awaas Yojana-Gramin (PMAY-G) was launched on 1 April 2016 to replace the erstwhile Indira Awaas Yojana.",
+     "The scheme aims to provide pucca houses with basic amenities to all eligible rural households.",
+     "Identification of eligible beneficiaries was updated using the nationwide Awaas+ survey."
+    ]
+   },
+   "hi": {
+    "title": "त्रिपुरा के लिए PMAY-G के तहत 2026-27 हेतु 29,976 आवासों को मंजूरी",
+    "bullets": [
+     "केंद्रीय ग्रामीण विकास मंत्रालय ने वित्तीय वर्ष 2026-27 के लिए PMAY-G के तहत त्रिपुरा हेतु 29,976 घरों के लक्ष्य को मंजूरी दी।",
+     "यह आवंटन हाल ही में पूरे हुए 'आवास+ 2024' सर्वेक्षण के माध्यम से पहचाने गए पात्र परिवारों को किया जाएगा।",
+     "केंद्र और राज्य के योगदान सहित इस परियोजना का अनुमानित व्यय 389.69 करोड़ रुपये होगा।",
+     "त्रिपुरा में योजना की शुरुआत से अब तक स्वीकृत 3,76,171 घरों में से 3,73,944 घर पूरे किए जा चुके हैं।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II और III के तहत ग्रामीण विकास और सरकारी कल्याणकारी योजनाओं से संबंधित।",
+    "facts": [
+     {
+      "k": "स्वीकृत लक्ष्य (2026-27)",
+      "v": "29,976 आवास"
+     },
+     {
+      "k": "अनुमानित व्यय",
+      "v": "389.69 करोड़ रुपये"
+     },
+     {
+      "k": "PMAY-G की शुरुआत",
+      "v": "1 अप्रैल 2016"
+     }
+    ],
+    "context": [
+     "प्रधानमंत्री आवास योजना-ग्रामीण (PMAY-G) 1 अप्रैल 2016 को ग्रामीण परिवारों को पक्के घर देने के उद्देश्य से शुरू की गई थी।",
+     "इस योजना का लक्ष्य सभी बेघर और कच्चे घरों में रहने वाले ग्रामीण परिवारों को बुनियादी सुविधाओं से युक्त पक्के मकान उपलब्ध कराना है।",
+     "पात्र लाभार्थियों की पहचान हाल ही में संपन्न आवास+ सर्वेक्षण के माध्यम से की जाती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/64/Pradhan_Mantri_Gramin_Awaas_Yojana.png/500px-Pradhan_Mantri_Gramin_Awaas_Yojana.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Gramin_Awas_Yojana"
+   }
+  },
+  {
+   "id": "air-58ac2479a304",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Chinakuri Colliery",
+    "Asansol",
+    "Coal India Limited",
+    "Disaster Management"
+   ],
+   "image_query": "Eastern Coalfields Limited",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/centre-west-bengal-coordinate-rescue-operations-at-asansol-coal-mine-iaf-ndrf-teams-deployed/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "Rescue Operations Launched Following Explosion at Chinakuri Colliery in Asansol",
+    "bullets": [
+     "An explosion occurred at the underground Chinakuri No. 3 Colliery within the Eastern Coalfields Limited (ECL) area in Asansol, West Bengal.",
+     "Preliminary assessments indicate approximately 40 workers are trapped inside the underground mine.",
+     "The Indian Air Force, NDRF, and specialised rescue teams from Western Coalfields Limited (WCL) have been deployed.",
+     "Additional rescue teams from SECL (Bilaspur) and MCL (Sambalpur) have also been mobilised to assist in rescue efforts."
+    ],
+    "angle": "Relevant to disaster management, industrial safety protocols, and public sector undertakings under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Mine Location",
+      "v": "Chinakuri No. 3 Colliery, Asansol, West Bengal"
+     },
+     {
+      "k": "Subsidiary Company",
+      "v": "Eastern Coalfields Limited (ECL)"
+     }
+    ],
+    "context": [
+     "Eastern Coalfields Limited (ECL) is a coal-producing subsidiary of Coal India Limited operating primarily in West Bengal and Jharkhand.",
+     "Coal mining in deep underground mines involves high risks of methane and coal dust explosions, requiring specialised disaster response teams."
+    ]
+   },
+   "hi": {
+    "title": "आसनसोल के चिनकुड़ी कोलियरी में विस्फोट के बाद बचाव अभियान शुरू",
+    "bullets": [
+     "पश्चिम बंगाल के आसनसोल स्थित ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) क्षेत्र की चिनकुड़ी नंबर 3 कोलियरी में एक भूमिगत विस्फोट हुआ।",
+     "कोल इंडिया लिमिटेड के विशेषज्ञों के अनुसार लगभग 40 श्रमिकों के भूमिगत खदान में फंसे होने की आशंका है।",
+     "बचाव कार्यों में तेजी लाने के लिए भारतीय वायुसेना, एनडीआरएफ और वेस्टर्न कोलफील्ड्स लिमिटेड की टीमों को तैनात किया गया है।",
+     "एसईसीएल (बिलासपुर) और एमसीएल (संबलपुर) से भी बचाव दल सड़क मार्ग से आसनसोल रवाना किए गए हैं।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III के अंतर्गत आपदा प्रबंधन और औद्योगिक सुरक्षा से संबंधित।",
+    "facts": [
+     {
+      "k": "खदान का स्थान",
+      "v": "चिनकुड़ी नंबर 3 कोलियरी, आसनसोल, पश्चिम बंगाल"
+     },
+     {
+      "k": "संबंधित कंपनी",
+      "v": "ईस्टर्न कोलफील्ड्स लिमिटेड (ECL)"
+     }
+    ],
+    "context": [
+     "ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) कोल इंडिया लिमिटेड की एक सहायक कंपनी है जो पश्चिम बंगाल और झारखंड में कोयला खनन करती है।",
+     "भूमिगत कोयला खदानों में गैस विस्फोट के जोखिम से निपटने के लिए एनडीआरएफ और विशेषज्ञ टीमों द्वारा त्वरित राहत कार्य संचालित किए जाते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mahanadi_Coalfields_Limited%2C_Sambalpur.jpg/500px-Mahanadi_Coalfields_Limited%2C_Sambalpur.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Mahanadi_Coalfields"
+   }
+  },
+  {
+   "id": "air-01cf86787564",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "India EU FTA",
+    "Belgium",
+    "Bilateral Relations",
+    "Trade Agreement"
+   ],
+   "image_query": "Brussels",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-to-visit-belgium-on-16-december-during-four-nation-tour/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "PM Modi to Visit Belgium as India and EU Prepare to Sign Landmark FTA",
+    "bullets": [
+     "Prime Minister Narendra Modi will visit Belgium on 16 December as part of his four-nation tour.",
+     "A landmark Free Trade Agreement (FTA) is scheduled to be signed between India and the European Union in Brussels.",
+     "India and Belgium will celebrate 80 years of diplomatic relations in the coming year.",
+     "During the visit, the Prime Minister will hold bilateral talks with the Belgian Prime Minister and call on King Philippe."
+    ],
+    "angle": "Important for bilateral, regional, and global agreements involving India under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Key Agreement",
+      "v": "India-European Union Free Trade Agreement (FTA)"
+     },
+     {
+      "k": "Bilateral Milestone",
+      "v": "80 years of diplomatic relations next year"
+     }
+    ],
+    "context": [
+     "India and the European Union have been negotiating a comprehensive Free Trade Agreement to boost trade and investment flows.",
+     "Brussels serves as the de facto capital of the European Union, hosting the headquarters of major EU institutions."
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री मोदी की बेल्जियम यात्रा; भारत-यूरोपीय संघ ऐतिहासिक FTA पर करेंगे हस्ताक्षर",
+    "bullets": [
+     "प्रधानमंत्री नरेंद्र मोदी चार देशों के दौरे के तहत 16 दिसंबर को बेल्जियम की यात्रा करेंगे।",
+     "भारत और यूरोपीय संघ (EU) के बीच ब्रुसेल्स में एक ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए जाएंगे।",
+     "भारत और बेल्जियम अगले वर्ष अपने राजनयिक संबंधों के 80 वर्ष पूरे होने का उत्सव मनाएंगे।",
+     "यात्रा के दौरान प्रधानमंत्री बेल्जियम के प्रधानमंत्री से वार्ता करेंगे और किंग फिलिप से भेंट करेंगे।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II के तहत भारत के द्विपक्षीय संबंध और अंतर्राष्ट्रीय व्यापार समझौते।",
+    "facts": [
+     {
+      "k": "प्रमुख समझौता",
+      "v": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता (FTA)"
+     },
+     {
+      "k": "राजनयिक संबंध उपलब्धि",
+      "v": "अगले वर्ष राजनयिक संबंधों के 80 वर्ष पूरे"
+     }
+    ],
+    "context": [
+     "भारत और यूरोपीय संघ व्यापार और निवेश संबंधों को मजबूत करने के लिए व्यापक मुक्त व्यापार समझौते (FTA) पर बातचीत कर रहे हैं।",
+     "बेल्जियम की राजधानी ब्रुसेल्स यूरोपीय संघ का प्रमुख प्रशासनिक केंद्र है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Grand_Place_Bruselas_2.jpg/500px-Grand_Place_Bruselas_2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Brussels"
+   }
+  },
+  {
+   "id": "air-4e1c22e3bd09",
+   "category": "appointments",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.71,
+   "tags": [
+    "Nithya Raman",
+    "Los Angeles",
+    "Indian Diaspora",
+    "Mayoral Election"
+   ],
+   "image_query": "Los Angeles City Hall",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-born-nithya-raman-sworn-in-as-los-angeles-44th-mayor/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "India-Born Nithya Raman Sworn In as 44th Mayor of Los Angeles",
+    "bullets": [
+     "Kerala-born Nithya Raman was sworn in as the 44th mayor of Los Angeles, becoming the city's first South Asian-origin mayor.",
+     "She defeated incumbent mayor Karen Bass in the mayoral race held in November.",
+     "Raman is an urban planner with degrees from Harvard University and the Massachusetts Institute of Technology (MIT).",
+     "Her victory means two of America's largest cities, New York and Los Angeles, are now led by leaders of Indian descent."
+    ],
+    "angle": "Important for International Relations and General Awareness regarding the Indian diaspora's global political leadership.",
+    "facts": [
+     {
+      "k": "Office",
+      "v": "44th Mayor of Los Angeles"
+     },
+     {
+      "k": "Defeated Incumbent",
+      "v": "Karen Bass"
+     },
+     {
+      "k": "Birthplace",
+      "v": "Kerala, India"
+     }
+    ],
+    "context": [
+     "Indian-origin individuals have increasingly attained high political offices across local, state, and federal levels in the United States.",
+     "New York and Los Angeles represent the two largest municipal administrations in the United States."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय मूल की नित्या रमन ने लॉस एंजिल्स की 44वीं मेयर के रूप में शपथ ली",
+    "bullets": [
+     "केरल में जन्मी नित्या रमन ने लॉस एंजिल्स की 44वीं मेयर के रूप में शपथ ली, और वह इस पद पर पहुंचने वाली पहली दक्षिण एशियाई मूल की नेता बनीं।",
+     "उन्होंने नवंबर में हुए चुनाव में निवर्तमान मेयर करेन बास को पराजित किया।",
+     "रमन एक अर्बन प्लानर हैं और उनके पास हार्वर्ड विश्वविद्यालय और एमआईटी से डिग्रियां हैं।",
+     "उनकी जीत के साथ ही अमेरिका के दो सबसे बड़े शहर न्यूयॉर्क और लॉस एंजिल्स अब भारतीय मूल के नेताओं द्वारा प्रशासित हैं।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और सामान्य अध्ययन में भारतीय प्रवासी समुदाय के वैश्विक प्रभाव के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पद",
+      "v": "लॉस एंजिल्स की 44वीं मेयर"
+     },
+     {
+      "k": "पराजित उम्मीदवार",
+      "v": "करेन बास"
+     },
+     {
+      "k": "जन्म स्थान",
+      "v": "केरल, भारत"
+     }
+    ],
+    "context": [
+     "संयुक्त राज्य अमेरिका के स्थानीय और संघीय स्तर पर भारतीय मूल के नेताओं की उपस्थिति लगातार बढ़ रही है।",
+     "न्यूयॉर्क और लॉस एंजिल्स संयुक्त राज्य अमेरिका के दो सबसे बड़े महानगरीय शहर हैं।"
+    ]
+   },
+   "checks": [
+    "question air-4e1c22e3bd09-q1 dropped: blind check answered 1, expected 0"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Los_Angeles_City_Hall_2013.jpg/500px-Los_Angeles_City_Hall_2013.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Los_Angeles_City_Hall"
+   }
+  },
+  {
+   "id": "wiki-9a6bdaa34dcd",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.68,
+   "tags": [
+    "Badminton",
+    "BWF World Tour Finals",
+    "Anders Antonsen",
+    "Wang Zhiyi"
+   ],
+   "image_query": "Badminton World Tour Finals",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+    "published": "2026-12-13",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Antonsen and Wang Zhiyi Win BWF World Tour Finals Singles Titles",
+    "bullets": [
+     "Denmark's Anders Antonsen won his second BWF World Tour Finals men's singles title in Hangzhou, China.",
+     "China's Wang Zhiyi clinched her second BWF World Tour Finals women's singles title at the same event.",
+     "Antonsen defeated Indonesian shuttler Alwi Farhan in the men's singles final.",
+     "Wang Zhiyi defeated fellow Chinese player Chen Yufei to secure the women's singles trophy."
+    ],
+    "angle": "Relevant for sports sections and major international badminton championships in competitive exams.",
+    "facts": [
+     {
+      "k": "Men's Singles Winner",
+      "v": "Anders Antonsen (Denmark)"
+     },
+     {
+      "k": "Women's Singles Winner",
+      "v": "Wang Zhiyi (China)"
+     },
+     {
+      "k": "Host City",
+      "v": "Hangzhou, China"
+     }
+    ],
+    "context": [
+     "The BWF World Tour Finals serves as the annual season-ending tournament of the Badminton World Federation circuit.",
+     "The tournament brings together the top-ranked players across singles and doubles categories."
+    ]
+   },
+   "hi": {
+    "title": "एंटोनसेन और वांग झीयी ने जीते बीडब्ल्यूएफ वर्ल्ड टूर फाइनल्स खिताब",
+    "bullets": [
+     "डेनमार्क के एंडर्स एंटोनसेन ने चीन के हांगझोउ में अपना दूसरा बीडब्ल्यूएफ वर्ल्ड टूर फाइनल्स पुरुष एकल खिताब जीता।",
+     "चीन की वांग झीयी ने इसी प्रतियोगिता में अपना दूसरा महिला एकल खिताब हासिल किया।",
+     "एंटोनसेन ने पुरुष एकल फाइनल में इंडोनेशिया के अल्वी फरहान को पराजित किया।",
+     "वांग झीयी ने महिला एकल फाइनल में चीन की ही चेन युफेई को मात दी।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं के खेलकूद खंड और प्रमुख बैडमिंटन प्रतियोगिताओं के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "पुरुष एकल विजेता",
+      "v": "एंडर्स एंटोनसेन (डेनमार्क)"
+     },
+     {
+      "k": "महिला एकल विजेता",
+      "v": "वांग झीयी (चीन)"
+     },
+     {
+      "k": "मेजबान शहर",
+      "v": "हांगझोउ, चीन"
+     }
+    ],
+    "context": [
+     "बीडब्ल्यूएफ वर्ल्ड टूर फाइनल्स बैडमिंटन वर्ल्ड फेडरेशन सर्किट का वार्षिक सीज़न-समापन टूर्नामेंट है।",
+     "यह टूर्नामेंट एकल और युगल श्रेणियों में दुनिया के शीर्ष रैंक वाले खिलाड़ियों को एक साथ लाता है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Olympics_2012_Mixed_Doubles_Final.jpg/500px-Olympics_2012_Mixed_Doubles_Final.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Badminton"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-78c542f4cb95",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "United Nations",
+    "UN Youth Townhall",
+    "Youth Empowerment",
+    "Germany"
+   ],
+   "image_query": "Heidelberg",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
+    "published": "2026-12-12"
+   },
+   "en": {
+    "title": "First-Ever United Nations Youth Townhall Held in Heidelberg",
+    "bullets": [
+     "The first-ever UN Youth Townhall convened in Heidelberg, Germany, from 8 to 10 December.",
+     "Over 47,000 applicants applied for the three-day gathering, bringing youth from 170 countries alongside senior officials.",
+     "UN Youth Envoy Felipe Paullier highlighted four guiding principles: diversity, common ground, intergenerational fairness, and stronger institutions.",
+     "The initiative stemmed from UN Secretary-General António Guterres's proposal for a standing youth engagement platform."
+    ],
+    "angle": "Important for International Organizations and multilateral youth participation frameworks in GS Paper II.",
+    "facts": [
+     {
+      "k": "Host City & Country",
+      "v": "Heidelberg, Germany"
+     },
+     {
+      "k": "Dates of Event",
+      "v": "8 to 10 December"
+     },
+     {
+      "k": "Participating Countries",
+      "v": "170 countries"
+     }
+    ],
+    "context": [
+     "Traditional international forums frequently invite youth to speak but rarely integrate them directly into decision-making mechanisms.",
+     "UN Secretary-General António Guterres advocated for creating institutional standing platforms where youth interact directly with policymakers."
+    ]
+   },
+   "hi": {
+    "title": "हाइडेलबर्ग में पहले संयुक्त राष्ट्र युवा टाउनहॉल का हुआ आयोजन",
+    "bullets": [
+     "पहला संयुक्त राष्ट्र युवा टाउनहॉल 8 से 10 दिसंबर तक जर्मनी के हाइडेलबर्ग में आयोजित किया गया।",
+     "इस तीन दिवसीय आयोजन के लिए 47,000 से अधिक आवेदन प्राप्त हुए, जिसमें 170 देशों के युवाओं ने भाग लिया।",
+     "संयुक्त राष्ट्र के युवा दूत फेलिप पाउलियर ने चार मार्गदर्शक सिद्धांतों को रेखांकित किया: विविधता, साझा आधार, पीढ़ियों के बीच निष्पक्षता और मजबूत संस्थाएं।",
+     "यह पहल संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस के एक स्थायी युवा संवाद मंच के प्रस्ताव पर आधारित है।"
+    ],
+    "angle": "जीएस पेपर II के अंतर्गत अंतर्राष्ट्रीय संगठनों और युवाओं की वैश्विक सहभागिता से संबंधित विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मेजबान शहर एवं देश",
+      "v": "हाइडेलबर्ग, जर्मनी"
+     },
+     {
+      "k": "आयोजन की तारीखें",
+      "v": "8 से 10 दिसंबर"
+     },
+     {
+      "k": "शामिल देश",
+      "v": "170 देश"
+     }
+    ],
+    "context": [
+     "पारंपरिक अंतर्राष्ट्रीय सम्मेलनों में युवाओं को बोलने के लिए आमंत्रित किया जाता है, लेकिन निर्णय लेने में उनकी सीधी भूमिका सीमित रहती है।",
+     "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने निर्णयकर्ताओं और युवाओं के सीधे जुड़ाव के लिए एक स्थायी मंच का प्रस्ताव रखा था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg/500px-K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Heidelberg"
+   }
+  },
+  {
+   "id": "air-940db9746883",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.63,
+   "tags": [
+    "Paul Martin",
+    "Canada",
+    "Obituary",
+    "Prime Minister"
+   ],
+   "image_query": "Parliament Hill Canada",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/former-canadian-prime-minister-paul-martin-passes-away-at-88/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "Former Canadian Prime Minister Paul Martin Passes Away at 88",
+    "bullets": [
+     "Former Canadian Prime Minister Paul Martin passed away at the age of 88.",
+     "Martin served as Canada's 21st Prime Minister from December 2003 to February 2006.",
+     "He previously held the finance portfolio for more than eight years.",
+     "He earned widespread recognition for balancing the federal budget and restoring the country's fiscal health."
+    ],
+    "angle": "Relevant for General Knowledge and International Affairs sections covering global political leaders and obituaries.",
+    "facts": [
+     {
+      "k": "Designation",
+      "v": "21st Prime Minister of Canada"
+     },
+     {
+      "k": "Tenure as PM",
+      "v": "December 2003 to February 2006"
+     },
+     {
+      "k": "Prior Cabinet Role",
+      "v": "Finance Minister (over 8 years)"
+     }
+    ],
+    "context": [
+     "During the 1990s, Canada faced major federal fiscal deficits that led to widespread budgetary overhauls.",
+     "Paul Martin gained international acclaim as Finance Minister for eliminating consecutive federal deficits."
+    ]
+   },
+   "hi": {
+    "title": "कनाडा के पूर्व प्रधानमंत्री पॉल मार्टिन का 88 वर्ष की आयु में निधन",
+    "bullets": [
+     "कनाडा के पूर्व प्रधानमंत्री पॉल मार्टिन का 88 वर्ष की आयु में निधन हो गया।",
+     "मार्टिन ने दिसंबर 2003 से फरवरी 2006 तक कनाडा के 21वें प्रधानमंत्री के रूप में कार्य किया।",
+     "प्रधानमंत्री बनने से पहले, उन्होंने आठ वर्षों से अधिक समय तक वित्त मंत्रालय का कार्यभार संभाला था।",
+     "उन्हें संघीय बजट को संतुलित करने और देश की वित्तीय स्थिति में सुधार के लिए व्यापक पहचान मिली थी।"
+    ],
+    "angle": "सामान्य ज्ञान और अंतर्राष्ट्रीय घटनाक्रम के अंतर्गत प्रमुख वैश्विक नेताओं और निधन से जुड़े प्रश्नों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "पद",
+      "v": "कनाडा के 21वें प्रधानमंत्री"
+     },
+     {
+      "k": "प्रधानमंत्री कार्यकाल",
+      "v": "दिसंबर 2003 से फरवरी 2006"
+     },
+     {
+      "k": "पूर्व कैबिनेट प्रभार",
+      "v": "वित्त मंत्री (8 वर्ष से अधिक)"
+     }
+    ],
+    "context": [
+     "1990 के दशक में कनाडा गंभीर राजकोषीय घाटे का सामना कर रहा था, जिसके समाधान हेतु बड़े बजट सुधार किए गए थे।",
+     "वित्त मंत्री के रूप में पॉल मार्टिन को संघीय बजट घाटे को समाप्त करने के लिए व्यापक ख्याति मिली थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ottawa_-_ON_-_Stadtansicht.jpg/500px-Ottawa_-_ON_-_Stadtansicht.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Parliament_Hill"
+   }
+  },
+  {
+   "id": "air-590b7d52689a",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.62,
+   "tags": [
+    "Iran",
+    "US military",
+    "Kuwait",
+    "IRGC",
+    "Strait of Hormuz"
+   ],
+   "image_query": "Ali Al Salem Air Base",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/irgc-claims-strike-on-us-drone-facility-in-kuwait/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "IRGC Claims Strike on US Drone Centre at Ali Al Salem Air Base in Kuwait",
+    "bullets": [
+     "Iran's IRGC claimed to have destroyed a US drone communications and control centre at Ali Al Salem Air Base in Kuwait using missiles and drones.",
+     "Kuwait's Army stated that its air defence systems intercepted hostile drone attacks, causing explosions heard in the area.",
+     "IRGC also claimed downing an MQ-1 ER drone near Qeshm Island and capturing an MQM-170 drone via electronic warfare.",
+     "US CENTCOM dismissed Iranian reports that five commercial ships hit naval mines in the Strait of Hormuz."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (International Relations) and West Asian security developments affecting global navigation and energy transit.",
+    "facts": [
+     {
+      "k": "Targeted air base",
+      "v": "Ali Al Salem Air Base, Kuwait"
+     },
+     {
+      "k": "Claimed downed drone model",
+      "v": "MQ-1 ER"
+     }
+    ],
+    "context": [
+     "Tensions between Iran and the US have escalated with mutual drone strikes and regional air space violations.",
+     "Strategic waters around the Strait of Hormuz remain a key flashpoint for global maritime commerce and military confrontation."
+    ]
+   },
+   "hi": {
+    "title": "ईरान के IRGC ने कुवैत में अमेरिकी ड्रोन केंद्र पर हमले का दावा किया",
+    "bullets": [
+     "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) ने कुवैत के अली अल सलेम एयर बेस पर अमेरिकी ड्रोन नियंत्रण केंद्र को नष्ट करने का दावा किया।",
+     "कुवैती सेना ने पुष्टि की कि उसकी वायु रक्षा प्रणाली ने दुश्मन ड्रोन हमलों का जवाब दिया और उन्हें रास्ते में ही रोक दिया।",
+     "IRGC ने क़ेश्म द्वीप के निकट एक अमेरिकी MQ-1 ER ड्रोन गिराने और MQM-170 ड्रोन को कब्जे में लेने का भी दावा किया।",
+     "अमेरिकी सेंट्रल कमांड (CENTCOM) ने होर्मुज जलडमरूमध्य में जहाजों के नौसैनिक बारूदी सुरंगों से टकराने के दावों को खारिज किया।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और पश्चिम एशिया के रणनीतिक घटनाक्रमों के अध्ययन के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "लक्षित एयर बेस",
+      "v": "अली अल सलेम एयर बेस, कुवैत"
+     },
+     {
+      "k": "गिराया गया अमेरिकी ड्रोन मॉडल",
+      "v": "MQ-1 ER"
+     }
+    ],
+    "context": [
+     "ईरान और अमेरिका के बीच सैन्य तनाव और ड्रोन गतिविधियों में हालिया वृद्धि हुई है।",
+     "होर्मुज जलडमरूमध्य क्षेत्र रणनीतिक रूप से अंतरराष्ट्रीय तेल और व्यापार पारगमन के लिए महत्वपूर्ण है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kuwait_AS332%2C_Super_Puma%2C_helicopter.jpg/500px-Kuwait_AS332%2C_Super_Puma%2C_helicopter.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ali_Al_Salem_Air_Base"
+   }
+  },
+  {
+   "id": "air-53808d2b1c11",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "Budget",
+    "Nirmala Sitharaman",
+    "Fiscal Federalism",
+    "Ministry of Finance"
+   ],
+   "image_query": "Nirmala Sitharaman",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-chairs-pre-budget-consultation-with-states-uts-representatives/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "Finance Minister Chairs Pre-Budget Consultations for Union Budget 2027-28",
+    "bullets": [
+     "Union Finance Minister Nirmala Sitharaman chaired pre-Budget consultations with State and Union Territory representatives in New Delhi.",
+     "The meeting was held ahead of formulating the Union Budget 2027-28.",
+     "Chief Ministers of Maharashtra, Karnataka, and Delhi, among others, attended to present recommendations.",
+     "The exercise is part of the government's participatory approach to budget formulation."
+    ],
+    "angle": "Important for UPSC GS Paper III (Indian Economy & Budgeting) and GS Paper II (Cooperative Federalism).",
+    "facts": [
+     {
+      "k": "Upcoming Union Budget",
+      "v": "Union Budget 2027-28"
+     },
+     {
+      "k": "Venue of consultation",
+      "v": "New Delhi"
+     }
+    ],
+    "context": [
+     "Pre-budget consultations are an annual institutional exercise where the Union government invites inputs from states and stakeholders.",
+     "The suggestions help integrate state-level economic priorities into the final national annual financial statement."
+    ]
+   },
+   "hi": {
+    "title": "वित्त मंत्री ने केंद्रीय बजट 2027-28 से पूर्व राज्यों व केंद्र शासित प्रदेशों के साथ बैठक की",
+    "bullets": [
+     "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने नई दिल्ली में राज्यों और केंद्र शासित प्रदेशों के प्रतिनिधियों के साथ बजट-पूर्व परामर्श बैठक की अध्यक्षता की।",
+     "यह बैठक आगामी केंद्रीय बजट 2027-28 की तैयारियों के सिलसिले में आयोजित की गई।",
+     "महाराष्ट्र, कर्नाटक और दिल्ली के मुख्यमंत्रियों सहित विभिन्न प्रतिनिधियों ने अपने सुझाव प्रस्तुत किए।",
+     "यह बजट निर्माण प्रक्रिया में सहभागी और परामर्शी दृष्टिकोण का एक महत्वपूर्ण हिस्सा है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र 3 (भारतीय अर्थव्यवस्था और बजट) तथा प्रश्नपत्र 2 (सहकारी संघवाद) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "आगामी बजट वर्ष",
+      "v": "केंद्रीय बजट 2027-28"
+     },
+     {
+      "k": "बैठक का स्थान",
+      "v": "नई दिल्ली"
+     }
+    ],
+    "context": [
+     "केंद्रीय बजट से पहले राज्यों और विभिन्न हितधारकों से सुझाव लेने की एक स्थापित परंपरा है।",
+     "यह परामर्श प्रक्रिया राष्ट्रीय विकास प्राथमिकताओं के साथ राज्यों की मांगों के समन्वय में सहायता करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-43dd6c8450d3",
+   "category": "international",
+   "exams": [
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.55,
+   "tags": [
+    "Somali Airlines",
+    "Somalia",
+    "Aviation",
+    "Mogadishu"
+   ],
+   "image_query": "Aden Adde International Airport",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/somali-airlines-resumes-operations-after-35-year-hiatus/",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "Somali Airlines Resumes Operations After 35-Year Hiatus",
+    "bullets": [
+     "Somalia's national carrier, Somali Airlines, restarted operations after a 35-year suspension that began in 1991.",
+     "Three aircraft arrived in Mogadishu, and initial commercial flights will run using two aircraft.",
+     "President Hassan Sheikh Mohamud launched the carrier at Aden Adde International Airport.",
+     "The airline suspended operations in 1991 following the collapse of Somalia's central government."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (International Affairs) and questions on global infrastructure restoration in post-conflict states.",
+    "facts": [
+     {
+      "k": "Suspension year",
+      "v": "1991"
+     },
+     {
+      "k": "Initial operating fleet",
+      "v": "Two aircraft"
+     },
+     {
+      "k": "Launch airport",
+      "v": "Aden Adde International Airport"
+     }
+    ],
+    "context": [
+     "Somali Airlines ceased operations in 1991 following the collapse of the central government and outbreak of civil war.",
+     "The relaunch is part of efforts to rebuild Somalia's national transport institutions and regional connectivity."
+    ]
+   },
+   "hi": {
+    "title": "सोमाली एयरलाइंस ने 35 वर्षों के अंतराल के बाद सेवाएं फिर शुरू कीं",
+    "bullets": [
+     "सोमालिया की राष्ट्रीय एयरलाइन 'सोमाली एयरलाइंस' ने 1991 के बाद 35 साल के अंतराल पर अपना परिचालन फिर शुरू किया।",
+     "राजधानी मोगादिशु में तीन विमान पहुंचे, और एयरलाइन शुरुआत में दो विमानों के साथ संचालन करेगी।",
+     "राष्ट्रपति हसन शेख महमूद ने अदन अद्दे अंतरराष्ट्रीय हवाई अड्डे पर सेवा का शुभारंभ किया।",
+     "1991 में सोमालिया की केंद्र सरकार गिरने और गृहयुद्ध शुरू होने के कारण विमान सेवाएं ठप हो गई थीं।"
+    ],
+    "angle": "अंतरराष्ट्रीय घटनाक्रम और गृहयुद्ध के बाद संस्थानों के पुनरुद्धार से जुड़े विषयों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "परिचालन बंद होने का वर्ष",
+      "v": "1991"
+     },
+     {
+      "k": "प्रारंभिक परिचालन बेड़ा",
+      "v": "दो विमान"
+     },
+     {
+      "k": "समारोह का हवाई अड्डा",
+      "v": "अदन अद्दे अंतरराष्ट्रीय हवाई अड्डा"
+     }
+    ],
+    "context": [
+     "1991 में केंद्र सरकार के पतन और गृहयुद्ध के कारण सोमाली एयरलाइंस का संचालन पूरी तरह बंद हो गया था।",
+     "एयरलाइन का पुनरारंभ सोमालिया में संस्थागत पुनर्निर्माण और अंतरराष्ट्रीय परिवहन संबंधों को बहाल करने का हिस्सा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aden_Abdulle_Airport_Jubba_Airways_2026.jpg/500px-Aden_Abdulle_Airport_Jubba_Airways_2026.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Aden_Adde_International_Airport"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-8528281dd198-q1",
+   "item": "air-8528281dd198",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Under the presidency of which country was the G20 Leaders' Summit held in Miami in December 2026?",
+    "options": [
+     "Brazil",
+     "United States",
+     "South Africa",
+     "Australia"
+    ],
+    "explain": "The G20 Leaders' Summit was held in Miami under the presidency of the United States."
+   },
+   "evidence": "A two-day Summit of G20 Leaders will begin today in Miami, under the US presidency.",
+   "hi": {
+    "q": "दिसंबर 2026 में मियामी में G20 नेताओं का शिखर सम्मेलन किस देश की अध्यक्षता में आयोजित हुआ?",
+    "options": [
+     "ब्राजील",
+     "संयुक्त राज्य अमेरिका",
+     "दक्षिण अफ्रीका",
+     "ऑस्ट्रेलिया"
+    ],
+    "explain": "G20 नेताओं का दो दिवसीय शिखर सम्मेलन संयुक्त राज्य अमेरिका की अध्यक्षता में मियामी में आयोजित किया गया।"
+   }
+  },
+  {
+   "id": "air-0eeea2808667-q1",
+   "item": "air-0eeea2808667",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Guru Tegh Bahadur, whose 350th Shaheedi Divas was observed in December 2026, was which Sikh Guru?",
+    "options": [
+     "Fifth Sikh Guru",
+     "Seventh Sikh Guru",
+     "Ninth Sikh Guru",
+     "Tenth Sikh Guru"
+    ],
+    "explain": "Guru Tegh Bahadur was the ninth Sikh Guru, whose martyrdom occurred in the year 1675."
+   },
+   "evidence": "The Martyrdom Day of Guru Tegh Bahadur, the ninth Sikh Guru, is being observed today.",
+   "hi": {
+    "q": "गुरु तेग बहादुर, जिनका 350वां शहीदी दिवस दिसंबर 2026 में मनाया गया, सिखों के कौन-से गुरु थे?",
+    "options": [
+     "पांचवें सिख गुरु",
+     "सातवें सिख गुरु",
+     "नौवें सिख गुरु",
+     "दसवें सिख गुरु"
+    ],
+    "explain": "गुरु तेग बहादुर सिखों के नौवें गुरु थे, जिन्होंने वर्ष 1675 में अपने प्राणों का बलिदान दिया था।"
+   }
+  },
+  {
+   "id": "air-513f41f1721b-q1",
+   "item": "air-513f41f1721b",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which trade pact between India and Canada was recently highlighted by Union Minister Piyush Goyal as a significant economic milestone?",
+    "options": [
+     "Comprehensive Economic Cooperation Agreement (CECA)",
+     "Comprehensive Economic Partnership Agreement (CEPA)",
+     "Preferential Trade Agreement (PTA)",
+     "Bilateral Investment Treaty (BIT)"
+    ],
+    "explain": "Union Minister Piyush Goyal described the India-Canada Comprehensive Economic Partnership Agreement (CEPA) as a significant milestone for India's global trade."
+   },
+   "evidence": "Commerce and Industry Minister Piyush Goyal has described the India-Canada Comprehensive Economic Partnership Agreement (CEPA) as a significant milestone in the country’s journey towards becoming a stronger, more competitive and globally connected economy.",
+   "hi": {
+    "q": "केंद्रीय मंत्री पीयूष गोयल ने भारत और कनाडा के बीच किस व्यापार समझौते को एक महत्वपूर्ण मील का पत्थर बताया?",
+    "options": [
+     "व्यापक आर्थिक सहयोग समझौता (CECA)",
+     "व्यापक आर्थिक भागीदारी समझौता (CEPA)",
+     "तरजीही व्यापार समझौता (PTA)",
+     "द्विपक्षीय निवेश संधि (BIT)"
+    ],
+    "explain": "केंद्रीय मंत्री पीयूष गोयल ने भारत-कनाडा व्यापक आर्थिक भागीदारी समझौते (CEPA) को अर्थव्यवस्था के लिए एक ऐतिहासिक मील का पत्थर बताया।"
+   }
+  },
+  {
+   "id": "air-fa91f798e140-q1",
+   "item": "air-fa91f798e140",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Under 'Mission 500', India and the United States aim to achieve what target for bilateral trade by 2030?",
+    "options": [
+     "250 billion dollars",
+     "300 billion dollars",
+     "500 billion dollars",
+     "1 trillion dollars"
+    ],
+    "explain": "India and the US launched negotiations with the objective of more than doubling bilateral trade to 500 billion dollars by 2030 under Mission 500."
+   },
+   "evidence": "India and the US launched negotiations for a Bilateral Trade Agreement (BTA) on 13 February 2025, with the objective of more than doubling bilateral trade to 500 billion dollars by 2030 under Mission 500.",
+   "hi": {
+    "q": "'मिशन 500' के तहत भारत और संयुक्त राज्य अमेरिका ने 2030 तक द्विपक्षीय व्यापार के लिए क्या लक्ष्य निर्धारित किया है?",
+    "options": [
+     "250 अरब डॉलर",
+     "300 अरब डॉलर",
+     "500 अरब डॉलर",
+     "1 ट्रिलियन डॉलर"
+    ],
+    "explain": "मिशन 500 के तहत भारत और अमेरिका का लक्ष्य 2030 तक द्विपक्षीय व्यापार को दोगुने से अधिक बढ़ाकर 500 अरब डॉलर करना है।"
+   }
+  },
+  {
+   "id": "air-f078eb836ff5-q1",
+   "item": "air-f078eb836ff5",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, the main events of the International Gita Mahotsav were inaugurated at Brahma Sarovar in Kurukshetra by the President of which country?",
+    "options": [
+     "Mauritius",
+     "Fiji",
+     "Suriname",
+     "Guyana"
+    ],
+    "explain": "Mauritius President Dharambeer Gokhool inaugurated the main events of the International Gita Mahotsav at Brahma Sarovar in Kurukshetra, Haryana."
+   },
+   "evidence": "Mauritius President Dharambeer Gokhool will inaugurate the main events of the International Gita Mahotsav (IGM), being held at Brahma Sarovar in Kurukshetra, today.",
+   "hi": {
+    "q": "दिसंबर 2026 में, कुरुक्षेत्र के ब्रह्म सरोवर में अंतर्राष्ट्रीय गीता महोत्सव के मुख्य कार्यक्रमों का उद्घाटन किस देश के राष्ट्रपति द्वारा किया गया?",
+    "options": [
+     "मॉरीशस",
+     "फिजी",
+     "सूरीनाम",
+     "गुयाना"
+    ],
+    "explain": "मॉरीशस के राष्ट्रपति धरमबीर गोखूल ने हरियाणा के कुरुक्षेत्र में ब्रह्म सरोवर में अंतर्राष्ट्रीय गीता महोत्सव के मुख्य कार्यक्रमों का उद्घाटन किया।"
+   }
+  },
+  {
+   "id": "air-95a1e3ee8fc7-q1",
+   "item": "air-95a1e3ee8fc7",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "On which date was the Pradhan Mantri Awaas Yojana-Gramin (PMAY-G) launched by the Government of India?",
+    "options": [
+     "1 April 2016",
+     "15 August 2015",
+     "2 October 2014",
+     "1 January 2017"
+    ],
+    "explain": "The Pradhan Mantri Awaas Yojana-Gramin (PMAY-G) was launched on 1 April 2016 to provide pucca houses with basic amenities to eligible rural households."
+   },
+   "evidence": "Launched on 1 April 2016, PMAY-G aims to provide pucca houses with basic amenities to eligible rural households.",
+   "hi": {
+    "q": "भारत सरकार द्वारा प्रधानमंत्री आवास योजना-ग्रामीण (PMAY-G) किस तिथि को शुरू की गई थी?",
+    "options": [
+     "1 अप्रैल 2016",
+     "15 अगस्त 2015",
+     "2 अक्टूबर 2014",
+     "1 जनवरी 2017"
+    ],
+    "explain": "प्रधानमंत्री आवास योजना-ग्रामीण (PMAY-G) 1 अप्रैल 2016 को शुरू की गई थी ताकि पात्र ग्रामीण परिवारों को बुनियादी सुविधाओं वाले पक्के मकान दिए जा सकें।"
+   }
+  },
+  {
+   "id": "air-58ac2479a304-q1",
+   "item": "air-58ac2479a304",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Chinakuri No. 3 Colliery, which was recently in the news due to a mine explosion and rescue operations, is located in which state?",
+    "options": [
+     "West Bengal",
+     "Jharkhand",
+     "Odisha",
+     "Chhattisgarh"
+    ],
+    "explain": "Chinakuri No. 3 Colliery is located in Asansol, West Bengal, within the Eastern Coalfields Limited (ECL) area."
+   },
+   "evidence": "The Coal Ministry has said that the Government is working in close coordination with the West Bengal Government to undertake swift rescue and recovery operations following an explosion at Chinakuri No. 3 Colliery in Asansol, West Bengal.",
+   "hi": {
+    "q": "चिनकुड़ी नंबर 3 कोलियरी, जो हाल ही में खदान विस्फोट और बचाव अभियानों के कारण खबरों में रही, किस राज्य में स्थित है?",
+    "options": [
+     "पश्चिम बंगाल",
+     "झारखंड",
+     "ओडिशा",
+     "छत्तीसगढ़"
+    ],
+    "explain": "चिनकुड़ी नंबर 3 कोलियरी पश्चिम बंगाल के आसनसोल में ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) क्षेत्र के अंतर्गत स्थित है।"
+   }
+  },
+  {
+   "id": "air-01cf86787564-q1",
+   "item": "air-01cf86787564",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, India is scheduled to sign a landmark Free Trade Agreement (FTA) in Brussels with which entity?",
+    "options": [
+     "European Union",
+     "EFTA",
+     "ASEAN",
+     "African Union"
+    ],
+    "explain": "The Free Trade Agreement (FTA) is scheduled to be signed between India and the European Union in Brussels."
+   },
+   "evidence": "The Free Trade Agreement (FTA) to be signed between India and the European Union on Wednesday is expected to be a landmark development in global trade.",
+   "hi": {
+    "q": "दिसंबर 2026 में, भारत ब्रुसेल्स में किस संगठन के साथ एक ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर करने जा रहा है?",
+    "options": [
+     "यूरोपीय संघ (EU)",
+     "ईएफटीए (EFTA)",
+     "आसियान (ASEAN)",
+     "अफ्रीकी संघ (AU)"
+    ],
+    "explain": "भारत और यूरोपीय संघ (EU) के बीच ब्रुसेल्स में एक ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए जाने निर्धारित हैं।"
+   }
+  },
+  {
+   "id": "wiki-9a6bdaa34dcd-q1",
+   "item": "wiki-9a6bdaa34dcd",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which city hosted the BWF World Tour Finals where Anders Antonsen and Wang Zhiyi won the singles titles?",
+    "options": [
+     "Hangzhou",
+     "Tokyo",
+     "Kuala Lumpur",
+     "Bangkok"
+    ],
+    "explain": "The BWF World Tour Finals singles titles were won by Denmark's Anders Antonsen and China's Wang Zhiyi in Hangzhou, China."
+   },
+   "evidence": "In badminton , Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou , China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei .",
+   "hi": {
+    "q": "बीडब्ल्यूएफ वर्ल्ड टूर फाइनल्स की मेजबानी किस शहर ने की, जहां एंडर्स एंटोनसेन और वांग झीयी ने एकल खिताब जीते?",
+    "options": [
+     "हांगझोउ",
+     "टोक्यो",
+     "कुआलालंपुर",
+     "बैंकॉक"
+    ],
+    "explain": "चीन के हांगझोउ में आयोजित बीडब्ल्यूएफ वर्ल्ड टूर फाइनल्स में एंडर्स एंटोनसेन और वांग झीयी ने एकल खिताब जीते।"
+   }
+  },
+  {
+   "id": "un-78c542f4cb95-q1",
+   "item": "un-78c542f4cb95",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which country hosted the first-ever United Nations Youth Townhall?",
+    "options": [
+     "Germany",
+     "Switzerland",
+     "France",
+     "Austria"
+    ],
+    "explain": "The first-ever United Nations Youth Townhall was held in Heidelberg, Germany, from 8 to 10 December."
+   },
+   "evidence": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस देश ने पहले संयुक्त राष्ट्र युवा टाउनहॉल की मेजबानी की?",
+    "options": [
+     "जर्मनी",
+     "स्विट्जरलैंड",
+     "फ्रांस",
+     "ऑस्ट्रिया"
+    ],
+    "explain": "पहला संयुक्त राष्ट्र युवा टाउनहॉल 8 से 10 दिसंबर तक जर्मनी के हाइडेलबर्ग शहर में आयोजित किया गया था।"
+   }
+  },
+  {
+   "id": "air-940db9746883-q1",
+   "item": "air-940db9746883",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Paul Martin, who passed away at the age of 88 in December 2026, was the 21st Prime Minister of which country?",
+    "options": [
+     "Canada",
+     "Australia",
+     "New Zealand",
+     "United Kingdom"
+    ],
+    "explain": "Paul Martin served as Canada's 21st Prime Minister from December 2003 to February 2006 and passed away at the age of 88."
+   },
+   "evidence": "Martin served as Canada’s 21st Prime Minister from December 2003 to February 2006.",
+   "hi": {
+    "q": "दिसंबर 2026 में 88 वर्ष की आयु में दिवंगत हुए पॉल मार्टिन किस देश के 21वें प्रधानमंत्री थे?",
+    "options": [
+     "कनाडा",
+     "ऑस्ट्रेलिया",
+     "न्यूजीलैंड",
+     "यूनाइटेड किंगडम"
+    ],
+    "explain": "पॉल मार्टिन ने दिसंबर 2003 से फरवरी 2006 तक कनाडा के 21वें प्रधानमंत्री के रूप में कार्य किया था।"
+   }
+  },
+  {
+   "id": "air-590b7d52689a-q1",
+   "item": "air-590b7d52689a",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Ali Al Salem Air Base, which was recently in the news regarding reported drone strikes, is located in which country?",
+    "options": [
+     "Kuwait",
+     "Qatar",
+     "Bahrain",
+     "Oman"
+    ],
+    "explain": "Iran's IRGC claimed to have targeted a US drone control centre at Ali Al Salem Air Base located in Kuwait."
+   },
+   "evidence": "Iran’s Islamic Revolutionary Guard Corps (IRGC) has claimed that it destroyed a US drone communications and control centre at Ali Al Salem Air Base in Kuwait amid continuing military escalation in the region.",
+   "hi": {
+    "q": "अली अल सलेम एयर बेस, जो हाल ही में ड्रोन हमलों की खबरों के कारण चर्चा में था, किस देश में स्थित है?",
+    "options": [
+     "कुवैत",
+     "कतर",
+     "बहरीन",
+     "ओमान"
+    ],
+    "explain": "ईरान के IRGC ने कुवैत में स्थित अली अल सलेम एयर बेस पर अमेरिकी ड्रोन नियंत्रण केंद्र को निशाना बनाने का दावा किया था।"
+   }
+  },
+  {
+   "id": "air-53808d2b1c11-q1",
+   "item": "air-53808d2b1c11",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Ahead of which upcoming financial year's Union Budget did Finance Minister Nirmala Sitharaman chair pre-budget consultations with States and UTs in December 2026?",
+    "options": [
+     "2027-28",
+     "2026-27",
+     "2028-29",
+     "2025-26"
+    ],
+    "explain": "The pre-budget consultation meeting in New Delhi was chaired ahead of the Union Budget 2027-28."
+   },
+   "evidence": "Union Finance Minister Nirmala Sitharaman is chairing a pre-Budget consultation meeting with representatives of States and Union Territories in New Delhi ahead of the Union Budget 2027-28.",
+   "hi": {
+    "q": "दिसंबर 2026 में वित्त मंत्री निर्मला सीतारमण ने किस वित्तीय वर्ष के केंद्रीय बजट से पहले राज्यों और केंद्र शासित प्रदेशों के साथ बजट-पूर्व परामर्श की अध्यक्षता की?",
+    "options": [
+     "2027-28",
+     "2026-27",
+     "2028-29",
+     "2025-26"
+    ],
+    "explain": "नई दिल्ली में यह बजट-पूर्व परामर्श बैठक आगामी केंद्रीय बजट 2027-28 की तैयारी के तहत आयोजित की गई थी।"
+   }
+  },
+  {
+   "id": "air-43dd6c8450d3-q1",
+   "item": "air-43dd6c8450d3",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which year did Somali Airlines suspend its operations before resuming flights after a 35-year hiatus in December 2026?",
+    "options": [
+     "1991",
+     "1985",
+     "1995",
+     "2001"
+    ],
+    "explain": "Somali Airlines suspended operations in 1991 when the country's central government collapsed."
+   },
+   "evidence": "Somali Airlines suspended operations in 1991, the year the country’s central government collapsed, plunging Somalia into decades of conflict.",
+   "hi": {
+    "q": "दिसंबर 2026 में 35 वर्षों के बाद पुनः संचालन शुरू करने से पहले सोमाली एयरलाइंस ने किस वर्ष अपना परिचालन बंद किया था?",
+    "options": [
+     "1991",
+     "1985",
+     "1995",
+     "2001"
+    ],
+    "explain": "सोमाली एयरलाइंस ने 1991 में अपना संचालन बंद कर दिया था, जिस वर्ष देश की केंद्र सरकार का पतन हुआ था।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-14T07:55:26+00:00"
+}
