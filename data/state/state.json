@@ -1150,67 +1150,97 @@
   "wiki-5ddccb0941a4": "2026-12-15",
   "wiki-be903423148d": "2026-12-15",
   "wiki-c4b392d8614a": "2026-12-15",
-  "wiki-f9e451369b07": "2026-12-15"
+  "wiki-f9e451369b07": "2026-12-15",
+  "air-830b2b42e950": "2026-12-15",
+  "air-183e7b163965": "2026-12-15",
+  "air-3a3f560b2025": "2026-12-15",
+  "air-33861d02f5f6": "2026-12-15",
+  "air-22f26dd031ce": "2026-12-15",
+  "air-f5f4d1bcbb1e": "2026-12-15",
+  "air-59cbd80b1222": "2026-12-15",
+  "air-bdf15d3b66a5": "2026-12-15",
+  "air-4577dace3ef5": "2026-12-15",
+  "air-faf695f373ab": "2026-12-15",
+  "air-7a6aadf8d1fd": "2026-12-15",
+  "air-1402655963bb": "2026-12-15",
+  "air-ac5c40dc16ae": "2026-12-15",
+  "air-357a19825b5e": "2026-12-15",
+  "air-2799c30e6d0d": "2026-12-15",
+  "air-4c63dd29bee7": "2026-12-15",
+  "air-ef6780a3f3dd": "2026-12-15",
+  "air-93c1f9c56a19": "2026-12-15",
+  "air-0c050c1c24e0": "2026-12-15",
+  "air-c1d8e7ac2d48": "2026-12-15",
+  "air-3d629c2a4152": "2026-12-15",
+  "air-bc1050dba07b": "2026-12-15",
+  "air-630b9b3b91a8": "2026-12-15",
+  "air-7ae1ce5c6fb3": "2026-12-15",
+  "sebi-eb803a63c85b": "2026-12-15",
+  "un-0707ddef85d8": "2026-12-15",
+  "un-17e16517abd1": "2026-12-15",
+  "wiki-ad0c9c46ce20": "2026-12-15",
+  "wiki-29711004791f": "2026-12-15",
+  "wiki-2bacb7575110": "2026-12-15",
+  "wiki-28198645b73e": "2026-12-15",
+  "wiki-a9f5e6784117": "2026-12-15",
+  "wiki-e16073c4c744": "2026-12-15"
  },
  "sources": {
   "pib": {
-   "fail": 33,
+   "fail": 34,
    "last_error": "OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError"
   },
   "rbi": {
    "fail": 0,
-   "last_ok": "2026-12-15T13:52:29+00:00",
+   "last_ok": "2026-12-15T17:41:32+00:00",
    "last_count": 10,
    "last_error": null
   },
   "un": {
    "fail": 0,
-   "last_ok": "2026-12-15T13:52:29+00:00",
-   "last_count": 9,
+   "last_ok": "2026-12-15T17:41:33+00:00",
+   "last_count": 11,
    "last_error": null
   },
   "wiki": {
    "fail": 0,
-   "last_ok": "2026-12-15T13:52:31+00:00",
-   "last_count": 9,
+   "last_ok": "2026-12-15T17:41:35+00:00",
+   "last_count": 12,
    "last_error": null
   },
   "air": {
    "fail": 0,
    "last_error": null,
-   "last_ok": "2026-12-15T13:52:25+00:00",
+   "last_ok": "2026-12-15T17:41:30+00:00",
    "last_count": 100
   },
   "sebi": {
    "fail": 0,
-   "last_ok": "2026-12-15T13:52:26+00:00",
+   "last_ok": "2026-12-15T17:41:31+00:00",
    "last_count": 30,
    "last_error": null
   }
  },
  "last_run": {
   "day": "2026-12-15",
-  "collected": 158,
-  "new": 78,
-  "noise": 7,
-  "picked": 20,
-  "written": 15,
-  "published_items": 15,
-  "published_questions": 15,
+  "collected": 163,
+  "new": 33,
+  "noise": 0,
+  "picked": 5,
+  "written": 3,
+  "published_items": 3,
+  "published_questions": 3,
   "held_for_review": 0,
   "dropped": 0,
   "questions_dropped": 0,
   "duplicates": 0,
-  "ai_calls": 12,
+  "ai_calls": 5,
   "sources_failed": [
    "pib"
   ],
   "notes": [
-   "air-eae576b98cc7: text too short",
-   "air-119626564b31: text too short",
-   "air-242cd5baa254: text too short",
-   "sebi-3a19f9834c87: text too short",
-   "air-1067322cc74b: text too short"
+   "air-bc1050dba07b: text too short",
+   "air-ac5c40dc16ae: text too short"
   ]
  }
 }

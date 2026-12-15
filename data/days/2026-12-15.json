@@ -1170,6 +1170,226 @@
     "credit": "Wikimedia Commons",
     "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
    }
+  },
+  {
+   "id": "wiki-28198645b73e",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.98,
+   "tags": [
+    "trade deal",
+    "India US",
+    "G20 summit",
+    "economy"
+   ],
+   "image_query": "G20 summit",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+    "published": "2026-12-14",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "India and US Announce US$ 500 Billion Trade Deal at G20 Summit",
+    "bullets": [
+     "Indian Prime Minister Narendra Modi and US President Donald Trump announced a US$ 500 billion trade deal.",
+     "The announcement was made during the G20 summit held in Doral, Florida."
+    ],
+    "angle": "Important for international relations and global economic developments in General Studies Paper II and III.",
+    "facts": [
+     {
+      "k": "Trade Deal Amount",
+      "v": "US$ 500 billion"
+     },
+     {
+      "k": "Location",
+      "v": "Doral, Florida"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg/500px-14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+   }
+  },
+  {
+   "id": "air-3d629c2a4152",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "unemployment rate",
+    "labor force",
+    "economy",
+    "periodic labour force survey"
+   ],
+   "image_query": "Ministry of Statistics and Programme Implementation",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indias-unemployment-rate-falls-to-12-month-low-of-4-7-in-november/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "India’s Unemployment Rate Falls to 12-Month Low of 4.7% in November",
+    "bullets": [
+     "India's overall unemployment rate declined to a 12-month low of 4.7% in November from 4.9% in October.",
+     "The overall Labour Force Participation Rate (LFPR) for persons aged 15 and above rose to 56.3% in November.",
+     "The overall Worker Population Ratio (WPR) increased to 53.7% in November, reaching its highest level in a year.",
+     "Female LFPR recorded a sharper increase, rising by 1.1% to reach 36.1% last month."
+    ],
+    "angle": "Important for economics and employment trends under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Unemployment Rate",
+      "v": "4.7%"
+     },
+     {
+      "k": "Overall LFPR",
+      "v": "56.3%"
+     },
+     {
+      "k": "Overall WPR",
+      "v": "53.7%"
+     }
+    ],
+    "context": [
+     "The Ministry of Statistics and Programme Implementation releases periodic labour force survey bulletins tracking employment indicators.",
+     "Key indicators monitored include the Labour Force Participation Rate (LFPR), Worker Population Ratio (WPR), and the unemployment rate."
+    ]
+   },
+   "hi": {
+    "title": "नवंबर में भारत की बेरोजगारी दर घटकर 12 महीने के निचले स्तर 4.7% पर आई",
+    "bullets": [
+     "नवंबर में भारत की कुल बेरोजगारी दर अक्टूबर के 4.9% से घटकर 12 महीने के निचले स्तर 4.7% पर आ गई।",
+     "15 वर्ष और उससे अधिक आयु के व्यक्तियों के लिए कुल श्रम बल भागीदारी दर (LFPR) नवंबर में बढ़कर 56.3% हो गई।",
+     "नवंबर में कुल श्रमिक जनसंख्या अनुपात (WPR) बढ़कर 53.7% हो गया, जो एक साल में इसका सबसे उच्च स्तर है।",
+     "महिला LFPR में अधिक तेजी दर्ज की गई, जो पिछले महीने 1.1% बढ़कर 36.1% हो गई।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर III के अंतर्गत अर्थशास्त्र और रोजगार के रुझान के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बेरोजगारी दर",
+      "v": "4.7%"
+     },
+     {
+      "k": "कुल LFPR",
+      "v": "56.3%"
+     },
+     {
+      "k": "कुल WPR",
+      "v": "53.7%"
+     }
+    ],
+    "context": [
+     "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय रोजगार संकेतकों को ट्रैक करने के लिए आवधिक श्रम बल सर्वेक्षण बुलेटिन जारी करता है।",
+     "निगरानी किए जाने वाले प्रमुख संकेतकों में श्रम बल भागीदारी दर (LFPR), श्रमिक जनसंख्या अनुपात (WPR) और बेरोजगारी दर शामिल हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "un-17e16517abd1",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Internet Governance Forum",
+    "artificial intelligence",
+    "United Nations",
+    "Nairobi"
+   ],
+   "image_query": "Nairobi",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "21st Internet Governance Forum Opens in Nairobi Amid AI Governance Concerns",
+    "bullets": [
+     "The 21st Internet Governance Forum (IGF) opened in Nairobi, Kenya, running from 14-18 December under a shared responsibility theme.",
+     "UN Secretary-General António Guterres warned that rapid advances in frontier technologies like AI are outpacing existing rules.",
+     "Roughly 11,000 participants from over 160 countries are attending the forum to address AI, cybersecurity, and digital divides.",
+     "This is the first IGF meeting held since the UN General Assembly established it as a permanent forum last December."
+    ],
+    "angle": "Relevant for international organizations, technology governance, and current affairs in General Studies Paper II and III.",
+    "facts": [
+     {
+      "k": "Host City",
+      "v": "Nairobi, Kenya"
+     },
+     {
+      "k": "Edition / Meeting Number",
+      "v": "21st annual meeting"
+     },
+     {
+      "k": "Theme",
+      "v": "Governing the Internet in the Age of Intelligence: Our Shared Responsibility"
+     }
+    ],
+    "context": [
+     "The IGF is a direct outcome of the World Summit on the Information Society (WSIS) held in 2003 and 2005 to ensure universal technology access.",
+     "The UN General Assembly established the IGF as a permanent forum in December of the previous year."
+    ]
+   },
+   "hi": {
+    "title": "एआई शासन चिंताओं के बीच नैरोबी में 21वें इंटरनेट गवर्नेंस फोरम का शुभारंभ",
+    "bullets": [
+     "14-18 दिसंबर तक नैरोबी, केन्या में 'साझा जिम्मेदारी' विषय के तहत 21वें इंटरनेट गवर्नेंस फोरम (IGF) की शुरुआत हुई।",
+     "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने चेतावनी दी कि एआई जैसी फ्रंटियर तकनीकों में तेजी से प्रगति मौजूदा नियमों से आगे निकल रही है।",
+     "एआई, साइबर सुरक्षा और डिजिटल विभाजन से निपटने के लिए 160 से अधिक देशों के लगभग 11,000 प्रतिभागी फोरम में भाग ले रहे हैं।",
+     "यह पिछले साल संयुक्त राष्ट्र महासभा द्वारा इसे एक स्थायी मंच के रूप में स्थापित किए जाने के बाद आयोजित पहली IGF बैठक है।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर II और III में अंतर्राष्ट्रीय संगठनों, प्रौद्योगिकी शासन और समसामयिक मामलों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "मेजबान शहर",
+      "v": "नैरोबी, केन्या"
+     },
+     {
+      "k": "बैठक संख्या",
+      "v": "21वीं वार्षिक बैठक"
+     },
+     {
+      "k": "विषय (थीम)",
+      "v": "Governing the Internet in the Age of Intelligence: Our Shared Responsibility"
+     }
+    ],
+    "context": [
+     "IGF सार्वभौमिक प्रौद्योगिकी पहुंच सुनिश्चित करने के लिए 2003 और 2005 में आयोजित विश्व सूचना समाज शिखर सम्मेलन (WSIS) का एक प्रत्यक्ष परिणाम है।",
+     "संयुक्त राष्ट्र महासभा ने पिछले साल दिसंबर में IGF को एक स्थायी मंच के रूप में स्थापित किया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nairobi_skyline_from_Gem_Hotel.jpg/500px-Nairobi_skyline_from_Gem_Hotel.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Nairobi"
+   }
   }
  ],
  "questions": [
@@ -1577,7 +1797,78 @@
     ],
     "explain": "सीरियाई अधिकारियों ने दो M4000 रासायनिक बमों की खोज की, जो 2017 के खान शयखून सरीन हमले में इस्तेमाल किए गए बमों के प्रकार के हैं।"
    }
+  },
+  {
+   "id": "wiki-28198645b73e-q1",
+   "item": "wiki-28198645b73e",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "At which event did the leaders of India and the US announce a US$ 500 billion trade deal?",
+    "options": [
+     "G20 summit",
+     "COP climate summit",
+     "UN General Assembly",
+     "World Economic Forum"
+    ],
+    "explain": "The announcement of the US$ 500 billion trade deal was made during the G20 summit in Doral, Florida."
+   },
+   "evidence": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$ 500 billion trade deal between India and the U.S. during the G20 summit in Doral , Florida ."
+  },
+  {
+   "id": "air-3d629c2a4152-q1",
+   "item": "air-3d629c2a4152",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "What was India's overall unemployment rate in November according to the periodic labour force survey bulletin?",
+    "options": [
+     "4.7%",
+     "4.9%",
+     "5.7%",
+     "6.3%"
+    ],
+    "explain": "India's overall unemployment rate declined to 4.7 percent in November from 4.9 percent in October."
+   },
+   "evidence": "India’s overall unemployment rate declined to 4.7 per cent in November, from 4.9 per cent in October.",
+   "hi": {
+    "q": "आवधिक श्रम बल सर्वेक्षण बुलेटिन के अनुसार नवंबर में भारत की कुल बेरोजगारी दर क्या थी?",
+    "options": [
+     "4.7%",
+     "4.9%",
+     "5.7%",
+     "6.3%"
+    ],
+    "explain": "अक्टूबर के 4.9 प्रतिशत से घटकर नवंबर में भारत की कुल बेरोजगारी दर 4.7 प्रतिशत हो गई।"
+   }
+  },
+  {
+   "id": "un-17e16517abd1-q1",
+   "item": "un-17e16517abd1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where is the 21st annual meeting of the Internet Governance Forum (IGF) being held?",
+    "options": [
+     "Nairobi, Kenya",
+     "Geneva, Switzerland",
+     "New York, USA",
+     "Vienna, Austria"
+    ],
+    "explain": "Nairobi marks the IGF’s 21st annual meeting, hosted in the Kenyan capital."
+   },
+   "evidence": "The Internet Governance Forum (IGF) is taking place in Nairobi as AI transforms economies, societies and the digital environment...",
+   "hi": {
+    "q": "इंटरनेट गवर्नेंस फोरम (IGF) की 21वीं वार्षिक बैठक कहाँ आयोजित की जा रही है?",
+    "options": [
+     "नैरोबी, केन्या",
+     "जिनेवा, स्विट्जरलैंड",
+     "न्यूयार्क, यूएसए",
+     "वियना, ऑस्ट्रिया"
+    ],
+    "explain": "नैरोबी, केन्या की राजधानी, IGF की 21वीं वार्षिक बैठक का आयोजन स्थल है।"
+   }
   }
  ],
- "generated_at": "2026-12-15T14:06:29+00:00"
+ "generated_at": "2026-12-15T17:45:29+00:00"
 }
