@@ -1,0 +1,1583 @@
+{
+ "schema": 1,
+ "date": "2026-12-15",
+ "items": [
+  {
+   "id": "air-e0092ed60b41",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways",
+    "defence"
+   ],
+   "importance": 0.98,
+   "tags": [
+    "India US Trade",
+    "Interim Trade Agreement",
+    "Bilateral Trade",
+    "G20 Miami",
+    "Make in India"
+   ],
+   "image_query": "G20 summit",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-us-conclude-negotiations-on-interim-trade-agreement-pm-modi-calls-it-a-new-chapter-in-bilateral-relations/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "India and US Conclude Negotiations on Interim Bilateral Trade Agreement",
+    "bullets": [
+     "Negotiations for the India-US Interim Bilateral Trade Agreement concluded at the G20 Summit in Miami.",
+     "Agreement signed by Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer.",
+     "Target set to raise bilateral trade between India and the United States to $500 billion by 2030.",
+     "In 2025, US was India's largest trading partner with total goods and services trade near $250 billion."
+    ],
+    "angle": "Relevant for GS Paper II (Bilateral Agreements involving India) and GS Paper III (Indian Economy & Trade Relationships).",
+    "facts": [
+     {
+      "k": "Bilateral Trade Target",
+      "v": "$500 billion by 2030"
+     },
+     {
+      "k": "Merchandise Trade (2025)",
+      "v": "Exceeding $149 billion"
+     },
+     {
+      "k": "US Annual Goods Import",
+      "v": "Approximately $3 trillion"
+     }
+    ],
+    "context": [
+     "India and the US have been actively pursuing expanded trade ties to reduce trade barriers and boost manufacturing under 'Make in India'.",
+     "The US stands as India's largest trading partner, with total trade in goods and services reaching nearly $250 billion in 2025."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg/500px-14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+   }
+  },
+  {
+   "id": "air-4a75026edbdf",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.94,
+   "tags": [
+    "India EU FTA",
+    "Free Trade Agreement",
+    "Brussels",
+    "Belgium",
+    "Tariff Reduction"
+   ],
+   "image_query": "Brussels",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-to-visit-brussels-india-eu-trade-agreement-to-be-signed-during-visit/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "India-European Union Free Trade Agreement Set to be Signed in Brussels",
+    "bullets": [
+     "Prime Minister Narendra Modi visits Brussels for the signing of the India-EU Free Trade Agreement.",
+     "FTA will reduce tariffs of up to 10% on nearly $33 billion worth of labour-intensive sector exports to zero.",
+     "Sectors benefiting include textiles, leather, footwear, gems & jewellery, handicrafts, and engineering goods.",
+     "PM Modi to hold meetings with Belgian Prime Minister Bart De Wever and King Philippe."
+    ],
+    "angle": "Important for GS Paper II (Bilateral and Regional Groupings) and GS Paper III (Foreign Trade Policy and Exports).",
+    "facts": [
+     {
+      "k": "Export Value Affected",
+      "v": "Nearly $33 billion"
+     },
+     {
+      "k": "Tariff Reduction Rate",
+      "v": "Up to 10% to zero"
+     }
+    ],
+    "context": [
+     "India and the European Union have engaged in negotiations for a comprehensive Free Trade Agreement to enhance market access for Indian goods.",
+     "Labour-intensive sectors in India currently face tariffs of up to 10 per cent in the European Union market."
+    ]
+   },
+   "hi": {
+    "title": "भारत-यूरोपीय संघ मुक्त व्यापार समझौते पर ब्रुसेल्स में हस्ताक्षर होंगे",
+    "bullets": [
+     "प्रधानमंत्री नरेंद्र मोदी भारत-यूरोपीय संघ मुक्त व्यापार समझौते (FTA) के हस्ताक्षर हेतु ब्रुसेल्स का दौरा करेंगे।",
+     "समझौता लागू होने पर श्रम-गहन क्षेत्रों के करीब 33 अरब डॉलर के निर्यात पर 10% तक का शुल्क शून्य हो जाएगा।",
+     "इस समझौते से वस्त्र, चमड़ा, जूते, रत्न एवं आभूषण, हस्तशिल्प और इंजीनियरिंग सामान जैसे क्षेत्रों को लाभ होगा।",
+     "दौरे के दौरान प्रधानमंत्री मोदी बेल्जियम के प्रधानमंत्री बार्ट डी वीवर और राजा फिलिप से मुलाकात करेंगे।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (द्विपक्षीय एवं क्षेत्रीय समूह) तथा प्रश्नपत्र III (विदेश व्यापार नीति) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रभावित निर्यात मूल्य",
+      "v": "लगभग 33 अरब डॉलर"
+     },
+     {
+      "k": "शुल्क में कटौती",
+      "v": "10% तक से घटाकर शून्य"
+     }
+    ],
+    "context": [
+     "भारतीय वस्तुओं के लिए यूरोपीय बाजारों में पहुंच आसान बनाने हेतु भारत और यूरोपीय संघ लंबे समय से मुक्त व्यापार समझौते की बातचीत कर रहे थे।",
+     "यूरोपीय संघ के बाजार में भारत के श्रम-गहन क्षेत्रों के उत्पादों पर 10 प्रतिशत तक का आयात शुल्क लगता रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Grand_Place_Bruselas_2.jpg/500px-Grand_Place_Bruselas_2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Brussels"
+   }
+  },
+  {
+   "id": "air-7b1fefc91878",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Digital Public Infrastructure",
+    "India Tanzania",
+    "United Nations",
+    "Group of Friends",
+    "DPI"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-tanzania-launch-group-of-friends-for-digital-public-infrastructure-at-un/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "India and Tanzania Launch Group of Friends for Digital Public Infrastructure at UN",
+    "bullets": [
+     "India and Tanzania jointly launched the 'Group of Friends for Digital Public Infrastructure' at the United Nations.",
+     "Initiative aims to promote international cooperation and dialogue on digital public services.",
+     "India highlighted its achievements in digital identity, real-time payments, and direct benefit transfers.",
+     "UN Under-Secretary-General Amandeep Singh Gill stressed addressing privacy, data protection, and security concerns."
+    ],
+    "angle": "Relevant for GS Paper II (Global Governance and UN Platforms) and GS Paper III (Digital Infrastructure and Technology).",
+    "facts": [
+     {
+      "k": "India's PR to UN",
+      "v": "P. Harish"
+     },
+     {
+      "k": "Tanzania's PR to UN",
+      "v": "Togolani Mavura"
+     }
+    ],
+    "context": [
+     "India has been advocating globally for the adoption of Digital Public Infrastructure (DPI) based on its success with UPI, Aadhaar, and Direct Benefit Transfers.",
+     "UN member states are actively seeking international frameworks to leverage digital technology while ensuring data privacy and security."
+    ]
+   },
+   "hi": {
+    "title": "भारत और तंजानिया ने संयुक्त राष्ट्र में डिजिटल पब्लिक इन्फ्रास्ट्रक्चर के लिए 'ग्रुप ऑफ फ्रेंड्स' लॉन्च किया",
+    "bullets": [
+     "भारत और तंजानिया ने डिजिटल सार्वजनिक सेवाओं में अंतरराष्ट्रीय सहयोग को बढ़ावा देने के लिए संयुक्त राष्ट्र में 'ग्रुप ऑफ फ्रेंड्स फॉर डिजिटल पब्लिक इंफ्रास्ट्रक्चर' लॉन्च किया।",
+     "यह मंच सदस्य देशों के बीच संवाद, अनुभव साझा करने और व्यावहारिक सहयोग की सुविधा प्रदान करेगा।",
+     "भारत ने डिजिटल पहचान, रियल-टाइम भुगतान, वित्तीय समावेशन और प्रत्यक्ष लाभ हस्तांतरण में अपने अनुभवों को साझा किया।",
+     "संयुक्त राष्ट्र के अवर महासचिव अमनदीप सिंह गिल ने गोपनीयता, डेटा सुरक्षा और डिजिटल बहिष्कार की चिंताओं को दूर करने पर बल दिया।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (वैश्विक संस्थाएं व मंच) और प्रश्नपत्र III (डिजिटल अवसंरचना एवं प्रौद्योगिकी) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "संयुक्त राष्ट्र में भारत के स्थायी प्रति",
+      "v": "पी. हरीश"
+     },
+     {
+      "k": "संयुक्त राष्ट्र में तंजानिया के स्थायी प",
+      "v": "टोगोलानी मावुरा"
+     }
+    ],
+    "context": [
+     "भारत अपने सफल डिजिटल ढांचे जैसे आधार, यूआईडीएआई और यूपीआई के आधार पर वैश्विक स्तर पर डिजिटल पब्लिक इन्फ्रास्ट्रक्चर (DPI) की वकालत कर रहा है।",
+     "संयुक्त राष्ट्र के सदस्य देश डेटा गोपनीयता और सुरक्षा सुनिश्चित करते हुए सतत विकास के लिए डिजिटल तकनीक को अपनाने पर जोर दे रहे हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  },
+  {
+   "id": "air-255dac551c39",
+   "category": "appointments",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "defence"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Justice Ravi Ranjan",
+    "National Sports Tribunal",
+    "National Sports Governance Act",
+    "Appointments",
+    "Sports Legislation"
+   ],
+   "image_query": "Jharkhand High Court",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/justice-ravi-ranjan-appointed-as-first-chairperson-of-national-sports-tribunal/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "Justice Ravi Ranjan Appointed Chairperson of National Sports Tribunal",
+    "bullets": [
+     "Former Chief Justice of Jharkhand High Court, Justice Ravi Ranjan, named Chairperson of the National Sports Tribunal.",
+     "Appointment made under provisions of the National Sports Governance Act, 2025.",
+     "Tenure fixed for a period of five years."
+    ],
+    "angle": "Relevant for GS Paper II (Statutory/Regulatory Bodies & Appointments) and Prelims Fact-Based Questions.",
+    "facts": [
+     {
+      "k": "Appointee",
+      "v": "Justice Ravi Ranjan"
+     },
+     {
+      "k": "Governing Act",
+      "v": "National Sports Governance Act, 2025"
+     },
+     {
+      "k": "Tenure",
+      "v": "5 years"
+     }
+    ],
+    "context": [
+     "The Parliament enacted the National Sports Governance Act, 2025 to streamline governance and dispute resolution mechanisms in Indian sports.",
+     "Under this Act, the National Sports Tribunal was established to serve as an independent dispute resolution body for sports."
+    ]
+   },
+   "hi": {
+    "title": "न्यायमूर्ति रवि रंजन राष्ट्रीय खेल न्यायाधिकरण के अध्यक्ष नियुक्त",
+    "bullets": [
+     "झारखंड उच्च न्यायालय के पूर्व मुख्य न्यायाधीश न्यायमूर्ति रवि रंजन को राष्ट्रीय खेल न्यायाधिकरण का अध्यक्ष नियुक्त किया गया है।",
+     "यह नियुक्ति राष्ट्रीय खेल शासन अधिनियम, 2025 के प्रावधानों के तहत की गई है।",
+     "उनका कार्यकाल पांच वर्ष की अवधि के लिए होगा।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (सांविधिक संस्थाएं एवं नियुक्तियां) तथा प्रारंभिक परीक्षा के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नियुक्त व्यक्ति",
+      "v": "न्यायमूर्ति रवि रंजन"
+     },
+     {
+      "k": "संबंधित अधिनियम",
+      "v": "राष्ट्रीय खेल शासन अधिनियम, 2025"
+     },
+     {
+      "k": "कार्यकाल",
+      "v": "5 वर्ष"
+     }
+    ],
+    "context": [
+     "भारतीय खेलों में शासन व्यवस्था और विवाद समाधान तंत्र को सुव्यवस्थित करने के लिए राष्ट्रीय खेल शासन अधिनियम, 2025 पारित किया गया था।",
+     "इसी अधिनियम के तहत खेलों के विवादों के निपटारे के लिए राष्ट्रीय खेल न्यायाधिकरण का गठन किया गया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/HC_Jharkhand_RNC.jpg/500px-HC_Jharkhand_RNC.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jharkhand_High_Court"
+   }
+  },
+  {
+   "id": "air-02c87dc2bc50",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "APEDA",
+    "BHARATI",
+    "Agriculture",
+    "FPO",
+    "Exports"
+   ],
+   "image_query": "APEDA",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/apeda-launches-second-phase-of-bharati-programme-to-support-100-120-fpos-and-fpcs/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "APEDA Launches Phase 2 of BHARATI Scheme for FPOs and FPCs",
+    "bullets": [
+     "APEDA launched the second phase of the BHARATI programme in New Delhi.",
+     "The phase aims to support 100-120 Farmer Producer Organisations (FPOs) and Farmer Producer Companies (FPCs).",
+     "It focuses on transitioning enterprises from selling raw commodities to value-added, branded, and export-oriented products.",
+     "Special attention will be given to GI-tagged, organic, and innovative export products."
+    ],
+    "angle": "Relevant for GS Paper II (Government Schemes & Policies) and GS Paper III (Agricultural Marketing & Exports).",
+    "facts": [
+     {
+      "k": "Targeted FPOs/FPCs",
+      "v": "100-120"
+     },
+     {
+      "k": "Organising Authority",
+      "v": "APEDA"
+     },
+     {
+      "k": "Parent Ministry",
+      "v": "Ministry of Commerce and Industry"
+     }
+    ],
+    "context": [
+     "Farmer Producer Organisations (FPOs) aggregate small farmers to improve their bargaining power and market reach.",
+     "APEDA works under the Ministry of Commerce and Industry to facilitate export of agricultural produce from India.",
+     "The BHARATI programme was created to foster innovation, branding, and enterprise transformation among farmer-led organizations."
+    ]
+   },
+   "hi": {
+    "title": "एपीडा ने FPOs और FPCs के लिए भारती कार्यक्रम का दूसरा चरण शुरू किया",
+    "bullets": [
+     "कृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण (APEDA) ने नई दिल्ली में भारती कार्यक्रम का दूसरा चरण शुरू किया।",
+     "इस चरण का उद्देश्य 100-120 किसान उत्पादक संगठनों (FPOs) और किसान उत्पादक कंपनियों (FPCs) की सहायता करना है।",
+     "यह पहल कच्चे कृषि उत्पादों के स्थान पर ब्रांडेड, मूल्यवर्धित और निर्यात-उन्मुख उत्पादों को बढ़ावा देती है।",
+     "इसमें जीआई-टैग वाले, जैविक और नवोन्मेषी कृषि उत्पादों पर विशेष ध्यान दिया जाएगा।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र II (सरकारी नीतियां) और प्रश्नपत्र III (कृषि विपणन एवं निर्यात) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "लक्षित FPOs/FPCs",
+      "v": "100-120"
+     },
+     {
+      "k": "आयोजक प्राधिकरण",
+      "v": "एपीडा (APEDA)"
+     },
+     {
+      "k": "संबंधित मंत्रालय",
+      "v": "वाणिज्य एवं उद्योग मंत्रालय"
+     }
+    ],
+    "context": [
+     "किसान उत्पादक संगठन (FPOs) छोटे किसानों को एकजुट करके उनकी बाजार पहुंच और सौदेबाजी की क्षमता बढ़ाते हैं।",
+     "एपीडा भारत से कृषि उत्पादों के निर्यात को बढ़ावा देने के लिए वाणिज्य एवं उद्योग मंत्रालय के तहत कार्य करता है।",
+     "भारती कार्यक्रम की शुरुआत किसान-नेतृत्व वाले संगठनों में नवाचार, ब्रांडिंग और उद्यम परिवर्तन लाने के लिए की गई थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Khyma_and_Basmati_rice.jpg/500px-Khyma_and_Basmati_rice.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Basmati"
+   }
+  },
+  {
+   "id": "air-7f0c29d03501",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "RAMP Scheme",
+    "Nagaland",
+    "MSME",
+    "Market Access",
+    "Awards"
+   ],
+   "image_query": "Ministry of Micro, Small and Medium Enterprises",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/nagaland-receives-ramp-excellence-award-under-market-access-pillar/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "Nagaland Wins RAMP Excellence Award under Market Access Pillar",
+    "bullets": [
+     "Nagaland was conferred the RAMP Excellence Award under the Market Access pillar at the National RAMP Conclave 2026 in New Delhi.",
+     "The award recognizes the state's significant contribution to strengthening the local MSME ecosystem.",
+     "RAMP is a Central Sector Scheme supported by the World Bank under the Ministry of MSME.",
+     "General Manager of Nagaland Industrial Development Corporation, Temjenjanger Jamir, accepted the award."
+    ],
+    "angle": "Relevant for GS Paper III (Economy - MSME Sector, Governance & Centre-State Initiatives).",
+    "facts": [
+     {
+      "k": "Awardee State",
+      "v": "Nagaland"
+     },
+     {
+      "k": "Pillar Category",
+      "v": "Market Access"
+     },
+     {
+      "k": "Supporting Institution",
+      "v": "World Bank"
+     }
+    ],
+    "context": [
+     "RAMP (Raising and Accelerating MSME Performance) is a World Bank-assisted scheme to improve MSME market access, technology, and credit.",
+     "The National MSME Council serves as an apex administrative body monitoring MSME policies and scheme implementations across India."
+    ]
+   },
+   "hi": {
+    "title": "नागालैंड को मार्केट एक्सेस पिलर के तहत RAMP उत्कृष्टता पुरस्कार मिला",
+    "bullets": [
+     "नागालैंड को नई दिल्ली में आयोजित राष्ट्रीय RAMP कॉन्क्लेव 2026 में 'मार्केट एक्सेस' पिलर के तहत RAMP उत्कृष्टता पुरस्कार से सम्मानित किया गया।",
+     "यह पुरस्कार एमएसएमई पारिस्थितिकी तंत्र में राज्य के योगदान के लिए दिया गया।",
+     "RAMP सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय की विश्व बैंक द्वारा सहायता प्राप्त एक केंद्रीय क्षेत्र की योजना है।",
+     "नागालैंड औद्योगिक विकास निगम के महाप्रबंधक तेमजेनजंगर जमीर ने यह पुरस्कार प्राप्त किया।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र III (भारतीय अर्थव्यवस्था - MSME क्षेत्र और सरकारी योजनाएं) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "पुरस्कृत राज्य",
+      "v": "नागालैंड"
+     },
+     {
+      "k": "स्तंभ श्रेणी",
+      "v": "मार्केट एक्सेस (Market Access)"
+     },
+     {
+      "k": "सहायता प्रदान करने वाला संस्थान",
+      "v": "विश्व बैंक"
+     }
+    ],
+    "context": [
+     "RAMP (सूक्ष्म, लघु और मध्यम उद्यम प्रदर्शन को बढ़ाना और गति देना) एमएसएमई की बाजार पहुंच और प्रौद्योगिकी में सुधार के लिए विश्व बैंक समर्थित योजना है।",
+     "राष्ट्रीय एमएसएमई परिषद भारत भर में एमएसएमई नीतियों और योजनाओं के कार्यान्वयन की निगरानी करने वाली सर्वोच्च संस्था है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/COVID-19_pandemic_in_India.jpg/500px-COVID-19_pandemic_in_India.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India"
+   }
+  },
+  {
+   "id": "air-837ebe34c3e7",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "J&K Police",
+    "DWARPALM",
+    "NCRB",
+    "All India Police Duty Meet",
+    "Awards"
+   ],
+   "image_query": "National Crime Records Bureau",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/jk-police-secures-first-position-at-all-india-police-duty-meet-for-dwarpalm-system/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "J&K Police Wins Top Spot at All India Police Duty Meet for DWARPALM System",
+    "bullets": [
+     "Jammu and Kashmir Police won the first position in the States/UTs category at the 70th All India Police Duty Meet 2026-27.",
+     "The award was conferred for its innovative IT project named DWARPALM.",
+     "DWARPALM stands for Digital Way of Assembling Record of Protected Persons and Location Monitoring.",
+     "The award was announced by the National Crime Records Bureau (NCRB) under the Ministry of Home Affairs."
+    ],
+    "angle": "Relevant for GS Paper III (Internal Security & Cyber Security/IT Applications in Policing).",
+    "facts": [
+     {
+      "k": "First Position Winner",
+      "v": "Jammu and Kashmir Police"
+     },
+     {
+      "k": "IT Project Name",
+      "v": "DWARPALM"
+     },
+     {
+      "k": "Second Position Winner",
+      "v": "Uttar Pradesh Police"
+     }
+    ],
+    "context": [
+     "The All India Police Duty Meet is held annually to promote scientific crime investigation and modern IT practices among police forces.",
+     "NCRB functions under the Ministry of Home Affairs to collect and analyze crime data and support digital initiatives in Indian policing."
+    ]
+   },
+   "hi": {
+    "title": "J&K पुलिस ने DWARPALM सिस्टम के लिए अखिल भारतीय पुलिस ड्यूटी मीट में पहला स्थान हासिल किया",
+    "bullets": [
+     "जम्मू और कश्मीर पुलिस ने 70वीं अखिल भारतीय पुलिस ड्यूटी मीट 2026-27 में राज्यों और केंद्र शासित प्रदेशों की श्रेणी में पहला स्थान प्राप्त किया।",
+     "यह पुरस्कार उसकी आईटी परियोजना DWARPALM के लिए दिया गया।",
+     "DWARPALM का अर्थ 'डिजिटल वे ऑफ असेंबलिंग रिकॉर्ड ऑफ प्रोटेक्टेड पर्सन्स एंड लोकेशन मॉनिटरिंग' है।",
+     "पुरस्कार की घोषणा गृह मंत्रालय के तहत राष्ट्रीय अपराध रिकॉर्ड ब्यूरो (NCRB) द्वारा की गई।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र III (आंतरिक सुरक्षा और पुलिसिंग में प्रौद्योगिकी का उपयोग) के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "प्रथम स्थान विजेता",
+      "v": "जम्मू और कश्मीर पुलिस"
+     },
+     {
+      "k": "आईटी प्रोजेक्ट नाम",
+      "v": "DWARPALM"
+     },
+     {
+      "k": "द्वितीय स्थान विजेता",
+      "v": "उत्तर प्रदेश पुलिस"
+     }
+    ],
+    "context": [
+     "अखिल भारतीय पुलिस ड्यूटी मीट का आयोजन पुलिस बलों के बीच वैज्ञानिक अपराध जांच और आधुनिक आईटी प्रथाओं को बढ़ावा देने के लिए किया जाता है।",
+     "NCRB गृह मंत्रालय के तहत पुलिस बलों में डिजिटल पहल और अपराध डेटा एकत्र करने का कार्य करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg/500px-Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Trophy"
+   }
+  },
+  {
+   "id": "air-52adc23ffe93",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "India Vietnam",
+    "Counter Terrorism",
+    "Strategic Partnership",
+    "Diplomacy"
+   ],
+   "image_query": "Ministry of External Affairs",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-vietnam-condemn-terrorism-in-all-its-forms-at-counter-terrorism-dialogue/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "India and Vietnam Hold Counter-Terrorism Dialogue in New Delhi",
+    "bullets": [
+     "India and Vietnam held the Counter Terrorism Dialogue in New Delhi.",
+     "Both nations unequivocally condemned terrorism in all forms, including cross-border terrorism.",
+     "Delegations discussed countering terror financing, emerging technology misuse, and transnational crime nexuses.",
+     "The talks reaffirmed their bilateral Enhanced Comprehensive Strategic Partnership."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations - Bilateral Partnerships & Security Cooperation).",
+    "facts": [
+     {
+      "k": "Dialogue Venue",
+      "v": "New Delhi"
+     },
+     {
+      "k": "Indian Leader",
+      "v": "Dr Suhel Ajaz Khan"
+     },
+     {
+      "k": "Bilateral Relationship Framework",
+      "v": "Enhanced Comprehensive Strategic Partnership"
+     }
+    ],
+    "context": [
+     "India and Vietnam share an Enhanced Comprehensive Strategic Partnership with strong strategic, defense, and economic ties in the Indo-Pacific region.",
+     "Counter-terrorism dialogues provide a platform to share threat assessments, exchange intelligence, and coordinate security measures against regional and global security threats."
+    ]
+   },
+   "hi": {
+    "title": "भारत और वियतनाम के बीच नई दिल्ली में आतंकवाद-विरोधी वार्ता आयोजित",
+    "bullets": [
+     "भारत और वियतनाम के बीच नई दिल्ली में आतंकवाद-विरोधी संवाद (Counter Terrorism Dialogue) का आयोजन किया गया।",
+     "दोनों देशों ने सीमा पार आतंकवाद सहित सभी रूपों में आतंकवाद की स्पष्ट निंदा की।",
+     "बैठक में आतंकी वित्तपोषण, नई तकनीकों के दुरुपयोग और संगठित अपराध के गठजोड़ पर चर्चा हुई।",
+     "यह बातचीत दोनों देशों की 'एन्हांस्ड कम्प्रिहेंसिव स्ट्रैटेजिक पार्टनरशिप' के तहत आयोजित की गई।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र II (अंतर्राष्ट्रीय संबंध - द्विपक्षीय संबंध एवं सुरक्षा सहयोग) के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "वार्ता स्थल",
+      "v": "नई दिल्ली"
+     },
+     {
+      "k": "भारतीय प्रतिनिधिमंडल के प्रमुख",
+      "v": "डॉ. सुहेल एजाज खान"
+     },
+     {
+      "k": "द्विपक्षीय संबंध ढांचा",
+      "v": "एन्हांस्ड कम्प्रिहेंसिव स्ट्रैटेजिक पार्टनरशिप"
+     }
+    ],
+    "context": [
+     "भारत और वियतनाम के बीच हिंद-प्रशांत क्षेत्र में रणनीतिक, रक्षा और आर्थिक क्षेत्रों में गहरा सहयोग है।",
+     "आतंकवाद-विरोधी वार्ता दोनों देशों को क्षेत्रीय और वैश्विक सुरक्षा खतरों से निपटने के लिए एक साझा मंच प्रदान करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Office_of_the_Minister_of_Foreign_Affairs_%40_Quai_d%E2%80%99Orsay_%40_Ministry_of_Foreign_Affairs_%40_Paris_%2829476241420%29.jpg/500px-Office_of_the_Minister_of_Foreign_Affairs_%40_Quai_d%E2%80%99Orsay_%40_Ministry_of_Foreign_Affairs_%40_Paris_%2829476241420%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ministry_of_foreign_affairs"
+   }
+  },
+  {
+   "id": "rbi-471d865ddafb",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "RBI",
+    "Branch Authorisation",
+    "Banking Sector",
+    "Business Correspondent"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "RBI Issues Final Branch Authorisation Directions Effective April 2027",
+    "bullets": [
+     "RBI has issued Amendment Directions on Branch Authorisation across multiple bank categories.",
+     "The new directions follow stakeholder feedback on the draft issued on April 6, 2026.",
+     "The directions cover Commercial, Small Finance, Payments, Local Area, RRBs, UCBs, and Rural Co-ops.",
+     "All seven sets of Amendment Directions will come into effect from April 1, 2027."
+    ],
+    "angle": "Relevant for GS Paper III (Economy - Banking Regulations and RBI Frameworks).",
+    "facts": [
+     {
+      "k": "Effective Date",
+      "v": "April 1, 2027"
+     },
+     {
+      "k": "Draft Release Date",
+      "v": "April 06, 2026"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "आरबीआई ने जारी किए अंतिम शाखा प्राधिकरण संशोधन निर्देश; 1 अप्रैल 2027 से होंगे लागू",
+    "bullets": [
+     "आरबीआई ने विभिन्न बैंक श्रेणियों के लिए शाखा प्राधिकरण पर संशोधन निर्देश जारी किए हैं।",
+     "ये नए निर्देश 6 अप्रैल 2026 को जारी किए गए मसौदे पर मिले फीडबैक के बाद तैयार किए गए हैं।",
+     "निर्देशों में वाणिज्यिक, स्मॉल फाइनेंस, पेमेंट्स, लोकल एरिया, आरआरबी, यूसीबी और ग्रामीण सहकारी बैंक शामिल हैं।",
+     "संशोधन निर्देशों के सभी सात सेट 1 अप्रैल 2027 से लागू होंगे।"
+    ],
+    "angle": "जीएस पेपर III (अर्थव्यवस्था - बैंकिंग नियमन और आरबीआई के दिशानिर्देश) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रभावी तिथि",
+      "v": "1 अप्रैल 2027"
+     },
+     {
+      "k": "मसौदा जारी होने की तिथि",
+      "v": "6 अप्रैल 2026"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-2434e2b70206",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "ESIC",
+    "Healthcare Infrastructure",
+    "AYUSH",
+    "NABL"
+   ],
+   "image_query": "Employees' State Insurance",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/esic-approves-land-acquisition-for-new-hospitals-and-medical-colleges-in-four-states-at-its-200th-meeting/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "ESIC Approves Land Acquisition for New Hospitals at 200th Meeting",
+    "bullets": [
+     "ESIC approved land acquisition for hospitals and medical colleges in Leh, Haridwar, Varanasi, and Una.",
+     "The 200th meeting was chaired by Union Labour and Employment Minister Dr Mansukh Mandaviya.",
+     "The Corporation approved taking over Mirpur Institute of Medical Sciences in Rewari, Haryana.",
+     "Revised AYUSH-2023 policy now allows contractual medical officers and pharmacists instead of retired personnel."
+    ],
+    "angle": "Relevant for GS Paper II (Social Justice - Healthcare Infrastructure and Social Security Institutions).",
+    "facts": [
+     {
+      "k": "Meeting Number",
+      "v": "200th meeting"
+     },
+     {
+      "k": "Institute Taken Over",
+      "v": "Mirpur Institute of Medical Sciences"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "ईएसआईसी ने अपनी 200वीं बैठक में नए अस्पतालों के लिए भूमि अधिग्रहण को मंजूरी दी",
+    "bullets": [
+     "ईएसआईसी ने लेह, हरिद्वार, वाराणसी और ऊना में नए अस्पतालों और मेडिकल कॉलेजों के लिए भूमि अधिग्रहण को मंजूरी दी।",
+     "200वीं बैठक की अध्यक्षता केंद्रीय श्रम और रोजगार मंत्री डॉ. मनसुख मंडाविया ने की।",
+     "निगम ने रेवाड़ी, हरियाणा में मीरपुर इंस्टीट्यूट ऑफ मेडिकल साइंसेज के अधिग्रहण को मंजूरी दी।",
+     "संशोधित आयुष-2023 नीति के तहत अब सेवानिवृत्त कर्मियों के स्थान पर संविदा चिकित्सा अधिकारियों और फार्मासिस्टों को नियुक्त किया जा सकता है।"
+    ],
+    "angle": "जीएस पेपर II (सामाजिक न्याय - स्वास्थ्य सेवा अवसंरचना और सामाजिक सुरक्षा संस्थान) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बैठक संख्या",
+      "v": "200वीं बैठक"
+     },
+     {
+      "k": "अधिग्रहित संस्थान",
+      "v": "मीरपुर इंस्टीट्यूट ऑफ मेडिकल साइंसेज"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Woman_harvesting_wheat%2C_Raisen_district%2C_Madhya_Pradesh%2C_India_ggia_version.jpg/500px-Woman_harvesting_wheat%2C_Raisen_district%2C_Madhya_Pradesh%2C_India_ggia_version.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Women_in_India"
+   }
+  },
+  {
+   "id": "air-36af34fece29",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "India Hungary Relations",
+    "Budapest",
+    "Foreign Office Consultations",
+    "Bilateral Trade"
+   ],
+   "image_query": "Budapest",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-hungary-hold-12th-round-of-foreign-office-consultations-discuss-2027-2028-action-plan/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "India and Hungary Hold 12th Foreign Office Consultations in Budapest",
+    "bullets": [
+     "The 12th round of India-Hungary Foreign Office Consultations took place in Budapest.",
+     "Secretary (West) Sibi George and Hungary's State Secretary Klára Breuer co-chaired the meeting.",
+     "Both sides discussed the India-Hungary Action Plan for 2027-2028.",
+     "Talks explored new cooperation areas including AI, biotechnology, food processing, and green energy."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations - Bilateral Agreements and Consultations).",
+    "facts": [
+     {
+      "k": "Edition of Consultations",
+      "v": "12th round"
+     },
+     {
+      "k": "Action Plan Duration",
+      "v": "2027-2028"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "भारत और हंगरी ने बुडापेस्ट में 12वें विदेश कार्यालय परामर्श का आयोजन किया",
+    "bullets": [
+     "भारत-हंगरी विदेश कार्यालय परामर्श का 12वां दौर बुडापेस्ट में आयोजित किया गया।",
+     "विदेश मंत्रालय में सचिव (पश्चिम) सिबी जॉर्ज और हंगरी की राज्य सचिव क्लारा ब्रूअर ने बैठक की सह-अध्यक्षता की।",
+     "दोनों पक्षों ने 2027-2028 के लिए भारत-हंगरी कार्य योजना (Action Plan) पर चर्चा की।",
+     "वार्ता में एआई, जैव प्रौद्योगिकी, खाद्य प्रसंस्करण और हरित ऊर्जा सहित नए सहयोग क्षेत्रों पर विचार किया गया।"
+    ],
+    "angle": "जीएस पेपर II (अंतर्राष्ट्रीय संबंध - द्विपक्षीय समझौते और परामर्श) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परामर्श का संस्करण",
+      "v": "12वां दौर"
+     },
+     {
+      "k": "कार्य योजना अवधि",
+      "v": "2027-2028"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg/500px-View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Budapest"
+   }
+  },
+  {
+   "id": "air-6d5b63388a76",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "G20 Summit",
+    "Narendra Modi",
+    "G20 DEEP",
+    "G20 FAIR",
+    "G20 FAST"
+   ],
+   "image_query": "G20 summit",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/prime-minister-modi-calls-for-human-centric-global-growth-at-g20-summit/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "PM Modi Proposes Three Global Initiatives at G20 Summit in Miami",
+    "bullets": [
+     "PM Modi addressed the plenary session on Growth and Deregulation at the G20 Summit in Miami.",
+     "He advocated for a human-centric approach, calling for a new GDP: 'Growth That Delivers for People'.",
+     "He proposed three global initiatives: G20 DEEP, G20 FAIR, and G20 FAST.",
+     "G20 DEEP focuses on deregulation exchange, G20 FAIR on credit ratings, and G20 FAST on remittances."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations - Global Groupings and Summits).",
+    "facts": [
+     {
+      "k": "Summit Venue",
+      "v": "Miami"
+     },
+     {
+      "k": "G20 DEEP Full Name",
+      "v": "Deregulation Exchange for Enterprise and Prosperity"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg/500px-14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+   }
+  },
+  {
+   "id": "air-09e253707272",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "electric air taxi",
+    "Dubai",
+    "eVTOL",
+    "Joby Aviation",
+    "urban air mobility"
+   ],
+   "image_query": "Dubai International Airport",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/dubai-conducts-first-piloted-operational-test-flight-of-electric-air-taxi/",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "Dubai Conducts First Piloted Test Flight of Electric Air Taxi",
+    "bullets": [
+     "US-based Joby Aviation and Dubai's Roads and Transport Authority (RTA) conducted the first piloted operational test flight of an electric air taxi in Dubai.",
+     "The flight operated between vertiports at Dubai International Airport (VDX) and Dubai Marina (VMR), completing the 32 km journey in about 10 minutes.",
+     "Both vertiports have been certified by the UAE's General Civil Aviation Authority (GCAA) for eVTOL operations.",
+     "Dubai aims to roll out commercial electric air taxi passenger services in the latter part of 2027."
+    ],
+    "angle": "Relevant for General Studies papers covering Science & Technology, urban infrastructure, and sustainable transport innovations.",
+    "facts": [
+     {
+      "k": "Travel time comparison",
+      "v": "10 minutes vs 45 minutes by road"
+     },
+     {
+      "k": "Target commercial launch",
+      "v": "Latter part of 2027"
+     },
+     {
+      "k": "Civil aviation regulator",
+      "v": "General Civil Aviation Authority (GCAA)"
+     }
+    ],
+    "context": [
+     "Rapid urbanisation and peak-hour road congestion in major global hubs have driven demand for alternative urban air mobility options.",
+     "Electric vertical take-off and landing (eVTOL) aircraft have emerged as a quiet, zero-emission solution for short-distance passenger transport.",
+     "Vertiports serve as specialised infrastructure providing dedicated take-off, landing, parking, and high-speed charging systems for electric air taxis."
+    ]
+   },
+   "hi": {
+    "title": "दुबई ने इलेक्ट्रिक एयर टैक्सी की पहली पायलट संचालित परीक्षण उड़ान पूरी की",
+    "bullets": [
+     "अमेरिकी विमानन कंपनी जोबी एविएशन और दुबई के रोड्स एंड ट्रांसपोर्ट अथॉरिटी (RTA) ने पहली पायलट संचालित इलेक्ट्रिक एयर टैक्सी परीक्षण उड़ान पूरी की।",
+     "उड़ान दुबई अंतरराष्ट्रीय हवाई अड्डे (VDX) और दुबई मरीना (VMR) वर्टीपोर्ट के बीच हुई, जिसने 32 किमी की दूरी लगभग 10 मिनट में तय की।",
+     "दोनों वर्टीपोर्ट को संयुक्त अरब अमीरात के जनरल सिविल एविएशन अथॉरिटी (GCAA) से eVTOL संचालन हेतु प्रमाणन प्राप्त हुआ है।",
+     "दुबई का लक्ष्य वर्ष 2027 के उत्तरार्ध में वाणिज्यिक एयर टैक्सी यात्री सेवाएं शुरू करना है।"
+    ],
+    "angle": "विज्ञान एवं प्रौद्योगिकी, शहरी बुनियादी ढाँचे और टिकाऊ परिवहन नवाचार से संबंधित प्रश्नपत्रों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "यात्रा समय की तुलना",
+      "v": "सड़क मार्ग के 45 मिनट के मुकाबले 10 मिनट"
+     },
+     {
+      "k": "वाणिज्यिक सेवा का लक्ष्य",
+      "v": "2027 का उत्तरार्ध"
+     },
+     {
+      "k": "नागरिक उड्डयन नियामक",
+      "v": "जनरल सिविल एविएशन अथॉरिटी (GCAA)"
+     }
+    ],
+    "context": [
+     "वैश्विक शहरों में बढ़ती भीड़भाड़ और यातायात की समस्या ने वैकल्पिक शहरी हवाई परिवहन की आवश्यकता पैदा की है।",
+     "इलेक्ट्रिक वर्टिकल टेक-ऑफ एंड लैंडिंग (eVTOL) विमान शून्य-उत्सर्जन वाले शहरी हवाई आवागमन के विकल्प के रूप में उभरे हैं।",
+     "वर्टीपोर्ट विशेष रूप से इलेक्ट्रिक एयर टैक्सियों के टेक-ऑफ, लैंडिंग, पार्किंग और हाई-स्पीड चार्जिंग के लिए डिज़ाइन की गई सुविधाएं हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Volocopter_at_IAA_2017_1.jpg/500px-Volocopter_at_IAA_2017_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Advanced_air_mobility"
+   }
+  },
+  {
+   "id": "un-fea75f1925ef",
+   "category": "reports",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "UNICEF",
+    "Latin America",
+    "child homicides",
+    "child protection",
+    "armed violence"
+   ],
+   "image_query": "UNICEF",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "Child Homicide Rate in Latin America Triples Global Average: UNICEF",
+    "bullets": [
+     "UNICEF reported that child and adolescent homicide rates in Latin America and the Caribbean stand at 7.1 per 100,000, more than triple the global average of 2.1.",
+     "In Brazil, 2,079 children were killed last year, while child homicides in Ecuador rose more than sixfold between 2021 and 2025.",
+     "In 2025, Costa Rica recorded about one child killed per week, and the UN verified 339 child homicides in Haiti.",
+     "Armed gangs are exploiting children as lookouts, couriers, or informants, while extortion networks endanger schools and communities."
+    ],
+    "angle": "Important for International Relations and Social Issues topics related to child protection, human rights, and global violence metrics.",
+    "facts": [
+     {
+      "k": "Regional child homicide rate",
+      "v": "7.1 per 100,000 people"
+     },
+     {
+      "k": "Ecuador child homicide growth",
+      "v": "Over sixfold increase between 2021 and 2025"
+     },
+     {
+      "k": "Brazil child homicides",
+      "v": "2,079 killed last year"
+     }
+    ],
+    "context": [
+     "Latin America and the Caribbean have experienced severe security challenges driven by organized crime networks and illegal drug trafficking.",
+     "Adolescents and children in vulnerable communities are targeted by armed gangs for forced recruitment and exploitation.",
+     "UNICEF works globally with national governments to strengthen child protection systems, protect schools, and support young victims of violence."
+    ]
+   },
+   "hi": {
+    "title": "लैटिन अमेरिका में बाल हत्या दर वैश्विक औसत से तीन गुना अधिक: यूनिसेफ",
+    "bullets": [
+     "यूनिसेफ के अनुसार, लैटिन अमेरिका और कैरेबियाई क्षेत्र में बच्चों व किशोरों की हत्या की दर 7.1 प्रति 1,00,000 है, जो वैश्विक औसत (2.1) से तीन गुना से अधिक है।",
+     "ब्राजील में पिछले साल 2,079 बच्चों की हत्या हुई, जबकि इक्वाडोर में 2021 से 2025 के बीच बाल हत्याओं में छह गुना से अधिक की वृद्धि हुई।",
+     "कोस्टा रिका में 2025 में हर हफ्ते औसतन एक बच्चे की हत्या दर्ज की गई, जबकि हैती में 339 बच्चों की हत्या की पुष्टि हुई।",
+     "सशस्त्र गिरोह बच्चों को मुखबिर, डाकिया या गार्ड के रूप में भर्ती कर रहे हैं, जिससे स्कूल और समुदाय खतरे में पड़ रहे हैं।"
+    ],
+    "angle": "बाल संरक्षण, मानवाधिकार और वैश्विक अपराध आंकड़ों से संबंधित अंतर्राष्ट्रीय संबंध और सामाजिक मुद्दों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "क्षेत्रीय बाल हत्या दर",
+      "v": "7.1 प्रति 1,00,000 लोग"
+     },
+     {
+      "k": "इक्वाडोर में बाल हत्या वृद्धि",
+      "v": "2021 से 2025 के बीच 6 गुना से अधिक वृद्धि"
+     },
+     {
+      "k": "ब्राजील में बाल हत्याएं",
+      "v": "पिछले साल 2,079 बच्चे और किशोर मारे गए"
+     }
+    ],
+    "context": [
+     "लैटिन अमेरिका और कैरेबियाई क्षेत्र संगठित अपराध और गिरोह हिंसा की गंभीर चुनौतियों का सामना कर रहे हैं।",
+     "आपराधिक नेटवर्क बच्चों को धमकियों, जबरदस्ती और झूठे वादों के माध्यम से भर्ती और शोषित करते हैं।",
+     "यूनिसेफ हिंसा की रोकथाम और बाल संरक्षण प्रणालियों को मजबूत करने के लिए वैश्विक स्तर पर सरकारों के साथ काम करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Campaign_road_sign_against_female_genital_mutilation_%28cropped%29_2.jpg/500px-Campaign_road_sign_against_female_genital_mutilation_%28cropped%29_2.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Female_genital_mutilation"
+   }
+  },
+  {
+   "id": "un-4def2f912913",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "OPCW",
+    "Syria",
+    "chemical weapons",
+    "UN Security Council",
+    "Sabrina Dallafior"
+   ],
+   "image_query": "Organisation for the Prohibition of Chemical Weapons",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+    "published": "2026-12-14"
+   },
+   "en": {
+    "title": "OPCW Reports Discovery of Two Suspected Chemical Bombs in Syria",
+    "bullets": [
+     "Syrian authorities recovered two M4000 chemical bombs at a former military site, the same type used in the 2017 Khan Shaykhun sarin attack.",
+     "OPCW Director-General Sabrina Dallafior informed the UN Security Council that investigations are ongoing to verify if the bombs contain chemical agents.",
+     "In August 2026, the OPCW verified the irreversible destruction of 42 aerial chemical bombs in Syria, the first verified destruction of declared arms since 2014.",
+     "The OPCW is developing a roadmap to visit key Syrian sites of concern by the middle of 2027 to ensure chemical weapons threats are removed."
+    ],
+    "angle": "Relevant for International Relations, international security treaties (Chemical Weapons Convention), and multilateral agencies like the OPCW.",
+    "facts": [
+     {
+      "k": "Chemical bomb model found",
+      "v": "M4000"
+     },
+     {
+      "k": "OPCW Director-General",
+      "v": "Sabrina Dallafior"
+     },
+     {
+      "k": "Site visit target timeline",
+      "v": "Middle of 2027"
+     }
+    ],
+    "context": [
+     "Multiple chemical weapons attacks involving chlorine, sarin, and mustard agents were documented in Syria between 2012 and 2018.",
+     "The Organisation for the Prohibition of Chemical Weapons (OPCW) is the implementing body of the Chemical Weapons Convention, enforcing the elimination of chemical arms.",
+     "Following political changes in 2024, cooperation between Syria and the OPCW expanded to identify, declare, and destroy remaining undeclared chemical stocks."
+    ]
+   },
+   "hi": {
+    "title": "ओपीसीडब्ल्यू ने सीरिया में दो संदिग्ध रासायनिक बमों की खोज की सूचना दी",
+    "bullets": [
+     "सीरियाई अधिकारियों ने पूर्व सैन्य स्थल से दो M4000 रासायनिक बम बरामद किए, जो 2017 के खान शयखून सरीन हमले में इस्तेमाल किए गए मॉडल के समान हैं।",
+     "ओपीसीडब्ल्यू (OPCW) की महानिदेशक सबरीना डालाफियोर ने संयुक्त राष्ट्र सुरक्षा परिषद को सूचित किया कि बमों में रासायनिक एजेंट होने की जांच जारी है।",
+     "अगस्त 2026 में, ओपीसीडब्ल्यू ने सीरिया में 42 हवाई बमों के विनाश का सत्यापन किया था।",
+     "ओपीसीडब्ल्यू का लक्ष्य 2027 के मध्य तक सीरिया के अधिकांश चिंताजनक स्थलों का दौरा करने के लिए एक रोडमैप तैयार करना है।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध, रासायनिक हथियार निषेध संधि (CWC) और अंतरराष्ट्रीय संगठनों से जुड़े प्रश्नों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "खोजे गए बम का मॉडल",
+      "v": "M4000 रासायनिक बम"
+     },
+     {
+      "k": "ओपीसीडब्ल्यू महानिदेशक",
+      "v": "सबरीना डालाफियोर"
+     },
+     {
+      "k": "स्थलों के निरीक्षण का लक्ष्य वर्ष",
+      "v": "2027 का मध्य"
+     }
+    ],
+    "context": [
+     "सीरिया में 2012 से 2018 के दौरान क्लोरीन, सरीन और मस्टर्ड एजेंट का उपयोग करके कई रासायनिक हमले किए गए थे।",
+     "रासायनिक हथियार निषेध संगठन (OPCW) रासायनिक हथियार सम्मेलन (CWC) के कार्यान्वयन की निगरानी करने वाली वैश्विक संस्था है।",
+     "2024 में सीरिया में सरकार बदलने के बाद, ओपीसीडब्ल्यू और सीरियाई अधिकारियों के बीच सहयोग में तेजी आई है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-e0092ed60b41-q1",
+   "item": "air-e0092ed60b41",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "What target has been set for bilateral trade between India and the US under the Interim Trade Agreement concluded in 2026?",
+    "options": [
+     "$300 billion by 2028",
+     "$500 billion by 2030",
+     "$1 trillion by 2035",
+     "$250 billion by 2027"
+    ],
+    "explain": "The Ministry of Commerce and Industry stated that the agreement aims to take bilateral trade between India and the US to $500 billion by 2030."
+   },
+   "evidence": "It aims to take bilateral trade to 500 billion dollars by 2030.",
+   "hi": {
+    "q": "2026 में संपन्न हुए अंतरिम व्यापार समझौते के तहत भारत और अमेरिका के बीच द्विपक्षीय व्यापार का क्या लक्ष्य रखा गया है?",
+    "options": [
+     "2028 तक 300 अरब डॉलर",
+     "2030 तक 500 अरब डॉलर",
+     "2035 तक 1 ट्रिलियन डॉलर",
+     "2027 तक 250 अरब डॉलर"
+    ],
+    "explain": "वाणिज्य और उद्योग मंत्रालय के अनुसार इस समझौते का उद्देश्य 2030 तक द्विपक्षीय व्यापार को 500 अरब डॉलर तक पहुंचाना है।"
+   }
+  },
+  {
+   "id": "air-4a75026edbdf-q1",
+   "item": "air-4a75026edbdf",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the India-EU Free Trade Agreement, tariffs up to what percentage on labour-intensive exports will be reduced to zero?",
+    "options": [
+     "Up to 5 per cent",
+     "Up to 10 per cent",
+     "Up to 15 per cent",
+     "Up to 20 per cent"
+    ],
+    "explain": "Under the agreement, tariffs of up to 10 per cent on exports worth nearly 33 billion dollars from labour-intensive sectors will be reduced to zero."
+   },
+   "evidence": "Once the FTA comes into force, tariffs of up to 10 per cent on exports worth nearly 33 billion dollars from labour-intensive sectors, including textiles, apparel, leather, footwear, marine products, gems and jewellery, handicrafts, engineering goods and automobiles, will be reduced to zero.",
+   "hi": {
+    "q": "भारत-यूरोपीय संघ मुक्त व्यापार समझौते के तहत श्रम-गहन निर्यात पर कितने प्रतिशत तक का शुल्क घटाकर शून्य किया जाएगा?",
+    "options": [
+     "5 प्रतिशत तक",
+     "10 प्रतिशत तक",
+     "15 प्रतिशत तक",
+     "20 प्रतिशत तक"
+    ],
+    "explain": "समझौते के लागू होने पर श्रम-गहन क्षेत्रों के लगभग 33 अरब डॉलर के निर्यात पर 10 प्रतिशत तक के सीमा शुल्क को घटाकर शून्य कर दिया जाएगा।"
+   }
+  },
+  {
+   "id": "air-7b1fefc91878-q1",
+   "item": "air-7b1fefc91878",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country partnered with India to launch the Group of Friends for Digital Public Infrastructure at the United Nations?",
+    "options": [
+     "Kenya",
+     "Tanzania",
+     "South Africa",
+     "Brazil"
+    ],
+    "explain": "India and Tanzania jointly launched the Group of Friends for Digital Public Infrastructure at the United Nations to promote international cooperation in digital public services."
+   },
+   "evidence": "India and Tanzania have jointly launched the Group of Friends for Digital Public Infrastructure at the United Nations to promote international cooperation in digital public services.",
+   "hi": {
+    "q": "संयुक्त राष्ट्र में डिजिटल पब्लिक इंफ्रास्ट्रक्चर के लिए 'ग्रुप ऑफ फ्रेंड्स' लॉन्च करने के लिए किस देश ने भारत के साथ साझेदारी की?",
+    "options": [
+     "केन्या",
+     "तंजानिया",
+     "दक्षिण अफ्रीका",
+     "ब्राजील"
+    ],
+    "explain": "भारत और तंजानिया ने डिजिटल सार्वजनिक सेवाओं में अंतरराष्ट्रीय सहयोग को बढ़ावा देने के लिए संयुक्त राष्ट्र में 'ग्रुप ऑफ फ्रेंड्स फॉर डिजिटल पब्लिक इंफ्रास्ट्रक्चर' संयुक्त रूप से लॉन्च किया।"
+   }
+  },
+  {
+   "id": "air-255dac551c39-q1",
+   "item": "air-255dac551c39",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "Justice Ravi Ranjan has been appointed as the Chairperson of the National Sports Tribunal for a tenure of how many years?",
+    "options": [
+     "3 years",
+     "4 years",
+     "5 years",
+     "6 years"
+    ],
+    "explain": "Justice Ravi Ranjan's appointment as the Chairperson of the National Sports Tribunal has been made for a tenure of five years under the National Sports Governance Act, 2025."
+   },
+   "evidence": "His appointment has been made under the provisions of the National Sports Governance Act, 2025, for a tenure of five years.",
+   "hi": {
+    "q": "न्यायमूर्ति रवि रंजन को कितने वर्ष के कार्यकाल के लिए राष्ट्रीय खेल न्यायाधिकरण का अध्यक्ष नियुक्त किया गया है?",
+    "options": [
+     "3 वर्ष",
+     "4 वर्ष",
+     "5 वर्ष",
+     "6 वर्ष"
+    ],
+    "explain": "राष्ट्रीय खेल शासन अधिनियम, 2025 के प्रावधानों के तहत न्यायमूर्ति रवि रंजन की नियुक्ति पांच वर्ष के कार्यकाल के लिए की गई है।"
+   }
+  },
+  {
+   "id": "air-02c87dc2bc50-q1",
+   "item": "air-02c87dc2bc50",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many Farmer Producer Organisations (FPOs) and Farmer Producer Companies (FPCs) are targeted for support under the second phase of the BHARATI programme?",
+    "options": [
+     "50-70",
+     "100-120",
+     "150-180",
+     "200-250"
+    ],
+    "explain": "Phase 2 of the BHARATI programme launched by APEDA aims to support 100-120 FPOs and FPCs in transitioning to value-added and export-oriented products."
+   },
+   "evidence": "It said the second phase of the programme is designed to support 100-120 Farmer Producer Organisations (FPOs) and Farmer Producer Companies (FPCs) in transitioning from the sale of raw agricultural commodities to branded, value-added and export-oriented products.",
+   "hi": {
+    "q": "भारती कार्यक्रम के दूसरे चरण के तहत कितने किसान उत्पादक संगठनों (FPOs) और किसान उत्पादक कंपनियों (FPCs) को सहायता प्रदान करने का लक्ष्य रखा गया है?",
+    "options": [
+     "50-70",
+     "100-120",
+     "150-180",
+     "200-250"
+    ],
+    "explain": "एपीडा द्वारा शुरू किए गए भारती कार्यक्रम के दूसरे चरण का लक्ष्य 100-120 FPOs और FPCs को सहायता प्रदान करना है।"
+   }
+  },
+  {
+   "id": "air-7f0c29d03501-q1",
+   "item": "air-7f0c29d03501",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which state received the RAMP Excellence Award under the Market Access pillar at the National RAMP Conclave 2026?",
+    "options": [
+     "Assam",
+     "Nagaland",
+     "Manipur",
+     "Sikkim"
+    ],
+    "explain": "Nagaland received the RAMP Excellence Award under the Market Access pillar of the RAMP Programme during the National RAMP Conclave 2026 in New Delhi."
+   },
+   "evidence": "Nagaland received the RAMP Excellence Award under the Market Access pillar of the Raising and Accelerating MSME Performance (RAMP) Programme at the National RAMP Conclave 2026-cum-6th Meeting of the National MSME Council in New Delhi on December 14.",
+   "hi": {
+    "q": "राष्ट्रीय RAMP कॉन्क्लेव 2026 में 'मार्केट एक्सेस' पिलर के तहत किस राज्य को RAMP उत्कृष्टता पुरस्कार प्राप्त हुआ?",
+    "options": [
+     "असम",
+     "नागालैंड",
+     "मणिपुर",
+     "सिक्किम"
+    ],
+    "explain": "नागालैंड को नई दिल्ली में आयोजित राष्ट्रीय RAMP कॉन्क्लेव 2026 में 'मार्केट एक्सेस' पिलर के तहत RAMP उत्कृष्टता पुरस्कार से सम्मानित किया गया।"
+   }
+  },
+  {
+   "id": "air-837ebe34c3e7-q1",
+   "item": "air-837ebe34c3e7",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which police force secured the top position in the States and Union Territories category at the 70th All India Police Duty Meet for its IT project 'DWARPALM'?",
+    "options": [
+     "Uttar Pradesh Police",
+     "Jammu and Kashmir Police",
+     "Delhi Police",
+     "Punjab Police"
+    ],
+    "explain": "Jammu and Kashmir Police secured the first position at the 70th All India Police Duty Meet for its IT project DWARPALM, which digitises records of protected persons and enables real-time tracking."
+   },
+   "evidence": "Jammu and Kashmir Police has secured first position in the States and Union Territories category at the 70th All India Police Duty Meet 2026-27 for its IT project, DWARPALM (Digital Way of Assembling Record of Protected Persons and Location Monitoring).",
+   "hi": {
+    "q": "70वीं अखिल भारतीय पुलिस ड्यूटी मीट में अपनी आईटी परियोजना 'DWARPALM' के लिए राज्यों और केंद्र शासित प्रदेशों की श्रेणी में किस पुलिस बल ने पहला स्थान हासिल किया?",
+    "options": [
+     "उत्तर प्रदेश पुलिस",
+     "जम्मू और कश्मीर पुलिस",
+     "दिल्ली पुलिस",
+     "पंजाब पुलिस"
+    ],
+    "explain": "जम्मू और कश्मीर पुलिस ने अपनी आईटी परियोजना DWARPALM के लिए 70वीं अखिल भारतीय पुलिस ड्यूटी मीट में पहला स्थान हासिल किया।"
+   }
+  },
+  {
+   "id": "air-52adc23ffe93-q1",
+   "item": "air-52adc23ffe93",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the India-Vietnam Counter Terrorism Dialogue held in December 2026?",
+    "options": [
+     "Hanoi",
+     "New Delhi",
+     "Da Nang",
+     "Ho Chi Minh City"
+    ],
+    "explain": "The India-Vietnam Counter Terrorism Dialogue was hosted in New Delhi, where both countries discussed measures to combat terrorism and cross-border security threats."
+   },
+   "evidence": "The India-Vietnam Counter Terrorism Dialogue was held in New Delhi today.",
+   "hi": {
+    "q": "दिसंबर 2026 में भारत-वियतनाम आतंकवाद-विरोधी वार्ता कहाँ आयोजित की गई थी?",
+    "options": [
+     "हनोई",
+     "नई दिल्ली",
+     "दा नांग",
+     "हो ची मिन्ह सिटी"
+    ],
+    "explain": "भारत-वियतनाम आतंकवाद-विरोधी वार्ता नई दिल्ली में आयोजित की गई थी, जिसमें दोनों देशों ने आतंकवाद और सीमा पार सुरक्षा खतरों पर चर्चा की।"
+   }
+  },
+  {
+   "id": "rbi-471d865ddafb-q1",
+   "item": "rbi-471d865ddafb",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "From which date will the RBI's Amendment Directions on 'Branch Authorisation' come into effect?",
+    "options": [
+     "April 1, 2026",
+     "April 1, 2027",
+     "October 1, 2026",
+     "January 1, 2027"
+    ],
+    "explain": "The Reserve Bank of India issued final Amendment Directions on Branch Authorisation across bank categories, which will come into effect from April 1, 2027."
+   },
+   "evidence": "Accordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from April 1, 2027:",
+   "hi": {
+    "q": "शाखा प्राधिकरण ('Branch Authorisation') पर आरबीआई के संशोधन निर्देश किस तिथि से प्रभावी होंगे?",
+    "options": [
+     "1 अप्रैल 2026",
+     "1 अप्रैल 2027",
+     "1 अक्टूबर 2026",
+     "1 जनवरी 2027"
+    ],
+    "explain": "भारतीय रिजर्व बैंक ने बैंक श्रेणियों में शाखा प्राधिकरण पर अंतिम संशोधन निर्देश जारी किए हैं, जो 1 अप्रैल 2027 से लागू होंगे।"
+   }
+  },
+  {
+   "id": "air-2434e2b70206-q1",
+   "item": "air-2434e2b70206",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which institute did the ESIC approve to take over during its 200th meeting to augment healthcare infrastructure?",
+    "options": [
+     "Mirpur Institute of Medical Sciences",
+     "Haridwar Medical College",
+     "Varanasi Institute of Medical Sciences",
+     "Una Medical Research Centre"
+    ],
+    "explain": "ESIC approved taking over the Mirpur Institute of Medical Sciences located in Rewari, Haryana."
+   },
+   "evidence": "The Corporation also approved taking over the Mirpur Institute of Medical Sciences in Rewari, Haryana, to augment ESIC’s healthcare infrastructure in the region.",
+   "hi": {
+    "q": "स्वास्थ्य सेवा ढांचे को मजबूत करने के लिए ईएसआईसी ने अपनी 200वीं बैठक में किस संस्थान के अधिग्रहण को मंजूरी दी?",
+    "options": [
+     "मीरपुर इंस्टीट्यूट ऑफ मेडिकल साइंसेज",
+     "हरिद्वार मेडिकल कॉलेज",
+     "वाराणसी इंस्टीट्यूट ऑफ मेडिकल साइंसेज",
+     "ऊना मेडिकल रिसर्च सेंटर"
+    ],
+    "explain": "ईएसआईसी ने रेवाड़ी, हरियाणा स्थित मीरपुर इंस्टीट्यूट ऑफ मेडिकल साइंसेज को टेकओवर करने की मंजूरी दी।"
+   }
+  },
+  {
+   "id": "air-36af34fece29-q1",
+   "item": "air-36af34fece29",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the 12th round of India-Hungary Foreign Office Consultations held?",
+    "options": [
+     "Budapest",
+     "New Delhi",
+     "Vienna",
+     "Brussels"
+    ],
+    "explain": "The 12th round of India-Hungary Foreign Office Consultations was co-chaired in Budapest."
+   },
+   "evidence": "Secretary (West) in the External Affairs Ministry, Sibi George, and Hungary’s State Secretary, Klára Breuer, co-chaired the 12th round of India-Hungary Foreign Office Consultations in Budapest.",
+   "hi": {
+    "q": "भारत-हंगरी विदेश कार्यालय परामर्श का 12वां दौर कहाँ आयोजित किया गया था?",
+    "options": [
+     "बुडापेस्ट",
+     "नई दिल्ली",
+     "वियना",
+     "ब्रुसेल्स"
+    ],
+    "explain": "भारत-हंगरी विदेश कार्यालय परामर्श का 12वां दौर बुडापेस्ट में आयोजित किया गया था।"
+   }
+  },
+  {
+   "id": "air-6d5b63388a76-q1",
+   "item": "air-6d5b63388a76",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which initiative was proposed by Prime Minister Modi at the G20 Summit to make cross-border remittances faster, more affordable, and secure?",
+    "options": [
+     "G20 FAST",
+     "G20 DEEP",
+     "G20 FAIR",
+     "G20 GROW"
+    ],
+    "explain": "PM Modi proposed G20 FAST (Fast, Affordable and Secure Transfers Initiative) to improve cross-border remittances."
+   },
+   "evidence": "Meanwhile, G20 FAST – Fast, Affordable and Secure Transfers Initiative – would make cross-border remittances faster, more affordable and more secure.",
+   "hi": {
+    "q": "सीमा पार प्रेषण (remittances) को तेज, अधिक किफायती और सुरक्षित बनाने के लिए प्रधानमंत्री मोदी द्वारा G20 शिखर सम्मेलन में किस पहल का प्रस्ताव रखा गया?",
+    "options": [
+     "G20 FAST",
+     "G20 DEEP",
+     "G20 FAIR",
+     "G20 GROW"
+    ],
+    "explain": "प्रधानमंत्री मोदी ने सीमा पार धन प्रेषण को बेहतर बनाने के लिए G20 FAST (फास्ट, अफोर्डेबल एंड सिक्योर ट्रांसफर्स इनिशिएटिव) का प्रस्ताव रखा।"
+   }
+  },
+  {
+   "id": "air-09e253707272-q1",
+   "item": "air-09e253707272",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which city conducted the first piloted operational test flight of an electric air taxi connecting its international airport to a marina?",
+    "options": [
+     "Doha",
+     "Dubai",
+     "Riyadh",
+     "Abu Dhabi"
+    ],
+    "explain": "Dubai conducted the first piloted operational test flight of an electric air taxi between Dubai International Airport and Dubai Marina."
+   },
+   "evidence": "Dubai has conducted the first piloted operational test flight of an electric air taxi between Dubai International Airport and Dubai Marina.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस शहर ने अपने अंतरराष्ट्रीय हवाई अड्डे और मरीना के बीच इलेक्ट्रिक एयर टैक्सी की पहली पायलट संचालित परीक्षण उड़ान आयोजित की?",
+    "options": [
+     "दोहा",
+     "दुबई",
+     "रियाद",
+     "अबू धाबी"
+    ],
+    "explain": "दुबई ने दुबई अंतरराष्ट्रीय हवाई अड्डे और दुबई मरीना के बीच इलेक्ट्रिक एयर टैक्सी की पहली पायलट संचालित परीक्षण उड़ान का संचालन किया।"
+   }
+  },
+  {
+   "id": "un-fea75f1925ef-q1",
+   "item": "un-fea75f1925ef",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to a December 2026 UNICEF report, what is the child and adolescent homicide rate in Latin America and the Caribbean per 100,000 people?",
+    "options": [
+     "4.5 per 100,000",
+     "7.1 per 100,000",
+     "10.2 per 100,000",
+     "2.1 per 100,000"
+    ],
+    "explain": "UNICEF reported that child homicide rates in Latin America and the Caribbean stand at 7.1 per 100,000 people, compared to the global average of 2.1 per 100,000."
+   },
+   "evidence": "Regional figures suggest the rate is 7.1 per 100,000 people, compared to 2.1 per 100,000 globally.",
+   "hi": {
+    "q": "दिसंबर 2026 की यूनिसेफ रिपोर्ट के अनुसार, लैटिन अमेरिका और कैरेबियाई क्षेत्र में प्रति 1,00,000 लोगों पर बच्चों और किशोरों की हत्या की दर क्या है?",
+    "options": [
+     "4.5 प्रति 1,00,000",
+     "7.1 प्रति 1,00,000",
+     "10.2 प्रति 1,00,000",
+     "2.1 प्रति 1,00,000"
+    ],
+    "explain": "यूनिसेफ के अनुसार लैटिन अमेरिका और कैरेबियाई क्षेत्र में बाल हत्या दर 7.1 प्रति 1,00,000 है, जबकि वैश्विक औसत 2.1 प्रति 1,00,000 है।"
+   }
+  },
+  {
+   "id": "un-4def2f912913-q1",
+   "item": "un-4def2f912913",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, which model of chemical bomb, previously used in the 2017 Khan Shaykhun attack, was reported discovered by Syrian authorities at a former military site?",
+    "options": [
+     "M2000",
+     "M4000",
+     "M500",
+     "M8000"
+    ],
+    "explain": "Syrian authorities discovered two M4000 chemical bombs at a former military site, which are of the same type used in the 2017 Khan Shaykhun attack."
+   },
+   "evidence": "The Syrian authorities notified the OPCW just a few days ago that the two M4000 bombs were discovered on a former military site. They have since been recovered and are being securely stored. An M4000 bomb was used in the attack on Khan Shaykhun on 4 April 2017, which killed more than 100 people.",
+   "hi": {
+    "q": "दिसंबर 2026 में, सीरियाई अधिकारियों द्वारा एक पूर्व सैन्य स्थल पर 2017 के खान शयखून हमले में प्रयुक्त रासायनिक बम के किस मॉडल की खोज की सूचना दी गई?",
+    "options": [
+     "M2000",
+     "M4000",
+     "M500",
+     "M8000"
+    ],
+    "explain": "सीरियाई अधिकारियों ने दो M4000 रासायनिक बमों की खोज की, जो 2017 के खान शयखून सरीन हमले में इस्तेमाल किए गए बमों के प्रकार के हैं।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-15T14:06:29+00:00"
+}
