@@ -1,0 +1,725 @@
+{
+ "schema": 1,
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "air-6a90e6b36529",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.93,
+   "tags": [
+    "G20",
+    "Doral Declaration",
+    "Miami",
+    "Energy Security",
+    "Economic Growth"
+   ],
+   "image_query": "Miami",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/g20-leaders-adopt-doral-declaration-on-economic-growth-and-energy-abundance/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "G20 Leaders Adopt Doral Declaration in Miami during US Presidency",
+    "bullets": [
+     "G20 leaders adopted the Doral Declaration at the G20 Leaders’ Summit in Miami, Florida, hosted by US President Donald Trump.",
+     "The declaration focuses on regulatory modernisation, energy abundance, innovation, trade, and economic growth.",
+     "It emphasizes secure energy supplies, safe navigation through international waterways, and calls for international cooperation against terrorism and illicit financial flows.",
+     "The United Kingdom will host the next G20 Summit in 2027, followed by South Korea in 2028, Mexico in 2029, and Saudi Arabia in 2030."
+    ],
+    "angle": "Important for international relations and global economic forums covered in General Studies Paper II (International Relations).",
+    "facts": [
+     {
+      "k": "Host Country",
+      "v": "United States (Miami, Florida)"
+     },
+     {
+      "k": "2027 Host",
+      "v": "United Kingdom"
+     },
+     {
+      "k": "Ebola Pledges",
+      "v": "More than 2.5 billion US dollars"
+     }
+    ],
+    "context": [
+     "The G20 functions as a premier, leader-led and consensus-based forum for international economic cooperation.",
+     "Summits are hosted annually by rotating member country presidencies, establishing global agendas on finance, trade, and sustainable development.",
+     "Prior summits have addressed pressing global challenges including pandemic responses, debt sustainability, and international security cooperation."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg/500px-Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Miami"
+   }
+  },
+  {
+   "id": "air-a4babb8cb7c8",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "ssc",
+    "railways",
+    "state_psc"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "Indian Railways",
+    "Vande Bharat",
+    "Jammu and Kashmir",
+    "Srinagar",
+    "Jammu Tawi"
+   ],
+   "image_query": "Vande Bharat Express",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-railways-to-introduce-third-vande-bharat-express-service-between-jammu-tawi-and-srinagar-tomorrow/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "Third Vande Bharat Express Service Between Jammu Tawi and Srinagar",
+    "bullets": [
+     "Indian Railways is introducing a third Vande Bharat Express service between Jammu Tawi and Srinagar, operating under train numbers 26407/26408.",
+     "The new train service is routed via Udhampur, with a scheduled halt at Martyr Captain Tushar Mahajan railway station.",
+     "The first Vande Bharat Express service to Kashmir was flagged off by Prime Minister Narendra Modi on June 6, 2025, between Shri Mata Vaishno Devi Katra and Srinagar.",
+     "Existing Vande Bharat services were extended from Shri Mata Vaishno Devi Katra to Jammu Tawi on April 30, 2026."
+    ],
+    "angle": "Important for infrastructure development and regional connectivity in Jammu and Kashmir, relevant for General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Train Numbers",
+      "v": "26407 / 26408"
+     },
+     {
+      "k": "First Kashmir Vande Bharat Date",
+      "v": "June 6, 2025"
+     },
+     {
+      "k": "Extension Date",
+      "v": "April 30, 2026"
+     }
+    ],
+    "context": [
+     "Indian Railways has been rapidly expanding Vande Bharat Express networks across challenging terrains to boost domestic tourism and passenger comfort.",
+     "The introduction of direct rail connectivity through the Himalayan terrain addresses long-standing transport demands between the Jammu region and the Kashmir Valley."
+    ]
+   },
+   "hi": {
+    "title": "जम्मू तवी और श्रीनगर के बीच तीसरी वंदे भारत एक्सप्रेस सेवा",
+    "bullets": [
+     "भारतीय रेलवे जम्मू तवी और श्रीनगर के बीच ट्रेन संख्या 26407/26408 के तहत तीसरी वंदे भारत एक्सप्रेस सेवा शुरू कर रहा है।",
+     "यह नई ट्रेन सेवा उधमपुर के रास्ते संचालित होगी, जिसमें शहीद कैप्टन तुषार महाजन रेलवे स्टेशन पर निर्धारित ठहराव होगा।",
+     "कश्मीर के लिए पहली वंदे भारत एक्सप्रेस सेवा प्रधानमंत्री नरेंद्र मोदी द्वारा 6 जून 2025 को श्री माता वैष्णो देवी कटरा और श्रीनगर के बीच हरी झंडी दिखाकर शुरू की गई थी।",
+     "मौजूदा वंदे भारत सेवाओं को 30 अप्रैल 2026 को श्री माता वैष्णो देवी कटरा से जम्मू तवी तक बढ़ाया गया था।"
+    ],
+    "angle": "जम्मू और कश्मीर में बुनियादी ढांचे के विकास और क्षेत्रीय कनेक्टिविटी के लिए महत्वपूर्ण, सामान्य अध्ययन प्रश्न पत्र III से संबंधित।",
+    "facts": [
+     {
+      "k": "ट्रेन संख्या",
+      "v": "26407 / 26408"
+     },
+     {
+      "k": "पहली कश्मीर वंदे भारत तिथि",
+      "v": "6 जून 2025"
+     },
+     {
+      "k": "विस्तार तिथि",
+      "v": "30 अप्रैल 2026"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vande_Bharat_Express_around_Mumbai.jpg/500px-Vande_Bharat_Express_around_Mumbai.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Vande_Bharat_Express"
+   }
+  },
+  {
+   "id": "air-ac89571f6298",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Russia Ukraine Conflict",
+    "Prisoner Exchange",
+    "Belarus",
+    "Abu Dhabi",
+    "Diplomacy"
+   ],
+   "image_query": "Belarus",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/russia-and-ukraine-exchange-500-prisoners-of-war-each-in-first-phase-of-major-swap/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "Russia and Ukraine Exchange 500 Prisoners of War Each in Major Swap",
+    "bullets": [
+     "Russia and Ukraine exchanged 500 prisoners of war each in the first phase of a major prisoner swap.",
+     "The exchange took place in Belarus’s Homel region following an agreement reached during US-mediated talks in Abu Dhabi.",
+     "The ongoing conflict has lasted nearly five years, prompting continued diplomatic efforts for a peace settlement."
+    ],
+    "angle": "Important for international relations and geopolitics under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Number of POWs Exchanged",
+      "v": "500 each"
+     },
+     {
+      "k": "Location of Exchange",
+      "v": "Homel region, Belarus"
+     },
+     {
+      "k": "Mediation Venue",
+      "v": "Abu Dhabi"
+     }
+    ],
+    "context": [
+     "The Russia-Ukraine conflict has entered its fifth year, causing widespread humanitarian concerns and major geopolitical realignments.",
+     "US-mediated diplomatic talks have occasionally resulted in humanitarian agreements, including prisoner swaps between the warring nations."
+    ]
+   },
+   "hi": {
+    "title": "रूस और यूक्रेन ने बड़े कैदी अदला-बदली समझौते के तहत 500-500 युद्धबंदियों का आदान-प्रदान किया",
+    "bullets": [
+     "रूस और यूक्रेन ने एक बड़े कैदी अदला-बदली समझौते के पहले चरण में 500-500 युद्धबंदियों का आदान-प्रदान किया।",
+     "यह आदान-प्रदान अबू धाबी में अमेरिकी मध्यस्थता से हुई वार्ता के बाद बेलारूस के गोमेल क्षेत्र में हुआ।",
+     "लगभग पांच साल लंबे संघर्ष के बाद शांति समाधान के लिए कूटनीतिक प्रयास जारी हैं।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्न पत्र II के तहत अंतरराष्ट्रीय संबंध और भू-राजनीति के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बंदियों की संख्या",
+      "v": "प्रत्येक पक्ष से 500"
+     },
+     {
+      "k": "स्थान",
+      "v": "गोमेल क्षेत्र, बेलारूस"
+     },
+     {
+      "k": "मध्यस्थता स्थल",
+      "v": "अबू धाबी"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Summer_2021_in_Minsk_-_11.jpg/500px-Summer_2021_in_Minsk_-_11.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Economy_of_Belarus"
+   }
+  },
+  {
+   "id": "air-b8826e2bdd55",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Jal Shakti Ministry",
+    "Jal Sanchay Jan Bhagidari",
+    "Water Conservation",
+    "Rainwater Harvesting",
+    "Citizen Feedback"
+   ],
+   "image_query": "Rainwater harvesting",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/jal-shakti-ministry-invites-citizens-to-share-feedback-on-rainwater-harvesting-and-water-conservation-structures/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "Ministry of Jal Shakti Opens Citizen Feedback Facility for Water Conservation Portal",
+    "bullets": [
+     "The Ministry of Jal Shakti has opened the Citizen Feedback facility on the Jal Sanchay Jan Bhagidari: Catch the Rain (JSJB:CTR) 2026 Portal.",
+     "The facility allows citizens nationwide to share feedback on rainwater harvesting, artificial groundwater recharge, and water storage structures.",
+     "The initiative aims to strengthen Jan Bhagidari by enhancing transparency, improving data quality, and ensuring accountability in implementation."
+    ],
+    "angle": "Important for government schemes, environmental conservation, and water management under General Studies Paper III.",
+    "facts": [
+     {
+      "k": "Ministry",
+      "v": "Ministry of Jal Shakti"
+     },
+     {
+      "k": "Portal Name",
+      "v": "JSJB:CTR 2026 Portal"
+     },
+     {
+      "k": "Portal Link",
+      "v": "https://jsjb.mowr.gov.in/PublicDashboardJsjb.aspx"
+     }
+    ],
+    "context": [
+     "The Jal Sanchay Jan Bhagidari initiative builds upon country-wide efforts like 'Catch the Rain' campaigns to promote community-led water conservation.",
+     "Water security and groundwater recharge are key priorities for India's sustainable development and agricultural resilience."
+    ]
+   },
+   "hi": {
+    "title": "जल शक्ति मंत्रालय ने जल संरक्षण पोर्टल के लिए नागरिक प्रतिक्रिया सुविधा शुरू की",
+    "bullets": [
+     "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (JSJB:CTR) 2026 पोर्टल पर नागरिक प्रतिक्रिया सुविधा शुरू कर दी है।",
+     "यह सुविधा देश भर के नागरिकों को वर्षा जल संचयन, कृत्रिम भूजल पुनर्भरण और जल भंडारण संरचनाओं पर प्रतिक्रिया साझा करने की अनुमति देती है।",
+     "इस पहल का उद्देश्य पारदर्शिता बढ़ाना और कार्यान्वयन में जवाबदेही सुनिश्चित करना है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्न पत्र III के तहत सरकारी योजनाओं और पर्यावरण संरक्षण के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मंत्रालय",
+      "v": "जल शक्ति मंत्रालय"
+     },
+     {
+      "k": "पोर्टल का नाम",
+      "v": "JSJB:CTR 2026 पोर्टल"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/RWH-image.jpg/500px-RWH-image.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Rainwater_harvesting"
+   }
+  },
+  {
+   "id": "air-a2b124b75720",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Election Commission",
+    "Uttar Pradesh",
+    "Legislative Council",
+    "MLC"
+   ],
+   "image_query": "Uttar Pradesh Legislative Assembly",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/election-commission-announces-elections-to-12-uttar-pradesh-legislative-council-seats/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "Election Commission announces elections for 12 Uttar Pradesh MLC seats",
+    "bullets": [
+     "The Election Commission announced elections to 12 seats of the Uttar Pradesh State Legislative Council, where MLCs will be elected by MLAs.",
+     "Poll notification will be issued on Monday, and voting is scheduled to take place on 7th January.",
+     "Twelve members including Chairperson Kunwar Manvendra Singh and ministers are completing their terms on the 30th of next month."
+    ],
+    "angle": "Important for Indian Polity and governance, specifically regarding state legislature composition and election processes.",
+    "facts": [
+     {
+      "k": "Number of Seats",
+      "v": "12 seats"
+     },
+     {
+      "k": "Voting Date",
+      "v": "7th January"
+     }
+    ],
+    "context": [
+     "The Legislative Council (Vidhan Parishad) is the upper house of the bicameral legislature in certain states of India, including Uttar Pradesh.",
+     "Members of the Legislative Council (MLCs) have a tenure of six years, with one-third of members retiring every two years."
+    ]
+   },
+   "hi": {
+    "title": "निर्वाचन आयोग ने उत्तर प्रदेश की 12 विधान परिषद सीटों के लिए चुनावों की घोषणा की",
+    "bullets": [
+     "निर्वाचन आयोग ने उत्तर प्रदेश राज्य विधान परिषद की 12 सीटों के लिए चुनावों की घोषणा की है, जहां एमएलसी का चुनाव विधायकों द्वारा किया जाएगा।",
+     "चुनाव के लिए अधिसूचना सोमवार को जारी की जाएगी और मतदान 7 जनवरी को होगा।",
+     "सभापति कुंवर मानवेंद्र सिंह सहित बारह सदस्यों का कार्यकाल अगले महीने की 30 तारीख को पूरा हो रहा है।"
+    ],
+    "angle": "यह भारतीय राजव्यवस्था और शासन, विशेष रूप से राज्य विधायिका की संरचना और चुनाव प्रक्रिया के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "सीटों की संख्या",
+      "v": "12 सीटें"
+     },
+     {
+      "k": "मतदान की तारीख",
+      "v": "7 जनवरी"
+     }
+    ],
+    "context": [
+     "विधान परिषद (विधान परिषद) भारत के कुछ राज्यों में द्विसदनीय विधायिका का उच्च सदन है।",
+     "विधान परिषद के सदस्यों (MLCs) का कार्यकाल छह वर्ष का होता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Narendra_Modi_Official.png/500px-Narendra_Modi_Official.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2017_Uttar_Pradesh_Legislative_Assembly_election"
+   }
+  },
+  {
+   "id": "un-fb7a80f0f79d",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Artificial Intelligence",
+    "United Nations",
+    "General Assembly",
+    "technology governance"
+   ],
+   "image_query": "United Nations General Assembly",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+    "published": "2026-12-15"
+   },
+   "en": {
+    "title": "UN General Assembly discusses AI opportunities, safety risks, and global divides",
+    "bullets": [
+     "The UN General Assembly discussed AI's potential and risks, noting high-income countries hold 77% of global data centre capacity.",
+     "Over 35 countries have backed the Call for Control of Frontier AI Models advocating mandatory safety testing.",
+     "Experts at an informal meeting convened by UN General Assembly President Khalilur Rahman addressed language gaps and digital inequalities."
+    ],
+    "angle": "Important for International Relations and Science & Technology syllabus in civil services exams focusing on global governance and emerging technologies.",
+    "facts": [
+     {
+      "k": "High-income Data Centre Share",
+      "v": "77 per cent"
+     },
+     {
+      "k": "Countries backing Frontier AI Call",
+      "v": "More than 35 countries"
+     }
+    ],
+    "context": [
+     "The United Nations General Assembly is the main deliberative, policymaking and representative organ of the UN.",
+     "Global discussions on Artificial Intelligence governance have intensified with the rapid expansion of generative AI and large language models."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र महासभा ने AI के अवसरों, सुरक्षा जोखिमों और वैश्विक विभाजनों पर चर्चा की",
+    "bullets": [
+     "संयुक्त राष्ट्र महासभा ने कृत्रिम बुद्धिमत्ता (AI) की संभावनाओं और जोखिमों पर चर्चा की, जिसमें कहा गया कि उच्च आय वाले देशों के पास वैश्विक डेटा सेंटर क्षमता का 77% हिस्सा है।",
+     "35 से अधिक देशों ने अनिवार्य सुरक्षा परीक्षण की वकालत करने वाले 'कॉल फॉर कंट्रोल ऑफ फ्रंटियर AI मॉडल्स' का समर्थन किया है।",
+     "संयुक्त राष्ट्र महासभा के अध्यक्ष खलीलुर रहमान द्वारा आयोजित बैठक में डिजिटल असमानताओं पर चर्चा की गई।"
+    ],
+    "angle": "यह सिविल सेवा परीक्षा में अंतर्राष्ट्रीय संबंध और विज्ञान एवं प्रौद्योगिकी पाठ्यक्रम के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "उच्च आय वाले देशों का डेटा सेंटर हिस्सा",
+      "v": "77 प्रतिशत"
+     },
+     {
+      "k": "फ्रंटियर AI कॉल का समर्थन करने वाले देश",
+      "v": "35 से अधिक देश"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/United_Nations_General_Assembly_in_2026.jpg/500px-United_Nations_General_Assembly_in_2026.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly"
+   }
+  },
+  {
+   "id": "wiki-dd863cb22d88",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.62,
+   "tags": [
+    "earthquake",
+    "China",
+    "Ningxia",
+    "Gansu"
+   ],
+   "image_query": "Gansu",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+    "published": "2026-12-15",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Earthquake casualty toll in China rises to 62",
+    "bullets": [
+     "The casualty toll for the Mw 5.4 earthquake in Ningxia and Gansu, China, increases to 62 fatalities.",
+     "Over 150 other individuals have sustained injuries in the earthquake-hit region.",
+     "The updated figures were reported via AFP through the Hong Kong Free Press."
+    ],
+    "angle": "This event relates to international geography and disaster management, important for General Studies Paper I and III.",
+    "facts": [
+     {
+      "k": "Magnitude",
+      "v": "Mw 5.4"
+     },
+     {
+      "k": "Fatalities",
+      "v": "62"
+     },
+     {
+      "k": "Affected Regions",
+      "v": "Ningxia and Gansu, China"
+     }
+    ],
+    "context": [
+     "Earthquakes occur frequently in seismic-active regions across China due to tectonic plate interactions.",
+     "Ningxia and Gansu are provinces located in north-central China near active fault zones.",
+     "Rescue operations and humanitarian assistance are standard protocols following significant seismic events in the region."
+    ]
+   },
+   "hi": {
+    "title": "चीन में आए भूकंप से मरने والوں की संख्या बढ़कर 62 हुई",
+    "bullets": [
+     "चीन के निंग्शिया और गांसु में आए 5.4 तीव्रता के भूकंप में मरने वालों की संख्या बढ़कर 62 हो गई है।",
+     "इस भूकंप से प्रभावित क्षेत्र में 150 से अधिक अन्य लोग घायल हुए हैं।",
+     "इनUpdated आंकड़ों की रिपोर्ट एएफपी के माध्यम से हांगकांग फ्री प्रेस द्वारा दी गई।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय भूगोल और आपदा प्रबंधन से संबंधित है, जो सामान्य अध्ययन प्रश्नपत्र I और III के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "तीव्रता",
+      "v": "Mw 5.4"
+     },
+     {
+      "k": "मृतकों की संख्या",
+      "v": "62"
+     },
+     {
+      "k": "प्रभावित क्षेत्र",
+      "v": "निंग्शिया और गांसु, चीन"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%E8%A5%BF%E5%A4%8F%E9%99%B5_-_panoramio.jpg/500px-%E8%A5%BF%E5%A4%8F%E9%99%B5_-_panoramio.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ningxia"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-6a90e6b36529-q1",
+   "item": "air-6a90e6b36529",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country will host the G20 Summit in 2027 according to the Doral Declaration?",
+    "options": [
+     "United Kingdom",
+     "Republic of Korea",
+     "Mexico",
+     "Saudi Arabia"
+    ],
+    "explain": "The United Kingdom is scheduled to host the next G20 Summit in 2027 following the US presidency."
+   },
+   "evidence": "The United Kingdom will host the next G20 Summit in 2027, followed by the Republic of Korea in 2028, Mexico in 2029 and Saudi Arabia in 2030.",
+   "hi": {
+    "q": "डोराल घोषणा के अनुसार 2027 में जी20 शिखर सम्मेलन की मेजबानी कौन सा देश करेगा?",
+    "options": [
+     "यूनाइटेड किंगडम",
+     "गणराज्य कोरिया",
+     "मैक्सिको",
+     "सऊदी अरब"
+    ],
+    "explain": "यूनाइटेड किंगडम अमेरिकी अध्यक्षता के बाद 2027 में अगले जी20 शिखर सम्मेलन की मेजबानी करने वाला है।"
+   }
+  },
+  {
+   "id": "air-a4babb8cb7c8-q1",
+   "item": "air-a4babb8cb7c8",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "When was the first Vande Bharat Express service to Kashmir flagged off?",
+    "options": [
+     "June 6, 2025",
+     "April 30, 2026",
+     "December 16, 2026",
+     "January 1, 2024"
+    ],
+    "explain": "The first Vande Bharat Express service to Kashmir was flagged off by Prime Minister Narendra Modi on June 6, 2025."
+   },
+   "evidence": "The first Vande Bharat Express service to Kashmir was flagged off by Prime Minister Narendra Modi on June 6, 2025, between Shri Mata Vaishno Devi Katra and Srinagar.",
+   "hi": {
+    "q": "कश्मीर के लिए पहली वंदे भारत एक्सप्रेस सेवा को कब हरी झंडी दिखाई गई थी?",
+    "options": [
+     "6 जून 2025",
+     "30 अप्रैल 2026",
+     "16 दिसंबर 2026",
+     "1 जनवरी 2024"
+    ],
+    "explain": "कश्मीर के लिए पहली वंदे भारत एक्सप्रेस सेवा को प्रधानमंत्री नरेंद्र मोदी द्वारा 6 जून 2025 को हरी झंडी दिखाई गई थी।"
+   }
+  },
+  {
+   "id": "air-ac89571f6298-q1",
+   "item": "air-ac89571f6298",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In which region did the Russia-Ukraine prisoner exchange take place?",
+    "options": [
+     "Homel region, Belarus",
+     "Kyiv region, Ukraine",
+     "Moscow region, Russia",
+     "Crimea"
+    ],
+    "explain": "The prisoner exchange took place in Belarus’s Homel region following US-mediated talks."
+   },
+   "evidence": "The exchange took place in Belarus’s Homel region, following an agreement reached during US-mediated talks in Abu Dhabi last month.",
+   "hi": {
+    "q": "रूस-यूक्रेन कैदी आदान-प्रदान किस क्षेत्र में हुआ?",
+    "options": [
+     "गोमेल क्षेत्र, बेलारूस",
+     "कीव क्षेत्र, यूक्रेन",
+     "मास्को क्षेत्र, रूस",
+     "क्रीमिया"
+    ],
+    "explain": "कैदी आदान-प्रदान अमेरिकी मध्यस्थता वाली वार्ता के बाद बेलारूस के गोमेल क्षेत्र में हुआ।"
+   }
+  },
+  {
+   "id": "air-b8826e2bdd55-q1",
+   "item": "air-b8826e2bdd55",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which ministry opened the Citizen Feedback facility on the JSJB:CTR 2026 Portal?",
+    "options": [
+     "Ministry of Jal Shakti",
+     "Ministry of Environment, Forest and Climate Change",
+     "Ministry of Agriculture and Farmers Welfare",
+     "Ministry of Rural Development"
+    ],
+    "explain": "The Ministry of Jal Shakti opened the Citizen Feedback facility on the Jal Sanchay Jan Bhagidari portal."
+   },
+   "evidence": "The Ministry of Jal Shakti has opened the Citizen Feedback facility on the Jal Sanchay Jan Bhagidari: Catch the Rain (JSJB:CTR) 2026 Portal with effect from 1st of this month.",
+   "hi": {
+    "q": "किस मंत्रालय ने JSJB:CTR 2026 पोर्टल पर नागरिक प्रतिक्रिया सुविधा शुरू की है?",
+    "options": [
+     "जल शक्ति मंत्रालय",
+     "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय",
+     "कृषि और किसान कल्याण मंत्रालय",
+     "ग्रामीण विकास मंत्रालय"
+    ],
+    "explain": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी पोर्टल पर नागरिक प्रतिक्रिया सुविधा शुरू की है।"
+   }
+  },
+  {
+   "id": "air-a2b124b75720-q1",
+   "item": "air-a2b124b75720",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many seats of the Uttar Pradesh State Legislative Council did the Election Commission announce elections for?",
+    "options": [
+     "10 seats",
+     "12 seats",
+     "15 seats",
+     "18 seats"
+    ],
+    "explain": "The Election Commission announced elections to 12 seats of the Uttar Pradesh State Legislative Council."
+   },
+   "evidence": "The Election Commission today announced elections to 12 seats of the Uttar Pradesh State Legislative Council.",
+   "hi": {
+    "q": "निर्वाचन आयोग ने उत्तर प्रदेश राज्य विधान परिषद की कितनी सीटों के लिए चुनाव की घोषणा की?",
+    "options": [
+     "10 सीटें",
+     "12 सीटें",
+     "15 सीटें",
+     "18 सीटें"
+    ],
+    "explain": "निर्वाचन आयोग ने उत्तर प्रदेश राज्य विधान परिषद की 12 सीटों के लिए चुनाव की घोषणा की।"
+   }
+  },
+  {
+   "id": "un-fb7a80f0f79d-q1",
+   "item": "un-fb7a80f0f79d",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "How many countries have backed the Call for Control of Frontier AI Models advocating mandatory safety testing before deployment?",
+    "options": [
+     "More than 10 countries",
+     "More than 25 countries",
+     "More than 35 countries",
+     "More than 50 countries"
+    ],
+    "explain": "The document notes that more than 35 countries have backed the Call for Control of Frontier AI Models."
+   },
+   "evidence": "Meanwhile, more than 35 countries have backed the Call for Control of Frontier AI Models , advocating mandatory safety testing before deployment, independent evaluations, common standards and shared incident reporting",
+   "hi": {
+    "q": "कितने देशों ने परिनियोजन से पहले अनिवार्य सुरक्षा परीक्षण की वकालत करने वाले 'कॉल फॉर कंट्रोल ऑफ फ्रंटियर AI मॉडल्स' का समर्थन किया है?",
+    "options": [
+     "10 से अधिक देश",
+     "25 से अधिक देश",
+     "35 से अधिक देश",
+     "50 से अधिक देश"
+    ],
+    "explain": "दस्तावेज़ के अनुसार 35 से अधिक देशों ने फ्रंटियर एआई मॉडल के नियंत्रण के लिए आह्वान का समर्थन किया है।"
+   }
+  },
+  {
+   "id": "wiki-dd863cb22d88-q1",
+   "item": "wiki-dd863cb22d88",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "What was the magnitude of the earthquake that struck Ningxia and Gansu in China, resulting in 62 deaths?",
+    "options": [
+     "Mw 4.8",
+     "Mw 5.2",
+     "Mw 5.4",
+     "Mw 6.0"
+    ],
+    "explain": "The document states that the earthquake in Ningxia and Gansu had a magnitude of Mw 5.4."
+   },
+   "evidence": "The casualty toll for the M w 5.4 earthquake in Ningxia and Gansu , China , increases to 62 people killed and over 150 others injured.",
+   "hi": {
+    "q": "चीन के निंग्शिया और गांसु में आए भूकंप की तीव्रता क्या थी, जिसके कारण 62 लोगों की मौत हुई?",
+    "options": [
+     "Mw 4.8",
+     "Mw 5.2",
+     "Mw 5.4",
+     "Mw 6.0"
+    ],
+    "explain": "दस्तावेज़ में कहा गया है कि निंग्शिया और गांसु में आए भूकंप की तीव्रता Mw 5.4 थी।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-16T08:32:30+00:00"
+}
