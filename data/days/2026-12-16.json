@@ -528,6 +528,332 @@
     "page": "https://en.wikipedia.org/wiki/Ningxia"
    },
    "checks": []
+  },
+  {
+   "id": "air-4d8ae1ec6379",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Gaganyaan",
+    "ISRO",
+    "DRDO",
+    "Indian Air Force",
+    "Airdrop Test"
+   ],
+   "image_query": "Ilyushin Il-76",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-air-force-successfully-tests-gaganyaan-crew-module-recovery-parachute-system-in-high-precision-airdrop/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "IAF Tests Gaganyaan Crew Module Recovery Parachute System in Airdrop",
+    "bullets": [
+     "The Indian Air Force carried out a high-precision airdrop test using an IL-76 aircraft.",
+     "The operation tested the Gaganyaan Crew Module Recovery Parachute System.",
+     "The test was conducted in coordination with scientists from ISRO and DRDO.",
+     "The successful test marks a key milestone in India's human spaceflight programme."
+    ],
+    "angle": "Relevant for UPSC GS Paper 3 under Space Technology and Indigenous Technology Development.",
+    "facts": [
+     {
+      "k": "Aircraft Used",
+      "v": "IL-76 aircraft"
+     },
+     {
+      "k": "Coordinating Bodies",
+      "v": "ISRO and DRDO"
+     }
+    ],
+    "context": [
+     "India launched the Gaganyaan mission to demonstrate human spaceflight capability to Low Earth Orbit.",
+     "Testing crew module recovery parachutes is essential for safe landing and recovery of astronauts upon return."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय वायु सेना ने गगनयान क्रू मॉड्यूल रिकवरी पैराशूट सिस्टम का सफल परीक्षण किया",
+    "bullets": [
+     "भारतीय वायु सेना के IL-76 विमान ने उच्च सटीकता वाला एयरड्रॉप परीक्षण सफलतापूर्वक आयोजित किया।",
+     "यह परीक्षण गगनयान क्रू मॉड्यूल रिकवरी पैराशूट सिस्टम के लिए किया गया था।",
+     "यह ऑपरेशन इसरो और डीआरडीओ के वैज्ञानिकों के समन्वय से आयोजित किया गया।",
+     "यह सफलता भारत के मानव अंतरिक्ष उड़ान कार्यक्रम, गगनयान के लिए एक महत्वपूर्ण मील का पत्थर है।"
+    ],
+    "angle": "यह यूपीएससी जीएस पेपर 3 के अंतरिक्ष प्रौद्योगिकी और स्वदेशी तकनीक विकास खंड के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "उपयोग किया गया विमान",
+      "v": "IL-76 विमान"
+     },
+     {
+      "k": "समन्वयक संस्थाएं",
+      "v": "इसरो और डीआरडीओ"
+     }
+    ],
+    "context": [
+     "भारत ने पृथ्वी की निचली कक्षा में मानव अंतरिक्ष उड़ान क्षमता का प्रदर्शन करने के लिए गगनयान मिशन की शुरुआत की।",
+     "अंतरिक्ष यात्रियों की सुरक्षित वापसी सुनिश्चित करने के लिए पैराशूट रिकवरी सिस्टम का परीक्षण बेहद महत्वपूर्ण है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Il-76MD-90A_RF-78653.jpg/500px-Il-76MD-90A_RF-78653.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ilyushin_Il-76"
+   }
+  },
+  {
+   "id": "air-4a0fb82d14a9",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "UN Award",
+    "Fiji",
+    "Parametric Insurance",
+    "India-UN Partnership Fund",
+    "Climate Risk"
+   ],
+   "image_query": "Fiji",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-wins-2026-un-small-island-developing-states-partnerships-award-for-climate-and-disaster-insurance-project/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "India Wins 2026 UN SIDS Partnerships Award for Disaster Insurance Project in Fiji",
+    "bullets": [
+     "India received the 2026 UN Small Island Developing States (SIDS) Partnerships Award for a disaster insurance project in Fiji.",
+     "The award was presented by UNGA President Kalilur Rahman to India's UN Representative P. Harish in New York.",
+     "The project 'Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji' won in the Social Category.",
+     "India pledged $1.5 million for the Fiji project and $150 million overall to the India-UN Development Partnership Fund."
+    ],
+    "angle": "Important for Civil Services Exam GS Paper 2 (International Relations and UN Development Initiatives) and GS Paper 3 (Disaster Management).",
+    "facts": [
+     {
+      "k": "Awarded Project",
+      "v": "Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji"
+     },
+     {
+      "k": "Fiji Project Funding",
+      "v": "1.5 million dollars"
+     },
+     {
+      "k": "India-UN Fund Commitment",
+      "v": "150 million dollars"
+     }
+    ],
+    "context": [
+     "Small Island Developing States (SIDS) face high vulnerability to climate risks and extreme natural disasters.",
+     "The India-UN Development Partnership Fund supports Southern-owned sustainable development projects across developing nations."
+    ]
+   },
+   "hi": {
+    "title": "फिजी में आपदा बीमा परियोजना के लिए भारत ने जीता 2026 संयुक्त राष्ट्र SIDS पार्टनरशिप अवार्ड",
+    "bullets": [
+     "भारत को फिजी में जलवायु और आपदा बीमा परियोजना के लिए संयुक्त राष्ट्र SIDS पार्टनरशिप पुरस्कार 2026 से सम्मानित किया गया।",
+     "यह पुरस्कार यूएनजीए अध्यक्ष खलीलुर रहमान ने न्यूयॉर्क में भारत के स्थायी प्रतिनिधि पी. हरीश को प्रदान किया।",
+     "फिजी में 'स्केलिंग क्लाइमेट एंड डिजास्टर रिस्क फाइनेंसिंग फ्रेमवर्क एंड पैरामीट्रिक इंश्योरेंस' परियोजना ने सोशल कैटेगरी में शीर्ष स्थान प्राप्त किया।",
+     "भारत ने फिजी परियोजना के लिए 1.5 मिलियन डॉलर और इंडिया-यूएन फंड के लिए कुल 150 मिलियन डॉलर का संकल्प लिया है।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय संबंध, यूएन पहल और आपदा प्रबंधन खंडों के लिए अत्यधिक महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "पुरस्कृत परियोजना",
+      "v": "Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji"
+     },
+     {
+      "k": "फिजी परियोजना वित्तपोषण",
+      "v": "1.5 मिलियन डॉलर"
+     },
+     {
+      "k": "इंडिया-यूएन फंड योगदान",
+      "v": "150 मिलियन डॉलर"
+     }
+    ],
+    "context": [
+     "छोटे द्वीपीय विकासशील देश (SIDS) जलवायु जोखिमों और प्राकृतिक आपदाओं के प्रति अत्यधिक संवेदनशील हैं।",
+     "इंडिया-यूएन डेवलपमेंट पार्टनरशिप फंड विकासशील देशों में सतत विकास परियोजनाओं का समर्थन करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fijian_Dance_%289623237739%29.jpg/500px-Fijian_Dance_%289623237739%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Fijians"
+   }
+  },
+  {
+   "id": "air-91bc30698f5d",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Supreme Court",
+    "Special Educators",
+    "Rehabilitation Council of Indi",
+    "TET",
+    "Judiciary"
+   ],
+   "image_query": "Supreme Court of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/supreme-court-rules-rci-recognised-special-educators-need-not-clear-general-tet-for-appointment/",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "RCI-Recognised Special Educators Need Not Clear General TET: Supreme Court",
+    "bullets": [
+     "The Supreme Court ruled that special educators recognised by RCI do not need to clear the general Teacher Eligibility Test (TET).",
+     "A bench of Justices Dipankar Datta and Sheel Nagu held that RCI-prescribed professional qualifications are sufficient.",
+     "The directions apply uniformly across all States and Union Territories.",
+     "The judgment resolves a case concerning recruitment and service conditions of special educators pending since 2016."
+    ],
+    "angle": "Relevant for UPSC GS Paper 2 under Judiciary, Governance, and Social Justice (Education for Vulnerable Sections).",
+    "facts": [
+     {
+      "k": "Recognising Authority",
+      "v": "Rehabilitation Council of India (RCI)"
+     },
+     {
+      "k": "Judicial Bench",
+      "v": "Justices Dipankar Datta and Sheel Nagu"
+     }
+    ],
+    "context": [
+     "Special educators teach children with disabilities and require specialized pedagogical training.",
+     "In 2016, litigation began regarding the recruitment, permanent posts, and service conditions of special educators across India."
+    ]
+   },
+   "hi": {
+    "title": "RCI से मान्यता प्राप्त विशेष शिक्षकों को सामान्य TET पास करने की आवश्यकता नहीं: सुप्रीम कोर्ट",
+    "bullets": [
+     "सुप्रीम कोर्ट ने फैसला सुनाया कि RCI से मान्यता प्राप्त विशेष शिक्षकों को सामान्य शिक्षक पात्रता परीक्षा (TET) पास करने की आवश्यकता नहीं है।",
+     "जस्टिस दीपांकर दत्ता और जस्टिस शील नागू की पीठ ने कहा कि RCI द्वारा निर्धारित पेशेवर योग्यताएं पर्याप्त हैं।",
+     "यह निर्देश सभी राज्यों और केंद्र शासित प्रदेशों पर समान रूप से लागू होगा।",
+     "यह निर्णय 2016 से लंबित विशेष शिक्षकों की भर्ती और सेवा शर्तों से संबंधित मामले का निपटारा करता है।"
+    ],
+    "angle": "यह यूपीएससी जीएस पेपर 2 के न्यायपालिका, शासन और सामाजिक न्याय (दिव्यांगों के लिए शिक्षा) से संबंधित है।",
+    "facts": [
+     {
+      "k": "मान्यता देने वाली संस्था",
+      "v": "भारतीय पुनर्वास परिषद (RCI)"
+     },
+     {
+      "k": "न्यायिक पीठ",
+      "v": "जस्टिस दीपांकर दत्ता और जस्टिस शील नागू"
+     }
+    ],
+    "context": [
+     "विशेष शिक्षक दिव्यांग बच्चों को पढ़ाते हैं और उनके लिए विशेष शिक्षण प्रशिक्षण की आवश्यकता होती है।",
+     "वर्ष 2016 में विशेष शिक्षकों के स्थायी पदों और भर्ती से जुड़ा मामला अदालत के समक्ष आया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/500px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+   }
+  },
+  {
+   "id": "rbi-585c4429f254",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "RBI",
+    "Government Securities",
+    "Switch Operation",
+    "Debt Management"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "Govt Undertakes Conversion and Switch of Dated Securities with RBI",
+    "bullets": [
+     "The Government of India executed conversion and switch operations of dated securities with the Reserve Bank of India on December 16, 2026.",
+     "The primary objective of these switch operations is to smoothen the government's debt liability profile and support market development.",
+     "The transaction involved buying back government securities maturing in FY 2027-28 from the RBI.",
+     "The government issued securities of equivalent market value using Financial Benchmarks India Pvt Ltd (FBIL) prices from December 15, 2026."
+    ],
+    "angle": "Important for GS Paper III (Indian Economy, Debt Management, and RBI Monetary/Fiscal Operations).",
+    "facts": [
+     {
+      "k": "Objective of operations",
+      "v": "Smoothening liability profile and market development"
+     },
+     {
+      "k": "Maturity of securities bought back",
+      "v": "FY 2027-28"
+     },
+     {
+      "k": "Pricing benchmark source",
+      "v": "FBIL prices as on December 15, 2026"
+     }
+    ],
+    "context": [
+     "The Government of India actively manages public debt to reduce near-term repayment pressure.",
+     "Switch/conversion operations allow the government to exchange shorter-maturity bonds with longer-term securities.",
+     "Financial Benchmarks India Pvt Ltd (FBIL) administers benchmarks for money, foreign exchange, and debt markets in India."
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने RBI के साथ दिनांकित प्रतिभूतियों का रूपांतरण और स्विच कार्य संपन्न किया",
+    "bullets": [
+     "भारत सरकार ने 16 दिसंबर 2026 को भारतीय रिजर्व बैंक (RBI) के साथ दिनांकित प्रतिभूतियों के रूपांतरण और स्विच कार्य का संचालन किया।",
+     "इन स्विच परिचालनों का प्राथमिक उद्देश्य सरकार के देनदारी प्रोफाइल (liability profile) को सुचारू बनाना और बाजार का विकास करना है।",
+     "इस लेन-देन के तहत RBI से वित्तीय वर्ष 2027-28 में परिपक्व (mature) होने वाली प्रतिभूतियों को वापस खरीदा गया।",
+     "15 दिसंबर 2026 के फाइनेंशियल बेंचमार्क्स इंडिया प्राइवेट लिमिटेड (FBIL) के मूल्यों का उपयोग करके समान बाजार मूल्य की प्रतिभूति जारी की गई।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III (भारतीय अर्थव्यवस्था, ऋण प्रबंधन और आरबीआई परिचालन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परिचालन का उद्देश्य",
+      "v": "देनदारी प्रोफाइल को सुचारू बनाना और बाजार विकास"
+     },
+     {
+      "k": "बायबैक प्रतिभूतियों की परिपक्वता",
+      "v": "वित्त वर्ष 2027-28"
+     },
+     {
+      "k": "मूल्यांकन बेंचमार्क",
+      "v": "15 दिसंबर 2026 के FBIL मूल्य"
+     }
+    ],
+    "context": [
+     "भारत सरकार निकट अवधि के पुनर्भुगतान दबाव को कम करने के लिए सार्वजनिक ऋण का सक्रिय प्रबंधन करती है।",
+     "स्विच/रूपांतरण संचालन सरकार को कम परिपक्वता वाले बांडों को लंबी अवधि की प्रतिभूतियों के साथ बदलने की अनुमति देता है।",
+     "फाइनेंशियल बेंचमार्क्स इंडिया प्राइवेट लिमिटेड (FBIL) भारत में मुद्रा, विदेशी मुद्रा और ऋण बाजारों के लिए बेंचमार्क प्रदान करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/500px-Government-Vedder-Highsmith-detail-1.jpeg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Money_supply"
+   }
   }
  ],
  "questions": [
@@ -719,7 +1045,115 @@
     ],
     "explain": "दस्तावेज़ में कहा गया है कि निंग्शिया और गांसु में आए भूकंप की तीव्रता Mw 5.4 थी।"
    }
+  },
+  {
+   "id": "air-4d8ae1ec6379-q1",
+   "item": "air-4d8ae1ec6379",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which aircraft was used by the Indian Air Force to conduct the high-precision airdrop test of the Gaganyaan Crew Module Recovery Parachute System?",
+    "options": [
+     "IL-76 aircraft",
+     "C-130J Super Hercules",
+     "C-17 Globemaster III",
+     "An-32 aircraft"
+    ],
+    "explain": "The Indian Air Force's IL-76 aircraft carried out the high-precision airdrop of the Gaganyaan Crew Module Recovery Parachute System."
+   },
+   "evidence": "The Indian Air Force’s IL-76 aircraft successfully carried out a high-precision airdrop of the Gaganyaan Crew Module Recovery Parachute System, as part of indigenous development and testing.",
+   "hi": {
+    "q": "गगनयान क्रू मॉड्यूल रिकवरी पैराशूट सिस्टम के उच्च-सटीकता एयरड्रॉप परीक्षण के लिए भारतीय वायु सेना के किस विमान का उपयोग किया गया था?",
+    "options": [
+     "IL-76 विमान",
+     "C-130J सुपर हरक्यूलिस",
+     "C-17 ग्लोबमास्टर III",
+     "An-32 विमान"
+    ],
+    "explain": "भारतीय वायु सेना के IL-76 विमान ने गगनयान क्रू मॉड्यूल रिकवरी पैराशूट सिस्टम का उच्च-सटीकता एयरड्रॉप परीक्षण पूरा किया।"
+   }
+  },
+  {
+   "id": "air-4a0fb82d14a9-q1",
+   "item": "air-4a0fb82d14a9",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "For which project in Fiji was India awarded the 2026 UN Small Island Developing States (SIDS) Partnerships Award?",
+    "options": [
+     "Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji",
+     "Fiji Disaster Mitigation and Resilient Infrastructure Initiative",
+     "Pacific Island Renewable Energy and Sustainable Development Project",
+     "Fiji Community Disaster Risk Preparedness and Relief Fund"
+    ],
+    "explain": "The project titled 'Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji' won the award under the Social Category."
+   },
+   "evidence": "The project, titled ‘Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji’, was adjudged the best entry in the Social Category.",
+   "hi": {
+    "q": "फिजी में किस परियोजना के लिए भारत को 2026 का यूएन स्मॉल आईलैंड डेवलपिंग स्टेट्स (SIDS) पार्टनरशिप अवार्ड दिया गया?",
+    "options": [
+     "Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji",
+     "Fiji Disaster Mitigation and Resilient Infrastructure Initiative",
+     "Pacific Island Renewable Energy and Sustainable Development Project",
+     "Fiji Community Disaster Risk Preparedness and Relief Fund"
+    ],
+    "explain": "'स्केलिंग क्लाइमेट एंड डिजास्टर रिस्क फाइनेंसिंग फ्रेमवर्क एंड पैरामीट्रिक इंश्योरेंस इन फिजी' शीर्षक वाली परियोजना को सोशल कैटेगरी में यह पुरस्कार मिला।"
+   }
+  },
+  {
+   "id": "air-91bc30698f5d-q1",
+   "item": "air-91bc30698f5d",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to the Supreme Court ruling in December 2026, special educators recognised by which institution are not required to clear the general Teacher Eligibility Test (TET)?",
+    "options": [
+     "Rehabilitation Council of India (RCI)",
+     "National Council for Teacher Education (NCTE)",
+     "University Grants Commission (UGC)",
+     "Central Board of Secondary Education (CBSE)"
+    ],
+    "explain": "The Supreme Court ruled that professional qualifications prescribed by the Rehabilitation Council of India (RCI) are sufficient for special educators."
+   },
+   "evidence": "The Supreme Court today ruled that special educators teaching children with disabilities do not need to clear the general Teacher Eligibility Test (TET) as an additional condition for appointment if they are recognised by the Rehabilitation Council of India (RCI).",
+   "hi": {
+    "q": "दिसंबर 2026 में सुप्रीम कोर्ट के फैसले के अनुसार, किस संस्थान द्वारा मान्यता प्राप्त विशेष शिक्षकों को सामान्य शिक्षक पात्रता परीक्षा (TET) उत्तीर्ण करने की आवश्यकता नहीं है?",
+    "options": [
+     "भारतीय पुनर्वास परिषद (RCI)",
+     "राष्ट्रीय शिक्षक शिक्षा परिषद (NCTE)",
+     "विश्वविद्यालय अनुदान आयोग (UGC)",
+     "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE)"
+    ],
+    "explain": "सुप्रीम कोर्ट ने निर्णय दिया कि भारतीय पुनर्वास परिषद (RCI) द्वारा निर्धारित पेशेवर योग्यताएं ही विशेष शिक्षकों की नियुक्ति के लिए पर्याप्त हैं।"
+   }
+  },
+  {
+   "id": "rbi-585c4429f254-q1",
+   "item": "rbi-585c4429f254",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, what was the primary objective of the Government of India undertaking conversion/switch operations of dated securities with the Reserve Bank of India?",
+    "options": [
+     "To smoothen its liability profile and promote market development",
+     "To increase short-term fiscal deficit",
+     "To completely eliminate government market borrowings",
+     "To convert government debt into foreign currency liabilities"
+    ],
+    "explain": "According to the RBI release, the Government of India undertakes conversion/switch operations to smoothen its liability profile and foster market development."
+   },
+   "evidence": "Government of India undertakes conversion/switch operations with market participants as well as with the Reserve Bank with the objective of smoothening its liability profile as well as for market development.",
+   "hi": {
+    "q": "दिसंबर 2026 में, भारतीय रिजर्व बैंक के साथ दिनांकित प्रतिभूतियों के रूपांतरण/स्विच संचालन का मुख्य उद्देश्य क्या था?",
+    "options": [
+     "अपनी देनदारी प्रोफाइल को सुचारू बनाना और बाजार विकास को बढ़ावा देना",
+     "अल्पकालिक राजकोषीय घाटे को बढ़ाना",
+     "सरकारी बाजार उधार को पूरी तरह से समाप्त करना",
+     "सरकारी ऋण को विदेशी मुद्रा देनदारियों में बदलना"
+    ],
+    "explain": "आरबीआई की विज्ञप्ति के अनुसार, भारत सरकार अपनी देनदारी प्रोफाइल को सुचारू बनाने और बाजार विकास को बढ़ावा देने के उद्देश्य से रूपांतरण/स्विच कार्य करती है।"
+   }
   }
  ],
- "generated_at": "2026-12-16T08:32:30+00:00"
+ "generated_at": "2026-12-16T17:51:13+00:00"
 }
