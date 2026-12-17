@@ -1,0 +1,988 @@
+{
+ "schema": 1,
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "wiki-ae164650b37d",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 1.0,
+   "tags": [
+    "India",
+    "European Union",
+    "free trade agreement",
+    "Brussels"
+   ],
+   "image_query": "European Commission headquarters",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+    "published": "2026-12-16",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "India and EU Sign Free Trade Agreement",
+    "bullets": [
+     "India and the European Union have signed a free trade agreement in Brussels, Belgium.",
+     "The signing of the agreement follows nearly two decades of negotiations between the two sides."
+    ],
+    "angle": "This agreement is important for UPSC civil services exams under International Relations, covering India's foreign economic policy and trade agreements with regional blocs.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Brussels, Belgium"
+     },
+     {
+      "k": "Duration",
+      "v": "Nearly two decades"
+     }
+    ],
+    "context": [
+     "India and the European Union engaged in bilateral trade and economic dialogue over a prolonged period.",
+     "Negotiations for the comprehensive trade pact spanned nearly twenty years before reaching this conclusion."
+    ]
+   },
+   "hi": {
+    "title": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+    "bullets": [
+     "भारत और यूरोपीय संघ ने बेल्जियम के ब्रुसेल्स में एक मुक्त व्यापार समझौते पर हस्ताक्षर किए हैं।",
+     "यह समझौता दोनों पक्षों के बीच लगभग दो दशकों की बातचीत के बाद हुआ है।"
+    ],
+    "angle": "यह समझौता यूपीएससी सिविल सेवा परीक्षा के अंतर्राष्ट्रीय संबंध खंड के अंतर्गत भारत की विदेशी आर्थिक नीति और व्यापार समझौतों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "ब्रुसेल्स, बेल्जियम"
+     },
+     {
+      "k": "अवधि",
+      "v": "लगभग दो दशक"
+     }
+    ],
+    "context": [
+     "भारत और यूरोपीय संघ ने लंबी अवधि तक द्विपक्षीय व्यापार और आर्थिक संवाद किया।",
+     "व्यापक व्यापार समझौते के लिए चली बातचीत इस निष्कर्ष पर पहुँचने से पहले लगभग बीस वर्षों तक चली।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ant%C3%B3nio_Costa%2C_Narendra_Modi%2C_and_Ursula_von_der_Leyen_in_India_-_2026.jpg/500px-Ant%C3%B3nio_Costa%2C_Narendra_Modi%2C_and_Ursula_von_der_Leyen_in_India_-_2026.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-50b44f87fff1",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Chinakuri coal mine",
+    "Asansol",
+    "West Bengal",
+    "mine accident"
+   ],
+   "image_query": "Asansol",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+    "published": "2026-12-17",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Chinakuri Coal Mine Accident Death Toll Rises to 33 in West Bengal",
+    "bullets": [
+     "Rescuers have located fifteen more bodies inside the Chinakuri coal mine situated in Asansol, West Bengal.",
+     "This latest discovery brings the total death toll from the Sunday mine explosion to 33.",
+     "Search and rescue operations have been underway following the initial explosion at the coal mine."
+    ],
+    "angle": "This disaster is important for current affairs regarding industrial safety and mining accidents in India, relevant for General Studies paper on disaster management and safety regulations.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Asansol, West Bengal"
+     },
+     {
+      "k": "Death Toll",
+      "v": "33"
+     },
+     {
+      "k": "Incident",
+      "v": "Explosion on Sunday"
+     }
+    ],
+    "context": [
+     "The Chinakuri coal mine is located in the Asansol region of West Bengal, known for its coal mining activities.",
+     "An explosion occurred at the mine on a Sunday, prompting rescue operations.",
+     "Rescue teams have been working to locate trapped miners, recovering bodies as operations progress."
+    ]
+   },
+   "hi": {
+    "title": "पश्चिम बंगाल के चिनकुरी कोयला खदान हादसे में मृतकों की संख्या बढ़कर 33 हुई",
+    "bullets": [
+     "बचाव कर्मियों ने पश्चिम बंगाल के आसनसोल स्थित चिनकुरी कोयला खदान के अंदर पंद्रह और शवों का पता लगाया है।",
+     "इस ताज़ा खोज से रविवार को हुए खदान विस्फोट से मरने वालों की कुल संख्या बढ़कर 33 हो गई है।",
+     "कोयला खदान में शुरुआती विस्फोट के बाद से खोज और बचाव अभियान जारी है।"
+    ],
+    "angle": "यह दुर्घटना भारत में औद्योगिक सुरक्षा और आपदा प्रबंधन से संबंधित करेंट अफेयर्स के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "आसनसोल, पश्चिम बंगाल"
+     },
+     {
+      "k": "मृतकों की संख्या",
+      "v": "33"
+     },
+     {
+      "k": "घटना",
+      "v": "रविवार को विस्फोट"
+     }
+    ],
+    "context": [
+     "चिनकुरी कोयला खदान पश्चिम बंगाल के आसनसोल क्षेत्र में स्थित है, जो अपने कोयला खनन कार्यों के लिए जाना जाता है।",
+     "खदान में रविवार को एक विस्फोट हुआ था, जिसके बाद बचाव अभियान शुरू किया गया।",
+     "बचाव दल फंसे हुए खनिकों का पता लगाने के लिए काम कर रहे हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/IMG_asnrlyjn.jpg/500px-IMG_asnrlyjn.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Asansol"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-fc98f9b7d299",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "United Nations",
+    "peacekeepers",
+    "Nepal",
+    "Israel"
+   ],
+   "image_query": "Mount Hermon",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+    "published": "2026-12-16",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Four Nepalese UN Peacekeepers Killed in Shelling Near Mount Hermon",
+    "bullets": [
+     "Four Nepalese United Nations peacekeepers lost their lives in an Israeli artillery shell strike.",
+     "An additional 15 UN peacekeepers from Nepal were wounded in the incident.",
+     "The attack targeted a UN post located near Mount Hermon."
+    ],
+    "angle": "This event is important for international relations and global security issues relevant to GS Paper II.",
+    "facts": [
+     {
+      "k": "Casualties",
+      "v": "4 killed, 15 wounded"
+     },
+     {
+      "k": "Nationality",
+      "v": "Nepalese"
+     },
+     {
+      "k": "Location",
+      "v": "Near Mount Hermon"
+     }
+    ],
+    "context": [
+     "The United Nations deploys peacekeeping missions internationally to help countries navigate conflict and maintain security.",
+     "Mount Hermon is situated along the border region between Syria and Lebanon, an area frequently prone to military tensions and armed conflict."
+    ]
+   },
+   "hi": {
+    "title": "माउंट हर्मन के पास इजरायली गोलीबारी में चार नेपाली संयुक्त राष्ट्र शांति सैनिक मारे गए",
+    "bullets": [
+     "इजरायली तोपखाने के गोले की चपेट में आने से चार नेपाली संयुक्त राष्ट्र शांति सैनिकों की मौत हो गई।",
+     "इस घटना में नेपाल के 15 अन्य संयुक्त राष्ट्र शांति सैनिक घायल भी हुए।",
+     "यह हमला माउंट हर्मन के पास स्थित एक संयुक्त राष्ट्र चौकी पर हुआ।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय संबंध और वैश्विक सुरक्षा के दृष्टिकोण से जीएस पेपर II के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "हताहत",
+      "v": "4 की मौत, 15 घायल"
+     },
+     {
+      "k": "राष्ट्रीयता",
+      "v": "नेपाली"
+     },
+     {
+      "k": "स्थान",
+      "v": "माउंट हर्मन के पास"
+     }
+    ],
+    "context": [
+     "संयुक्त राष्ट्र देशों को संघर्ष से निपटने और सुरक्षा बनाए रखने में मदद करने के लिए अंतरराष्ट्रीय स्तर पर शांति मिशन तैनात करता है।",
+     "माउंट हर्मन सीरिया और लेबनान के सीमावर्ती क्षेत्र के पास स्थित है, जो अक्सर सैन्य तनाव और सशस्त्र संघर्ष से प्रभावित रहता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hermonsnow.jpg/500px-Hermonsnow.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Mount_Hermon"
+   }
+  },
+  {
+   "id": "wiki-bda6f4ee07d8",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Philippines",
+    "Sara Duterte",
+    "Vice President",
+    "Constitutional Law"
+   ],
+   "image_query": "Congress of the Philippines",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+    "published": "2026-12-17",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Philippines Vice President Sara Duterte Removed from Office After Conviction",
+    "bullets": [
+     "Vice President of the Philippines Sara Duterte has been convicted for betrayal of public trust and culpable violation of the Constitution.",
+     "Following her conviction, she was removed from her position as Vice President.",
+     "She has also been perpetually disqualified from holding any public office in the Philippines."
+    ],
+    "angle": "Relevant for International Relations and Comparative Politics (GS Paper II) regarding political and constitutional developments in Southeast Asia.",
+    "facts": [
+     {
+      "k": "Official convicted",
+      "v": "Sara Duterte"
+     },
+     {
+      "k": "Grounds for conviction",
+      "v": "Betrayal of public trust and constitutional violation"
+     },
+     {
+      "k": "Penalties imposed",
+      "v": "Removal from office and perpetual disqualification from public office"
+     }
+    ],
+    "context": [
+     "Sara Duterte served as the Vice President of the Philippines following elections in the country.",
+     "Political conflicts led to formal legal and constitutional proceedings against her position.",
+     "Under the Philippine legal system, conviction for constitutional violations can lead to removal and disqualification from public office."
+    ]
+   },
+   "hi": {
+    "title": "फिलिपिंस की उपराष्ट्रपति सारा दुतेर्ते को पद से हटाया गया",
+    "bullets": [
+     "फिलिपिंस की उपराष्ट्रपति सारा दुतेर्ते को सार्वजनिक विश्वास के उल्लंघन और संविधान के उल्लंघन का दोषी ठहराया गया है।",
+     "दोषसिद्धि के बाद, उन्हें उनके उपराष्ट्रपति पद से हटा दिया गया है।",
+     "उन्हें भविष्य में किसी भी सार्वजनिक पद को धारण करने से स्थायी रूप से अयोग्य घोषित कर दिया गया है।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और तुलनात्मक राजनीति (GS पेपर II) के तहत दक्षिण-पूर्व एशिया के राजनीतिक घटनाक्रमों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "दोषी अधिकारी",
+      "v": "सारा दुतेर्ते"
+     },
+     {
+      "k": "दोषसिद्धि का आधार",
+      "v": "सार्वजनिक विश्वास का उल्लंघन और संवैधानिक उल्लंघन"
+     },
+     {
+      "k": "दी गई सजा",
+      "v": "पद से हटाया जाना और सार्वजनिक पद से स्थायी अयोग्यता"
+     }
+    ],
+    "context": [
+     "सारा दुतेर्ते फिलिपिंस में उपराष्ट्रपति के पद पर कार्यरत थीं।",
+     "राजनीतिक विवादों और आरोपों के कारण उनके खिलाफ संवैधानिक कार्रवाई शुरू की गई।",
+     "संवैधानिक उल्लंघन और विश्वासघात का दोषी पाए जाने पर अधिकारियों को पद से हटाने और अयोग्य घोषित करने का प्रावधान है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Original_copies_of_the_1987_Philippine_Constitution.jpg/500px-Original_copies_of_the_1987_Philippine_Constitution.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Constitution_of_the_Philippines"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-aa322cce08a4",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Artificial Intelligence",
+    "UN Human Rights",
+    "Agentic AI",
+    "AI Governance"
+   ],
+   "image_query": "Palais des Nations",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+    "published": "2026-12-16"
+   },
+   "en": {
+    "title": "UN Human Rights Chief Calls for Enforceable Global Rules on Agentic AI",
+    "bullets": [
+     "UN Human Rights Chief Volker Türk warned of 'catastrophic risks' from agentic AI systems pursuing independent goals.",
+     "Türk stressed that agentic AI can automate mass surveillance, data theft, and strengthen cyberattacks.",
+     "He suggested prohibiting or restricting AI in military applications, autonomous surveillance, and law enforcement.",
+     "He advocated making human rights the quality-control test for every AI product before its release."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (International Organisations & Global Governance) and GS Paper III (Cybersecurity & Emerging Tech).",
+    "facts": [
+     {
+      "k": "UN Rights Chief",
+      "v": "Volker Türk"
+     },
+     {
+      "k": "Forum Location",
+      "v": "Geneva"
+     },
+     {
+      "k": "Prohibited Applications Suggested",
+      "v": "Military, surveillance, law enforcement, migration, essential services"
+     }
+    ],
+    "context": [
+     "Rapid advances in generative and agentic AI have heightened global concerns over data privacy, surveillance, and automated cyberattacks.",
+     "Existing AI governance relies largely on voluntary commitments, creating regulatory gaps between tech-pioneering nations and the rest of the world.",
+     "Public demand for legally enforceable accountability mechanisms has led to increased advocacy and litigation globally."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र मानवाधिकार प्रमुख ने एजेंटिक एआई पर लागू योग्य वैश्विक नियमों का आह्वान किया",
+    "bullets": [
+     "संयुक्त राष्ट्र मानवाधिकार प्रमुख वोल्कर तुर्क ने स्वतंत्र लक्ष्यों का पीछा करने वाले एजेंटिक एआई प्रणालियों के 'विनाशकारी जोखिमों' की चेतावनी दी।",
+     "तुर्क ने जोर देकर कहा कि एजेंटिक एआई बड़े पैमाने पर निगरानी, डेटा चोरी और साइबर हमलों को बढ़ावा दे सकता है।",
+     "उन्होंने सैन्य अनुप्रयोगों, स्वायत्त निगरानी और कानून प्रवर्तन में एआई को प्रतिबंधित या सीमित करने का सुझाव दिया।",
+     "उन्होंने हर एआई उत्पाद के रिलीज से पहले मानवाधिकारों को गुणवत्ता-परीक्षण मानक बनाने की वकालत की।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र II (अंतर्राष्ट्रीय संगठन एवं शासन) और प्रश्नपत्र III (साइबर सुरक्षा और उभरती प्रौद्योगिकी) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संयुक्त राष्ट्र मानवाधिकार प्रमुख",
+      "v": "वोल्कर तुर्क"
+     },
+     {
+      "k": "मंच का स्थान",
+      "v": "जेनेवा"
+     },
+     {
+      "k": "प्रतिबंधित अनुप्रयोगों का सुझाव",
+      "v": "सैन्य, निगरानी, कानून प्रवर्तन, प्रवासन, आवश्यक सेवाएं"
+     }
+    ],
+    "context": [
+     "जेनेरेटिव और एजेंटिक एआई के तेजी से प्रसार ने डेटा गोपनीयता, निगरानी और स्वचालित साइबर हमलों पर वैश्विक चिंताएं बढ़ा दी हैं।",
+     "वर्तमान एआई शासन मुख्य रूप से स्वैच्छिक प्रतिबद्धताओं पर निर्भर करता है, जिससे नियामक अंतराल बना हुआ है।",
+     "एआई से होने वाले नुकसान के लिए कानूनी रूप से बाध्यकारी जवाबदेही की मांग को लेकर दुनिया भर में विरोध और मुकदमेबाजी बढ़ रही है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/UN_Building_A_Southern_Lawn.jpg/500px-UN_Building_A_Southern_Lawn.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Palace_of_Nations"
+   }
+  },
+  {
+   "id": "air-4500bc918903",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Border Roads Organisation",
+    "Project Himank",
+    "3D Printing",
+    "Ladakh",
+    "Awards"
+   ],
+   "image_query": "Border Roads Organisation",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/bros-project-himank-receives-two-international-recognitions-for-engineering-and-high-altitude-commuter-facilities/",
+    "published": "2026-12-17"
+   },
+   "en": {
+    "title": "BRO's Project Himank Wins Two World Book of Records Recognitions",
+    "bullets": [
+     "Border Roads Organisation's Project Himank received two international recognitions from the World Book of Records, UK.",
+     "Himank Air Dispatch Complex in Chandigarh was recognised as the World’s Largest 3D-Printed Building Complex.",
+     "Oxygen Café Himank at Tanglang La in Ladakh earned the title of World’s Highest Oxygen Café on a National Highway.",
+     "The awards were presented by Vikram Trivedi, Director General of the World Book of Records, UK, on December 16, 2026."
+    ],
+    "angle": "Important for UPSC GS Paper III (Infrastructure & Defence Engineering Initiatives) and State PSC exams.",
+    "facts": [
+     {
+      "k": "Largest 3D Building Complex",
+      "v": "Himank Air Dispatch Complex, Chandigarh"
+     },
+     {
+      "k": "Highest Highway Oxygen Café",
+      "v": "Oxygen Café Himank at Tanglang La, Ladakh"
+     },
+     {
+      "k": "Award Presenter",
+      "v": "Vikram Trivedi (DG, World Book of Records, UK)"
+     }
+    ],
+    "context": [
+     "Project Himank was established by the Border Roads Organisation (BRO) to build and maintain high-altitude road infrastructure in Ladakh.",
+     "Travelling through high-altitude mountain passes in Ladakh poses severe health risks due to low oxygen levels.",
+     "BRO has been adopting modern technologies like 3D printing to accelerate strategic infrastructure construction in border regions."
+    ]
+   },
+   "hi": {
+    "title": "बीआरओ के प्रोजेक्ट हिमांक को वर्ल्ड बुक ऑफ रिकॉर्ड्स की दो अंतर्राष्ट्रीय मान्यताएं मिलीं",
+    "bullets": [
+     "सीमा सड़क संगठन (बीआरओ) के प्रोजेक्ट हिमांक को वर्ल्ड बुक ऑफ रिकॉर्ड्स, यूके से दो अंतर्राष्ट्रीय मान्यताएं प्राप्त हुईं।",
+     "चंडीगढ़ स्थित हिमांक एयर डिस्पैच कॉम्प्लेक्स को दुनिया का सबसे बड़ा 3D-प्रिंटेड भवन परिसर घोषित किया गया।",
+     "लद्दाख के तांगलांग ला में स्थित ऑक्सीजन कैफे हिमांक को राष्ट्रीय राजमार्ग पर दुनिया का सबसे ऊंचा ऑक्सीजन कैफे का खिताब मिला।",
+     "यह पुरस्कार 16 दिसंबर 2026 को वर्ल्ड बुक ऑफ रिकॉर्ड्स, यूके के महानिदेशक विक्रम त्रिवेदी द्वारा प्रदान किए गए।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र III (बुनियादी ढांचा और रक्षा इंजीनियरिंग पहल) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सबसे बड़ा 3D भवन परिसर",
+      "v": "हिमांक एयर डिस्पैच कॉम्प्लेक्स, चंडीगढ़"
+     },
+     {
+      "k": "सबसे ऊंचा हाईवे ऑक्सीजन कैफे",
+      "v": "ऑक्सीजन कैफे हिमांक, तांगलांग ला (लद्दाख)"
+     },
+     {
+      "k": "पुरस्कार प्रदाता",
+      "v": "विक्रम त्रिवेदी (महानिदेशक, वर्ल्ड बुक ऑफ रिकॉर्ड्स, यूके)"
+     }
+    ],
+    "context": [
+     "लद्दाख के उच्च पर्वतीय क्षेत्रों में सड़क बुनियादी ढांचे के निर्माण और रखरखाव के लिए बीआरओ ने प्रोजेक्ट हिमांक की शुरुआत की थी।",
+     "लद्दाख के कठिन पर्वतीय दर्रों से गुजरने वाले यात्रियों को कम ऑक्सीजन के कारण स्वास्थ्य संबंधी गंभीर चुनौतियों का सामना करना पड़ता है।",
+     "बीआरओ सीमावर्ती क्षेत्रों में रणनीतिक बुनियादी ढांचे के निर्माण में तेजी लाने के लिए 3D प्रिंटिंग जैसी आधुनिक तकनीकों को अपना रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/ICBR_Roads_in_Arunachal_Pradesh_Phase_1.png/500px-ICBR_Roads_in_Arunachal_Pradesh_Phase_1.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/India%E2%80%93China_Border_Roads"
+   }
+  },
+  {
+   "id": "air-6e4f81947810",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "National Geospatial Awards",
+    "University of Ladakh",
+    "IIT Bombay",
+    "FOSSEE",
+    "Geospatial Technology"
+   ],
+   "image_query": "IIT Bombay",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/university-of-ladakhs-kargil-campus-receives-best-college-national-award-at-national-geospatial-awards-2026/",
+    "published": "2026-12-17"
+   },
+   "en": {
+    "title": "University of Ladakh's Kargil Campus Wins National Geospatial Award 2026",
+    "bullets": [
+     "University of Ladakh's Kargil Campus won Best College National Award (Outreach), Edition 03, at National Geospatial Awards 2026.",
+     "The award recognised its contribution to promoting open-source geospatial technologies in education.",
+     "The curriculum aligns with NEP 2020, National Geospatial Policy 2022, and Indian Space Policy 2023.",
+     "The campus was onboarded as an Open-Source Geospatial Knowledge Partner under the IIT Bombay-led FOSSEE Project."
+    ],
+    "angle": "Relevant for UPSC GS Paper III (Science & Tech, Geospatial Policy) and state-level exams.",
+    "facts": [
+     {
+      "k": "Award Category",
+      "v": "Best College National Award (Outreach), Edition 03"
+     },
+     {
+      "k": "Award Venue",
+      "v": "IIT Bombay"
+     },
+     {
+      "k": "Knowledge Project",
+      "v": "FOSSEE Project led by IIT Bombay"
+     }
+    ],
+    "context": [
+     "India adopted the National Geospatial Policy 2022 and Indian Space Policy 2023 to expand geospatial applications and education across the country.",
+     "The FOSSEE (Free and Open Source Software for Education) project at IIT Bombay promotes open-source tools in academic institutions.",
+     "The University of Ladakh has been actively integrating geospatial technologies into higher education in the Himalayan region."
+    ]
+   },
+   "hi": {
+    "title": "लद्दाख विश्वविद्यालय के कारगिल परिसर को राष्ट्रीय भू-स्थानिक पुरस्कार 2026 मिला",
+    "bullets": [
+     "लद्दाख विश्वविद्यालय के कारगिल परिसर ने राष्ट्रीय भू-स्थानिक पुरस्कार 2026 में सर्वश्रेष्ठ कॉलेज राष्ट्रीय पुरस्कार (आउटरीच), संस्करण 03 जीता।",
+     "यह पुरस्कार शिक्षा में ओपन-सोर्स भू-स्थानिक प्रौद्योगिकियों को बढ़ावा देने में इसके योगदान के लिए दिया गया।",
+     "संस्थान का पाठ्यक्रम एनईपी 2020, राष्ट्रीय भू-स्थानिक नीति 2022 और भारतीय अंतरिक्ष नीति 2023 के अनुकूल है।",
+     "विश्वविद्यालय को आईआईटी बॉम्बे के FOSSEE प्रोजेक्ट के तहत ओपन-सोर्स भू-स्थानिक नॉलेज पार्टनर बनाया गया है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र III (विज्ञान एवं प्रौद्योगिकी, भू-स्थानिक नीति) और राज्य स्तरीय परीक्षाओं के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "पुरस्कार श्रेणी",
+      "v": "सर्वश्रेष्ठ कॉलेज राष्ट्रीय पुरस्कार (आउटरीच), संस्करण 03"
+     },
+     {
+      "k": "पुरस्कार स्थल",
+      "v": "आईआईटी बॉम्बे"
+     },
+     {
+      "k": "ज्ञान भागीदार परियोजना",
+      "v": "आईआईटी बॉम्बे संचालित FOSSEE प्रोजेक्ट"
+     }
+    ],
+    "context": [
+     "भारत ने देश भर में भू-स्थानिक शिक्षा और अनुप्रयोगों के प्रसार के लिए राष्ट्रीय भू-स्थानिक नीति 2022 और भारतीय अंतरिक्ष नीति 2023 लागू की।",
+     "आईआईटी बॉम्बे द्वारा संचालित FOSSEE परियोजना शैक्षणिक संस्थानों में ओपन-सोर्स सॉफ्टवेयर के उपयोग को बढ़ावा देती है।",
+     "लद्दाख विश्वविद्यालय हिमालयी क्षेत्र में उच्च शिक्षा के भीतर भू-स्थानिक प्रौद्योगिकियों के एकीकरण को बढ़ावा दे रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/IIT_Kharagpur_2016.jpg/500px-IIT_Kharagpur_2016.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_Institutes_of_Technology"
+   }
+  },
+  {
+   "id": "air-a97feed74f61",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "NAFED",
+    "Cooperatives",
+    "Agriculture",
+    "Amit Shah"
+   ],
+   "image_query": "NAFED",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/hm-amit-shah-inaugurates-renovated-nafed-building-in-new-delhi/",
+    "published": "2026-12-17"
+   },
+   "en": {
+    "title": "HM Amit Shah Inaugurates Renovated NAFED Building in New Delhi",
+    "bullets": [
+     "Union Minister Amit Shah inaugurated the renovated NAFED building in New Delhi.",
+     "He laid foundation stones for three cooperative projects in Delhi, Gujarat, and Haryana.",
+     "The projects pertain to a lentils mill, groundnut oil mill, and waste management.",
+     "NAFED and NCCF play key roles in direct procurement and expanding agro-processing."
+    ],
+    "angle": "Relevant for General Studies Paper II & III (Agriculture, Cooperatives, and Ministry of Cooperation).",
+    "facts": [
+     {
+      "k": "Inaugurated Building",
+      "v": "NAFED building in New Delhi"
+     },
+     {
+      "k": "Cooperative Projects",
+      "v": "3 projects in Delhi, Gujarat, and Haryana"
+     }
+    ],
+    "context": [
+     "NAFED and NCCF handle direct procurement from farmers to ensure fair prices and direct bank transfers.",
+     "The Ministry of Cooperation promotes cooperative-led processing infrastructure to boost farmers' income."
+    ]
+   },
+   "hi": {
+    "title": "गृह मंत्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत भवन का उद्घाटन किया",
+    "bullets": [
+     "केंद्रीय मंत्री अमित शाह ने नई दिल्ली में नेफेड (NAFED) के नवीनीकृत भवन का उद्घाटन किया।",
+     "उन्होंने दिल्ली, गुजरात और हरियाणा में तीन सहकारिता परियोजनाओं की आधारशिला रखी।",
+     "ये परियोजनाएं दाल मिल, मूंगफली तेल मिल और अपशिष्ट प्रबंधन से संबंधित हैं।",
+     "नेफेड और एनसीसीएफ किसानों से सीधी खरीद और कृषि-प्रसंस्करण के विस्तार में प्रमुख भूमिका निभा रहे हैं।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II और III (कृषि, सहकारिता और सहकारिता मंत्रालय) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "उद्घाटित भवन",
+      "v": "नई दिल्ली में नेफेड भवन"
+     },
+     {
+      "k": "सहकारिता परियोजनाएं",
+      "v": "दिल्ली, गुजरात और हरियाणा में 3 परियोजनाएं"
+     }
+    ],
+    "context": [
+     "नेफेड और एनसीसीएफ किसानों को उचित मूल्य देने के लिए सीधी खरीद और प्रत्यक्ष बैंक भुगतान सुनिश्चित करते हैं।",
+     "सहकारिता मंत्रालय किसानों की आय बढ़ाने के लिए प्रसंस्करणीय बुनियादी ढांचे के विकास पर ध्यान केंद्रित कर रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "wiki-0346c8d20ab4",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.55,
+   "tags": [
+    "Italy",
+    "Social Media",
+    "Digital Regulation",
+    "Child Protection"
+   ],
+   "image_query": "Italy",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+    "published": "2026-12-16",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Italy Bans Social Media for Under-13s and Mandates Parental Linking for 13-14s",
+    "bullets": [
+     "Italy has banned children under the age of 13 from holding social media accounts.",
+     "Teenagers aged 13 and 14 must link their social media accounts to their parents to gain access.",
+     "Social media firms must implement age verification within nine months to continue operating in Italy."
+    ],
+    "angle": "Relevant for General Studies Paper II (International Governance, Cyber Laws, and Child Protection Policies).",
+    "facts": [
+     {
+      "k": "Ban Threshold",
+      "v": "Younger than 13 years"
+     },
+     {
+      "k": "Compliance Deadline",
+      "v": "Nine months for age verification"
+     }
+    ],
+    "context": [
+     "Governments worldwide are increasing regulations on digital platforms to protect minors from online harm.",
+     "Age verification measures are being introduced globally to restrict young children's access to social media."
+    ]
+   },
+   "hi": {
+    "title": "इटली ने 13 वर्ष से कम उम्र के बच्चों के लिए सोशल मीडिया पर प्रतिबंध लगाया",
+    "bullets": [
+     "इटली ने 13 साल से कम उम्र के बच्चों के सोशल मीडिया खातों पर पूरी तरह प्रतिबंध लगा दिया है।",
+     "13 और 14 साल के किशोरों को सोशल मीडिया इस्तेमाल करने के लिए अपने खाते माता-पिता से जोड़ने होंगे।",
+     "सोशल मीडिया कंपनियों को इटली में संचालन जारी रखने के लिए नौ महीने के भीतर आयु सत्यापन लागू करना होगा।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (अंतर्राष्ट्रीय शासन, साइबर कानून और बाल सुरक्षा नीतियां) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "प्रतिबंध की आयु सीमा",
+      "v": "13 वर्ष से कम"
+     },
+     {
+      "k": "अनुपालन की समय सीमा",
+      "v": "आयु सत्यापन के लिए नौ महीने"
+     }
+    ],
+    "context": [
+     "नाबालिगों को ऑनलाइन खतरों से बचाने के लिए दुनिया भर की सरकारें डिजिटल प्लेटफॉर्म पर नियम सख्त कर रही हैं।",
+     "छोटे बच्चों की सोशल मीडिया तक पहुंच को सीमित करने के लिए विश्व स्तर पर आयु सत्यापन उपाय लागू किए जा रहे हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Online_age_verification_laws_by_country.png/500px-Online_age_verification_laws_by_country.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Online_age_verification_laws_by_country"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "wiki-ae164650b37d-q1",
+   "item": "wiki-ae164650b37d",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the free trade agreement between India and the European Union signed?",
+    "options": [
+     "New Delhi, India",
+     "Brussels, Belgium",
+     "Geneva, Switzerland",
+     "Paris, France"
+    ],
+    "explain": "The document states that India and the European Union signed a free trade agreement in Brussels, Belgium."
+   },
+   "evidence": "India and the European Union sign a free trade agreement in Brussels , Belgium , following nearly two decades of negotiations.",
+   "hi": {
+    "q": "भारत और यूरोपीय संघ के बीच मुक्त व्यापार समझौते पर कहाँ हस्ताक्षर किए गए?",
+    "options": [
+     "नई दिल्ली, भारत",
+     "ब्रुसेल्स, बेल्जियम",
+     "जिनेवा, स्विट्जरलैंड",
+     "पेरिस, फ्रांस"
+    ],
+    "explain": "दस्तावेज़ के अनुसार, भारत और यूरोपीय संघ ने बेल्जियम के ब्रुसेल्स में एक मुक्त व्यापार समझौते पर हस्ताक्षर किए।"
+   }
+  },
+  {
+   "id": "wiki-50b44f87fff1-q1",
+   "item": "wiki-50b44f87fff1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which city is the Chinakuri coal mine located, where a fatal explosion occurred?",
+    "options": [
+     "Asansol",
+     "Durgapur",
+     "Kolkata",
+     "Raniganj"
+    ],
+    "explain": "The text states that rescuers located bodies inside the Chinakuri coal mine in Asansol, West Bengal."
+   },
+   "evidence": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol , West Bengal , India , bringing the death toll from the Sunday explosion to 33.",
+   "hi": {
+    "q": "चिनकुरी कोयला खदान किस शहर में स्थित है, जहाँ एक घातक विस्फोट हुआ था?",
+    "options": [
+     "आसनसोल",
+     "दुर्गापुर",
+     "कोलकाता",
+     "रानीगंज"
+    ],
+    "explain": "पाठ बताता है कि बचाव कर्मियों ने पश्चिम बंगाल के आसनसोल में चिनकुरी कोयला खदान के अंदर शवों का पता लगाया।"
+   }
+  },
+  {
+   "id": "wiki-fc98f9b7d299-q1",
+   "item": "wiki-fc98f9b7d299",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country's United Nations peacekeepers were killed and wounded following an artillery shell strike near Mount Hermon?",
+    "options": [
+     "India",
+     "Nepal",
+     "Bangladesh",
+     "Pakistan"
+    ],
+    "explain": "Four Nepalese UN peacekeepers were killed and 15 others wounded after an Israeli artillery shell struck a UN post near Mount Hermon."
+   },
+   "evidence": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon .",
+   "hi": {
+    "q": "माउंट हर्मन के पास तोपखाने के गोले से हुए हमले में किस देश के संयुक्त राष्ट्र शांति सैनिक मारे गए और घायल हुए?",
+    "options": [
+     "भारत",
+     "नेपाल",
+     "बांग्लादेश",
+     "पाकिस्तान"
+    ],
+    "explain": "Four Nepalese UN peacekeepers were killed and 15 others wounded after an Israeli artillery shell struck a UN post near Mount Hermon."
+   }
+  },
+  {
+   "id": "wiki-bda6f4ee07d8-q1",
+   "item": "wiki-bda6f4ee07d8",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which country's Vice President, Sara Duterte, was removed from office and perpetually disqualified from holding public office?",
+    "options": [
+     "Indonesia",
+     "Philippines",
+     "Malaysia",
+     "Vietnam"
+    ],
+    "explain": "Sara Duterte, the Vice President of the Philippines, was convicted for betrayal of public trust and culpable violation of the constitution, resulting in her removal and disqualification from public office."
+   },
+   "evidence": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines , removed from her position, and perpetually disqualified from holding public office.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस देश की उपराष्ट्रपति सारा दुतेर्ते को उनके पद से हटाकर सार्वजनिक पद धारण करने से स्थायी रूप से अयोग्य घोषित कर दिया गया?",
+    "options": [
+     "इंडोनेशिया",
+     "फिलिपिंस",
+     "मलेशिया",
+     "वियतनाम"
+    ],
+    "explain": "फिलिपिंस की उपराष्ट्रपति सारा दुतेर्ते को सार्वजनिक विश्वास के उल्लंघन और संविधान के उल्लंघन का दोषी ठहराते हुए पद से हटा दिया गया और सार्वजनिक पद के लिए अयोग्य कर दिया गया।"
+   }
+  },
+  {
+   "id": "un-aa322cce08a4-q1",
+   "item": "un-aa322cce08a4",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, UN Human Rights Chief Volker Türk stressed the need for enforceable global AI governance rules during a forum held in which city?",
+    "options": [
+     "Geneva",
+     "Vienna",
+     "New York",
+     "Nairobi"
+    ],
+    "explain": "UN Human Rights Chief Volker Türk addressed the risks of artificial intelligence at a forum in Geneva."
+   },
+   "evidence": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+   "hi": {
+    "q": "दिसंबर 2026 में, संयुक्त राष्ट्र मानवाधिकार प्रमुख वोल्कर तुर्क ने किस शहर में आयोजित एक मंच पर लागू योग्य वैश्विक एआई नियमों की आवश्यकता पर बल दिया?",
+    "options": [
+     "जेनेवा",
+     "वियना",
+     "न्यूयॉर्क",
+     "नैरोबी"
+    ],
+    "explain": "संयुक्त राष्ट्र मानवाधिकार प्रमुख वोल्कर तुर्क ने जेनेवा में आयोजित एक मंच के दौरान एआई के जोखिमों पर अपनी बात रखी।"
+   }
+  },
+  {
+   "id": "air-4500bc918903-q1",
+   "item": "air-4500bc918903",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, which location was recognized as the World's Highest Oxygen Café on a National Highway under BRO's Project Himank?",
+    "options": [
+     "Tanglang La in Ladakh",
+     "Khardung La in Ladakh",
+     "Nathu La in Sikkim",
+     "Rohtang Pass in Himachal Pradesh"
+    ],
+    "explain": "Oxygen Café Himank located at Tanglang La in Ladakh was recognized by the World Book of Records, UK, as the World’s Highest Oxygen Café on a National Highway."
+   },
+   "evidence": "while the Oxygen Café Himank at Tanglang La in Ladakh has earned the title of the World’s Highest Oxygen Café on a National Highway.",
+   "hi": {
+    "q": "दिसंबर 2026 में, बीआरओ के प्रोजेक्ट हिमांक के तहत राष्ट्रीय राजमार्ग पर दुनिया का सबसे ऊंचा ऑक्सीजन कैफे किसे घोषित किया गया?",
+    "options": [
+     "तांगलांग ला (लद्दाख)",
+     "खारदुंग ला (लद्दाख)",
+     "नाथू ला (सिक्किम)",
+     "रोहतांग दर्रा (हिमाचल प्रदेश)"
+    ],
+    "explain": "लद्दाख के तांगलांग ला स्थित ऑक्सीजन कैफे हिमांक को वर्ल्ड बुक ऑफ रिकॉर्ड्स, यूके द्वारा राष्ट्रीय राजमार्ग पर दुनिया का सबसे ऊंचा ऑक्सीजन कैफे का खिताब दिया गया।"
+   }
+  },
+  {
+   "id": "air-6e4f81947810-q1",
+   "item": "air-6e4f81947810",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which educational institution's Kargil Campus received the Best College National Award (Outreach) at the National Geospatial Awards 2026?",
+    "options": [
+     "University of Ladakh",
+     "University of Kashmir",
+     "University of Jammu",
+     "Central University of Himachal Pradesh"
+    ],
+    "explain": "The University of Ladakh's Kargil Campus received the Best College National Award (Outreach) at the National Geospatial Awards 2026 presented at IIT Bombay."
+   },
+   "evidence": "The University of Ladakh’s Kargil Campus has received the Best College National Award (Outreach), Edition 03, at the National Geospatial Awards 2026, recognising its contribution to promoting open-source geospatial technologies in education and academic outreach.",
+   "hi": {
+    "q": "राष्ट्रीय भू-स्थानिक पुरस्कार 2026 में किस शैक्षणिक संस्थान के कारगिल परिसर को सर्वश्रेष्ठ कॉलेज राष्ट्रीय पुरस्कार (आउटरीच) प्राप्त हुआ?",
+    "options": [
+     "लद्दाख विश्वविद्यालय",
+     "कश्मीर विश्वविद्यालय",
+     "जम्मू विश्वविद्यालय",
+     "हिमाचल प्रदेश केंद्रीय विश्वविद्यालय"
+    ],
+    "explain": "आईआईटी बॉम्बे में आयोजित राष्ट्रीय भू-स्थानिक पुरस्कार 2026 में लद्दाख विश्वविद्यालय के कारगिल परिसर को यह पुरस्कार दिया गया।"
+   }
+  },
+  {
+   "id": "air-a97feed74f61-q1",
+   "item": "air-a97feed74f61",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, foundation stones for three cooperative projects related to lentils, groundnut oil, and waste management were laid in which set of states/UTs?",
+    "options": [
+     "Delhi, Gujarat and Haryana",
+     "Punjab, Haryana and Rajasthan",
+     "Delhi, Uttar Pradesh and Bihar",
+     "Gujarat, Maharashtra and Madhya Pradesh"
+    ],
+    "explain": "Union Minister Amit Shah laid the foundation stones for three cooperative projects in Delhi, Gujarat, and Haryana."
+   },
+   "evidence": "Mr Shah also laid foundation stones of three cooperative projects in Delhi, Gujarat and Haryana.",
+   "hi": {
+    "q": "दिसंबर 2026 में, दाल मिल, मूंगफली तेल मिल और अपशिष्ट प्रबंधन से जुड़ी तीन सहकारिता परियोजनाओं की आधारशिला किन राज्यों/केंद्र शासित प्रदेशों में रखी गई?",
+    "options": [
+     "दिल्ली, गुजरात और हरियाणा",
+     "पंजाब, हरियाणा और राजस्थान",
+     "दिल्ली, उत्तर प्रदेश और बिहार",
+     "गुजरात, महाराष्ट्र और मध्य प्रदेश"
+    ],
+    "explain": "केंद्रीय मंत्री अमित शाह ने दिल्ली, गुजरात और हरियाणा में तीन सहकारिता परियोजनाओं की आधारशिला रखी।"
+   }
+  },
+  {
+   "id": "wiki-0346c8d20ab4-q1",
+   "item": "wiki-0346c8d20ab4",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to new regulations enacted in December 2026, which country banned social media accounts for children under the age of 13?",
+    "options": [
+     "Italy",
+     "France",
+     "Germany",
+     "Japan"
+    ],
+    "explain": "Italy banned social media accounts for children under 13 and required 13-14 year olds to link their accounts to their parents."
+   },
+   "evidence": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media.",
+   "hi": {
+    "q": "दिसंबर 2026 में लागू नए नियमों के अनुसार, किस देश ने 13 वर्ष से कम उम्र के बच्चों के लिए सोशल मीडिया खातों पर प्रतिबंध लगा दिया?",
+    "options": [
+     "इटली",
+     "फ्रांस",
+     "जर्मनी",
+     "जापान"
+    ],
+    "explain": "इटली ने 13 साल से कम उम्र के बच्चों के लिए सोशल मीडिया खातों पर प्रतिबंध लगा दिया और 13-14 साल के बच्चों के खातों को माता-पिता से जोड़ना अनिवार्य कर दिया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-17T17:59:39+00:00"
+}
