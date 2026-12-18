@@ -1,0 +1,636 @@
+{
+ "schema": 1,
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "air-b36cfcdb45cb",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence",
+    "railways"
+   ],
+   "importance": 0.93,
+   "tags": [
+    "Indian Navy",
+    "INS Amini",
+    "DSC A22",
+    "Defence Indigenisation",
+    "Visakhapatnam"
+   ],
+   "image_query": "Naval Dockyard Visakhapatnam",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/",
+    "published": "2026-12-18"
+   },
+   "en": {
+    "title": "Indian Navy Commissions Indigenous Vessels INS Amini and DSC A22",
+    "bullets": [
+     "Indian Navy commissioned two indigenously built vessels, INS Amini and Diving Support Craft DSC A22, at Visakhapatnam.",
+     "INS Amini is an Anti-Submarine Warfare Shallow Water Craft built by GRSE, Kolkata, at L&T facility in Kattupalli.",
+     "DSC A22 is a Diving Support Craft built by Titagarh Rail Systems Limited, Kolkata, for specialised underwater operations.",
+     "Both vessels will enhance underwater threat detection, shallow water capabilities, and specialized diving support."
+    ],
+    "angle": "Relevant for GS Paper III (Defence Technology, Indigenisation of Technology, and Maritime Security).",
+    "facts": [
+     {
+      "k": "INS Amini type",
+      "v": "Anti-Submarine Warfare Shallow Water Craft"
+     },
+     {
+      "k": "INS Amini builder",
+      "v": "Garden Reach Shipbuilders and Engineers Limited"
+     },
+     {
+      "k": "DSC A22 builder",
+      "v": "Titagarh Rail Systems Limited"
+     }
+    ],
+    "context": [
+     "India has been pushing for indigenisation in naval shipbuilding under the Aatmanirbhar Bharat initiative.",
+     "The Anti-Submarine Warfare Shallow Water Craft program aims to replace older vessels and safeguard coastal waters.",
+     "The name INS Amini honours Amini Island in Lakshadweep and carries forward the legacy of an earlier decommissioned vessel."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय नौसेना ने स्वदेशी पोतों आईएनएस अमिनी और डीएससी ए22 को नौसेना में शामिल किया",
+    "bullets": [
+     "भारतीय नौसेना ने विशाखापट्टनम में दो स्वदेशी जहाजों, INS अमिनी और डाइविंग सपोर्ट क्राफ्ट DSC A22 को शामिल किया।",
+     "INS अमिनी एक एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट है, जिसे GRSE कोलकाता द्वारा कटटुपल्ली में निर्मित किया गया है।",
+     "DSC A22 एक डाइविंग सपोर्ट क्राफ्ट है जिसे टीटागढ़ रेल सिस्टम्स लिमिटेड, कोलकाता द्वारा बनाया गया है।",
+     "ये दोनों जहाज नौसेना की पनडुब्बी रोधी क्षमताओं और तटीय जल में गोताखोरी अभियानों को मजबूत करेंगे।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III (रक्षा तकनीक, प्रौद्योगिकी का स्वदेशीकरण और समुद्री सुरक्षा) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "आईएनएस अमिनी का प्रकार",
+      "v": "एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट"
+     },
+     {
+      "k": "आईएनएस अमिनी का निर्माता",
+      "v": "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड"
+     },
+     {
+      "k": "डीएससी ए22 का निर्माता",
+      "v": "टीटागढ़ रेल सिस्टम्स लिमिटेड"
+     }
+    ],
+    "context": [
+     "आत्मनिर्भर भारत पहल के तहत भारत नौसेना जहाजों के स्वदेशी निर्माण को लगातार बढ़ावा दे रहा है।",
+     "एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट कार्यक्रम का उद्देश्य तटीय और उथले पानी की सुरक्षा को मजबूत करना है।",
+     "INS अमिनी नाम लक्षद्वीप के अमिनी द्वीप पर रखा गया है, जो इसी नाम के पुराने पोत की विरासत को आगे बढ़ाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Naval_dockyard_Entrance.jpg/500px-Naval_dockyard_Entrance.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Naval_Dockyard_%28Visakhapatnam%29"
+   }
+  },
+  {
+   "id": "wiki-821105ed82af",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "Philippines",
+    "Sara Duterte",
+    "Impeachment",
+    "Senate",
+    "Constitutional Law"
+   ],
+   "image_query": "Senate of the Philippines",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+    "published": "2026-12-17",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte",
+    "bullets": [
+     "The Philippine Senate voted 15–4–1 to convict Vice President Sara Duterte.",
+     "She was convicted on charges of betrayal of public trust and culpable violation of the constitution.",
+     "The decision removes her from office and perpetually disqualifies her from holding public office."
+    ],
+    "angle": "Relevant for GS Paper II (International Developments and Comparative Constitutional Frameworks).",
+    "facts": [
+     {
+      "k": "Senate vote tally",
+      "v": "15–4–1"
+     },
+     {
+      "k": "Grounds for conviction",
+      "v": "Betrayal of public trust and culpable violation of the constitution"
+     }
+    ],
+    "context": [
+     "The Philippines has a presidential system of governance where high constitutional officials can be impeached by Congress.",
+     "Under the Philippine Constitution, the Senate sits as an impeachment court to try and decide impeachment cases."
+    ]
+   },
+   "hi": {
+    "title": "फिलिपिन्स सीनेट ने उपराष्ट्रपति सारा दुतेर्ते को दोषी ठहराकर पद से हटाया",
+    "bullets": [
+     "फिलिपिन्स सीनेट ने 15-4-1 के मत से उपराष्ट्रपति सारा दुतेर्ते को दोषी ठहराया।",
+     "उन्हें सार्वजनिक विश्वासघात और संविधान के घोर उल्लंघन के आरोपों में दोषी पाया गया।",
+     "इस फैसले से उन्हें पद से हटा दिया गया और भविष्य में सार्वजनिक पद धारण करने से स्थायी रूप से अयोग्य घोषित कर दिया गया।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (अंतर्राष्ट्रीय घटनाक्रम और तुलनात्मक संवैधानिक ढांचा) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "सीनेट मतदान परिणाम",
+      "v": "15–4–1"
+     },
+     {
+      "k": "दोषसिद्धि के आधार",
+      "v": "सार्वजनिक विश्वासघात और संविधान का घोर उल्लंघन"
+     }
+    ],
+    "context": [
+     "फिलिपिन्स में अध्यक्षात्मक शासन प्रणाली है, जहाँ उच्च संवैधानिक अधिकारियों पर विधायिका द्वारा महाभियोग चलाया जा सकता है।",
+     "फिलिपिन्स के संविधान के तहत सीनेट महाभियोग अदालत के रूप में कार्य करती है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: correct option 'Philippines' not supported by the source text"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Senator_Juan_Miguel_Zubiri_%282022%29_%28cropped%29.jpg/500px-Senator_Juan_Miguel_Zubiri_%282022%29_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Majority_Floor_Leader_of_the_Senate_of_the_Philippines"
+   }
+  },
+  {
+   "id": "air-84223284e2a4",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Prashasan Gaon Ki Ore",
+    "Good Governance Week",
+    "Governance",
+    "Atal Bihari Vajpayee",
+    "New Delhi"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/union-minister-jitendra-singh-launches-prashasan-gaon-ki-ore-campaign-2026-in-new-delhi/",
+    "published": "2026-12-18"
+   },
+   "en": {
+    "title": "Union Minister Launches Prashasan Gaon Ki Ore Campaign 2026",
+    "bullets": [
+     "Union Minister Dr. Jitendra Singh launched the Prashasan Gaon Ki Ore Campaign 2026 during Good Governance Week in New Delhi.",
+     "Good Governance Week is observed annually from December 18 to December 25.",
+     "The campaign will conclude on December 25, coinciding with the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+     "The 2026 campaign is scheduled to be conducted across around 800 districts."
+    ],
+    "angle": "Relevant for GS Paper II (Government Policies and Interventions, Governance, and Public Grievance Redressal).",
+    "facts": [
+     {
+      "k": "Campaign name",
+      "v": "Prashasan Gaon Ki Ore Campaign 2026"
+     },
+     {
+      "k": "Good Governance Week dates",
+      "v": "18th to 25th December"
+     },
+     {
+      "k": "District coverage",
+      "v": "Around 800 districts"
+     }
+    ],
+    "context": [
+     "India celebrates Good Governance Day every year on December 25 to mark the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+     "The 'Prashasan Gaon Ki Ore' initiative aims to resolve citizen grievances and deliver public services efficiently at the village level."
+    ]
+   },
+   "hi": {
+    "title": "केन्द्रीय मंत्री ने 'प्रशासन गांव की ओर अभियान 2026' का शुभारंभ किया",
+    "bullets": [
+     "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने नई दिल्ली में सुशासन सप्ताह के दौरान 'प्रशासन गांव की ओर अभियान 2026' की शुरुआत की।",
+     "सुशासन सप्ताह प्रतिवर्ष 18 से 25 दिसंबर तक आयोजित किया जाता है।",
+     "यह अभियान पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर 25 दिसंबर को संपन्न होगा।",
+     "वर्ष 2026 का यह अभियान देश के लगभग 800 जिलों में आयोजित किया जा रहा है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (सरकारी नीतियां, शासन व्यवस्था और जन शिकायत निवारण) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "अभियान का नाम",
+      "v": "प्रशासन गांव की ओर अभियान 2026"
+     },
+     {
+      "k": "सुशासन सप्ताह की तिथियां",
+      "v": "18 से 25 दिसंबर"
+     },
+     {
+      "k": "कवर किए गए जिले",
+      "v": "लगभग 800 जिले"
+     }
+    ],
+    "context": [
+     "पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के अवसर पर भारत में प्रतिवर्ष 25 दिसंबर को सुशासन दिवस मनाया जाता है।",
+     "प्रशासन गांव की ओर पहल का उद्देश्य ग्रामीण स्तर पर जन शिकायतों का निवारण करना और प्रशासनिक सेवाओं की सुलभता बढ़ाना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "wiki-ad14f3bc0e1a",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "United Kingdom",
+    "House of Lords",
+    "Senate",
+    "Constitutional Reform",
+    "Parliament"
+   ],
+   "image_query": "Palace of Westminster",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+    "published": "2026-12-17",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "UK Proposal Announced to Replace House of Lords with Elected Senate",
+    "bullets": [
+     "British Prime Minister Andy Burnham announced a proposal to reform the UK parliamentary system.",
+     "The proposal aims to replace the 700-year-old unelected House of Lords with an elected senate.",
+     "The move represents a major potential structural reform in the British legislative system."
+    ],
+    "angle": "Relevant for GS Paper II (Comparison of the Indian Constitutional Scheme with that of Other Countries).",
+    "facts": [
+     {
+      "k": "Proposed reform",
+      "v": "Replace House of Lords with an elected senate"
+     },
+     {
+      "k": "Age of House of Lords",
+      "v": "700 years old"
+     }
+    ],
+    "context": [
+     "The UK Parliament is bicameral, consisting of the elected House of Commons and the unelected upper house, the House of Lords.",
+     "Reform of the House of Lords has been a long-debated political topic in the United Kingdom."
+    ]
+   },
+   "hi": {
+    "title": "ब्रिटेन में हाउस ऑफ लॉर्ड्स की जगह निर्वाचित सीनेट बनाने का प्रस्ताव",
+    "bullets": [
+     "ब्रिटिश प्रधानमंत्री एंडी बर्नहैम ने यूके की संसदीय प्रणाली में सुधार का प्रस्ताव घोषित किया।",
+     "प्रस्ताव के तहत 700 साल पुराने गैर-निर्वाचित हाउस ऑफ लॉर्ड्स को एक निर्वाचित सीनेट से बदलने की योजना है।",
+     "यह कदम ब्रिटिश विधायी प्रणाली में एक बड़े संभावित संरचनात्मक सुधार को दर्शाता है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (अन्य देशों के साथ भारतीय संवैधानिक योजना की तुलना) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "प्रस्तावित सुधार",
+      "v": "हाउस ऑफ लॉर्ड्स को निर्वाचित सीनेट से बदलना"
+     },
+     {
+      "k": "हाउस ऑफ लॉर्ड्स का इतिहास",
+      "v": "700 वर्ष पुराना"
+     }
+    ],
+    "context": [
+     "ब्रिटिश संसद द्विसदनीय है, जिसमें निर्वाचित हाउस ऑफ कॉमंस और गैर-निर्वाचित उच्च सदन हाउस ऑफ लॉर्ड्स शामिल हैं।",
+     "हाउस ऑफ लॉर्ड्स में सुधार की मांग ब्रिटेन के राजनीतिक इतिहास में एक लंबे समय से चली आ रही बहस का विषय रही है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/500px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+   }
+  },
+  {
+   "id": "wiki-0f2e229c3294",
+   "category": "appointments",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Gibraltar",
+    "Chief Minister",
+    "Gemma Arias-Vasquez"
+   ],
+   "image_query": "Gibraltar",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+    "published": "2026-12-17",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Gemma Arias-Vasquez Becomes Gibraltar's First Female Chief Minister",
+    "bullets": [
+     "Gemma Arias-Vasquez has taken office as the first woman Chief Minister of Gibraltar.",
+     "She succeeded Fabian Picardo following his resignation from the post.",
+     "Her appointment marks a political milestone for Gibraltar."
+    ],
+    "angle": "Relevant for general awareness regarding international executive appointments and prominent female political leaders.",
+    "facts": [
+     {
+      "k": "First Woman CM",
+      "v": "Gemma Arias-Vasquez"
+     },
+     {
+      "k": "Predecessor",
+      "v": "Fabian Picardo"
+     }
+    ],
+    "context": []
+   },
+   "hi": {
+    "title": "जेमा एरियस-वास्केज़ बनीं जिब्राल्टर की पहली महिला मुख्यमंत्री",
+    "bullets": [
+     "जेमा एरियस-वास्केज़ ने जिब्राल्टर की पहली महिला मुख्यमंत्री के रूप में पदभार ग्रहण किया है।",
+     "उन्होंने फैबियन पिकार्डो के इस्तीफे के बाद यह पद संभाला।",
+     "उनकी नियुक्ति जिब्राल्टर के राजनीतिक इतिहास में एक मील का पत्थर है।"
+    ],
+    "angle": "अंतरराष्ट्रीय नियुक्तियों और प्रमुख महिला राजनीतिक नेताओं से जुड़े प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पहली महिला मुख्यमंत्री",
+      "v": "जेमा एरियस-वास्केज़"
+     },
+     {
+      "k": "पूर्ववर्ती",
+      "v": "फैबियन पिकार्डो"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/STS059-238-074_Strait_of_Gibraltar.jpg/500px-STS059-238-074_Strait_of_Gibraltar.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
+   }
+  },
+  {
+   "id": "rbi-e59a65624c35",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "RBI",
+    "MPC",
+    "Repo Rate",
+    "Inflation"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+    "published": "2026-12-18"
+   },
+   "en": {
+    "title": "RBI MPC Hikes Repo Rate by 50 Bps to 6.00% in December 2026 Meeting",
+    "bullets": [
+     "The Reserve Bank of India's MPC raised the policy repo rate by 50 basis points to 6.00 per cent.",
+     "The Standing Deposit Facility (SDF) rate stands at 5.75%, while MSF and Bank Rate were set at 6.25%.",
+     "The committee decided to retain its monetary policy stance of calibrated tightening.",
+     "Real GDP growth for FY 2026-27 is projected at 7.5 per cent, while CPI inflation is projected at 5.3 per cent."
+    ],
+    "angle": "Important for UPSC GS Paper III (Economy) covering monetary policy instruments, inflation management, and growth forecasts.",
+    "facts": [
+     {
+      "k": "Policy Repo Rate",
+      "v": "6.00 per cent"
+     },
+     {
+      "k": "2026-27 GDP Projection",
+      "v": "7.5 per cent"
+     },
+     {
+      "k": "2026-27 Inflation Projection",
+      "v": "5.3 per cent"
+     },
+     {
+      "k": "MPC Chair",
+      "v": "Shri Sanjay Malhotra"
+     }
+    ],
+    "context": [
+     "The Monetary Policy Committee (MPC) is constituted under Section 45ZB of the Reserve Bank of India Act, 1934.",
+     "Headline CPI inflation rose to 6.1% in October 2026, exceeding the upper tolerance limit of 6% for the first time in two years.",
+     "Core inflation firmed up to 4.5% in October 2026, largely driven by persistent broad-based food price pressures."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई की एमपीसी ने रेपो दर में 50 बीपीएस की बढ़ोतरी कर इसे 6.00% किया",
+    "bullets": [
+     "भारतीय रिज़र्व बैंक की एमपीसी ने नीतिगत रेपो दर को 50 आधार अंक बढ़ाकर 6.00 प्रतिशत कर दिया है।",
+     "स्टैंडिंग डिपॉजिट फैसिलिटी (SDF) दर 5.75% तथा MSF और बैंक दर 6.25% पर समायोजित की गई है।",
+     "मौद्रिक नीति समिति ने 'कैलिब्रेटेड टाइटनिंग' का अपना रुख बरकरार रखने का निर्णय लिया।",
+     "वित्त वर्ष 2026-27 के लिए वास्तविक जीडीपी वृद्धि 7.5% तथा सीपीआई मुद्रास्फीति 5.3% अनुमानित है।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर III (अर्थव्यवस्था) के लिए अत्यंत महत्वपूर्ण, जो मौद्रिक नीति साधनों और मुद्रास्फीति अनुमानों को कवर करता है।",
+    "facts": [
+     {
+      "k": "नीतिगत रेपो दर",
+      "v": "6.00 प्रतिशत"
+     },
+     {
+      "k": "2026-27 जीडीपी विकास अनुमान",
+      "v": "7.5 प्रतिशत"
+     },
+     {
+      "k": "2026-27 मुद्रास्फीति अनुमान",
+      "v": "5.3 प्रतिशत"
+     },
+     {
+      "k": "एमपीसी बैठक अध्यक्ष",
+      "v": "श्री संजय मल्होत्रा"
+     }
+    ],
+    "context": [
+     "मौद्रिक नीति समिति (MPC) का गठन भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत किया जाता है।",
+     "अक्टूबर 2026 में हेडलाइन सीपीआई मुद्रास्फीति बढ़कर 6.1% हो गई, जो दो वर्षों में पहली बार 6% की ऊपरी सहनशीलता सीमा से अधिक है।",
+     "खाद्य वस्तुओं की कीमतों में वृद्धि के कारण अक्टूबर 2026 में कोर मुद्रास्फीति बढ़कर 4.5% हो गई थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-b36cfcdb45cb-q1",
+   "item": "air-b36cfcdb45cb",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which organization built the Anti-Submarine Warfare Shallow Water Craft 'INS Amini' commissioned into the Indian Navy in December 2026?",
+    "options": [
+     "Garden Reach Shipbuilders and Engineers Limited",
+     "Mazagon Dock Shipbuilders Limited",
+     "Cochin Shipyard Limited",
+     "Hindustan Shipyard Limited"
+    ],
+    "explain": "INS Amini was built by Garden Reach Shipbuilders and Engineers Limited (GRSE), Kolkata, at Larsen & Toubro's facility in Kattupalli, Tamil Nadu."
+   },
+   "evidence": "It was built by Garden Reach Shipbuilders and Engineers Limited (GRSE), Kolkata, at Larsen and Toubro Shipbuilding’s facility in Kattupalli, Tamil Nadu.",
+   "hi": {
+    "q": "दिसंबर 2026 में भारतीय नौसेना में शामिल किए गए एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट 'INS अमिनी' का निर्माण किस संगठन ने किया था?",
+    "options": [
+     "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड",
+     "मझगांव डॉक शिपबिल्डर्स लिमिटेड",
+     "कोचीन शिपयार्ड लिमिटेड",
+     "हिन्दुस्तान शिपयार्ड लिमिटेड"
+    ],
+    "explain": "INS अमिनी का निर्माण गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड (GRSE), कोलकाता द्वारा कटटुपल्ली स्थित एलएंडटी सुविधा केंद्र में किया गया था।"
+   }
+  },
+  {
+   "id": "air-84223284e2a4-q1",
+   "item": "air-84223284e2a4",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Good Governance Week in India is observed annually during which of the following period?",
+    "options": [
+     "18th to 25th December",
+     "1st to 7th December",
+     "10th to 17th December",
+     "25th to 31st December"
+    ],
+    "explain": "Good Governance Week is observed annually from December 18 to December 25, culminating on the birth anniversary of former PM Atal Bihari Vajpayee."
+   },
+   "evidence": "This is the sixth national event on Good Governance Practices and has become an integral part of Good Governance Week, observed annually from 18th to 25th December.",
+   "hi": {
+    "q": "भारत में प्रतिवर्ष 'सुशासन सप्ताह' निम्नलिखित में से किस अवधि के दौरान मनाया जाता है?",
+    "options": [
+     "18 से 25 दिसंबर",
+     "1 से 7 दिसंबर",
+     "10 से 17 दिसंबर",
+     "25 से 31 दिसंबर"
+    ],
+    "explain": "सुशासन सप्ताह प्रतिवर्ष 18 से 25 दिसंबर तक आयोजित किया जाता है, जो पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर समाप्त होता है।"
+   }
+  },
+  {
+   "id": "wiki-ad14f3bc0e1a-q1",
+   "item": "wiki-ad14f3bc0e1a",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, what major reform proposal was announced regarding the UK's 700-year-old House of Lords?",
+    "options": [
+     "Replacing it with an elected senate",
+     "Abolishing the upper house completely without replacement",
+     "Increasing hereditary peer seats",
+     "Merging it directly into the House of Commons"
+    ],
+    "explain": "British Prime Minister Andy Burnham proposed replacing the 700-year-old unelected House of Lords with an elected senate."
+   },
+   "evidence": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate .",
+   "hi": {
+    "q": "दिसंबर 2026 में ब्रिटेन के 700 साल पुराने 'हाउस ऑफ लॉर्ड्स' के संबंध में किस प्रमुख सुधार प्रस्ताव की घोषणा की गई?",
+    "options": [
+     "इसे एक निर्वाचित सीनेट से बदलना",
+     "बिना किसी प्रतिस्थापन के उच्च सदन को पूरी तरह समाप्त करना",
+     "वंशानुगत पीयर सीटों की संख्या बढ़ाना",
+     "इसे सीधे हाउस ऑफ कॉमंस में मिलाना"
+    ],
+    "explain": "ब्रिटिश प्रधानमंत्री एंडी बर्नहैम ने 700 साल पुराने गैर-निर्वाचित हाउस ऑफ लॉर्ड्स को एक निर्वाचित सीनेट से बदलने का प्रस्ताव रखा।"
+   }
+  },
+  {
+   "id": "wiki-0f2e229c3294-q1",
+   "item": "wiki-0f2e229c3294",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, who became the first female Chief Minister of Gibraltar following the resignation of Fabian Picardo?",
+    "options": [
+     "Gemma Arias-Vasquez",
+     "Priti Patel",
+     "Arlene Foster",
+     "Nicola Sturgeon"
+    ],
+    "explain": "Gemma Arias-Vasquez became the first woman chief minister of Gibraltar after Fabian Picardo resigned from the post."
+   },
+   "evidence": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo .",
+   "hi": {
+    "q": "दिसंबर 2026 में, फैबियन पिकार्डो के इस्तीफे के बाद जिब्राल्टर की पहली महिला मुख्यमंत्री कौन बनीं?",
+    "options": [
+     "जेमा एरियस-वास्केज़",
+     "प्रीति पटेल",
+     "अर्लीन फोस्टर",
+     "निकोला स्टर्जन"
+    ],
+    "explain": "फैबियन पिकार्डो के इस्तीफे के बाद जेमा एरियस-वास्केज़ जिब्राल्टर की पहली महिला मुख्यमंत्री बनीं।"
+   }
+  },
+  {
+   "id": "rbi-e59a65624c35-q1",
+   "item": "rbi-e59a65624c35",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, what policy repo rate was decided by the Reserve Bank of India's Monetary Policy Committee (MPC)?",
+    "options": [
+     "5.50 per cent",
+     "5.75 per cent",
+     "6.00 per cent",
+     "6.25 per cent"
+    ],
+    "explain": "The MPC voted to increase the policy repo rate by 50 basis points to 6.00 per cent during its 64th meeting in December 2026."
+   },
+   "evidence": "After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent.",
+   "hi": {
+    "q": "दिसंबर 2026 में, भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति (MPC) द्वारा नीतिगत रेपो दर कितनी निर्धारित की गई?",
+    "options": [
+     "5.50 प्रतिशत",
+     "5.75 प्रतिशत",
+     "6.00 प्रतिशत",
+     "6.25 प्रतिशत"
+    ],
+    "explain": "दिसंबर 2026 में हुई 64वीं बैठक के दौरान एमपीसी ने रेपो दर को 50 आधार अंक बढ़ाकर 6.00 प्रतिशत करने का मतदान किया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-18T18:00:52+00:00"
+}
