@@ -1,0 +1,432 @@
+{
+ "schema": 1,
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "air-1e982b67a9ad",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "solar energy",
+    "PM Surya Ghar",
+    "renewable energy",
+    "rooftop solar"
+   ],
+   "image_query": "Rooftop solar power station",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-sets-new-single-day-record-in-rooftop-solar-adoption-with-over-32000-households-going-solar-on-dec-17/",
+    "published": "2026-12-19"
+   },
+   "en": {
+    "title": "India sets record with 32,000+ households adopting rooftop solar in one day",
+    "bullets": [
+     "Over 32,000 households adopted rooftop solar in just 24 hours under the PM Surya Ghar: Muft Bijli Yojana.",
+     "Union New and Renewable Energy Minister Pralhad Joshi announced this new single-day adoption record.",
+     "The achievement highlights citizen participation in clean energy transformation and energy self-reliance."
+    ],
+    "angle": "Important for UPSC Prelims regarding government renewable energy schemes like PM Surya Ghar: Muft Bijli Yojana.",
+    "facts": [
+     {
+      "k": "Households",
+      "v": "Over 32,000"
+     },
+     {
+      "k": "Minister",
+      "v": "Pralhad Joshi"
+     },
+     {
+      "k": "Scheme",
+      "v": "PM Surya Ghar: Muft Bijli Yojana"
+     }
+    ],
+    "context": [
+     "The PM Surya Ghar: Muft Bijli Yojana was launched by the Government of India to promote rooftop solar adoption across households.",
+     "The scheme aims to provide free electricity up to a certain limit and promote clean energy transition through citizen participation."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने एक दिन में 32,000 से अधिक घरों में सोलर अपनाने का रिकॉर्ड बनाया",
+    "bullets": [
+     "पीएम सूर्य घर: मुफ्त बिजली योजना के तहत मात्र 24 घंटों में 32,000 से अधिक घरों ने सोलर अपनाया।",
+     "केंद्रीय नवीन और नवीकरणीय ऊर्जा मंत्री प्रह्लाद जोशी ने इस नए एक दिवसीय रिकॉर्ड की जानकारी दी।",
+     "यह उपलब्धि स्वच्छ ऊर्जा परिवर्तन और ऊर्जा आत्मनिर्भरता में नागरिकों की सक्रिय भागीदारी को दर्शाती है।"
+    ],
+    "angle": "यह यूपीएससी प्रारंभिक परीक्षा के लिए सरकारी नवीकरणीय ऊर्जा योजनाओं के अंतर्गत महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "घर",
+      "v": "32,000 से अधिक"
+     },
+     {
+      "k": "मंत्री",
+      "v": "प्रह्लाद जोशी"
+     },
+     {
+      "k": "योजना",
+      "v": "पीएम सूर्य घर: मुफ्त बिजली योजना"
+     }
+    ],
+    "context": [
+     "पीएम सूर्य घर: मुफ्त बिजली योजना भारत सरकार द्वारा घरों में छत पर सौर ऊर्जा को बढ़ावा देने के लिए शुरू की गई थी।",
+     "इस योजना का उद्देश्य नागरिकों की भागीदारी के माध्यम से स्वच्छ ऊर्जा संक्रमण को बढ़ावा देना है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Photovoltaikanlage.jpg/500px-Photovoltaikanlage.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Rooftop_solar_power"
+   }
+  },
+  {
+   "id": "wiki-027978b7139c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "UN",
+    "Lebanon",
+    "peacekeeping",
+    "UNIFIL"
+   ],
+   "image_query": "United Nations Interim Force in Lebanon",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+    "published": "2026-12-18",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "UN Security Council approves gradual withdrawal plan for UNIFIL in Lebanon",
+    "bullets": [
+     "The UN Security Council approved a plan for the gradual withdrawal of UNIFIL during 2027.",
+     "The arrangement allows peacekeepers to continue assisting Lebanon's military during the transition.",
+     "UNIFIL stands for the United Nations Interim Force in Lebanon."
+    ],
+    "angle": "Important for International Relations and UN peacekeeping missions in current affairs.",
+    "facts": [
+     {
+      "k": "Body",
+      "v": "UN Security Council"
+     },
+     {
+      "k": "Timeline",
+      "v": "During 2027"
+     }
+    ],
+    "context": [
+     "The United Nations Interim Force in Lebanon (UNIFIL) was originally established to confirm Israeli withdrawal from Lebanon and assist the Lebanese government.",
+     "Peacekeeping missions operate under the mandate of the UN Security Council."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र सुरक्षा परिषद ने लेबनान में UNIFIL की क्रमिक वापसी की योजना को मंजूरी दी",
+    "bullets": [
+     "संयुक्त राष्ट्र सुरक्षा परिषद ने 2027 के दौरान UNIFIL की क्रमिक वापसी की योजना को मंजूरी दी।",
+     "यह व्यवस्था शांति सैनिकों को इस बीच लेबनान की सेना की सहायता जारी रखने की अनुमति देती है।",
+     "UNIFIL का अर्थ लेबनान में संयुक्त राष्ट्र अंतरिम बल है।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय संबंध और संयुक्त राष्ट्र शांति अभियानों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "निकाय",
+      "v": "संयुक्त राष्ट्र सुरक्षा परिषद"
+     },
+     {
+      "k": "समय-सीमा",
+      "v": "2027 के दौरान"
+     }
+    ],
+    "context": [
+     "लेबनान में संयुक्त राष्ट्र अंतरिम बल (UNIFIL) की स्थापना लेबनान से इजरायली की वापसी की पुष्टि करने के लिए की गई थी।",
+     "शांति मिशन संयुक्त राष्ट्र सुरक्षा परिषद के अधिदेश के तहत काम करते हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/UNIFIL_Deployment_2018.jpg/500px-UNIFIL_Deployment_2018.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_Interim_Force_in_Lebanon"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-69505d174645",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.71,
+   "tags": [
+    "MERS",
+    "China",
+    "health",
+    "disease outbreak"
+   ],
+   "image_query": "Middle East respiratory syndrome coronavirus",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+    "published": "2026-12-18",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "China reports first MERS cases in 11 years, including one death",
+    "bullets": [
+     "China has reported its first cases of MERS (Middle East Respiratory Syndrome) in 11 years.",
+     "The outbreak includes at least one reported death.",
+     "MERS is a viral respiratory illness caused by a coronavirus."
+    ],
+    "angle": "Important for General Science and health current affairs regarding infectious disease outbreaks.",
+    "facts": [
+     {
+      "k": "Country",
+      "v": "China"
+     },
+     {
+      "k": "Time span",
+      "v": "11 years"
+     }
+    ],
+    "context": [
+     "MERS (Middle East Respiratory Syndrome) is a viral respiratory disease caused by MERS-CoV.",
+     "It was first identified in Saudi Arabia in 2012 and can cause severe respiratory illness."
+    ]
+   },
+   "hi": {
+    "title": "चीन में 11 वर्षों में MERS के पहले मामले दर्ज, एक की मौत",
+    "bullets": [
+     "चीन ने 11 वर्षों में अपने पहले MERS (मिडिल ईस्ट रेस्पिरेटरी सिंड्रोम) मामलों की सूचना दी है।",
+     "इस प्रकोप में कम से कम एक मौत की भी सूचना है।",
+     "MERS एक वायरल श्वसन संबंधी बीमारी है जो कोरोना वायरस के कारण होती है।"
+    ],
+    "angle": "संक्रामक रोग के प्रकोप से संबंधित सामान्य विज्ञान और स्वास्थ्य करेंट अफेयर्स के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "देश",
+      "v": "चीन"
+     },
+     {
+      "k": "समयावधि",
+      "v": "11 वर्ष"
+     }
+    ],
+    "context": [
+     "MERS एक वायरल श्वसन रोग है जो MERS-CoV के कारण होता है।",
+     "इसे पहली बार 2012 में सऊदी अरब में पहचाना गया था।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/MERS-CoV_electron_micrograph3.jpg/500px-MERS-CoV_electron_micrograph3.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/MERS"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-11edabb3cee6",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.67,
+   "tags": [
+    "Internet Governance Forum",
+    "AI governance",
+    "United Nations",
+    "Nairobi"
+   ],
+   "image_query": "United Nations Office at Nairobi",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+    "published": "2026-12-18"
+   },
+   "en": {
+    "title": "21st Internet Governance Forum concludes in Nairobi with focus on inclusive AI",
+    "bullets": [
+     "The 21st annual Internet Governance Forum (IGF) concluded in Nairobi, Kenya, meeting for the first time as a permanent UN forum.",
+     "The event brought together over 8,000 participants from more than 160 countries to discuss AI governance and digital inclusion.",
+     "Discussions emphasized inclusive, accountable AI, bridging the digital divide, and safeguarding information integrity."
+    ],
+    "angle": "Important for International Relations, technology governance, and digital policy topics in UPSC exams.",
+    "facts": [
+     {
+      "k": "Host City",
+      "v": "Nairobi"
+     },
+     {
+      "k": "Participants",
+      "v": "Over 8,000"
+     },
+     {
+      "k": "Countries",
+      "v": "Over 160"
+     }
+    ],
+    "context": [
+     "The Internet Governance Forum (IGF) serves to discuss public policy issues related to key elements of internet governance.",
+     "Kenya previously hosted the 6th IGF, making this its second time hosting the global event."
+    ]
+   },
+   "hi": {
+    "title": "समावेशी AI पर जोर के साथ नैरोबी में 21वां इंटरनेट गवर्नेंस फोरम संपन्न",
+    "bullets": [
+     "21वां वार्षिक इंटरनेट गवर्नेंस फोरम (IGF) केन्या के नैरोबी में स्थायी संयुक्त राष्ट्र मंच के रूप में पहली बार बैठक के बाद संपन्न हुआ।",
+     "इस कार्यक्रम में 160 से अधिक देशों के 8,000 से अधिक प्रतिभागियों ने भाग लिया।",
+     "चर्चाओं में समावेशी और जवाबदेह AI, डिजिटल विभाजन को पाटने और सूचना की अखंडता की रक्षा करने पर जोर दिया गया।"
+    ],
+    "angle": "यूपीएससी परीक्षा में अंतर्राष्ट्रीय संबंध, प्रौद्योगिकी शासन और डिजिटल नीति विषयों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "मेजबान शहर",
+      "v": "नैरोबी"
+     },
+     {
+      "k": "प्रतिभागी",
+      "v": "8,000 से अधिक"
+     },
+     {
+      "k": "देश",
+      "v": "160 से अधिक"
+     }
+    ],
+    "context": [
+     "इंटरनेट गवर्नेंस फोरम (IGF) इंटरनेट प्रशासन के प्रमुख तत्वों से संबंधित सार्वजनिक नीति मुद्दों पर चर्चा करने का कार्य करता है।",
+     "केन्या ने इससे पहले 6वें IGF की मेजबानी की थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Palace_of_Nations_Geneva_20102014_02.jpg/500px-Palace_of_Nations_Geneva_20102014_02.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_Office_at_Geneva"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-1e982b67a9ad-q1",
+   "item": "air-1e982b67a9ad",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Under which scheme did over 32,000 households adopt rooftop solar in a single day in December 2026?",
+    "options": [
+     "PM Surya Ghar: Muft Bijli Yojana",
+     "PM Kusum Yojana",
+     "National Solar Mission",
+     "Atal Jyoti Yojana"
+    ],
+    "explain": "The record single-day adoption was achieved under the PM Surya Ghar: Muft Bijli Yojana as announced by Union Minister Pralhad Joshi."
+   },
+   "evidence": "Union New and Renewable Energy Minister Pralhad Joshi has informed that over 32,000 households went solar in just 24 hours on Thursday under PM Surya Ghar: Muft Bijli Yojana.",
+   "hi": {
+    "q": "दिसंबर 2026 में किस योजना के तहत एक ही दिन में 32,000 से अधिक घरों ने रूफटॉप सोलर अपनाया?",
+    "options": [
+     "पीएम सूर्य घर: मुफ्त बिजली योजना",
+     "पीएम कुसुम योजना",
+     "राष्ट्रीय सौर मिशन",
+     "अटल ज्योति योजना"
+    ],
+    "explain": "केंद्रीय मंत्री प्रह्लाद जोशी द्वारा घोषित यह रिकॉर्ड पीएम सूर्य घर: मुफ्त बिजली योजना के तहत बनाया गया।"
+   }
+  },
+  {
+   "id": "wiki-027978b7139c-q1",
+   "item": "wiki-027978b7139c",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "The UN Security Council approved a plan for the gradual withdrawal of UNIFIL during which year?",
+    "options": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "explain": "The Security Council approved the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027."
+   },
+   "evidence": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027...",
+   "hi": {
+    "q": "संयुक्त राष्ट्र सुरक्षा परिषद ने किस वर्ष के दौरान UNIFIL की क्रमिक वापसी की योजना को मंजूरी दी?",
+    "options": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "explain": "सुरक्षा परिषद ने 2027 के दौरान लेबनान में संयुक्त राष्ट्र अंतरिम बल की क्रमिक वापसी को मंजूरी दी।"
+   }
+  },
+  {
+   "id": "wiki-69505d174645-q1",
+   "item": "wiki-69505d174645",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "After a gap of how many years did China report its new cases of MERS?",
+    "options": [
+     "5 years",
+     "8 years",
+     "11 years",
+     "15 years"
+    ],
+    "explain": "China reported its first cases of MERS in 11 years including one death."
+   },
+   "evidence": "China reports its first cases of MERS in 11 years including one death.",
+   "hi": {
+    "q": "कितने वर्षों के अंतराल के बाद चीन ने MERS के नए मामलों की सूचना दी है?",
+    "options": [
+     "5 वर्ष",
+     "8 वर्ष",
+     "11 वर्ष",
+     "15 वर्ष"
+    ],
+    "explain": "चीन ने 11 वर्षों में MERS के अपने पहले मामलों की सूचना दी है जिसमें एक मौत भी शामिल है।"
+   }
+  },
+  {
+   "id": "un-11edabb3cee6-q1",
+   "item": "un-11edabb3cee6",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the 21st annual Internet Governance Forum held?",
+    "options": [
+     "Nairobi",
+     "Geneva",
+     "New York",
+     "Vienna"
+    ],
+    "explain": "The 21st annual Internet Governance Forum concluded in Nairobi, Kenya."
+   },
+   "evidence": "The Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+   "hi": {
+    "q": "21वां वार्षिक इंटरनेट गवर्नेंस फोरम कहाँ आयोजित किया गया था?",
+    "options": [
+     "नैरोबी",
+     "जिनेवा",
+     "न्यूयार्क",
+     "वियना"
+    ],
+    "explain": "21वां वार्षिक इंटरनेट गवर्नेंस फोरम केन्या के नैरोबी में संपन्न हुआ।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-19T17:43:01+00:00"
+}
