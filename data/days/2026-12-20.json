@@ -1,0 +1,336 @@
+{
+ "schema": 1,
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "wiki-271542676961",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Bangladesh",
+    "Sheikh Hasina",
+    "Border Guard Bangladesh",
+    "South Asia"
+   ],
+   "image_query": "Border Guard Bangladesh",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+    "published": "2026-12-20",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Border Guard Bangladesh Deploys 132 Platoons Amid Deadly Protests",
+    "bullets": [
+     "Border Guard Bangladesh deployed 132 platoons across nine districts in the country.",
+     "The major security deployment followed deadly protests over political developments.",
+     "Demonstrators held protests supporting former prime minister Sheikh Hasina's planned return from India."
+    ],
+    "angle": "Relevant for India's neighbourhood relations and regional security dynamics under GS Paper II.",
+    "facts": [
+     {
+      "k": "Forces deployed",
+      "v": "132 platoons across nine districts"
+     },
+     {
+      "k": "Key figure involved",
+      "v": "Sheikh Hasina"
+     }
+    ],
+    "context": [
+     "In August 2024, Prime Minister Sheikh Hasina resigned following widespread student-led protests in Bangladesh.",
+     "Hasina subsequently fled to India, where she has been residing.",
+     "An interim government headed by Nobel laureate Muhammad Yunus took charge to manage the country's governance."
+    ]
+   },
+   "hi": {
+    "title": "घातक विरोध प्रदर्शनों के बीच बॉर्डर गार्ड बांग्लादेश ने 132 प्लाटून तैनात किए",
+    "bullets": [
+     "बॉर्डर गार्ड बांग्लादेश ने देश के नौ जिलों में 132 प्लाटून तैनात किए हैं।",
+     "यह व्यापक सुरक्षा तैनाती देश में भड़के घातक विरोध प्रदर्शनों के बाद की गई है।",
+     "प्रदर्शनकारी पूर्व प्रधानमंत्री शेख हसीना की भारत से योजनाबद्ध वापसी के समर्थन में प्रदर्शन कर रहे थे।"
+    ],
+    "angle": "जीएस पेपर II के तहत भारत के पड़ोसी संबंध और क्षेत्रीय सुरक्षा गतिशीलता के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "तैनात बल",
+      "v": "नौ जिलों में 132 प्लाटून"
+     },
+     {
+      "k": "संबंधित प्रमुख व्यक्ति",
+      "v": "शेख हसीना"
+     }
+    ],
+    "context": [
+     "अगस्त 2024 में छात्रों के व्यापक विरोध प्रदर्शनों के बाद प्रधानमंत्री शेख हसीना ने बांग्लादेश से इस्तीफा दे दिया था।",
+     "इस्तीफे के बाद शेख हसीना भारत आ गईं, जहां वे निवास कर रही हैं।",
+     "बांग्लादेश में शासन संचालन के लिए नोबेल पुरस्कार विजेता मुहम्मद यूनुस के नेतृत्व में एक अंतरिम सरकार बनी थी।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/UMC_Platoon_20_1945.JPG/500px-UMC_Platoon_20_1945.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Platoon"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-8f2c42efbe72",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "defence"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Iran",
+    "Nuclear Program",
+    "Tehran",
+    "West Asia"
+   ],
+   "image_query": "Tehran Province",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+    "published": "2026-12-20",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Researchers Killed in Car Bombing in Iran's Tehran Province",
+    "bullets": [
+     "A car bombing in Safadasht in Iran's Tehran province killed two people.",
+     "Iranian and Israeli media described the bombing as a targeted assassination.",
+     "The victims were reported to be researchers connected to Iran's nuclear program."
+    ],
+    "angle": "Relevant for international relations and West Asian geopolitical conflicts under GS Paper II.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Safadasht, Tehran province, Iran"
+     },
+     {
+      "k": "Casualties",
+      "v": "Two people killed"
+     },
+     {
+      "k": "Target profile",
+      "v": "Researchers related to the nuclear program of Iran"
+     }
+    ],
+    "context": [
+     "Iran's nuclear program has been a focal point of intense international sanctions and regional tensions.",
+     "Over the past two decades, several Iranian nuclear scientists and facilities have faced covert sabotage and attacks.",
+     "Iran has consistently attributed targeted strikes on its nuclear personnel to hostile foreign intelligence agencies."
+    ]
+   },
+   "hi": {
+    "title": "ईरान के तेहरान प्रांत में कार बम विस्फोट में दो शोधकर्ताओं की मौत",
+    "bullets": [
+     "ईरान के तेहरान प्रांत के सफादश्त में हुए एक कार बम विस्फोट में दो लोगों की मौत हो गई।",
+     "ईरानी और इजरायली मीडिया ने इस विस्फोट को एक लक्षित हत्या (टारगेटेड असेसिनेशन) करार दिया।",
+     "मृतक शोधकर्ता कथित तौर पर ईरान के परमाणु कार्यक्रम से जुड़े हुए थे।"
+    ],
+    "angle": "जीएस पेपर II के तहत अंतरराष्ट्रीय संबंध और पश्चिम एशिया के भू-राजनीतिक संघर्षों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "सफादश्त, तेहरान प्रांत, ईरान"
+     },
+     {
+      "k": "हताहत",
+      "v": "दो लोगों की मौत"
+     },
+     {
+      "k": "लक्षित व्यक्ति",
+      "v": "ईरान के परमाणु कार्यक्रम से संबंधित शोधकर्ता"
+     }
+    ],
+    "context": [
+     "ईरान का परमाणु कार्यक्रम लंबे समय से अंतरराष्ट्रीय प्रतिबंधों और क्षेत्रीय तनावों का प्रमुख केंद्र रहा है।",
+     "पिछले दो दशकों में ईरान के कई परमाणु वैज्ञानिकों और प्रतिष्ठानों को गुप्त हमलों का निशाना बनाया गया है।",
+     "ईरान ने हमेशा अपने परमाणु विशेषज्ञों पर हुए हमलों के लिए विदेशी खुफिया एजेंसियों को जिम्मेदार ठहराया है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Oklahomacitybombing-DF-ST-98-01356.jpg/500px-Oklahomacitybombing-DF-ST-98-01356.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Car_bombing"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-1694b462894e",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "defence"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Houthis",
+    "Saudi Arabia",
+    "Jazan Province",
+    "West Asia"
+   ],
+   "image_query": "Jazan Province",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+    "published": "2026-12-19",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Houthis Attack Three Power Stations in Saudi Arabia's Jazan",
+    "bullets": [
+     "The Houthi movement launched attacks targeting three power stations in Saudi Arabia.",
+     "The targeted infrastructure is located in Saudi Arabia's southwestern Jazan Province.",
+     "Among the power generation facilities attacked was a station at Al Madaya."
+    ],
+    "angle": "Relevant for mapping geographical locations and Middle East conflict zones under GS Paper I and II.",
+    "facts": [
+     {
+      "k": "Targets attacked",
+      "v": "Three power stations"
+     },
+     {
+      "k": "Location",
+      "v": "Jazan Province, Saudi Arabia"
+     },
+     {
+      "k": "Specific site",
+      "v": "Al Madaya"
+     }
+    ],
+    "context": [
+     "The Houthi movement seized control of northern Yemen and the capital Sanaa in late 2014.",
+     "A Saudi-led coalition intervened in the Yemeni civil war in 2015 to restore the internationally recognised government.",
+     "Cross-border attacks targeting energy and civil infrastructure in southern Saudi Arabia have occurred periodically."
+    ]
+   },
+   "hi": {
+    "title": "हौथियों ने सऊदी अरब के जाज़ान में तीन बिजली स्टेशनों पर हमला किया",
+    "bullets": [
+     "हौथी आंदोलन ने सऊदी अरब के तीन बिजली स्टेशनों को निशाना बनाकर हमला किया।",
+     "निशाना बनाए गए ये स्टेशन सऊदी अरब के जाज़ान प्रांत में स्थित हैं।",
+     "हमले का शिकार हुए ऊर्जा ढांचों में अल मदया का एक बिजली स्टेशन भी शामिल था।"
+    ],
+    "angle": "जीएस पेपर I और II के तहत मध्य पूर्व संघर्ष क्षेत्रों और भौगोलिक स्थानों के मानचित्रण के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "निशाना बनाए गए स्टेशन",
+      "v": "तीन बिजली स्टेशन"
+     },
+     {
+      "k": "प्रांत और देश",
+      "v": "जाज़ान प्रांत, सऊदी अरब"
+     },
+     {
+      "k": "विशिष्ट स्थल",
+      "v": "अल मदया"
+     }
+    ],
+    "context": [
+     "हौथी आंदोलन ने 2014 के अंत में उत्तरी यमन और राजधानी सना पर नियंत्रण स्थापित कर लिया था।",
+     "सऊदी नेतृत्व वाले गठबंधन ने 2015 में यमन में सैन्य हस्तक्षेप किया था।",
+     "हौथी विद्रोही समय-समय पर सीमा पार दक्षिणी सऊदी अरब के ऊर्जा और नागरिक बुनियादी ढांचों पर हमले करते रहे हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Farasan_Island_3.jpg/500px-Farasan_Island_3.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jazan_Province"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "wiki-271542676961-q1",
+   "item": "wiki-271542676961",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which security force deployed 132 platoons across nine districts amid protests over Sheikh Hasina's planned return?",
+    "options": [
+     "Border Guard Bangladesh",
+     "Assam Rifles",
+     "Border Security Force",
+     "Rakhine Border Police"
+    ],
+    "explain": "Border Guard Bangladesh deployed 132 platoons across nine districts amid protests supporting Sheikh Hasina's planned return."
+   },
+   "evidence": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina 's planned return from India .",
+   "hi": {
+    "q": "दिसंबर 2026 में, शेख हसीना की योजनाबद्ध वापसी को लेकर हुए विरोध प्रदर्शनों के बीच किस सुरक्षा बल ने नौ जिलों में 132 प्लाटून तैनात किए?",
+    "options": [
+     "बॉर्डर गार्ड बांग्लादेश",
+     "असम राइफल्स",
+     "सीमा सुरक्षा बल (बीएसएफ)",
+     "रखाइन बॉर्डर पुलिस"
+    ],
+    "explain": "बॉर्डर गार्ड बांग्लादेश ने पूर्व प्रधानमंत्री शेख हसीना की वापसी के समर्थन में हुए प्रदर्शनों के दौरान नौ जिलों में 132 प्लाटून तैनात किए।"
+   }
+  },
+  {
+   "id": "wiki-8f2c42efbe72-q1",
+   "item": "wiki-8f2c42efbe72",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Safadasht, which witnessed a targeted car bombing of nuclear researchers in December 2026, is located in which province of Iran?",
+    "options": [
+     "Tehran province",
+     "Isfahan province",
+     "Fars province",
+     "Khuzestan province"
+    ],
+    "explain": "The bombing occurred in Safadasht, located in the Tehran province of Iran."
+   },
+   "evidence": "Two people are killed in a car bombing in Safadasht , Tehran province , Iran .",
+   "hi": {
+    "q": "दिसंबर 2026 में परमाणु शोधकर्ताओं को निशाना बनाकर किए गए कार बम विस्फोट का स्थल 'सफादश्त' ईरान के किस प्रांत में स्थित है?",
+    "options": [
+     "तेहरान प्रांत",
+     "इस्फहान प्रांत",
+     "फ़ार्स प्रांत",
+     "खुज़ेस्तान प्रांत"
+    ],
+    "explain": "यह विस्फोट ईरान के तेहरान प्रांत के सफादश्त में हुआ था।"
+   }
+  },
+  {
+   "id": "wiki-1694b462894e-q1",
+   "item": "wiki-1694b462894e",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, the Houthis attacked three power stations, including at Al Madaya, located in which province of Saudi Arabia?",
+    "options": [
+     "Jazan Province",
+     "Asir Province",
+     "Najran Province",
+     "Tabuk Province"
+    ],
+    "explain": "The Houthis attacked three power stations located in the Jazan Province of Saudi Arabia, including at Al Madaya."
+   },
+   "evidence": "The Houthis attack three power stations in the Jazan Province , Saudi Arabia , including at Al Madaya .",
+   "hi": {
+    "q": "दिसंबर 2026 में, हौथियों ने अल मदया सहित तीन बिजली स्टेशनों पर हमला किया; यह किस सऊदी प्रांत में स्थित है?",
+    "options": [
+     "जाज़ान प्रांत",
+     "असीर प्रांत",
+     "नजरान प्रांत",
+     "तबूक प्रांत"
+    ],
+    "explain": "हौथियों ने सऊदी अरब के जाज़ान प्रांत में स्थित तीन बिजली स्टेशनों (अल मदया सहित) पर हमला किया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-20T18:09:36+00:00"
+}
