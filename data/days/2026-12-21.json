@@ -1,0 +1,1058 @@
+{
+ "schema": 1,
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "air-4f569d41474c",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "NITI Aayog",
+    "Arunachal Pradesh",
+    "Fiscal Health",
+    "Economy"
+   ],
+   "image_query": "NITI Aayog",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/arunachal-pradesh-tops-niti-aayogs-fiscal-health-index-among-north-eastern-and-himalayan-states/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "Arunachal Tops NITI Aayog Fiscal Health Index for Himalayan States",
+    "bullets": [
+     "Arunachal Pradesh secured the top position among North Eastern and Himalayan States in NITI Aayog’s Fiscal Health Index for 2023-24.",
+     "The state achieved an overall score of 59.5, performing exceptionally well in quality of expenditure with a score of 97.6.",
+     "It also scored 59.0 in fiscal prudence and 62.0 in debt management, highlighting responsible financial governance."
+    ],
+    "angle": "Important for Civil Services and state-level exams under Indian Economy and Fiscal Policy.",
+    "facts": [
+     {
+      "k": "Overall Score",
+      "v": "59.5"
+     },
+     {
+      "k": "Expenditure Quality Score",
+      "v": "97.6"
+     }
+    ],
+    "context": [
+     "NITI Aayog periodically assesses states on various developmental and economic parameters to encourage healthy competition and better governance.",
+     "Fiscal health indexes track parameters like expenditure quality, debt management, and fiscal prudence to evaluate state-level financial stability."
+    ]
+   },
+   "hi": {
+    "title": "अरुणाचल प्रदेश नीति आयोग के राजकोषीय स्वास्थ्य सूचकांक में शीर्ष पर",
+    "bullets": [
+     "अरुणाचल प्रदेश ने 2023-24 के लिए नीति आयोग के राजकोषीय स्वास्थ्य सूचकांक में उत्तर पूर्वी और हिमालयी राज्यों में शीर्ष स्थान प्राप्त किया है।",
+     "राज्य ने 59.5 के समग्र स्कोर के साथ खर्च की गुणवत्ता में 97.6 का उत्कृष्ट स्कोर हासिल किया।",
+     "इसके अलावा राजकोषीय विवेक में 59.0 और ऋण प्रबंधन में 62.0 अंक प्राप्त किए।"
+    ],
+    "angle": "यह भारतीय अर्थव्यवस्था और राजकोषीय नीति के अंतर्गत सिविल सेवा और राज्य स्तरीय परीक्षाओं के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "समग्र स्कोर",
+      "v": "59.5"
+     },
+     {
+      "k": "व्यय गुणवत्ता स्कोर",
+      "v": "97.6"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/500px-Taj_Mahal_%28Edited%29.jpeg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Uttar_Pradesh"
+   }
+  },
+  {
+   "id": "air-6e5a05d093df",
+   "category": "sports",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Women Cricket",
+    "T20 Asia Cup",
+    "India",
+    "Sri Lanka"
+   ],
+   "image_query": "Women cricket",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-clinch-maiden-acc-under-19-womens-t20-asia-cup-title-defeat-sri-lanka-by-65-runs-in-final/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "India Win Women's U-19 T20 Asia Cup Defeating Sri Lanka",
+    "bullets": [
+     "India won the ACC Under-19 T20 Asia Cup 2026 in Dubai by defeating Sri Lanka by 65 runs in the final.",
+     "Chasing India's target of 172 runs, Sri Lanka was restricted to 107 for the loss of nine wickets in 20 overs.",
+     "Uma Kashvi and Maitri Maniar took two wickets each for India in the summit clash."
+    ],
+    "angle": "Important for current affairs questions related to international sports tournaments and cricket.",
+    "facts": [
+     {
+      "k": "Tournament",
+      "v": "ACC Under-19 T20 Asia Cup 2026"
+     },
+     {
+      "k": "Margin of Victory",
+      "v": "65 runs"
+     }
+    ],
+    "context": [
+     "The ACC Under-19 T20 Asia Cup provides international exposure to young female cricketers across Asian countries.",
+     "India entered the final as defending champions, remaining unbeaten throughout the tournament."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने श्रीलंका को हराकर महिला अंडर-19 टी20 एशिया कप जीता",
+    "bullets": [
+     "भारत ने दुबई में खेले गए फाइनल मुकाबले में श्रीलंका को 65 रनों से हराकर एसीसी अंडर-19 टी20 एशिया कप 2026 जीत लिया है।",
+     "भारत द्वारा दिए गए 172 रनों के लक्ष्य का पीछा करते हुए श्रीलंका की टीम 20 ओवरों में 9 विकेट पर 107 रन ही बना सकी।",
+     "भारत के लिए उमा काशवी और मैत्री मनियार ने दो-दो विकेट लिए।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय खेल प्रतियोगिताओं और क्रिकेट से जुड़े समसामयिक प्रश्नों के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "टूर्नामेंट",
+      "v": "एसीसी अंडर-19 टी20 एशिया कप 2026"
+     },
+     {
+      "k": "जीत का अंतर",
+      "v": "65 रन"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Test_cricket_-_women_-_1935.jpg/500px-Test_cricket_-_women_-_1935.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Women%27s_cricket"
+   }
+  },
+  {
+   "id": "rbi-f385ce4714d2",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc",
+    "state_psc"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "RBI",
+    "Government Securities",
+    "Secondary Market",
+    "Economy"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "RBI Issues Secondary Market Transactions in Govt Securities Directions",
+    "bullets": [
+     "The Reserve Bank of India issued the final Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026.",
+     "These directions incorporate feedback received on the draft directions issued earlier on June 25, 2026.",
+     "Additionally, the Master Direction on Repurchase Transactions (Repo) Directions, 2025 has been updated with market timings."
+    ],
+    "angle": "Important for Banking, RBI monetary policy, and Economics syllabus in competitive exams.",
+    "facts": [
+     {
+      "k": "Issuing Body",
+      "v": "Reserve Bank of India"
+     },
+     {
+      "k": "Draft Date",
+      "v": "June 25, 2026"
+     }
+    ],
+    "context": [
+     "The RBI regulates government securities markets in India to ensure transparency, liquidity, and stability.",
+     "Draft master directions are periodically published by the RBI to seek feedback from stakeholders before finalizing regulations."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने सरकारी प्रतिभूतियों में द्वितीयक बाजार लेनदेन पर निर्देश जारी किए",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने भारतीय रिजर्व बैंक (सरकारी प्रतिभूतियों में द्वितीयक बाजार लेनदेन) निर्देश, 2026 जारी कर दिए हैं।",
+     "इन अंतिम निर्देशों में 25 जून 2026 को जारी किए गए मसौदे पर मिले फीडबैक को शामिल किया गया है।",
+     "इसके अलावा, पुनर्खरीद लेनदेन (रेपो) निर्देश, 2025 को भी बाजार के समय के साथ अपडेट किया गया है।"
+    ],
+    "angle": "यह बैंकिंग, आरबीआई की मौद्रिक नीति और प्रतियोगी परीक्षाओं के अर्थशास्त्र पाठ्यक्रम के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "जारीकर्ता संस्था",
+      "v": "भारतीय रिजर्व बैंक"
+     },
+     {
+      "k": "मसौदा तिथि",
+      "v": "25 जून 2026"
+     }
+    ],
+    "context": []
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/BSE_building_at_Dalal_Street.JPG/500px-BSE_building_at_Dalal_Street.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Stock_market_crashes_in_India"
+   }
+  },
+  {
+   "id": "air-232b9389f3b9",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Indian Coast Guard",
+    "ICGS Aparajit",
+    "Goa Shipyard Limited",
+    "Adamya-class"
+   ],
+   "image_query": "Goa Shipyard Limited",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-coast-guard-commissions-latest-fast-patrol-vessel-icgs-aparajit-at-goa-shipyard-limited/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "Indian Coast Guard Commissions Latest Fast Patrol Vessel ICGS Aparajit",
+    "bullets": [
+     "The Indian Coast Guard commissioned the Fast Patrol Vessel ICGS Aparajit at Goa Shipyard Limited.",
+     "This completes the eight-vessel Adamya-class shipbuilding program that began in 2022.",
+     "Based at Haldia, Aparajit will handle maritime surveillance, law enforcement, interdiction, and search and rescue.",
+     "Powered by twin 3,000-kilowatt diesel engines, the vessel reaches speeds up to 27 knots with a 1,500 nautical mile range."
+    ],
+    "angle": "Important for UPSC Prelims and Mains Paper III (Defence, Security and Indigenous Shipbuilding).",
+    "facts": [
+     {
+      "k": "Vessel Name",
+      "v": "ICGS Aparajit"
+     },
+     {
+      "k": "Shipbuilding Class",
+      "v": "Adamya-class"
+     },
+     {
+      "k": "Home Port",
+      "v": "Haldia"
+     }
+    ],
+    "context": [
+     "The Adamya-class New Generation Fast Patrol Vessels program began in 2022 to boost India's self-reliance in defense manufacturing.",
+     "The program aimed to build eight advanced vessels at Goa Shipyard Limited for the Indian Coast Guard."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय तटरक्षक बल ने नवीनतम गश्ती पोत आईसीजेएस अपराजित को कमीशन किया",
+    "bullets": [
+     "भारतीय तटरक्षक बल ने गोवा शिपयार्ड लिमिटेड में नवीनतम फास्ट पेट्रोल पोत आईसीजेएस अपराजित को कमीशन किया है।",
+     "यह 2022 में शुरू किए गए आठ जहाजों के आदम्या-श्रेणी के जहाज निर्माण कार्यक्रम को पूरा करता है।",
+     "हल्दिया में आधारित, अपराजित समुद्री निगरानी, कानून प्रवर्तन और खोज और बचाव अभियानों को संभालेगा।",
+     "जुड़वां 3,000-किलोवाट डीजल इंजनों से संचालित, अपराजित 27 समुद्री मील तक की गति तक पहुँच सकता है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (रक्षा और सुरक्षा) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पोत का नाम",
+      "v": "आईसीजेएस अपराजित"
+     },
+     {
+      "k": "श्रेणी",
+      "v": "आदम्या-श्रेणी"
+     },
+     {
+      "k": "मुख्यालय/आधार",
+      "v": "हल्दिया"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/ICSG_Amulya_%28257%29_during_a_patrol.jpg/500px-ICSG_Amulya_%28257%29_during_a_patrol.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Adamya-class_patrol_vessel"
+   }
+  },
+  {
+   "id": "air-4f059a74b697",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "IMEC",
+    "US Congress",
+    "Eastern Mediterranean Gateway ",
+    "connectivity"
+   ],
+   "image_query": "G20",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/us-congress-passes-bipartisan-legislation-supporting-india-middle-east-europe-economic-corridor/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "US Congress Passes Bipartisan Bill Supporting India-Middle East-Europe Corridor",
+    "bullets": [
+     "The US Congress passed the Eastern Mediterranean Gateway Act supporting the India-Middle East-Europe Economic Corridor (IMEC).",
+     "The legislation was passed by the Senate without amendment through a voice vote after being approved by the House.",
+     "IMEC aims to strengthen connectivity between India, the Gulf, and Europe as an alternative to China's Belt and Road Initiative.",
+     "The corridor was originally launched at the G-20 Summit in New Delhi in September 2023."
+    ],
+    "angle": "Important for UPSC Mains Paper II (International Relations, US-India ties and global economic corridors).",
+    "facts": [
+     {
+      "k": "Legislation Name",
+      "v": "Eastern Mediterranean Gateway Act"
+     },
+     {
+      "k": "Launch Event",
+      "v": "G-20 Summit in New Delhi"
+     }
+    ],
+    "context": [
+     "IMEC was launched at the G-20 Summit in New Delhi in September 2023 to provide integrated shipping, rail, energy and digital connectivity.",
+     "The corridor connects India, the Gulf region, and Europe, serving as an alternative to China’s Belt and Road Initiative."
+    ]
+   },
+   "hi": {
+    "title": "अमेरिकी कांग्रेस ने भारत-मध्य पूर्व-यूरोप आर्थिक गलियारे का समर्थन करने वाला विधेयक पारित किया",
+    "bullets": [
+     "अमेरिकी कांग्रेस ने भारत-मध्य पूर्व-यूरोप आर्थिक गलियारे (IMEC) का समर्थन करने वाला पूर्वी भूमध्यसागरीय गेटवे अधिनियम पारित किया।",
+     "इस कानून को सीनेट द्वारा बिना किसी संशोधन के ध्वनि मत से पारित किया गया।",
+     "आईएमईसी का उद्देश्य भारत, खाड़ी और यूरोप के बीच कनेक्टिविटी को मजबूत करना है।",
+     "इस गलियारे को सितंबर 2023 में नई दिल्ली में जी-20 शिखर सम्मेलन में लॉन्च किया गया था।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा (अंतर्राष्ट्रीय संबंध) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "कानून का नाम",
+      "v": "ईस्टर्न मेडिटेरियन गेटवे एक्ट"
+     },
+     {
+      "k": "लॉन्च स्थल",
+      "v": "नई दिल्ली में जी-20 शिखर सम्मेलन"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg/500px-14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+   }
+  },
+  {
+   "id": "air-873d5bfd9df3",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Karnataka",
+    "State Symbols Bill",
+    "state flag",
+    "Kuvempu"
+   ],
+   "image_query": "Vidhana Soudha",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/karnataka-legislative-assembly-unanimously-passes-karnataka-state-symbols-bill/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "Karnataka Assembly Passes Bill Giving Statutory Status to State Flag and Anthem",
+    "bullets": [
+     "The Karnataka Legislative Assembly unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill.",
+     "The Bill establishes a yellow and red flag with the Gandaberunda bird as the official state flag and insignia.",
+     "It grants statutory recognition to Kuvempu’s poem 'Jaya Bharata Jananiya Tanujate' as the state anthem.",
+     "Karnataka is the first state in India to grant statutory protection to its state flag, emblem, and anthem."
+    ],
+    "angle": "Important for UPSC Prelims and Mains Paper II (Indian Polity, Federalism and State Symbols).",
+    "facts": [
+     {
+      "k": "State",
+      "v": "Karnataka"
+     },
+     {
+      "k": "State Anthem Author",
+      "v": "Kuvempu"
+     },
+     {
+      "k": "Milestone",
+      "v": "First state in India"
+     }
+    ],
+    "context": [
+     "States in India have distinct cultural symbols, but Karnataka became the pioneer in giving statutory legislative backing to its official flag, emblem, and anthem."
+    ]
+   },
+   "hi": {
+    "title": "कर्नाटक विधानसभा ने राज्य के ध्वज और गान को वैधानिक दर्जा देने वाला विधेयक पारित किया",
+    "bullets": [
+     "कर्नाटक विधानसभा ने सर्वसम्मति से कर्नाटक राज्य प्रतीक (अनुचित उपयोग की रोकथाम) विधेयक पारित किया।",
+     "यह विधेयक बीच में गंडबेरुंडा पक्षी के साथ पीले और लाल झंडे को आधिकारिक राज्य ध्वज और प्रतीक बनाता है।",
+     "यह कुवेम्पु की कविता 'जया भारत जननिया तनुजाते' को राज्य गान के रूप में वैधानिक मान्यता देता है।",
+     "कर्नाटक अपने राज्य ध्वज, प्रतीक और गान को वैधानिक सुरक्षा देने वाला देश का पहला राज्य बन गया है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (भारतीय राजव्यवस्था) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "राज्य",
+      "v": "कर्नाटक"
+     },
+     {
+      "k": "राज्य गान के रचयिता",
+      "v": "कुवेम्पु"
+     }
+    ],
+    "context": [
+     "कर्नाटक ने अपने आधिकारिक ध्वज, प्रतीक और गान को वैधानिक विधायी समर्थन देने वाला पहला राज्य बनकर एक मिसाल कायम की है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lighting_of_Vidhana_Soudha.jpg/500px-Lighting_of_Vidhana_Soudha.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Vidhana_Soudha"
+   }
+  },
+  {
+   "id": "air-a080a9d4d299",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Rajnath Singh",
+    "Egypt",
+    "Defence cooperation",
+    "India-Egypt relations"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/raksha-mantri-rajnath-singh-holds-bilateral-talks-with-egyptian-defence-minister/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "Raksha Mantri Rajnath Singh holds talks with Egypt's Defence Minister",
+    "bullets": [
+     "Defence Minister Rajnath Singh held a bilateral meeting with Egypt's Minister of Defense, Lieutenant General Ashraf Salem Zaher, in New Delhi.",
+     "Mr Singh stated that India considers Egypt a strategic partner and emphasized peace and stability in the Indian Ocean Region.",
+     "Both ministers highlighted the expansion of cooperation since ties were elevated to a Strategic Partnership in 2023."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (International Relations, India-Egypt bilateral ties and bilateral defence cooperation).",
+    "facts": [
+     {
+      "k": "Visiting Minister",
+      "v": "Lt. Gen. Ashraf Salem Zaher"
+     },
+     {
+      "k": "Strategic Partnership Year",
+      "v": "2023"
+     }
+    ],
+    "context": [
+     "India and Egypt share historically warm civilizational and economic ties, which were formally elevated to a Strategic Partnership in 2023.",
+     "Defence engagement between the two nations has grown significantly in recent years through joint exercises and high-level dialogues."
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री राजनाथ सिंह ने मिस्र के रक्षा मंत्री के साथ द्विपक्षीय बैठक की",
+    "bullets": [
+     "रक्षा मंत्री राजनाथ सिंह ने नई दिल्ली में मिस्र के रक्षा और सैन्य उत्पादन मंत्री तथा सशस्त्र बलों के कमांडर-इन-चीफ लेफ्टिनेंट जनरल अशरफ सालेम जाहेर के साथ द्विपक्षीय बैठक की।",
+     "श्री सिंह ने कहा कि भारत मिस्र को एक रणनीतिक साझेदार मानता है और हिंद महासागर क्षेत्र में शांति बनाए रखना दोनों देशों के हित में है।",
+     "उन्होंने उल्लेख किया कि 2023 में रणनीतिक साझेदारी के स्तर पर संबंधों के उन्नयन के बाद से दोनों देशों के बीच सहयोग कई क्षेत्रों में बढ़ा है।"
+    ],
+    "angle": "यह यूपीएससी परीक्षा के अंतर्राष्ट्रीय संबंध और द्विपक्षीय रक्षा सहयोग खंड के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "विदेशी मंत्री",
+      "v": "लेफ्टिनेंट जनरल अशरफ सालेम जाहेर"
+     },
+     {
+      "k": "रणनीतिक साझेदारी वर्ष",
+      "v": "2023"
+     }
+    ],
+    "context": [
+     "भारत और मिस्र के बीच ऐतिहासिक और सांस्कृतिक संबंध रहे हैं, जिन्हें 2023 में एक रणनीतिक साझेदारी तक बढ़ाया गया था।",
+     "हाल के वर्षों में दोनों देशों के बीच रक्षा संबंध संयुक्त अभ्यास और उच्च स्तरीय वार्ताओं के माध्यम से काफी मजबूत हुए हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "air-ec2fa8bc55a6",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "BRICS",
+    "India",
+    "China",
+    "Jaipur"
+   ],
+   "image_query": "Jaipur",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-formally-hands-over-brics-chairship-to-china-after-concluding-2026-tenure/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "India formally hands over BRICS chairship to China for 2027",
+    "bullets": [
+     "India formally handed over the chairship of the BRICS grouping to China during the transition.",
+     "The Fourth Meeting of BRICS Sherpas and Sous-Sherpas under India's Chairship concluded in Jaipur, Rajasthan.",
+     "China presented its proposed priorities and plans as the incoming BRICS Chair for 2027 during the handover."
+    ],
+    "angle": "Important for International Relations and multilateral groupings in UPSC Prelims and Mains GS Paper II.",
+    "facts": [
+     {
+      "k": "Outgoing Chair",
+      "v": "India"
+     },
+     {
+      "k": "Incoming Chair",
+      "v": "China"
+     },
+     {
+      "k": "Venue of Sherpas Meeting",
+      "v": "Jaipur, Rajasthan"
+     }
+    ],
+    "context": [
+     "BRICS is an important international grouping comprising major emerging economies.",
+     "India held the chairship of the grouping for 2026, hosting key meetings including the Sherpas and Sous-Sherpas meetings."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने औपचारिक रूप से 2027 के लिए ब्रिक्स की अध्यक्षता चीन को सौंपी",
+    "bullets": [
+     "भारत ने औपचारिक रूप से ब्रिक्स समूह की अध्यक्षता चीन को सौंप दी है।",
+     "भारत की अध्यक्षता में ब्रिक्स शेरपा और सॉस-शेरपा की चौथी बैठक राजस्थान के जयपुर में संपन्न हुई।",
+     "चीन ने 2027 के लिए आने वाले ब्रिक्स अध्यक्ष के रूप में अपनी प्रस्तावित प्राथमिकताओं और योजनाओं को प्रस्तुत किया।"
+    ],
+    "angle": "यह यूपीएससी प्रारंभिक परीक्षा और मुख्य परीक्षा (अंतर्राष्ट्रीय संबंध) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "निवर्तमान अध्यक्ष",
+      "v": "भारत"
+     },
+     {
+      "k": "आगामी अध्यक्ष",
+      "v": "चीन"
+     },
+     {
+      "k": "शेरपा बैठक का स्थल",
+      "v": "जयपुर, राजस्थान"
+     }
+    ],
+    "context": [
+     "ब्रिक्स प्रमुख उभरती अर्थव्यवस्थाओं का एक महत्वपूर्ण अंतरराष्ट्रीय समूह है।",
+     "भारत ने 2026 के लिए इस समूह की अध्यक्षता संभाली थी और शेरपा बैठकों सहित प्रमुख बैठकों की मेजबानी की थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/500px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jaipur"
+   }
+  },
+  {
+   "id": "air-45135b8620bf",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.68,
+   "tags": [
+    "OpenAI",
+    "NIT Jalandhar",
+    "Artificial Intelligence",
+    "Research Grant"
+   ],
+   "image_query": "Dr B R Ambedkar National Institute of Technology Jalandhar",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/dr-b-r-ambedkar-national-institute-of-technology-jalandhar-secures-research-grant-from-openai/",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "NIT Jalandhar secures research grant from OpenAI for AI and teen study",
+    "bullets": [
+     "Dr B R Ambedkar National Institute of Technology Jalandhar became the only institution from India to secure an OpenAI research grant.",
+     "The grant of US Dollar 450,000 was awarded under OpenAI's AI and Teen Development Research Grant Program.",
+     "The research project will study how artificial intelligence affects teenagers aged 13 to 17 and promote safe use."
+    ],
+    "angle": "Useful for Science and Technology questions regarding artificial intelligence initiatives and academic grants in competitive exams.",
+    "facts": [
+     {
+      "k": "Institution",
+      "v": "NIT Jalandhar"
+     },
+     {
+      "k": "Grant Amount",
+      "v": "US Dollar 450,000"
+     },
+     {
+      "k": "Target Group",
+      "v": "Teenagers aged 13 to 17"
+     }
+    ],
+    "context": [
+     "OpenAI launched funding initiatives to encourage research on the societal impacts of artificial intelligence.",
+     "Academic and research institutions worldwide compete for these specialized grants to explore AI safety and developmental impacts."
+    ]
+   },
+   "hi": {
+    "title": "एनआईटी जालंधर ने एआई और किशोर अध्ययन के लिए ओपनएआई से अनुसंधान अनुदान प्राप्त किया",
+    "bullets": [
+     "डॉ. बी.आर. अंबेडकर नेशनल इंस्टीट्यूट ऑफ टेक्नोलॉजी जालंधर, ओपनएआई से अनुसंधान अनुदान प्राप्त करने वाला भारत का एकमात्र संस्थान बन गया है।",
+     "यह 450,000 अमेरिकी डॉलर का अनुदान ओपनएआई के 'एआई एंड टीन डेवलपमेंट रिसर्च ग्रांट प्रोग्राम' के तहत दिया गया है।",
+     "यह अनुसंधान परियोजना 13 से 17 वर्ष की आयु के किशोरों पर कृत्रिम बुद्धिमत्ता के प्रभाव का अध्ययन करेगी।"
+    ],
+    "angle": "यह विज्ञान और प्रौद्योगिकी खंड (कृत्रिम बुद्धिमत्ता और अनुसंधान अनुदान) के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "संस्थान",
+      "v": "एनआईटी जालंधर"
+     },
+     {
+      "k": "अनुदान राशि",
+      "v": "450,000 अमेरिकी डॉलर"
+     },
+     {
+      "k": "लक्षित समूह",
+      "v": "13 से 17 वर्ष के किशोर"
+     }
+    ],
+    "context": [
+     "ओपनएआई ने कृत्रिम बुद्धिमत्ता के सामाजिक प्रभावों पर शोध को प्रोत्साहित करने के लिए वित्त पोषण पहल शुरू की है।",
+     "दुनिया भर के शैक्षणिक और अनुसंधान संस्थान एआई सुरक्षा और विकासात्मक प्रभावों का पता लगाने के लिए इन विशेष अनुदानों के लिए प्रतिस्पर्धा करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Devi_Talab_Mandir.jpg/500px-Devi_Talab_Mandir.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jalandhar"
+   }
+  },
+  {
+   "id": "wiki-bfb2b97158c5",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Philippines",
+    "Bongbong Marcos",
+    "Tito Sotto",
+    "Sara Duterte"
+   ],
+   "image_query": "Senate of the Philippines",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+    "published": "2026-12-21",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Philippine President nominates Tito Sotto as Vice President",
+    "bullets": [
+     "Philippine President Bongbong Marcos nominated Senate President Pro Tempore Tito Sotto as Vice President.",
+     "Tito Sotto is nominated to replace Sara Duterte following her removal from office.",
+     "Sara Duterte was removed after being convicted by impeachment over unexplained wealth."
+    ],
+    "angle": "Relevant for international current affairs and political developments in Southeast Asia.",
+    "facts": [
+     {
+      "k": "President",
+      "v": "Bongbong Marcos"
+     },
+     {
+      "k": "Nominee",
+      "v": "Tito Sotto"
+     },
+     {
+      "k": "Reason for Replacement",
+      "v": "Impeachment conviction over unexplained wealth"
+     }
+    ],
+    "context": [
+     "The Philippines operates under a presidential system where the president and vice president are elected separately.",
+     "Impeachment proceedings in the Philippines involve legislative trials for high-ranking officials accused of culpable violation of the Constitution, graft, or corruption."
+    ]
+   },
+   "hi": {
+    "title": "फिलीपींस के राष्ट्रपति ने टीटो सोटो को उपराष्ट्रपति के रूप में नामित किया",
+    "bullets": [
+     "फिलीपींस के राष्ट्रपति बोंगबोंग मार्कोस ने सीनेट अध्यक्ष प्रो टेम्पोरे टीटो सोटो को उपराष्ट्रपति के रूप में नामित किया है।",
+     "टीटो सोटो को सारा दुतेर्ते की जगह लेने के लिए नामित किया गया है, जिन्हें उनके पद से हटा दिया गया था।",
+     "अस्पष्ट संपत्ति को लेकर महाभियोग द्वारा दोषी ठहराए जाने के बाद सारा दुतेर्ते को पद से हटाया गया था।"
+    ],
+    "angle": "यह अंतर्राष्ट्रीय समसामिकी और दक्षिण पूर्व एशिया में राजनीतिक विकास के लिए प्रासंगिक है।",
+    "facts": [
+     {
+      "k": "राष्ट्रपति",
+      "v": "बोंगबोंग मार्कोस"
+     },
+     {
+      "k": "नामित व्यक्ति",
+      "v": "टीटो सोटो"
+     },
+     {
+      "k": "पद से हटाने का कारण",
+      "v": "अस्पष्ट संपत्ति पर महाभियोग दोषसिद्धि"
+     }
+    ],
+    "context": [
+     "फिलीपींस में राष्ट्रपति शासन प्रणाली है जहाँ राष्ट्रपति और उपराष्ट्रपति का चुनाव अलग-अलग होता है।",
+     "फिलीपींस में महाभियोग की कार्यवाही में उच्च पदस्थ अधिकारियों पर संविधान के उल्लंघन या भ्रष्टाचार के मामलों की सुनवाई शामिल होती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/MANUELQUEZON_%28cropped%29.jpg/500px-MANUELQUEZON_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_Senate_of_the_Philippines"
+   }
+  },
+  {
+   "id": "wiki-deb338ea66e2",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "Sudan",
+    "Nyala",
+    "Médecins Sans Frontières",
+    "drone attack"
+   ],
+   "image_query": "South Darfur",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+    "published": "2026-12-21",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "MSF condemns deadly drone attack in Nyala, Sudan",
+    "bullets": [
+     "Médecins Sans Frontières condemned a deadly drone attack in Nyala, South Darfur, Sudan.",
+     "The strike targeted a crowded market and football pitch, resulting in over 43 deaths.",
+     "Among the fatalities reported were 10 children."
+    ],
+    "angle": "This event is important for international current affairs and understanding global humanitarian crises, relevant for General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Nyala, South Darfur, Sudan"
+     },
+     {
+      "k": "Casualties",
+      "v": "Over 43 people killed"
+     },
+     {
+      "k": "Children killed",
+      "v": "10 children"
+     }
+    ],
+    "context": [
+     "Sudan has experienced severe internal conflict and instability affecting various regions including Darfur.",
+     "Médecins Sans Frontières (Doctors Without Borders) operates emergency medical programs in conflict zones across Sudan.",
+     "Civilian areas such as markets and public spaces have frequently been impacted by ongoing violence in the region."
+    ]
+   },
+   "hi": {
+    "title": "MSF ने सूडान के न्‍याला में घातक ड्रोन हमले की निंदा की",
+    "bullets": [
+     "मेडेसिंस سان فرنتیर्स (MSF) ने सूडान के दक्षिण दारफुर के न्‍याला में हुए घातक ड्रोन हमले की निंदा की।",
+     "यह हमला एक भीड़भाड़ वाले बाजार और फुटबॉल मैदान पर हुआ, जिसमें 43 से अधिक लोग मारे गए।",
+     "मृतकों में 10 बच्चे भी शामिल हैं।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय समसामयिक घटनाओं और वैश्विक मानवीय संकटों को समझने के लिए महत्वपूर्ण है, जो सामान्य अध्ययन प्रश्नपत्र II से संबंधित है।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "न्याला, दक्षिण दारफुर, सूडान"
+     },
+     {
+      "k": "हताहत",
+      "v": "43 से अधिक लोग मारे गए"
+     },
+     {
+      "k": "मृत बच्चे",
+      "v": "10 बच्चे"
+     }
+    ],
+    "context": [
+     "सूडान में लंबे समय से आंतरिक संघर्ष और अस्थिरता जारी है, जिससे दारफुर क्षेत्र भी प्रभावित हुआ है।",
+     "मेडेसिंस सैंस फ्रंटियर्स (डॉक्टर्स विदाउट बॉर्डर्स) सूडान के संघर्ष क्षेत्रों में आपातकालीन चिकित्सा कार्यक्रम चलाती है।",
+     "क्षेत्र में चल रही हिंसा के दौरान बाजार और सार्वजनिक स्थानों जैसे नागरिक क्षेत्रों को बार-बार निशाना बनाया गया है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm/500px-This_is_Doctors_Without_Borders-M%C3%A9decins_Sans_Fronti%C3%A8res_%28MSF%29.webm.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-232b9389f3b9-q1",
+   "item": "air-232b9389f3b9",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the Indian Coast Guard's Fast Patrol Vessel ICGS Aparajit commissioned?",
+    "options": [
+     "Goa Shipyard Limited",
+     "Mazagon Dock Shipbuilders",
+     "Cochin Shipyard",
+     "Garden Reach Shipbuilders"
+    ],
+    "explain": "ICGS Aparajit was commissioned at Goa Shipyard Limited, completing the Adamya-class shipbuilding series."
+   },
+   "evidence": "The Indian Coast Guard(ICG) has commissioned its latest Fast Patrol Vessel, ICGS Aparajit, at Goa Shipyard Limited today.",
+   "hi": {
+    "q": "भारतीय तटरक्षक बल के फास्ट पेट्रोल पोत आईसीजेएस अपराजित को कहाँ कमीशन किया गया?",
+    "options": [
+     "गोवा शिपयार्ड लिमिटेड",
+     "मझगांव डॉक शिपबिल्डर्स",
+     "कोचीन शिपयार्ड",
+     "गार्डन रीच शिपबिल्डर्स"
+    ],
+    "explain": "आईसीजेएस अपराजित को गोवा शिपयार्ड लिमिटेड में कमीशन किया गया था।"
+   }
+  },
+  {
+   "id": "air-4f059a74b697-q1",
+   "item": "air-4f059a74b697",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "At which event was the India-Middle East-Europe Economic Corridor (IMEC) originally launched?",
+    "options": [
+     "G-20 Summit in New Delhi",
+     "COP28 Climate Summit",
+     "ASEAN Summit",
+     "UN General Assembly"
+    ],
+    "explain": "IMEC was launched at the G-20 Summit in New Delhi in September 2023."
+   },
+   "evidence": "Launched at the G-20 Summit in New Delhi in September 2023, IMEC envisages integrated shipping, rail, energy and digital connectivity between India, the Gulf and Europe.",
+   "hi": {
+    "q": "भारत-मध्य पूर्व-यूरोप आर्थिक गलियारा (IMEC) मूल रूप से किस कार्यक्रम में लॉन्च किया गया था?",
+    "options": [
+     "नई दिल्ली में G-20 शिखर सम्मेलन",
+     "COP28 जलवायु शिखर सम्मेलन",
+     "आसियान शिखर सम्मेलन",
+     "संयुक्त राष्ट्र महासभा"
+    ],
+    "explain": "IMEC को सितंबर 2023 में नई दिल्ली में G-20 शिखर सम्मेलन में लॉन्च किया गया था।"
+   }
+  },
+  {
+   "id": "air-873d5bfd9df3-q1",
+   "item": "air-873d5bfd9df3",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which state became the first in India to grant statutory protection to its state flag, emblem, and anthem?",
+    "options": [
+     "Karnataka",
+     "Tamil Nadu",
+     "Kerala",
+     "Maharashtra"
+    ],
+    "explain": "Karnataka passed the Karnataka State Symbols Bill, becoming the first state to provide statutory protection to its flag, emblem, and anthem."
+   },
+   "evidence": "With this, Karnataka becomes the first state in the country to grant statutory protection to its state flag, emblem and the anthem through legislation.",
+   "hi": {
+    "q": "अपने राज्य के ध्वज, प्रतीक और गान को वैधानिक सुरक्षा देने वाला भारत का पहला राज्य कौन सा बन गया है?",
+    "options": [
+     "कर्नाटक",
+     "तमिलनाडु",
+     "केरल",
+     "महाराष्ट्र"
+    ],
+    "explain": "कर्नाटक ने राज्य प्रतीक विधेयक पारित किया, जो अपने ध्वज, प्रतीक और गान को वैधानिक सुरक्षा देने वाला पहला राज्य बन गया है।"
+   }
+  },
+  {
+   "id": "air-a080a9d4d299-q1",
+   "item": "air-a080a9d4d299",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In New Delhi, Defence Minister Rajnath Singh held talks with the Minister of Defense and Military Production of which country in December 2026?",
+    "options": [
+     "Egypt",
+     "France",
+     "Vietnam",
+     "UAE"
+    ],
+    "explain": "Defence Minister Rajnath Singh held a bilateral meeting with Egypt’s Minister of Defense and Military Production, Lieutenant General Ashraf Salem Zaher, in New Delhi."
+   },
+   "evidence": "Defence Minister Rajnath Singh today held a bilateral meeting with Egypt’s Minister of Defense and Military Production and Commander-in-Chief of the Armed Forces, Lieutenant General Ashraf Salem Zaher, in New Delhi.",
+   "hi": {
+    "q": "दिसंबर 2026 में नई दिल्ली में रक्षा मंत्री राजनाथ सिंह ने किस देश के रक्षा और सैन्य उत्पादन मंत्री के साथ बैठक की?",
+    "options": [
+     "मिस्र",
+     "फ्रांस",
+     "वियतनाम",
+     "संयुक्त अरब अमीरात"
+    ],
+    "explain": "Defence Minister Rajnath Singh held a bilateral meeting with Egypt’s Minister of Defense and Military Production, Lieutenant General Ashraf Salem Zaher, in New Delhi."
+   }
+  },
+  {
+   "id": "air-ec2fa8bc55a6-q1",
+   "item": "air-ec2fa8bc55a6",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where was the Fourth Meeting of BRICS Sherpas and Sous-Sherpas held under India's Chairship before handing over to China?",
+    "options": [
+     "Jaipur, Rajasthan",
+     "New Delhi",
+     "Bengaluru, Karnataka",
+     "Mumbai, Maharashtra"
+    ],
+    "explain": "The Fourth Meeting of BRICS Sherpas and Sous-Sherpas under India’s Chairship was held in Jaipur, Rajasthan."
+   },
+   "evidence": "The Fourth Meeting of BRICS Sherpas and Sous-Sherpas under India’s Chairship being held in Jaipur, Rajasthan, concluded yesterday.",
+   "hi": {
+    "q": "चीन को अध्यक्षता सौंपने से पहले भारत की अध्यक्षता में ब्रिक्स शेरपा और सॉस-शेरपा की चौथी बैठक कहाँ आयोजित की गई थी?",
+    "options": [
+     "जयपुर, राजस्थान",
+     "नई दिल्ली",
+     "बेंगलुरु, कर्नाटक",
+     "मुंबई, महाराष्ट्र"
+    ],
+    "explain": "The Fourth Meeting of BRICS Sherpas and Sous-Sherpas under India’s Chairship was held in Jaipur, Rajasthan."
+   }
+  },
+  {
+   "id": "air-45135b8620bf-q1",
+   "item": "air-45135b8620bf",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Indian institution secured a research grant of US Dollar 450,000 from OpenAI under its AI and Teen Development Research Grant Program?",
+    "options": [
+     "NIT Jalandhar",
+     "AIIMS Delhi",
+     "IIT Bombay",
+     "IISc Bangalore"
+    ],
+    "explain": "Dr B R Ambedkar National Institute of Technology Jalandhar (NITJ) secured a research grant of US Dollar 450,000 from OpenAI."
+   },
+   "evidence": "Dr B R Ambedkar National Institute of Technology Jalandhar (NITJ), Punjab, has become the only institution from India to secure a research grant of US Dollar 450,000 from OpenAI under its AI and Teen Development Research Grant Program.",
+   "hi": {
+    "q": "किस भारतीय संस्थान ने ओपनएआई के एआई एंड टीन डेवलपमेंट रिसर्च ग्रांट प्रोग्राम के तहत 450,000 अमेरिकी डॉलर का अनुसंधान अनुदान प्राप्त किया है?",
+    "options": [
+     "एनआईटी जालंधर",
+     "एम्स दिल्ली",
+     "आईआईटी बॉम्बे",
+     "आईआईएससी बेंगलुरु"
+    ],
+    "explain": "Dr B R Ambedkar National Institute of Technology Jalandhar (NITJ) secured a research grant of US Dollar 450,000 from OpenAI."
+   }
+  },
+  {
+   "id": "wiki-bfb2b97158c5-q1",
+   "item": "wiki-bfb2b97158c5",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Who was nominated by Philippine President Bongbong Marcos as vice president to replace Sara Duterte?",
+    "options": [
+     "Tito Sotto",
+     "Ferdinand Marcos Jr.",
+     "Rodrigo Duterte",
+     "Martin Romualdez"
+    ],
+    "explain": "Philippine president Bongbong Marcos nominated Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte."
+   },
+   "evidence": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte , who was removed from office after being convicted by impeachment over unexplained wealth.",
+   "hi": {
+    "q": "फिलीपींस के राष्ट्रपति बोंगबोंग मार्कोस द्वारा सारा दुतेर्ते के स्थान पर उपराष्ट्रपति के रूप में किसे नामित किया गया?",
+    "options": [
+     "टीटो सोटो",
+     "फर्डिनेंड मार्कोस जूनियर",
+     "रोड्रिगो दुतेर्ते",
+     "मार्टिन रोमुआल्डेज"
+    ],
+    "explain": "Philippine president Bongbong Marcos nominated Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte."
+   }
+  }
+ ],
+ "generated_at": "2026-12-21T17:48:01+00:00"
+}
