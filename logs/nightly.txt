@@ -1,5 +1,9 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/50935142825
-time: Tue Dec 22 00:28:01 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/51125991657
+time: Tue Dec 22 17:54:11 UTC 2026
 status: unknown
-runner: GitHub Actions 1000004296 (github-hosted)
-Already ran 6.7 h ago - skipping this late scheduled run.
+runner: oracle-india-cp (self-hosted)
+[CRITICAL] SOURCE_FAILED (pib): Press Information Bureau (PIB): OSError: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 -> HTTP 403; https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3: OSError https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3 -> HTTP 403; html list: OSError (42 nights in a row)
+collected 171, new 89, noise 13
+triage picks: ['sebi-4b984be32c09', 'rbi-fdee4c2dfc5b', '30b1375b659e', 'cabc9420f62e', '4ffd889567b9', '8c9390a890be', '1c1d288c6f06', '74a15eb9c5ca', '047278af460f', '8b0e6bda8691', '10d8f59e25eb', '5696e77936cb', 'e4799e1f6a71', 'un-aa1da4cbcadd', 'un-a677ea97c888', 'un-6a3759e0aa92', 'e940daa87ff7', 'ed470647257c', 'un-26b4787947cd', '060237d3daf6']
+{'day': '2026-12-22', 'collected': 171, 'new': 89, 'noise': 13, 'picked': 20, 'written': 16, 'published_items': 15, 'published_questions': 15, 'held_for_review': 1, 'dropped': 0, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': ['pib'], 'notes': ['sebi-4b984be32c09: text too short', 'air-047278af460f: text too short', 'air-5696e77936cb: text too short', 'air-e4799e1f6a71: text too short']}
+AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 3, 'gemini-3.5-flash': 8}
