@@ -1,0 +1,1579 @@
+{
+ "schema": 1,
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "rbi-fdee4c2dfc5b",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "RBI",
+    "Banking Governance",
+    "Control Functions",
+    "Financial Regulations"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "RBI Issues Amendment Directions Harmonising Control Functions",
+    "bullets": [
+     "RBI issued final Amendment Directions harmonising and consolidating instructions on Control Functions across regulated entities.",
+     "Draft Directions were previously released on June 10, 2026, to invite feedback from regulated entities and the public.",
+     "The amended directions apply to Commercial Banks, SFBs, Payment Banks, RRBs, NBFCs, CICs, ARCs, and other entities."
+    ],
+    "angle": "Relevant for UPSC GS Paper-III (Indian Economy and Banking Sector Governance).",
+    "facts": [
+     {
+      "k": "Draft Release Date",
+      "v": "June 10, 2026"
+     },
+     {
+      "k": "Scope of Directions",
+      "v": "Control Functions for all regulated entities"
+     }
+    ],
+    "context": [
+     "The Reserve Bank of India issued Draft Directions on Control Functions on June 10, 2026, to seek stakeholder feedback.",
+     "After evaluating feedback, RBI incorporated modifications and released the final Amendment Directions for various regulated entities."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने नियंत्रण कार्यों को एकीकृत करने के लिए संशोधन दिशा-निर्देश जारी किए",
+    "bullets": [
+     "RBI ने विनियमित संस्थाओं के नियंत्रण कार्यों पर निर्देशों को सुसंगत और समेकित करने के लिए अंतिम संशोधन दिशा-निर्देश जारी किए।",
+     "मसौदा दिशा-निर्देश पहले 10 जून 2026 को हितधारकों और जनता से प्रतिक्रिया आमंत्रित करने के लिए जारी किए गए थे।",
+     "संशोधित दिशा-निर्देश वाणिज्यिक बैंकों, SFBs, भुगतान बैंकों, RRBs, NBFCs, CICs और ARCs पर लागू होते हैं।"
+    ],
+    "angle": "UPSC GS पेपर-III (भारतीय अर्थव्यवस्था और बैंकिंग शासन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "ड्राफ्ट जारी करने की तिथि",
+      "v": "10 जून 2026"
+     },
+     {
+      "k": "दिशा-निर्देशों का दायरा",
+      "v": "सभी विनियमित संस्थाओं के लिए नियंत्रण कार्य"
+     }
+    ],
+    "context": [
+     "RBI ने 10 जून 2026 को नियंत्रण कार्यों पर मसौदा दिशा-निर्देश जारी करके हितधारकों से सुझाव मांगे थे।",
+     "प्राप्त प्रतिक्रियाओं की समीक्षा के बाद, RBI ने संशोधनों को अंतिम दिशा-निर्देशों में शामिल किया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-30b1375b659e",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.94,
+   "tags": [
+    "Supreme Court",
+    "Judiciary",
+    "Chief Justice of India",
+    "Judicial Appointments"
+   ],
+   "image_query": "Supreme Court of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/supreme-court-will-reach-its-full-sanctioned-strength-of-38-judges/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "Supreme Court Reaches Full Sanctioned Strength of 38 Judges",
+    "bullets": [
+     "Chief Justice of India Justice Surya Kant administered the oath of office to two new Supreme Court judges.",
+     "Justices Ashwani Kumar Mishra and K M Nataraj took oath, bringing the apex court to its full sanctioned strength of 38 judges.",
+     "Justice Ashwani Kumar Mishra was CJ of the Punjab and Haryana High Court, and Justice K M Nataraj was Additional Solicitor General.",
+     "The sanctioned judge strength of the Supreme Court was expanded from 34 to 38 in May."
+    ],
+    "angle": "Important for UPSC GS Paper-II (Structure and Strength of the Indian Judiciary).",
+    "facts": [
+     {
+      "k": "Full Sanctioned Strength",
+      "v": "38 judges"
+     },
+     {
+      "k": "CJI",
+      "v": "Justice Surya Kant"
+     },
+     {
+      "k": "Previous Strength",
+      "v": "Increased from 34 to 38 in May"
+     }
+    ],
+    "context": [
+     "The sanctioned strength of the Supreme Court of India was expanded from 34 to 38 judges in May.",
+     "Two new elevation appointments were made to fill the remaining vacancies and reach the apex court's maximum capacity."
+    ]
+   },
+   "hi": {
+    "title": "सर्वोच्च न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत क्षमता पर पहुंचा",
+    "bullets": [
+     "भारत के मुख्य न्यायाधीश न्यायमूर्ति सूर्य कांत ने दो नए सर्वोच्च न्यायालय के न्यायाधीशों को पद की शपथ दिलाई।",
+     "न्यायमूर्ति अश्वनी कुमार मिश्रा और न्यायमूर्ति के एम नटराज के शपथ ग्रहण से शीर्ष अदालत 38 न्यायाधीशों की पूर्ण क्षमता पर पहुंच गई।",
+     "न्यायमूर्ति अश्वनी कुमार मिश्रा पंजाब और हरियाणा उच्च न्यायालय के मुख्य न्यायाधीश थे, जबकि न्यायमूर्ति के एम नटराज अतिरिक्त सॉलिसिटर जनरल थे।",
+     "सर्वोच्च न्यायालय की स्वीकृत क्षमता मई में 34 से बढ़ाकर 38 की गई थी।"
+    ],
+    "angle": "UPSC GS पेपर-II (भारतीय न्यायपालिका की संरचना और क्षमता) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पूर्ण स्वीकृत क्षमता",
+      "v": "38 न्यायाधीश"
+     },
+     {
+      "k": "भारत के मुख्य न्यायाधीश",
+      "v": "न्यायमूर्ति सूर्य कांत"
+     },
+     {
+      "k": "पूर्व स्वीकृत क्षमता वृद्धि",
+      "v": "मई में 34 से बढ़ाकर 38 की गई"
+     }
+    ],
+    "context": [
+     "मई में सर्वोच्च न्यायालय की स्वीकृत क्षमता 34 से बढ़ाकर 38 न्यायाधीश कर दी गई थी।",
+     "दो नए न्यायाधीशों की नियुक्ति के साथ शीर्ष अदालत अपनी पूर्ण स्वीकृत क्षमता तक पहुंच गई है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/500px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+   }
+  },
+  {
+   "id": "air-cabc9420f62e",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "Foreigners Act",
+    "Immigration Regulations",
+    "Bharatiya Nyaya Sanhita",
+    "Public Order"
+   ],
+   "image_query": "North Block",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/centre-bars-foreign-nationals-from-protests-strikes-and-unlawful-assemblies-in-india/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "Centre Bars Foreign Nationals from Protests and Agitations in India",
+    "bullets": [
+     "The Centre prohibited foreign nationals from participating in protests, strikes, and agitations against the state or its development works.",
+     "The restriction was enforced via the Immigration and Foreigners (Second Amendment) Order, 2026.",
+     "Foreign nationals are barred from joining unlawful assemblies under Section 189 of the Bharatiya Nyaya Sanhita (BNS), 2023.",
+     "The order bans participation in activities considered prejudicial to state interests or promoting communal hatred."
+    ],
+    "angle": "Relevant for UPSC GS Paper-II (Constitutional Provisions, Public Order, and Rights of Foreign Nationals).",
+    "facts": [
+     {
+      "k": "Amended Order Name",
+      "v": "Immigration and Foreigners (Second Amendment) Order, 2026"
+     },
+     {
+      "k": "BNS Section",
+      "v": "Section 189 of Bharatiya Nyaya Sanhita, 2023"
+     }
+    ],
+    "context": [
+     "Section 189 of the Bharatiya Nyaya Sanhita (BNS), 2023 defines unlawful assembly and regulates offences against public tranquility in India.",
+     "The central government issued the Immigration and Foreigners (Second Amendment) Order, 2026 to legally restrict foreign nationals from taking part in domestic protests and agitations."
+    ]
+   },
+   "hi": {
+    "title": "केंद्र ने विदेशी नागरिकों के भारत में विरोध प्रदर्शनों और हड़तालों पर रोक लगाई",
+    "bullets": [
+     "केंद्र सरकार ने विदेशी नागरिकों के भारत में राज्य या विकास कार्यों के खिलाफ प्रदर्शनों, मार्चों और हड़तालों में भाग लेने पर रोक लगा दी है।",
+     "यह प्रतिबंध अप्रवासन और विदेशी (दूसरा संशोधन) आदेश, 2026 के माध्यम से लागू किया गया है।",
+     "विदेशी नागरिकों को भारतीय न्याय संहिता (BNS), 2023 की धारा 189 के तहत गैर-कानूनी सभाओं में शामिल होने से प्रतिबंधित किया गया है।",
+     "संशोधित नियम राज्य के हितों के विपरीत या सांप्रदायिक द्वेष फैलाने वाली गतिविधियों को स्पष्ट रूप से प्रतिबंधित करते हैं।"
+    ],
+    "angle": "UPSC GS पेपर-II (संवैधानिक प्रावधान, सार्वजनिक व्यवस्था और विदेशी नागरिकों के अधिकार) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संशोधित आदेश का नाम",
+      "v": "अप्रवासन और विदेशी (दूसरा संशोधन) आदेश, 2026"
+     },
+     {
+      "k": "BNS की धारा",
+      "v": "भारतीय न्याय संहिता, 2023 की धारा 189"
+     }
+    ],
+    "context": [
+     "भारतीय न्याय संहिता (BNS), 2023 की धारा 189 भारत में गैर-कानूनी सभाओं को परिभाषित करती है।",
+     "सरकार ने विदेशी नागरिकों को विरोध प्रदर्शनों में भाग लेने से रोकने के लिए अप्रवासन और विदेशी (दूसरा संशोधन) आदेश, 2026 जारी किया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Delhi_India_Government.jpg/500px-Delhi_India_Government.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Secretariat_Building%2C_New_Delhi"
+   }
+  },
+  {
+   "id": "air-4ffd889567b9",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Indian Navy",
+    "Bharat Electronics Limited",
+    "Electronic Warfare",
+    "Defence Procurement"
+   ],
+   "image_query": "Bharat Electronics Limited",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-navy-to-get-two-indigenously-developed-shakti-electronic-warfare-systems/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "Defence Ministry Signs Contract for Shakti Electronic Warfare Systems",
+    "bullets": [
+     "Defence Ministry signed a contract worth around 440 crore rupees with BEL Hyderabad for two Shakti Electronic Warfare systems.",
+     "The systems are indigenously designed, developed, and manufactured for the Indian Navy.",
+     "The project is expected to generate around 3,200 man-hours of employment and involve 75 MSMEs.",
+     "The contract was signed in New Delhi in the presence of Defence Secretary Rajesh Kumar Singh."
+    ],
+    "angle": "Important for UPSC GS Paper-III (Indigenisation of Technology and Defence Procurement).",
+    "facts": [
+     {
+      "k": "Contract Value",
+      "v": "Around 440 crore rupees"
+     },
+     {
+      "k": "Supplier",
+      "v": "Bharat Electronics Limited Hyderabad"
+     },
+     {
+      "k": "MSME Participation",
+      "v": "75 Micro, Small and Medium Enterprises"
+     }
+    ],
+    "context": [
+     "The Shakti Electronic Warfare system was indigenously developed to enhance the operational capabilities of Indian Navy ships.",
+     "To promote self-reliance in defence manufacturing, the Ministry of Defence contracted BEL Hyderabad to supply two additional Shakti EW systems."
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्रालय ने शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम के लिए BEL के साथ समझौता किया",
+    "bullets": [
+     "रक्षा मंत्रालय ने भारतीय नौसेना के लिए दो शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम खरीदने के लिए BEL हैदराबाद के साथ लगभग 440 करोड़ रुपये के अनुबंध पर हस्ताक्षर किए।",
+     "यह सिस्टम भारतीय नौसेना के लिए पूरी तरह से स्वदेशी रूप से डिजाइन और निर्मित किए गए हैं।",
+     "इस परियोजना से लगभग 3,200 मैन-अवर्स का रोजगार और 75 MSMEs की भागीदारी की उम्मीद है।",
+     "अनुबंध पर रक्षा सचिव राजेश कुमार सिंह की उपस्थिति में नई दिल्ली में हस्ताक्षर किए गए।"
+    ],
+    "angle": "UPSC GS पेपर-III (प्रौद्योगिकी का स्वदेशीकरण और रक्षा खरीद) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अनुबंध मूल्य",
+      "v": "लगभग 440 करोड़ रुपये"
+     },
+     {
+      "k": "आपूर्तिकर्ता",
+      "v": "भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) हैदराबाद"
+     },
+     {
+      "k": "MSME सहभागिता",
+      "v": "75 सूक्ष्म, लघु और मध्यम उद्यम"
+     }
+    ],
+    "context": [
+     "शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम को नौसेना के जहाजों की इलेक्ट्रॉनिक युद्ध क्षमताओं को बढ़ाने के लिए स्वदेशी रूप से विकसित किया गया है।",
+     "रक्षा क्षेत्र में आत्मनिर्भरता को बढ़ावा देने के लिए रक्षा मंत्रालय ने BEL हैदराबाद के साथ इस खरीद समझौते पर हस्ताक्षर किए।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/HAL_LUH_Aero_India_2023_%28cropped%29.jpg/500px-HAL_LUH_Aero_India_2023_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Defence_industry_of_India"
+   }
+  },
+  {
+   "id": "air-8c9390a890be",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Academy Awards",
+    "Stanzin Jigmet",
+    "The Dragon Letter",
+    "WAVES Bazaar",
+    "Cinema"
+   ],
+   "image_query": "Academy Awards",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/indian-film-the-dragon-letter-shortlisted-in-live-action-short-film-category-for-99th-academy-awards-2027/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "'The Dragon Letter' Shortlisted for 99th Academy Awards in Short Film Category",
+    "bullets": [
+     "Indian short film 'The Dragon Letter' has been shortlisted for the 99th Academy Awards 2027.",
+     "Directed by Ladakhi filmmaker Stanzin Jigmet, it is among 15 films selected from 230 eligible entries.",
+     "The selection is in the Live Action Short Film category of the Academy of Motion Picture Arts and Sciences.",
+     "The Ministry of Information and Broadcasting highlighted it as a proud moment for Ladakhi storytelling."
+    ],
+    "angle": "Relevant for General Studies Paper I (Indian Culture and Cinema) and Current Affairs related to national awards and international recognitions.",
+    "facts": [
+     {
+      "k": "Film Title",
+      "v": "The Dragon Letter"
+     },
+     {
+      "k": "Director",
+      "v": "Stanzin Jigmet"
+     },
+     {
+      "k": "Shortlist Selection",
+      "v": "15 out of 230 entries"
+     }
+    ],
+    "context": [
+     "Ministry of Information and Broadcasting facilitates global outreach for Indian creative talent through international engagements.",
+     "The Ministry launched the WAVES Bazaar initiative to take Indian creative content and audiovisual production to global stages.",
+     "Filmmaker Stanzin Jigmet was previously supported by WAVES Bazaar to participate in Madrid's Iberseries and Platino Industria in September 2025."
+    ]
+   },
+   "hi": {
+    "title": "'द ड्रैगन लेटर' 99वें अकादमी पुरस्कारों की शॉर्ट फिल्म श्रेणी में शॉर्टलिस्ट",
+    "bullets": [
+     "भारतीय लघु फिल्म 'द ड्रैगन लेटर' को 99वें अकादमी पुरस्कार 2027 के लिए शॉर्टलिस्ट किया गया है।",
+     "लद्दाखी फिल्म निर्माता स्टैनज़िन जिगमेट द्वारा निर्देशित यह फिल्म 230 प्रविष्टियों में से चुनी गई 15 फिल्मों में शामिल है।",
+     "यह चयन लाइव एक्शन शॉर्ट फिल्म श्रेणी में एकेडमी ऑफ मोशन पिक्चर आर्ट्स एंड साइंसेज द्वारा किया गया है।",
+     "सूचना एवं प्रसारण मंत्रालय ने इसे भारतीय स्वतंत्र सिनेमा और लद्दाखी कहानियों के लिए गर्व का क्षण बताया।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र I (भारतीय संस्कृति और सिनेमा) तथा अंतर्राष्ट्रीय पुरस्कारों से संबंधित समसामयिक विषयों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "फिल्म का नाम",
+      "v": "द ड्रैगन लेटर"
+     },
+     {
+      "k": "निर्देशक",
+      "v": "स्टैनज़िन जिगमेट"
+     },
+     {
+      "k": "शॉर्टलिस्ट चयन",
+      "v": "230 प्रविष्टियों में से 15"
+     }
+    ],
+    "context": [
+     "सूचना एवं प्रसारण मंत्रालय अंतर्राष्ट्रीय मंचों पर भारतीय रचनात्मक प्रतिभाओं को अवसर प्रदान करता है।",
+     "मंत्रालय ने भारतीय रचनात्मकता और दृश्य-श्रव्य निर्माण को वैश्विक स्तर पर ले जाने के लिए WAVES बाज़ार पहल शुरू की।",
+     "फिल्म निर्देशक स्टैनज़िन जिगमेट को सितंबर 2025 में मैड्रिड में इबेरोसीरीज और प्लैटिनो इंडस्ट्रीया में भारत का प्रतिनिधित्व करने का अवसर WAVES बाज़ार के माध्यम से मिला था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/98th_Academy_Awards_poster.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/98th_Academy_Awards"
+   }
+  },
+  {
+   "id": "air-1c1d288c6f06",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "National Board for Wildlife",
+    "Gharial",
+    "Bhupender Yadav",
+    "Biodiversity Conservation",
+    "Environment Ministry"
+   ],
+   "image_query": "Gharial",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "Environment Minister Chairs 93rd Meeting of NBWL Standing Committee",
+    "bullets": [
+     "Union Minister Bhupender Yadav chaired the 93rd Standing Committee meeting of the National Board for Wildlife in New Delhi.",
+     "Discussions covered drinking water, irrigation, defence, and strategic infrastructure projects balancing security and ecology.",
+     "Policies and conservation programmes for the critically endangered Gharial were reviewed during the meeting.",
+     "Reports on the nesting status of Gharial and the River-based National Action Plan were officially released."
+    ],
+    "angle": "Relevant for General Studies Paper III (Environment, Biodiversity Conservation, and Institutional Frameworks).",
+    "facts": [
+     {
+      "k": "Meeting Instance",
+      "v": "93rd meeting"
+     },
+     {
+      "k": "Committee Chair",
+      "v": "Bhupender Yadav"
+     },
+     {
+      "k": "Key Report Released",
+      "v": "Nesting status of Gharial"
+     }
+    ],
+    "context": [
+     "The National Board for Wildlife (NBWL) is a statutory body constituted under the Wildlife (Protection) Act, 1972.",
+     "Its Standing Committee regularly reviews and clears development projects in and around protected wildlife zones.",
+     "Species-specific action plans are periodically released to ensure riverine ecology and aquatic species conservation in India."
+    ]
+   },
+   "hi": {
+    "title": "पर्यावरण मंत्री ने राष्ट्रीय वन्यजीव बोर्ड की स्थायी समिति की 93वीं बैठक की अध्यक्षता की",
+    "bullets": [
+     "केंद्रीय मंत्री भूपेंद्र यादव ने नई दिल्ली में राष्ट्रीय वन्यजीव बोर्ड की स्थायी समिति की 93वीं बैठक की अध्यक्षता की।",
+     "बैठक में पेयजल, सिंचाई, रक्षा और रणनीतिक बुनियादी ढांचा परियोजनाओं पर चर्चा की गई।",
+     "बैठक के दौरान घड़ियाल के संरक्षण की नीतियों और कार्यक्रमों पर विचार-विमर्श किया गया।",
+     "घड़ियाल की घोंसला बनाने की स्थिति (नेस्टिंग स्टेटस) और नदी-आधारित राष्ट्रीय कार्य योजना पर रिपोर्ट जारी की गई।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III (पर्यावरण, जैव विविधता संरक्षण और संस्थागत तंत्र) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बैठक का क्रम",
+      "v": "93वीं बैठक"
+     },
+     {
+      "k": "समिति अध्यक्ष",
+      "v": "भूपेंद्र यादव"
+     },
+     {
+      "k": "जारी की गई प्रमुख रिपोर्ट",
+      "v": "घड़ियाल की घोंसला बनाने की स्थिति (नेस्टिंग स्टेटस)"
+     }
+    ],
+    "context": [
+     "राष्ट्रीय वन्यजीव बोर्ड (NBWL) वन्यजीव (संरक्षण) अधिनियम, 1972 के तहत गठित एक वैधानिक निकाय है।",
+     "इसकी स्थायी समिति संरक्षित वन्यजीव क्षेत्रों और उनके आसपास की विकास परियोजनाओं की समीक्षा और मंजूरी देती है।",
+     "भारत में जलीय प्रजातियों और नदी पारिस्थितिकी को सुरक्षित रखने के लिए समय-समय पर विशिष्ट प्रजाति कार्य योजनाएं जारी की जाती हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gharial_%28Gavialis_gangeticus%29_male.jpg/500px-Gharial_%28Gavialis_gangeticus%29_male.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Gharial"
+   }
+  },
+  {
+   "id": "air-8b0e6bda8691",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Meghalaya",
+    "Legislative Assembly",
+    "Conrad K Sangma",
+    "New Shillong",
+    "Mawdiangdiang"
+   ],
+   "image_query": "Shillong",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/meghalaya-gets-its-permanent-legislative-assembly-building-today-after-25-years/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "Meghalaya Inaugurates New Permanent Legislative Assembly Building After 25 Years",
+    "bullets": [
+     "Meghalaya Chief Minister Conrad K. Sangma inaugurated the state's new permanent Legislative Assembly building.",
+     "Located at Mawdiangdiang in New Shillong Township, the new building fulfills a 25-year wait.",
+     "The modern complex spans an extensive built-up area of 2.5 lakh square feet.",
+     "The Chief Minister commended the architects, engineers, and Art & Culture Department for their efforts."
+    ],
+    "angle": "Relevant for General Studies Paper II (State Legislature, Infrastructure, and Regional Development).",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Mawdiangdiang, New Shillong Township"
+     },
+     {
+      "k": "Waiting Period",
+      "v": "25 years"
+     },
+     {
+      "k": "Built-up Area",
+      "v": "2.5 lakh sq ft"
+     }
+    ],
+    "context": [
+     "Meghalaya's old assembly complex in Shillong was damaged by fire in 2001, leaving the state without a permanent legislative complex for decades.",
+     "The state government planned the establishment of New Shillong Township at Mawdiangdiang to shift major administrative structures.",
+     "The newly inaugurated 2.5 lakh sq ft facility is designed to host modern parliamentary equipment and state legislative proceedings."
+    ]
+   },
+   "hi": {
+    "title": "मेघालय को 25 साल बाद मिला नया स्थायी विधानसभा भवन",
+    "bullets": [
+     "मेघालय के मुख्यमंत्री कॉनराड के. संगमा ने राज्य के नए स्थायी विधानसभा भवन का उद्घाटन किया।",
+     "न्यू शिलोंग टाउनशिप के मावडियांगडियांग में स्थित यह नया भवन 25 साल के लंबे इंतजार के बाद तैयार हुआ है।",
+     "यह नया और आधुनिक परिसर 2.5 लाख वर्ग फुट के विशाल क्षेत्र में फैला हुआ है।",
+     "मुख्यमंत्री ने इस परियोजना को पूरा करने के लिए इंजीनियरों, वास्तुकारों और कला एवं संस्कृति विभाग की सराहना की।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (राज्य विधानमंडल, बुनियादी ढांचा और क्षेत्रीय विकास) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "मावडियांगडियांग, न्यू शिलोंग टाउनशिप"
+     },
+     {
+      "k": "इंतजार की अवधि",
+      "v": "25 वर्ष"
+     },
+     {
+      "k": "निर्मित क्षेत्र",
+      "v": "2.5 लाख वर्ग फुट"
+     }
+    ],
+    "context": [
+     "शिलोंग में मेघालय का पुराना विधानसभा परिसर 2001 में आग से क्षतिग्रस्त हो गया था, जिसके बाद से राज्य के पास स्थायी भवन नहीं था।",
+     "राज्य सरकार ने प्रशासनिक भवनों को स्थानांतरित करने के लिए मावडियांगडियांग में न्यू शिलोंग टाउनशिप की योजना बनाई थी।",
+     "2.5 लाख वर्ग फुट में बने इस नए विधानसभा भवन में राज्य विधायी कार्यों के लिए आधुनिक सुविधाएं प्रदान की गई हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Elephant_Falls_II%2C_Shillong.jpg/500px-Elephant_Falls_II%2C_Shillong.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Shillong"
+   }
+  },
+  {
+   "id": "air-10d8f59e25eb",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "HTT-40",
+    "Indian Air Force",
+    "HAL",
+    "Defense Training"
+   ],
+   "image_query": "Tambaram Air Force Station",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "IAF Inducts Indigenous HTT-40 Basic Trainer Aircraft Named 'Ankur'",
+    "bullets": [
+     "The Indian Air Force has inducted its indigenous basic trainer aircraft, the HTT-40, named 'Ankur', at Air Force Station Tambaram.",
+     "Developed by Hindustan Aeronautics Limited (HAL), the aircraft aims to advance 'Atmanirbharta' in pilot training.",
+     "Features include a fully digital cockpit, advanced navigation systems, and a digitally controlled engine.",
+     "Chief of the Air Staff Air Chief Marshal Ashutosh Dixit stated it meets military pilot needs for 3 to 4 decades."
+    ],
+    "angle": "Relevant for UPSC CSE Prelims and Mains GS Paper III (Defence Technology & Indigenisation).",
+    "facts": [
+     {
+      "k": "Aircraft Model & Name",
+      "v": "HTT-40 ('Ankur')"
+     },
+     {
+      "k": "Developer",
+      "v": "HAL"
+     },
+     {
+      "k": "Induction Location",
+      "v": "Air Force Station Tambaram"
+     }
+    ],
+    "context": [
+     "Basic trainer aircraft are used by the Indian Air Force to impart initial flight training to newly recruited cadet pilots.",
+     "India has been pursuing indigenous defense manufacturing under the Atmanirbhar Bharat initiative to reduce reliance on imported military hardware.",
+     "HAL developed the HTT-40 as a modern basic trainer to replace older training platforms and cater to future pilot training needs."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय वायु सेना ने 'अंकुर' नाम से स्वदेशी HTT-40 बेसिक ट्रैनर विमान शामिल किया",
+    "bullets": [
+     "भारतीय वायु सेना ने एयर फोर्स स्टेशन तांबरम में 'अंकुर' नाम के स्वदेशी बेसिक ट्रैनर एयरक्राफ्ट HTT-40 को शामिल किया है।",
+     "HAL द्वारा विकसित यह विमान पायलट प्रशिक्षण में 'आत्मनिर्भरता' को बढ़ावा देने के लिए तैयार किया गया है।",
+     "इस विमान में फुली डिजिटल कॉकपिट, उन्नत नेविगेशन सिस्टम और डिजिटली कंट्रोल्ड इंजन शामिल हैं।",
+     "वायु सेना प्रमुख एयर चीफ मार्शल आशुतोष दीक्षित ने कहा कि यह अगले 3 से 4 दशकों की जरूरतों को पूरा करेगा।"
+    ],
+    "angle": "UPSC CSE प्रारंभिक परीक्षा और मुख्य परीक्षा प्रश्नपत्र III (रक्षा प्रौद्योगिकी और स्वदेशीकरण) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "विमान का नाम और मॉडल",
+      "v": "HTT-40 ('अंकुर')"
+     },
+     {
+      "k": "विकासकर्ता",
+      "v": "एचएएल (HAL)"
+     },
+     {
+      "k": "शामिल करने का स्थान",
+      "v": "एयर फोर्स स्टेशन तांबरम"
+     }
+    ],
+    "context": [
+     "बेसिक ट्रैनर विमानों का उपयोग भारतीय वायु सेना द्वारा नए कैडेट पायलटों को प्रारंभिक उड़ान प्रशिक्षण देने के लिए किया जाता है।",
+     "भारत आयातित सैन्य साजो-सामान पर निर्भरता कम करने के लिए आत्मनिर्भर भारत पहल के तहत स्वदेशी रक्षा निर्माण को बढ़ावा दे रहा है।",
+     "एचएएल ने पुराने प्रशिक्षण प्लेटफार्मों को बदलने और भविष्य की प्रशिक्षण आवश्यकताओं को पूरा करने के लिए HTT-40 विकसित किया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/K2717_Antonov_An.32_Indian_Air_Force_%288414615752%29.jpg/500px-K2717_Antonov_An.32_Indian_Air_Force_%288414615752%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2016_Indian_Air_Force_An-32_crash"
+   }
+  },
+  {
+   "id": "un-aa1da4cbcadd",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "United Nations",
+    "Gaza Strip",
+    "Humanitarian Aid",
+    "Palestine"
+   ],
+   "image_query": "Gaza Strip",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "UN Appeals for $4.6 Billion Humanitarian Plan for Palestine for 2027",
+    "bullets": [
+     "The UN launched a 2027 humanitarian response plan requesting $4.6 billion to support 3 million Palestinians in Gaza and the West Bank.",
+     "An estimated 3.8 million people (67% of occupied territory population) will require immediate aid in 2027, up from 3.6 million in 2026.",
+     "Protection is the most widespread need, affecting 3.3 million individuals facing risks to safety, rights, and services.",
+     "Israeli military deployments marked by the 'Yellow Line' cover 65% of Gaza, confining the population to one-third of the strip."
+    ],
+    "angle": "Relevant for UPSC CSE International Relations (GS Paper II - Global Humanitarian Issues and Middle East Conflict).",
+    "facts": [
+     {
+      "k": "Funding Required",
+      "v": "$4.6 billion"
+     },
+     {
+      "k": "People Needing Aid (2027)",
+      "v": "3.8 million (67% of population)"
+     },
+     {
+      "k": "Yellow Line Area Coverage",
+      "v": "65% of Gaza"
+     }
+    ],
+    "context": [
+     "Conflict escalated sharply in Gaza following the October 2023 events, causing widespread damage to infrastructure and housing.",
+     "A ceasefire announced in October 2025 enabled temporary scale-up of humanitarian assistance into Gaza to mitigate famine conditions.",
+     "Despite the ceasefire, severe access restrictions, displacements, and infrastructure destruction sustained acute humanitarian needs across the occupied territories."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Displaced_Palestinians_in_Deir_el-Balah_line_up_to_receive_food_provided_by_charitable_organizations_%28cropped%29.jpg/500px-Displaced_Palestinians_in_Deir_el-Balah_line_up_to_receive_food_provided_by_charitable_organizations_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Gaza_Strip_famine"
+   }
+  },
+  {
+   "id": "un-a677ea97c888",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "El Nino",
+    "WMO",
+    "Climate Change",
+    "Extreme Weather"
+   ],
+   "image_query": "Pacific Ocean",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "WMO Warns Super El Niño Peak Impact Will Extend Through 2027",
+    "bullets": [
+     "The World Meteorological Organization (WMO) announced that the super El Niño is peaking in late 2026 and will weaken in early 2027.",
+     "Sea surface temperatures in November 2026 were 3.2°C above average in central Pacific and 5.7°C above average in eastern Pacific.",
+     "Tropical Cyclone Kaani struck the Maldives for the first time in nearly 150 years due to unusual equatorial climate conditions.",
+     "WMO noted 2026 will be one of the hottest years on record, with 2027 predicted to be even warmer despite El Niño's weakening."
+    ],
+    "angle": "Relevant for UPSC CSE Prelims and Mains GS Paper III (Geography - Climatology & Climate Change).",
+    "facts": [
+     {
+      "k": "Central Pacific Anomaly (Nov 2026)",
+      "v": "3.2°C above average"
+     },
+     {
+      "k": "Eastern Equatorial Pacific Anomaly",
+      "v": "5.7°C above average"
+     },
+     {
+      "k": "Rare Cyclone Event",
+      "v": "Tropical Cyclone Kaani (Maldives)"
+     }
+    ],
+    "context": [
+     "El Niño is a climate pattern involving abnormal warming of surface waters in the eastern tropical Pacific Ocean.",
+     "It alters global weather patterns, disrupting monsoon rainfall, driving atmospheric heatwaves, and exacerbating tropical storms.",
+     "WMO tracks seasonal climate anomalies globally through periodic ocean surface temperature monitoring and predictive climate models."
+    ]
+   },
+   "hi": {
+    "title": "WMO की चेतावनी: सुपर अल नीनो का प्रभाव 2027 तक बना रहेगा",
+    "bullets": [
+     "विश्व मौसम विज्ञान संगठन (WMO) ने घोषणा की है कि सुपर अल नीनो 2026 के अंत में अपने चरम पर है और 2027 की शुरुआत में धीमा होगा।",
+     "नवंबर 2026 में मध्य प्रशांत महासागर में समुद्र की सतह का तापमान औसत से 3.2°C और पूर्वी भूमध्यरेखीय प्रशांत में 5.7°C अधिक दर्ज किया गया।",
+     "उष्णकटिबंधीय चक्रवात 'कानी' (Kaani) ने लगभग 150 वर्षों में पहली बार मालदीव में दस्तक दी।",
+     "WMO के अनुसार 2026 अब तक के सबसे गर्म वर्षों में से एक होगा और अल नीनो के कमजोर होने के बावजूद 2027 और भी गर्म हो सकता है।"
+    ],
+    "angle": "UPSC CSE प्रारंभिक परीक्षा और मुख्य परीक्षा प्रश्नपत्र III (भूगोल - जलवायु विज्ञान और जलवायु परिवर्तन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मध्य प्रशांत विसंगति (नवंबर 2026)",
+      "v": "औसत से 3.2°C अधिक"
+     },
+     {
+      "k": "पूर्वी भूमध्यरेखीय प्रशांत विसंगति",
+      "v": "औसत से 5.7°C अधिक"
+     },
+     {
+      "k": "दुर्लभ चक्रवात घटना",
+      "v": "उष्णकटिबंधीय चक्रवात कानी (मालदीव)"
+     }
+    ],
+    "context": [
+     "अल नीनो एक जलवायु पैटर्न है जिसमें पूर्वी उष्णकटिबंधीय प्रशांत महासागर की सतह का पानी असामान्य रूप से गर्म हो जाता है।",
+     "यह वैश्विक मौसम पैटर्न को बदलता है, जिससे मानसून, सूखा, लू और चक्रवातों पर गहरा असर पड़ता है।",
+     "WMO समुद्र सतह के तापमान की निगरानी और पूर्वानुमान मॉडल के जरिए वैश्विक जलवायु विसंगतियों पर नजर रखता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pacific_Ocean_-_en.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Pacific_Ocean"
+   }
+  },
+  {
+   "id": "un-6a3759e0aa92",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "United Nations",
+    "UN Security Council",
+    "Catherine Pollard",
+    "UN Secretary-General"
+   ],
+   "image_query": "United Nations Secretariat Building",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "UN Security Council Recommends Catherine Pollard as Caretaker UN Chief",
+    "bullets": [
+     "The UN Security Council adopted Resolution 2846 recommending Catherine Pollard as Caretaker Secretary-General.",
+     "If approved by the General Assembly, she will serve for a two-month term from 1 January to 28 February 2027.",
+     "Catherine Pollard, a Guyanese national, currently serves as Under-Secretary-General for Management Strategy, Policy and Compliance.",
+     "Resolution 2846 specifies that the Caretaker Secretary-General cannot be considered for appointment as the next full-term UN chief."
+    ],
+    "angle": "Relevant for UPSC CSE Prelims and Mains GS Paper II (International Organisations - UN Governance).",
+    "facts": [
+     {
+      "k": "Recommended Caretaker SG",
+      "v": "Catherine Pollard"
+     },
+     {
+      "k": "UNSC Resolution",
+      "v": "Resolution 2846"
+     },
+     {
+      "k": "Caretaker Term",
+      "v": "2 months (1 Jan - 28 Feb 2027)"
+     }
+    ],
+    "context": [
+     "The UN Secretary-General is appointed by the UN General Assembly upon recommendation by the Security Council under Article 97 of the UN Charter.",
+     "António Guterres's second five-year term as UN Secretary-General ends on 31 December 2026.",
+     "A caretaker appointment ensures continuity of administrative leadership while the selection process for the full-term successor is finalized."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र सुरक्षा परिषद ने कैथरीन पोलार्ड को कार्यवाहक महासचिव बनाने की सिफारिश की",
+    "bullets": [
+     "संयुक्त राष्ट्र सुरक्षा परिषद ने प्रस्ताव 2846 पारित कर कैथरीन पोलार्ड को कार्यवाहक महासचिव नियुक्त करने की सिफारिश की।",
+     "महासभा द्वारा स्वीकृति मिलने पर, वह 1 जनवरी से 28 फरवरी 2027 तक दो महीने के कार्यकाल के लिए सेवा देंगी।",
+     "गुयाना की नागरिक कैथरीन पोलार्ड वर्तमान में प्रबंधन रणनीति, नीति और अनुपालन की अंडर-सेक्रेटरी-जनरल हैं।",
+     "प्रस्ताव 2846 में निर्दिष्ट है कि कार्यवाहक महासचिव को अगले पूर्णकालिक महासचिव के रूप में नियुक्त करने पर विचार नहीं किया जाएगा।"
+    ],
+    "angle": "अंतरराष्ट्रीय संगठन (GS प्रश्नपत्र II - संयुक्त राष्ट्र संरचना और प्रशासन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अनुशंसित व्यक्ति",
+      "v": "कैथरीन पोलार्ड"
+     },
+     {
+      "k": "प्रस्ताव संख्या",
+      "v": "प्रस्ताव 2846 (Resolution 2846)"
+     },
+     {
+      "k": "कार्यवाहक कार्यकाल अवधि",
+      "v": "2 महीने (1 जनवरी से 28 फरवरी 2027)"
+     }
+    ],
+    "context": [
+     "संयुक्त राष्ट्र चार्टर के अनुच्छेद 97 के तहत सुरक्षा परिषद की सिफारिश पर महासभा द्वारा महासचिव की नियुक्ति की जाती है।",
+     "एंटोनियो गुटेरेस का संयुक्त राष्ट्र महासचिव के रूप में दूसरा 5 साल का कार्यकाल 31 दिसंबर 2026 को समाप्त हो रहा है।",
+     "पूर्णकालिक उत्तराधिकारी की चयन प्रक्रिया पूरी होने तक प्रशासनिक निरंतरता बनाए रखने के लिए कार्यवाहक नियुक्ति की जाती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/United_Nations_Secretariat_Building_%2851923065518%29.jpg/500px-United_Nations_Secretariat_Building_%2851923065518%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_Secretariat_Building"
+   }
+  },
+  {
+   "id": "air-e940daa87ff7",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "SpaceX",
+    "Starship",
+    "Mechazilla",
+    "Space Technology"
+   ],
+   "image_query": "SpaceX Starship",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/spacexs-starship-successfully-catches-super-heavy-rocket-in-mechanical-arms-of-launch-tower-mechazilla/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "SpaceX's Starship Catches Super Heavy Rocket in Mechazilla Launch Tower",
+    "bullets": [
+     "SpaceX successfully caught its Super Heavy rocket booster using the mechanical arms of the Mechazilla launch tower in Texas.",
+     "The booster executed a controlled return to the launch site after travelling into space at nearly the speed of sound.",
+     "Starship also deployed 24 next-generation Starlink satellites, with each satellite adding one terabit of capacity to the network.",
+     "The milestone advances Elon Musk's ambition to create a fully reusable launch system for space missions."
+    ],
+    "angle": "Relevant for UPSC CSE General Studies Paper III (Science & Technology - Recent Developments in Space Technology).",
+    "facts": [
+     {
+      "k": "Launch Site Location",
+      "v": "Texas, US"
+     },
+     {
+      "k": "Satellites Deployed",
+      "v": "24 next-generation Starlink satellites"
+     },
+     {
+      "k": "Capacity per Satellite",
+      "v": "1 terabit"
+     }
+    ],
+    "context": [
+     "SpaceX has been developing the Starship system to create a fully reusable spacecraft for deep-space and orbital missions.",
+     "In a previous test flight, the spacecraft returned successfully, but the Super Heavy booster was destroyed during its attempt."
+    ]
+   },
+   "hi": {
+    "title": "स्पेसएक्स के स्टारशिप ने मेकाज़िला लॉन्च टावर में सुपर हैवी रॉकेट को सफलतापूर्वक पकड़ा",
+    "bullets": [
+     "स्पेसएक्स के स्टारशिप ने टेक्सस में अपने मेकाज़िला लॉन्च टावर की यांत्रिक भुजाओं से सुपर हैवी रॉकेट बूस्टर को सफलतापूर्वक पकड़ा।",
+     "अंतरिक्ष में जाने के बाद सुपर हैवी बूस्टर ने लॉन्च स्थल पर एक नियंत्रित वापसी पूरी की।",
+     "मिशन के दौरान 24 अगली पीढ़ी के स्टारलिंक उपग्रह तैनात किए गए, जिनमें से प्रत्येक नेटवर्क में एक टेराबिट क्षमता जोड़ता है।",
+     "यह उपलब्धि स्टारशिप को पूरी तरह से पुन: प्रयोज्य (reusable) लॉन्च प्रणाली बनाने के लक्ष्य की दिशा में एक प्रमुख कदम है।"
+    ],
+    "angle": "यूपीएससी सिविल सेवा मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र-3 (विज्ञान एवं प्रौद्योगिकी - अंतरिक्ष क्षेत्र में विकास) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "लॉन्च स्थल",
+      "v": "टेक्सस, अमेरिका"
+     },
+     {
+      "k": "तैनात उपग्रह",
+      "v": "24 अगली पीढ़ी के स्टारलिंक उपग्रह"
+     },
+     {
+      "k": "प्रति उपग्रह अतिरिक्त क्षमता",
+      "v": "1 टेराबिट"
+     }
+    ],
+    "context": [
+     "स्पेसएक्स अंतरिक्ष अभियानों के लिए पूरी तरह पुन: प्रयोज्य स्टारशिप प्रणाली विकसित कर रहा है।",
+     "पिछले परीक्षण के दौरान अंतरिक्ष यान की सफल वापसी के बावजूद सुपर हैवी बूस्टर नष्ट हो गया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/500px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+   }
+  },
+  {
+   "id": "wiki-ed470647257c",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Malaysia",
+    "Barisan Nasional",
+    "Anwar Ibrahim",
+    "International Politics"
+   ],
+   "image_query": "Cabinet of Malaysia",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+    "published": "2026-12-21",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Malaysia's Barisan Nasional Coalition Withdraws Support for Anwar Ibrahim Government",
+    "bullets": [
+     "Malaysian political coalition Barisan Nasional (BN) has withdrawn its support for the unity government led by Prime Minister Anwar Ibrahim.",
+     "All BN ministers and deputy ministers in the Cabinet of Malaysia are set to resign.",
+     "BN cited an alleged plan by Anwar Ibrahim to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister as the reason for its withdrawal."
+    ],
+    "angle": "Relevant for UPSC General Studies Paper II (International Relations and Political Developments in International Governance).",
+    "facts": [
+     {
+      "k": "Withdrawing Coalition",
+      "v": "Barisan Nasional (BN)"
+     },
+     {
+      "k": "BN Leader / Deputy PM",
+      "v": "Ahmad Zahid Hamidi"
+     }
+    ],
+    "context": [
+     "Anwar Ibrahim formed a coalition unity government in Malaysia involving multiple political alliances including Barisan Nasional.",
+     "Political tension arose over cabinet postings and leadership roles within the coalition."
+    ]
+   },
+   "hi": {
+    "title": "मलेशिया के बारिसन नेशनल गठबंधन ने अनवर इब्राहिम सरकार से समर्थन वापस लिया",
+    "bullets": [
+     "मलेशियाई राजनीतिक गठबंधन बारिसन नेशनल (BN) ने प्रधानमंत्री अनवर इब्राहिम के नेतृत्व वाली सरकार से अपना समर्थन वापस ले लिया है।",
+     "मलेशिया के मंत्रिमंडल में शामिल बीएन के सभी मंत्रियों और उपमंत्रियों ने इस्तीफा देने की घोषणा की है।",
+     "बीएन ने समर्थन वापसी का कारण उप-प्रधानमंत्री पद से बीएन नेता अहमद ज़ाहिद हमीदी को हटाने की अनवर इब्राहिम की कथित योजना को बताया है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-2 (अंतर्राष्ट्रीय संबंध एवं विदेशी राजनीतिक घटनाक्रम) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "समर्थन वापस लेने वाला गठबंधन",
+      "v": "बारिसन नेशनल (BN)"
+     },
+     {
+      "k": "बीएन नेता / उप-प्रधानमंत्री",
+      "v": "अहमद ज़ाहिद हमीदी"
+     }
+    ],
+    "context": []
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Barisan_Nasional.png/500px-Barisan_Nasional.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Barisan_Nasional"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-26b4787947cd",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "South Sudan",
+    "Famine",
+    "Jonglei State",
+    "United Nations",
+    "IPC"
+   ],
+   "image_query": "Jonglei",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+    "published": "2026-12-21"
+   },
+   "en": {
+    "title": "UN Warns of Projected Famine in Three Counties of South Sudan's Jonglei State",
+    "bullets": [
+     "UN agencies FAO, UNICEF, and WFP have warned that famine is projected in three counties of Jonglei State—Nyirol, Uror, and Akobo West—by March 2027.",
+     "Conflict and an El Niño-induced dry spell, which left rainfall up to 60% below average, have severely impaired food production and livelihoods.",
+     "A record 8.7 million people, over half of South Sudan's population, are projected to face crisis levels of hunger or worse by July 2027."
+    ],
+    "angle": "Relevant for UPSC General Studies Paper II & III (Humanitarian Crises, International Relief Organisations, and Climate Impacts on Food Security).",
+    "facts": [
+     {
+      "k": "Famine-Projected Counties",
+      "v": "Nyirol, Uror, and Akobo West"
+     },
+     {
+      "k": "Projected Hungry Population",
+      "v": "8.7 million people"
+     },
+     {
+      "k": "Rainfall Deficit",
+      "v": "Up to 60 per cent below average"
+     }
+    ],
+    "context": [
+     "South Sudan faces recurring food insecurity due to prolonged armed conflicts and climate shocks.",
+     "The Integrated Food Security Phase Classification (IPC) is an internationally recognized standard scale used by UN agencies to assess hunger and famine levels."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/South_Sudan_Lucy_digger.jpg/500px-South_Sudan_Lucy_digger.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jonglei_Canal"
+   }
+  },
+  {
+   "id": "air-060237d3daf6",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Bird Flu",
+    "Kerala",
+    "Kollam",
+    "Avian Influenza"
+   ],
+   "image_query": "Kollam district",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/bird-flu-confirmed-in-kollam-district-of-keralam/",
+    "published": "2026-12-22"
+   },
+   "en": {
+    "title": "Bird Flu Infection Confirmed in Kollam District of Kerala",
+    "bullets": [
+     "Laboratory tests conducted in Bhopal confirmed a bird flu outbreak in the Chadayamangalam region of Kollam district, Kerala.",
+     "The Animal Husbandry Department will cull birds within a 1-kilometre radius of the affected site to control the spread.",
+     "Surveillance will be intensified within a 10-kilometre radius, and a precautionary alert has been issued."
+    ],
+    "angle": "Relevant for UPSC GS Paper III (Animal Husbandry, Public Health, and Disease Containment Measures).",
+    "facts": [
+     {
+      "k": "Affected Location",
+      "v": "Chadayamangalam, Kollam district, Kerala"
+     },
+     {
+      "k": "Culling Radius",
+      "v": "1 kilometre"
+     },
+     {
+      "k": "Surveillance Radius",
+      "v": "10 kilometres"
+     }
+    ],
+    "context": [
+     "Avian Influenza (bird flu) is a contagious viral infection affecting birds that requires swift containment to protect poultry and prevent zoonotic spread.",
+     "Samples from suspected outbreak regions in India are routinely sent to ICAR-NIHSAD in Bhopal for laboratory confirmation."
+    ]
+   },
+   "hi": {
+    "title": "केरल के कोल्लम जिले में बर्ड फ्लू के संक्रमण की पुष्टि",
+    "bullets": [
+     "भोपाल में की गई प्रयोगशाला जांच में केरल के कोल्लम जिले के चडयमंगलम क्षेत्र में बर्ड फ्लू संक्रमण की पुष्टि हुई है।",
+     "संक्रमण के प्रसार को रोकने के लिए पशुपालन विभाग प्रभावित क्षेत्र के 1 किलोमीटर के दायरे में पक्षियों को मारेगा (कलिंग करेगा)।",
+     "प्रभावित स्थान के 10 किलोमीटर के दायरे में निगरानी तेज की जाएगी और एहतियाती अलर्ट जारी किया गया है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-3 (पशुपालन, जनस्वास्थ्य प्रबंधन तथा संक्रामक रोग नियंत्रण) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "प्रभावित क्षेत्र",
+      "v": "चडयमंगलम, कोल्लम जिला, केरल"
+     },
+     {
+      "k": "पक्षियों को मारने का दायरा",
+      "v": "1 किलोमीटर"
+     },
+     {
+      "k": "सघन निगरानी का दायरा",
+      "v": "10 किलोमीटर"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rail_Bhavan_in_New_Delhi_05.jpg/500px-Rail_Bhavan_in_New_Delhi_05.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_Railways"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "rbi-fdee4c2dfc5b-q1",
+   "item": "rbi-fdee4c2dfc5b",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "On which date did the Reserve Bank of India issue the original Draft Directions harmonising and consolidating instructions on Control Functions?",
+    "options": [
+     "June 10, 2026",
+     "July 15, 2026",
+     "August 20, 2026",
+     "September 5, 2026"
+    ],
+    "explain": "The RBI issued the Draft Directions harmonising and consolidating instructions on Control Functions for regulated entities on June 10, 2026."
+   },
+   "evidence": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders.",
+   "hi": {
+    "q": "भारतीय रिज़र्व बैंक ने नियंत्रण कार्यों पर निर्देशों को सुसंगत और समेकित करने वाले मूल मसौदा दिशा-निर्देश किस तिथि को जारी किए थे?",
+    "options": [
+     "10 जून 2026",
+     "15 जुलाई 2026",
+     "20 अगस्त 2026",
+     "5 सितंबर 2026"
+    ],
+    "explain": "RBI ने विनियमित संस्थाओं के लिए नियंत्रण कार्यों पर सुसंगत और समेकित मसौदा दिशा-निर्देश 10 जून 2026 को जारी किए थे।"
+   }
+  },
+  {
+   "id": "air-30b1375b659e-q1",
+   "item": "air-30b1375b659e",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the full sanctioned strength of judges in the Supreme Court of India after the appointments in December 2026?",
+    "options": [
+     "34 judges",
+     "36 judges",
+     "38 judges",
+     "40 judges"
+    ],
+    "explain": "With the oath-taking of two new judges, the Supreme Court reached its full sanctioned strength of 38 judges."
+   },
+   "evidence": "Supreme Court reaches its full sanctioned strength of 38 judges",
+   "hi": {
+    "q": "दिसंबर 2026 में नियुक्तियों के बाद भारत के सर्वोच्च न्यायालय में न्यायाधीशों की पूर्ण स्वीकृत क्षमता कितनी हो गई है?",
+    "options": [
+     "34 न्यायाधीश",
+     "36 न्यायाधीश",
+     "38 न्यायाधीश",
+     "40 न्यायाधीश"
+    ],
+    "explain": "दो नए न्यायाधीशों के शपथ ग्रहण के साथ सर्वोच्च न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत क्षमता पर पहुंच गया है।"
+   }
+  },
+  {
+   "id": "air-cabc9420f62e-q1",
+   "item": "air-cabc9420f62e",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under which section of the Bharatiya Nyaya Sanhita (BNS), 2023 does the Immigration and Foreigners (Second Amendment) Order, 2026 ban foreign nationals from participating in unlawful assemblies?",
+    "options": [
+     "Section 144",
+     "Section 189",
+     "Section 210",
+     "Section 302"
+    ],
+    "explain": "The amended order explicitly bars foreign nationals from participating in unlawful assemblies as defined under Section 189 of the BNS, 2023."
+   },
+   "evidence": "The amended order prohibits foreign nationals from participating in unlawful assemblies as defined under Section 189 of the Bharatiya Nyaya Sanhita (BNS), 2023.",
+   "hi": {
+    "q": "अप्रवासन और विदेशी (दूसरा संशोधन) आदेश, 2026 के तहत विदेशी नागरिकों को भारतीय न्याय संहिता (BNS), 2023 की किस धारा के अंतर्गत गैर-कानूनी सभाओं में भाग लेने से प्रतिबंधित किया गया है?",
+    "options": [
+     "धारा 144",
+     "धारा 189",
+     "धारा 210",
+     "धारा 302"
+    ],
+    "explain": "संशोधित आदेश विदेशी नागरिकों को BNS, 2023 की धारा 189 के तहत परिभाषित गैर-कानूनी सभाओं में भाग लेने से रोकता है।"
+   }
+  },
+  {
+   "id": "air-4ffd889567b9-q1",
+   "item": "air-4ffd889567b9",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the total contract value agreed upon by the Defence Ministry and BEL Hyderabad for two Shakti Electronic Warfare systems?",
+    "options": [
+     "Around 220 crore rupees",
+     "Around 350 crore rupees",
+     "Around 440 crore rupees",
+     "Around 550 crore rupees"
+    ],
+    "explain": "The Defence Ministry signed a contract worth around 440 crore rupees with BEL Hyderabad for procuring two Shakti Electronic Warfare systems for the Indian Navy."
+   },
+   "evidence": "The Defence Ministry today signed a contract worth around 440 crore rupees with Bharat Electronics Limited Hyderabad, for the procurement of two indigenously designed, developed and manufactured Shakti Electronic Warfare systems for the Indian Navy.",
+   "hi": {
+    "q": "दो शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम के लिए रक्षा मंत्रालय और BEL हैदराबाद के बीच हस्ताक्षरित अनुबंध का कुल मूल्य कितना है?",
+    "options": [
+     "लगभग 220 करोड़ रुपये",
+     "लगभग 350 करोड़ रुपये",
+     "लगभग 440 करोड़ रुपये",
+     "लगभग 550 करोड़ रुपये"
+    ],
+    "explain": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए दो शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम खरीदने हेतु BEL हैदराबाद के साथ लगभग 440 करोड़ रुपये का अनुबंध किया।"
+   }
+  },
+  {
+   "id": "air-8c9390a890be-q1",
+   "item": "air-8c9390a890be",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Indian film directed by Ladakhi filmmaker Stanzin Jigmet was shortlisted in the Live Action Short Film category for the 99th Academy Awards 2027?",
+    "options": [
+     "The Dragon Letter",
+     "The Himalayan Trail",
+     "Ladakh Chronicles",
+     "The Snow Leopard"
+    ],
+    "explain": "'The Dragon Letter', written and directed by Ladakhi filmmaker Stanzin Jigmet, was selected among 15 films from 230 eligible entries for the 99th Academy Awards."
+   },
+   "evidence": "The Indian film “The Dragon Letter”, written and directed by Ladakhi filmmaker Stanzin Jigmet, has been shortlisted in the Live Action Short Film category for the 99th Academy Awards 2027.",
+   "hi": {
+    "q": "लद्दाखी फिल्म निर्माता स्टैनज़िन जिगमेट द्वारा निर्देशित किस भारतीय फिल्म को 99वें अकादमी पुरस्कार 2027 की लाइव एक्शन शॉर्ट फिल्म श्रेणी में शॉर्टलिस्ट किया गया है?",
+    "options": [
+     "द ड्रैगन लेटर",
+     "द हिमालयन ट्रेल",
+     "लद्दाख क्रॉनिकल्स",
+     "द स्नो लेपर्ड"
+    ],
+    "explain": "स्टैनज़िन जिगमेट द्वारा लिखित और निर्देशित 'द ड्रैगन लेटर' को 230 योग्य प्रविष्टियों में से चुनी गई 15 फिल्मों में शॉर्टलिस्ट किया गया है।"
+   }
+  },
+  {
+   "id": "air-1c1d288c6f06-q1",
+   "item": "air-1c1d288c6f06",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which species' nesting status report was released during the 93rd meeting of the Standing Committee of the National Board for Wildlife in December 2026?",
+    "options": [
+     "Gharial",
+     "Great Indian Bustard",
+     "Olive Ridley Turtle",
+     "Snow Leopard"
+    ],
+    "explain": "During the 93rd meeting of the Standing Committee of NBWL, reports on the nesting status of Gharial and the River-based National Action Plan were released."
+   },
+   "evidence": "On the occasion, reports on the nesting status of Gharial and the River-based National Action Plan were released, with a focus on biodiversity and wildlife conservation.",
+   "hi": {
+    "q": "दिसंबर 2026 में राष्ट्रीय वन्यजीव बोर्ड की स्थायी समिति की 93वीं बैठक के दौरान किस प्रजाति की घोंसला बनाने की स्थिति (नेस्टिंग स्टेटस) की रिपोर्ट जारी की गई?",
+    "options": [
+     "घड़ियाल",
+     "ग्रेट इंडियन बस्टर्ड",
+     "ऑलिव रिडले कछुआ",
+     "हिम तेंदुआ"
+    ],
+    "explain": "राष्ट्रीय वन्यजीव बोर्ड की स्थायी समिति की 93वीं बैठक के दौरान घड़ियाल की नेस्टिंग स्थिति और नदी-आधारित राष्ट्रीय कार्य योजना की रिपोर्ट जारी की गई।"
+   }
+  },
+  {
+   "id": "air-8b0e6bda8691-q1",
+   "item": "air-8b0e6bda8691",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Where is the new permanent Legislative Assembly building of Meghalaya inaugurated in December 2026 located?",
+    "options": [
+     "Mawdiangdiang in New Shillong Township",
+     "Tura in West Garo Hills",
+     "Jowai in West Jaintia Hills",
+     "Nongpoh in Ri-Bhoi District"
+    ],
+    "explain": "The new permanent Legislative Assembly building of Meghalaya was inaugurated by Chief Minister Conrad K. Sangma at Mawdiangdiang in New Shillong Township."
+   },
+   "evidence": "In Meghalaya, Chief Minister Conrad K. Sangma today inaugurated the new building at Mawdiangdiang in New Shillong Township.",
+   "hi": {
+    "q": "दिसंबर 2026 में उद्घाटन किया गया मेघालय का नया स्थायी विधानसभा भवन कहाँ स्थित है?",
+    "options": [
+     "न्यू शिलोंग टाउनशिप में मावडियांगडियांग",
+     "पश्चिम गारो हिल्स में तुरा",
+     "पश्चिम जयंतिया हिल्स में जोवाई",
+     "रि-भोई जिले में नोंगपोह"
+    ],
+    "explain": "मेघालय के नए स्थायी विधानसभा भवन का उद्घाटन मुख्यमंत्री कॉनराड के. संगमा द्वारा न्यू शिलोंग टाउनशिप के मावडियांगडियांग में किया गया।"
+   }
+  },
+  {
+   "id": "air-10d8f59e25eb-q1",
+   "item": "air-10d8f59e25eb",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which indigenous basic trainer aircraft, named 'Ankur' and developed by HAL, was inducted into the Indian Air Force at Air Force Station Tambaram?",
+    "options": [
+     "HTT-40",
+     "LCA Tejas",
+     "Dornier 228",
+     "C-295"
+    ],
+    "explain": "The HTT-40 basic trainer aircraft, named 'Ankur' and developed by HAL, was formally inducted into the Indian Air Force at Air Force Station Tambaram."
+   },
+   "evidence": "The HTT-40, named ‘Ankur’, India’s indigenous basic trainer aircraft, developed by HAL, advancing “Atmanirbharta” in pilot training, was inducted into the Indian Air Force today by the Chief of the Air Staff, Air Chief Marshall Ashutosh Dixit, at Air Force Station, Tambaram.",
+   "hi": {
+    "q": "दिसंबर 2026 में, HAL द्वारा विकसित किस स्वदेशी बेसिक ट्रैनर एयरक्राफ्ट को 'अंकुर' नाम से एयर फोर्स स्टेशन तांबरम में भारतीय वायु सेना में शामिल किया गया?",
+    "options": [
+     "HTT-40",
+     "एलसीए तेजस",
+     "डोर्नियर 228",
+     "सी-295"
+    ],
+    "explain": "एचएएल द्वारा विकसित HTT-40 बेसिक ट्रैनर विमान, जिसे 'अंकुर' नाम दिया गया है, को एयर फोर्स स्टेशन तांबरम में भारतीय वायु सेना में शामिल किया गया।"
+   }
+  },
+  {
+   "id": "un-aa1da4cbcadd-q1",
+   "item": "un-aa1da4cbcadd",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "According to the UN's 2027 humanitarian response plan for Palestine, how much funding is required to support affected people across the West Bank and Gaza?",
+    "options": [
+     "$4.6 billion",
+     "$2.5 billion",
+     "$6.1 billion",
+     "$8.3 billion"
+    ],
+    "explain": "The UN humanitarian response plan launched for 2027 calls for $4.6 billion to assist three million Palestinians across the West Bank and Gaza."
+   },
+   "evidence": "The humanitarian response plan calls for $4.6 billion to help three million Palestinians across the West Bank and Gaza.",
+   "hi": {
+    "q": "फिलीस्तीन के लिए संयुक्त राष्ट्र की 2027 मानवीय प्रतिक्रिया योजना के अनुसार, वेस्ट बैंक और गाजा में प्रभावित लोगों की सहायता के लिए कितनी धनराशि की आवश्यकता है?",
+    "options": [
+     "$4.6 अरब",
+     "$2.5 अरब",
+     "$6.1 अरब",
+     "$8.3 अरब"
+    ],
+    "explain": "2027 के लिए शुरू की गई संयुक्त राष्ट्र की मानवीय प्रतिक्रिया योजना में वेस्ट बैंक और गाजा के 30 लाख फिलीस्तीनियों की मदद के लिए $4.6 अरब की आवश्यकता जताई गई है।"
+   }
+  },
+  {
+   "id": "un-a677ea97c888-q1",
+   "item": "un-a677ea97c888",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In late 2026, which tropical cyclone struck the Maldives for the first time in nearly 150 years amid the super El Niño event?",
+    "options": [
+     "Tropical Cyclone Kaani",
+     "Tropical Cyclone Mocha",
+     "Tropical Cyclone Biparjoy",
+     "Tropical Cyclone Tej"
+    ],
+    "explain": "Tropical Cyclone Kaani struck the Maldives for the first time in nearly 150 years as noted in WMO's climate report."
+   },
+   "evidence": "In the Indian Ocean, Tropical Cyclone Kaani struck the Maldives for the first time in nearly 150 years.",
+   "hi": {
+    "q": "दिसंबर 2026 के दौरान सुपर अल नीनो घटना के बीच लगभग 150 वर्षों में पहली बार किस उष्णकटिबंधीय चक्रवात ने मालदीव में दस्तक दी?",
+    "options": [
+     "उष्णकटिबंधीय चक्रवात कानी (Kaani)",
+     "उष्णकटिबंधीय चक्रवात मोचा (Mocha)",
+     "उष्णकटिबंधीय चक्रवात बिपरजॉय (Biparjoy)",
+     "उष्णकटिबंधीय चक्रवात तेज (Tej)"
+    ],
+    "explain": "WMO की रिपोर्ट के अनुसार, उष्णकटिबंधीय चक्रवात कानी ने लगभग 150 वर्षों में पहली बार मालदीव को प्रभावित किया।"
+   }
+  },
+  {
+   "id": "un-6a3759e0aa92-q1",
+   "item": "un-6a3759e0aa92",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Under UN Security Council Resolution 2846 adopted in December 2026, who has been recommended as the Caretaker UN Secretary-General for two months starting January 2027?",
+    "options": [
+     "Catherine Pollard",
+     "Lewis Brown",
+     "Ramiz Alakbarov",
+     "Celeste Saulo"
+    ],
+    "explain": "UN Security Council Resolution 2846 recommended Catherine Pollard to serve as Caretaker UN Secretary-General from 1 January to 28 February 2027."
+   },
+   "evidence": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General , as the process to select a successor to António Guterres continues.",
+   "hi": {
+    "q": "दिसंबर 2026 में पारित संयुक्त राष्ट्र सुरक्षा परिषद के प्रस्ताव 2846 के तहत जनवरी 2027 से दो महीने के लिए किसे कार्यवाहक संयुक्त राष्ट्र महासचिव नियुक्त करने की सिफारिश की गई है?",
+    "options": [
+     "कैथरीन पोलार्ड",
+     "लुईस ब्राउन",
+     "रामिज़ अलकबारोव",
+     "सेलेस्टे साउलो"
+    ],
+    "explain": "सुरक्षा परिषद के प्रस्ताव 2846 ने 1 जनवरी से 28 फरवरी 2027 तक कैथरीन पोलार्ड को कार्यवाहक महासचिव बनाने की सिफारिश की।"
+   }
+  },
+  {
+   "id": "air-e940daa87ff7-q1",
+   "item": "air-e940daa87ff7",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "How many next-generation Starlink satellites were deployed during the Starship test launch, and how much internet capacity does each add to the constellation?",
+    "options": [
+     "12 satellites; 500 gigabits each",
+     "24 satellites; 1 terabit each",
+     "36 satellites; 2 terabits each",
+     "48 satellites; 100 gigabits each"
+    ],
+    "explain": "During the mission, SpaceX's Starship deployed 24 next-generation Starlink satellites into space, with each adding one terabit of capacity to the constellation."
+   },
+   "evidence": "During the mission, Starship also deployed 24 next-generation Starlink satellites, releasing them individually into space. The satellites are designed to expand the capacity of SpaceX’s internet network, with each adding one terabit of capacity to the constellation.",
+   "hi": {
+    "q": "स्टारशिप परीक्षण उड़ान के दौरान कितने अगली पीढ़ी के स्टारलिंक उपग्रह तैनात किए गए और प्रत्येक उपग्रह नेटवर्क में कितनी क्षमता जोड़ता है?",
+    "options": [
+     "12 उपग्रह; प्रत्येक 500 गीगाबिट",
+     "24 उपग्रह; प्रत्येक 1 टेराबिट",
+     "36 उपग्रह; प्रत्येक 2 टेराबिट",
+     "48 उपग्रह; प्रत्येक 100 गीगाबिट"
+    ],
+    "explain": "मिशन के दौरान स्पेसएक्स के स्टारशिप ने 24 अगली पीढ़ी के स्टारलिंक उपग्रहों को तैनात किया, जिनमें से प्रत्येक उपग्रह 1 टेराबिट क्षमता जोड़ता है।"
+   }
+  },
+  {
+   "id": "wiki-ed470647257c-q1",
+   "item": "wiki-ed470647257c",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which political coalition announced its withdrawal of support from Malaysia's unity government led by Anwar Ibrahim?",
+    "options": [
+     "Pakatan Harapan",
+     "Barisan Nasional",
+     "Perikatan Nasional",
+     "Gabungan Parti Sarawak"
+    ],
+    "explain": "Barisan Nasional (BN) announced that it is withdrawing support for the unity government led by Anwar Ibrahim."
+   },
+   "evidence": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim , and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस राजनीतिक गठबंधन ने मलेशिया में अनवर इब्राहिम के नेतृत्व वाली सरकार से अपना समर्थन वापस लेने की घोषणा की?",
+    "options": [
+     "पकातन हरपन",
+     "बारिसन नेशनल",
+     "पेरीकातन नेशनल",
+     "गबुंगन पार्टी सरवाक"
+    ],
+    "explain": "बारिसन नेशनल (BN) ने अनवर इब्राहिम के नेतृत्व वाली सरकार से अपना समर्थन वापस लेने की घोषणा की।"
+   }
+  },
+  {
+   "id": "un-26b4787947cd-q1",
+   "item": "un-26b4787947cd",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to UN agencies, how many people in South Sudan are projected to face crisis levels of hunger or worse by July 2027?",
+    "options": [
+     "4.5 million people",
+     "6.2 million people",
+     "8.7 million people",
+     "10.1 million people"
+    ],
+    "explain": "A record 8.7 million people, which is more than half of South Sudan's population, are projected to face crisis levels of hunger or worse by July 2027."
+   },
+   "evidence": "A record 8.7 million people, more than half of South Sudan’s population, are projected to face crisis levels of hunger or worse by July 2027 – nearly one million more than in 2026."
+  },
+  {
+   "id": "air-060237d3daf6-q1",
+   "item": "air-060237d3daf6",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, bird flu infection was confirmed in the Chadayamangalam region of which district in Kerala?",
+    "options": [
+     "Alappuzha",
+     "Kollam",
+     "Kottayam",
+     "Pathanamthitta"
+    ],
+    "explain": "Laboratory tests confirmed a bird flu infection in the Chadayamangalam region of Kollam district in Kerala."
+   },
+   "evidence": "Bird flu has been confirmed in Kollam district of Keralam. Laboratory tests conducted in Bhopal have confirmed infection in the Chadayamangalam region of the district.",
+   "hi": {
+    "q": "दिसंबर 2026 में, केरल के किस जिले के चडयमंगलम क्षेत्र में बर्ड फ्लू संक्रमण की पुष्टि की गई?",
+    "options": [
+     "अलाप्पुझा",
+     "कोल्लम",
+     "कोट्टायम",
+     "पथानामथिट्टा"
+    ],
+    "explain": "भोपाल में हुई लैब जांच में केरल के कोल्लम जिले के चडयमंगलम क्षेत्र में बर्ड फ्लू की पुष्टि हुई।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-22T17:54:07+00:00"
+}
