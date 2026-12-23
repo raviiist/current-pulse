@@ -476,7 +476,7 @@
    "image_query": "Port-au-Prince",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+    "url": "https://news.un.org/en/story/2026/12/1168907",
     "published": "2026-12-01"
    },
    "en": {
@@ -642,7 +642,7 @@
    "image_query": "United Nations Security Council",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+    "url": "https://news.un.org/en/story/2026/12/1168917",
     "published": "2026-12-02"
    },
    "en": {

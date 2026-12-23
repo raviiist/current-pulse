@@ -143,6 +143,15 @@ def pib_prid(url: str) -> str | None:
     return m.group(1) if m else None
 
 
+def clean_link(url: str) -> str:
+    """The plain article address users (and Play reviewers) can open: https, and UN News
+    feed links (news.un.org/feed/view/en/story/...) turned into the normal story page."""
+    url = (url or "").strip()
+    if url.startswith("http://"):
+        url = "https://" + url[7:]
+    return re.sub(r"^https://news\.un\.org/feed/view/(\w+)/story/", r"https://news.un.org/\1/story/", url)
+
+
 def collect(src: dict, fetcher: Fetcher, day: date) -> tuple[list[Candidate], str | None]:
     try:
         if src["kind"] == "pib":
@@ -202,7 +211,7 @@ def _collect_rss(src: dict, f: Fetcher, day: date) -> list[Candidate]:
             continue
         body = it.get("content") or ""
         out.append(Candidate(uid=f"{src['id']}-{sha(it['link'], 12)}", source_id=src["id"],
-                             source_name=src["name"], title=it["title"], url=it["link"], published=d,
+                             source_name=src["name"], title=it["title"], url=clean_link(it["link"]), published=d,
                              lang=_lang(it["title"]), summary=it["description"][:600],
                              # full article from the feed itself → no need to open the page
                              text=(it["title"] + "\n" + body)[:9000] if len(body) > 400 else ""))

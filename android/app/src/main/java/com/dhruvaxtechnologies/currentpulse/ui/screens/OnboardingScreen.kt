@@ -87,7 +87,7 @@ fun OnboardingScreen(app: CurrentPulseApp) {
                     Text("Daily current affairs in 5 minutes", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.primary)
                     Spacer(Modifier.height(16.dp))
                     listOf(
-                        "📰  Only exam-relevant news, from official sources (PIB, RBI, UN…)",
+                        "📰  Only exam-relevant news, from official sources (All India Radio, RBI, UN…)",
                         "✍️  Short bullet notes + why it matters for your exam",
                         "❓  Daily quiz, mistakes revision, weekly & monthly tests",
                         "🗓️  Busy day? Skip — it waits for you in Catch up",

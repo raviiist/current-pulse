@@ -59,10 +59,10 @@ object Texts {
     const val DISCLAIMER_SHORT = "Summaries are written with AI from official releases and checked automatically, " +
         "but can still contain mistakes. Always confirm with the official source before relying on it."
     const val DISCLAIMER_FULL = "Current Pulse is an independent study app by DhruvaX Technologies. It is NOT affiliated " +
-        "with, endorsed by, or acting on behalf of the Government of India, the Press Information Bureau, the Reserve " +
-        "Bank of India, the United Nations or any other organisation whose public information it summarises.\n\n" +
-        "Every item is based on a public official release (sources: Press Information Bureau – pib.gov.in, Reserve " +
-        "Bank of India – rbi.org.in, UN News – news.un.org, Wikipedia Current events – CC BY-SA 4.0) and links to it. " +
+        "with, endorsed by, or acting on behalf of the Government of India, Prasar Bharati / All India Radio, the " +
+        "Reserve Bank of India, the United Nations or any other organisation whose public information it summarises.\n\n" +
+        "Every item is based on a public official release (sources: All India Radio News – newsonair.gov.in, " +
+        "Reserve Bank of India – rbi.org.in, UN News – news.un.org, Wikipedia Current events – CC BY-SA 4.0) and links to it. " +
         "Summaries and questions are written with the help of AI and checked by software against the source text, " +
         "but they can still contain errors or omissions. We cannot guarantee 100% correctness. Always check the " +
         "official source before using any information for an exam, application or decision.\n\n" +

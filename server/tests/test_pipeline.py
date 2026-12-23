@@ -105,14 +105,16 @@ class FakeGemini:
 
 def cfg():
     c = load_config(HERE.parent / "config" / "sources.yaml")
-    c["sources"] = [s for s in c["sources"] if s["id"] == "pib"]
-    c["sources"][0]["urls"] = c["sources"][0]["urls"][:1]
+    # PIB is switched off in the live config (it blocks our server) but the code still supports it.
+    c["sources"] = [{"id": "pib", "name": "Press Information Bureau (PIB)", "kind": "pib",
+                     "urls": ["https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"],
+                     "html_list": "https://www.pib.gov.in/allRel.aspx"}]
     return c
 
 
 def test_config_loads():
     c = load_config(HERE.parent / "config" / "sources.yaml")
-    assert {s["id"] for s in c["sources"]} >= {"pib", "rbi"}
+    assert {s["id"] for s in c["sources"]} >= {"air", "rbi", "un"}
     assert is_noise("Result of the 3-day Variable Rate Repo (VRR) auction", c["noise_title_patterns"])
     assert not is_noise("Cabinet approves National Critical Mineral Mission", c["noise_title_patterns"])
 
@@ -366,3 +368,9 @@ def test_wikidata_human_skipped():
             return Resp(json.dumps({"description": "City", "wikibase_item": "Q2",
                                     "thumbnail": {"source": "https://upload.wikimedia.org/a/b/City.jpg/330px-City.jpg"}}))
     assert "City.jpg" in wiki_image(["Some_Criminal", "Mexico_City"], W())["url"]
+
+
+def test_links_users_can_open():
+    from cp.sources import clean_link
+    assert clean_link("https://news.un.org/feed/view/en/story/2026/12/1169005") == "https://news.un.org/en/story/2026/12/1169005"
+    assert clean_link("http://newsonair.gov.in/x/") == "https://newsonair.gov.in/x/"

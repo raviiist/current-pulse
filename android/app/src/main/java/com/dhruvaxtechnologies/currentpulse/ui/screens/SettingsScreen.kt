@@ -61,9 +61,9 @@ import java.time.format.DateTimeFormatter
 const val PRIVACY_URL = "https://raviiist.github.io/current-pulse/privacy.html"
 
 val SOURCES = listOf(
-    "Press Information Bureau (PIB), Government of India" to "https://pib.gov.in",
-    "Reserve Bank of India – press releases" to "https://www.rbi.org.in",
-    "UN News" to "https://news.un.org",
+    "All India Radio News (Prasar Bharati), Government of India" to "https://newsonair.gov.in/",
+    "Reserve Bank of India – press releases" to "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
+    "UN News" to "https://news.un.org/en/",
     "Wikipedia – Current events portal (CC BY-SA 4.0)" to "https://en.wikipedia.org/wiki/Portal:Current_events",
 )
 
@@ -195,7 +195,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
                     FilterChip(s.images == k, { app.prefs.update { it.copy(images = k) } }, { Text(v) })
                 }
             }
-            Text("Photos come from PIB and Wikimedia when you open a news item (about 50–150 KB each, kept only in a small cache).",
+            Text("Photos come from Wikimedia Commons (or the news source) when you open a news item (about 50–150 KB each, kept only in a small cache).",
                  style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(10.dp))
             Text("Text size: ${(s.textScale * 100).toInt()}%", style = MaterialTheme.typography.labelLarge)

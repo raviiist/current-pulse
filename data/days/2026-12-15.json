@@ -1017,7 +1017,7 @@
    "image_query": "UNICEF",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+    "url": "https://news.un.org/en/story/2026/12/1169003",
     "published": "2026-12-15"
    },
    "en": {
@@ -1103,7 +1103,7 @@
    "image_query": "Organisation for the Prohibition of Chemical Weapons",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+    "url": "https://news.un.org/en/story/2026/12/1169002",
     "published": "2026-12-14"
    },
    "en": {
@@ -1325,7 +1325,7 @@
    "image_query": "Nairobi",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+    "url": "https://news.un.org/en/story/2026/12/1169005",
     "published": "2026-12-15"
    },
    "en": {

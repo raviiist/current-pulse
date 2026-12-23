@@ -55,7 +55,7 @@ object MonthlyPdf {
 
         newPage()
         block("Monthly notes · ${month.month.name.lowercase().replaceFirstChar { it.uppercase() }} ${month.year}", title, gapAfter = 6f)
-        block("AI-written summaries of official releases (PIB, RBI, UN News, Wikipedia). Always confirm with the official source. " +
+        block("AI-written summaries of official releases (All India Radio, RBI, UN News, Wikipedia). Always confirm with the official source. " +
               "Not affiliated with any government body.", small, gapAfter = 14f)
         val fmt = DateTimeFormatter.ofPattern("d MMM", Locale.ENGLISH)
         val days = lib.days.filter { YearMonth.from(it.localDate) == month }.sortedBy { it.date }

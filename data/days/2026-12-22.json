@@ -679,7 +679,7 @@
    "image_query": "Gaza Strip",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "url": "https://news.un.org/en/story/2026/12/1169046",
     "published": "2026-12-22"
    },
    "en": {
@@ -737,7 +737,7 @@
    "image_query": "Pacific Ocean",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+    "url": "https://news.un.org/en/story/2026/12/1169045",
     "published": "2026-12-22"
    },
    "en": {
@@ -821,7 +821,7 @@
    "image_query": "United Nations Secretariat Building",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+    "url": "https://news.un.org/en/story/2026/12/1169042",
     "published": "2026-12-21"
    },
    "en": {
@@ -1060,7 +1060,7 @@
    "image_query": "Jonglei",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+    "url": "https://news.un.org/en/story/2026/12/1169040",
     "published": "2026-12-21"
    },
    "en": {

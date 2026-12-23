@@ -967,7 +967,7 @@
    "image_query": "United Nations Headquarters",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+    "url": "https://news.un.org/en/story/2026/11/1168903",
     "published": "2026-11-30"
    },
    "en": {
@@ -1046,7 +1046,7 @@
    "image_query": "United Nations Office on Drugs and Crime",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+    "url": "https://news.un.org/en/story/2026/11/1168900",
     "published": "2026-11-30"
    },
    "en": {
@@ -1126,7 +1126,7 @@
    "image_query": "World Health Organization",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+    "url": "https://news.un.org/en/story/2026/11/1168905",
     "published": "2026-11-30"
    },
    "en": {

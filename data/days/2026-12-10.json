@@ -270,7 +270,7 @@
    "image_query": "Palais des Nations",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+    "url": "https://news.un.org/en/story/2026/12/1168969",
     "published": "2026-12-09"
    },
    "en": {
@@ -687,7 +687,7 @@
    "image_query": "UNICEF",
    "source": {
     "name": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+    "url": "https://news.un.org/en/story/2026/12/1168972",
     "published": "2026-12-10"
    },
    "en": {
