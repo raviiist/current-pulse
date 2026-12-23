@@ -1,0 +1,982 @@
+{
+ "schema": 1,
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "air-45789d622563",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "SEBI",
+    "FPI",
+    "SME",
+    "Capital Markets"
+   ],
+   "image_query": "Securities and Exchange Board of India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/sebi-eases-additional-disclosure-norms-for-foreign-portfolio-investors/",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "SEBI Abolishes Additional Disclosure Framework for FPIs to Ease Compliance",
+    "bullets": [
+     "SEBI approved the removal of its Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs).",
+     "The decision aims to ease compliance requirements and make Indian markets more attractive to overseas investors.",
+     "SEBI abolished the compulsory market-making requirement for SME-listed companies to align with the main board.",
+     "It approved a market capitalisation-based framework for SME migration to the main board and tightened tenure limits for MII MDs."
+    ],
+    "angle": "Important for UPSC GS Paper-III (Indian Economy, Regulatory Bodies and Capital Markets).",
+    "facts": [
+     {
+      "k": "Framework Removed",
+      "v": "Additional Disclosure Framework (ADF) for FPIs"
+     },
+     {
+      "k": "SME Rule Abolished",
+      "v": "Compulsory market-making requirement"
+     },
+     {
+      "k": "MII Regulation",
+      "v": "Tightened tenure limits for MDs"
+     }
+    ],
+    "context": [
+     "FPIs are foreign institutional investors investing in Indian stock markets under SEBI regulation.",
+     "SEBI introduced additional disclosure norms earlier to prevent concentration of ownership and indirect promoter holdings via FPIs.",
+     "Market Infrastructure Institutions (MIIs) include stock exchanges, depositories, and clearing corporations that support stock market trading."
+    ]
+   },
+   "hi": {
+    "title": "सेबी ने एफपीआई के लिए अतिरिक्त प्रकटीकरण ढांचे को समाप्त किया",
+    "bullets": [
+     "सेबी ने विदेशी पोर्टफोलियो निवेशकों (FPIs) के लिए अपने अतिरिक्त प्रकटीकरण ढांचे (ADF) को हटाने की मंजूरी दी।",
+     "इस कदम का उद्देश्य अनुपालन आवश्यकताओं को आसान बनाना और भारतीय बाजारों को विदेशी निवेशकों के लिए अधिक आकर्षक बनाना है।",
+     "एसएमई-सूचीबद्ध कंपनियों के लिए अनिवार्य मार्केट-मेकिंग आवश्यकता को समाप्त कर दिया गया है।",
+     "बाजार अवसंरचना संस्थानों (MIIs) के प्रबंध निदेशकों के कार्यकाल की सीमाओं को सख्त करने का निर्णय लिया गया।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-III (भारतीय अर्थव्यवस्था और नियामक संस्थाएं) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "हटाया गया ढांचा",
+      "v": "FPIs के लिए अतिरिक्त प्रकटीकरण ढांचा (ADF)"
+     },
+     {
+      "k": "एसएमई नियम समाप्त",
+      "v": "अनिवार्य मार्केट-मेकिंग आवश्यकता"
+     },
+     {
+      "k": "MII विनियमन",
+      "v": "एमडी के कार्यकाल की सीमाओं को सख्त करना"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Securities_Exchange_Board_of_India.jpg/500px-Securities_Exchange_Board_of_India.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India"
+   }
+  },
+  {
+   "id": "air-d219450ab928",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "PM Surya Ghar",
+    "Solar Energy",
+    "Renewable Energy",
+    "Pralhad Joshi"
+   ],
+   "image_query": "PM Surya Ghar Muft Bijli Yojana",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/75-lakh-rooftop-solar-installations-completed-in-just-2-5-years-pralhad-joshi/",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "PM Surya Ghar Yojana Achieves 75 Lakh Rooftop Solar Installations in 2.5 Years",
+    "bullets": [
+     "75 lakh rooftop solar installations have been completed in 2.5 years under PM Surya Ghar – Muft Bijli Yojana.",
+     "The Centre has provided around Rs 40,000 crore as Central Financial Assistance under the scheme.",
+     "India has set a target to install rooftop solar systems in 1 crore households by March next year.",
+     "India's overall renewable energy capacity grew from ~80 GW in 2014 to nearly 370 GW at present."
+    ],
+    "angle": "Relevant for UPSC GS Paper-III (Government Schemes, Renewable Energy, Infrastructure).",
+    "facts": [
+     {
+      "k": "Installations Completed",
+      "v": "75 lakh in 2.5 years"
+     },
+     {
+      "k": "Financial Assistance",
+      "v": "Around Rs 40,000 crore"
+     },
+     {
+      "k": "Target Household Solarisation",
+      "v": "1 crore households by March next year"
+     },
+     {
+      "k": "Renewable Capacity Growth",
+      "v": "From ~80 GW (2014) to ~370 GW"
+     }
+    ],
+    "context": [
+     "PM Surya Ghar - Muft Bijli Yojana was launched to provide free solar electricity to households and reduce power bills.",
+     "The scheme provides Central Financial Assistance (subsidy) directly to beneficiaries installing rooftop solar panels.",
+     "More than 70% of rooftop solar installations on Central Government buildings have also been completed."
+    ]
+   },
+   "hi": {
+    "title": "पीएम सूर्य घर योजना के तहत 2.5 वर्षों में 75 लाख रूफटॉप सोलर लगाने का लक्ष्य हासिल",
+    "bullets": [
+     "पीएम सूर्य घर - मुफ्त बिजली योजना के तहत केवल ढाई वर्षों में 75 लाख रूफटॉप सोलर सोलर इंस्टॉलेशन पूरे किए गए।",
+     "केंद्र सरकार ने इस योजना के तहत केंद्रीय वित्तीय सहायता के रूप में लगभग 40 हजार करोड़ रुपये प्रदान किए हैं।",
+     "भारत ने अगले साल मार्च तक 1 करोड़ घरों में रूफटॉप सोलर सिस्टम लगाने का लक्ष्य रखा है।",
+     "भारत की कुल अक्षय ऊर्जा क्षमता 2014 में लगभग 80 गीगावाट से बढ़कर वर्तमान में लगभग 370 गीगावाट हो गई है।"
+    ],
+    "angle": "यूपीएससी सामान्य अध्ययन प्रश्नपत्र-III (सरकारी योजनाएं और अक्षय ऊर्जा) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "पूरे किए गए इंस्टॉलेशन",
+      "v": "2.5 वर्षों में 75 लाख"
+     },
+     {
+      "k": "वित्तीय सहायता",
+      "v": "लगभग 40 हजार करोड़ रुपये"
+     },
+     {
+      "k": "लक्ष्य",
+      "v": "अगले साल मार्च तक 1 करोड़ घर"
+     },
+     {
+      "k": "अक्षय ऊर्जा क्षमता",
+      "v": "80 GW (2014) से बढ़कर ~370 GW"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Shri_Baboolal_Mewra_with_PM_Narendra_Modi.jpg/500px-Shri_Baboolal_Mewra_with_PM_Narendra_Modi.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party_campaign_for_the_2024_Indian_general_election"
+   }
+  },
+  {
+   "id": "air-fc937b43d330",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "MeitY",
+    "Meta",
+    "Social Media",
+    "IT Act"
+   ],
+   "image_query": "Ministry of Electronics and Information Technology",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/centre-summons-meta-officials-after-5-44-million-posts-blocked-in-6-months/",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "Centre Summons Meta Officials Over Blocking of 5.44 Million Posts in Six Months",
+    "bullets": [
+     "Ministry of Electronics and Information Technology (MeitY) summoned Meta officials regarding the takedown of 5.4 million posts.",
+     "Meta had revealed in its biannual transparency report that it restricted over 5.4 million posts in H1 2026.",
+     "Earlier in July, Meta executives were summoned when Prime Minister Narendra Modi's post was briefly restricted.",
+     "MeitY also previously issued notices over paid advertisements on Instagram linked to child sexual abuse material."
+    ],
+    "angle": "Relevant for UPSC GS Paper-III (Cybersecurity, Social Media Governance and IT Regulations).",
+    "facts": [
+     {
+      "k": "Posts Restricted",
+      "v": "Over 5.4 million posts in H1 2026"
+     },
+     {
+      "k": "Action by Government",
+      "v": "MeitY summoned Meta officials"
+     }
+    ],
+    "context": [
+     "Social media intermediaries operating in India are governed under the Information Technology Act and the IT Intermediary Rules.",
+     "Companies are required to publish periodic compliance and transparency reports detailing content takedowns and restrictions.",
+     "MeitY oversees digital governance, internet safety, and intermediary compliance in India."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LVM3_M3%2C_OneWeb_India-2_campaign_30.webp/500px-LVM3_M3%2C_OneWeb_India-2_campaign_30.webp",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre"
+   }
+  },
+  {
+   "id": "wiki-7bb462f59e12",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Philippines",
+    "Tito Sotto",
+    "Sara Duterte",
+    "Impeachment"
+   ],
+   "image_query": "Congress of the Philippines",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+    "published": "2026-12-23",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Philippine Congress Confirms Tito Sotto as New Vice President",
+    "bullets": [
+     "The Philippine Congress confirmed Senator Tito Sotto as the new Vice President of the Philippines.",
+     "Sotto succeeds Sara Duterte following her conviction through impeachment.",
+     "Duterte was officially removed from office prior to Sotto's confirmation."
+    ],
+    "angle": "Relevant for International Relations and Comparative Polity covering political developments in South-East Asia.",
+    "facts": [
+     {
+      "k": "New Vice President",
+      "v": "Tito Sotto"
+     },
+     {
+      "k": "Predecessor",
+      "v": "Sara Duterte"
+     }
+    ],
+    "context": [
+     "Sara Duterte served as the Vice President of the Philippines prior to facing impeachment.",
+     "Following Duterte's impeachment conviction and removal, a constitutional process was triggered to fill the vacant vice presidency."
+    ]
+   },
+   "hi": {
+    "title": "फ़िलीपींस संसद ने टीटो सोतो की नए उपराष्ट्रपति के रूप में पुष्टि की",
+    "bullets": [
+     "फ़िलीपींस की संसद ने सीनेटर टीटो सोतो की देश के नए उपराष्ट्रपति के रूप में पुष्टि की है।",
+     "वह महाभियोग के ज़रिए दोषी ठहराए जाने के बाद पद से हटाई गईं सारा दुतेर्ते का स्थान लेंगे।",
+     "सोतो की पुष्टि से पहले सारा दुतेर्ते को उनके पद से हटा दिया गया था।"
+    ],
+    "angle": "दक्षिण-पूर्व एशिया में राजनीतिक घटनाक्रमों से जुड़े अंतरराष्ट्रीय संबंधों और राजनीति के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नए उपराष्ट्रपति",
+      "v": "टीटो सोतो"
+     },
+     {
+      "k": "पूर्ववर्ती",
+      "v": "सारा दुतेर्ते"
+     }
+    ],
+    "context": [
+     "सारा दुतेर्ते महाभियोग की कार्यवाही का सामना करने से पहले फ़िलीपींस की उपराष्ट्रपति के रूप में कार्यरत थीं।",
+     "महाभियोग में दोषी ठहराए जाने के बाद रिक्त हुए उपराष्ट्रपति पद को भरने के लिए संवैधानिक प्रक्रिया अपनाई गई।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/eb/GSIS_Building_%28Pasay%3B_12-13-2020%29.jpg/500px-GSIS_Building_%28Pasay%3B_12-13-2020%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/20th_Congress_of_the_Philippines"
+   }
+  },
+  {
+   "id": "air-3c5c1e41ec09",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.81,
+   "tags": [
+    "United Nations",
+    "Catherine Pollard",
+    "UNSC",
+    "Interim Secretary General"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/unsc-unanimously-recommends-guyanese-diplomat-catherine-pollard-to-serve-as-interim-secretary-general/",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "UNSC Recommends Catherine Pollard as Interim Secretary-General",
+    "bullets": [
+     "UN Security Council unanimously recommended Guyanese diplomat Catherine Pollard as Interim Secretary-General.",
+     "She will serve from January 1 to February 28, 2027, following a deadlock over António Guterres's successor.",
+     "If confirmed, Pollard will become the first woman to lead the United Nations in its 81-year history.",
+     "Under UNSC Resolution 2846, Pollard cannot be considered for appointment as the next permanent Secretary-General."
+    ],
+    "angle": "Crucial for International Organizations and Global Governance sections in competitive examinations.",
+    "facts": [
+     {
+      "k": "Interim Secretary-General Nominee",
+      "v": "Catherine Pollard"
+     },
+     {
+      "k": "Tenure Period",
+      "v": "January 1 to February 28, 2027"
+     },
+     {
+      "k": "UN Resolution",
+      "v": "UNSC Resolution 2846"
+     },
+     {
+      "k": "Current Role Since 2019",
+      "v": "UN Under-Secretary-General for Management Strategy, Policy and Compliance"
+     }
+    ],
+    "context": [
+     "Outgoing UN Secretary-General António Guterres's second five-year term expires on December 31, 2026.",
+     "The UN Security Council failed to reach a consensus across 11 rounds of straw polls beginning in July 2026.",
+     "Candidates such as Rebeca Grynspan and Lana Nusseibeh faced vetoes from permanent UNSC members."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र सुरक्षा परिषद ने कैथरीन पोलार्ड को अंतरिम महासचिव के लिए अनुशंसित किया",
+    "bullets": [
+     "यूएन सुरक्षा परिषद ने गुयाना की राजनयिक कैथरीन पोलार्ड को अंतरिम महासचिव बनाने की सर्वसम्मत सिफारिश की।",
+     "वह एंटोनियो गुटेरेस के उत्तराधिकारी पर गतिरोध के कारण 1 जनवरी से 28 फरवरी 2027 तक सेवा देंगी।",
+     "महासभा से पुष्टि मिलने पर वह यूएन के 81 साल के इतिहास में प्रमुख बनने वाली पहली महिला होंगी।",
+     "यूएनएससी प्रस्ताव 2846 के तहत, पोलार्ड अगले स्थायी महासचिव पद के लिए पात्र नहीं होंगी।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं के अंतरराष्ट्रीय संगठन और वैश्विक निकायों से संबंधित अनुभाग के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "अंतरिम महासचिव नामांकित",
+      "v": "कैथरीन पोलार्ड"
+     },
+     {
+      "k": "कार्यकाल",
+      "v": "1 जनवरी से 28 फरवरी 2027"
+     },
+     {
+      "k": "यूएन संकल्प",
+      "v": "यूएनएससी प्रस्ताव 2846"
+     },
+     {
+      "k": "2019 से वर्तमान पद",
+      "v": "प्रबंधन रणनीति, नीति और अनुपालन हेतु यूएन की अवर-महासचिव"
+     }
+    ],
+    "context": [
+     "निवर्तमान यूएन महासचिव एंटोनियो गुटेरेस का दूसरा कार्यकाल 31 दिसंबर 2026 को समाप्त हो रहा है।",
+     "जुलाई 2026 से शुरू हुए 11 दौर के अनौपचारिक मतदान के बावजूद यूएनएससी आम सहमति पर नहीं पहुँच सकी।",
+     "रेबेका ग्रिनस्पैन और लाना नुसेइबेह जैसी प्रमुख उम्मीदवारों को स्थायी सदस्यों के वीटो का सामना करना पड़ा।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  },
+  {
+   "id": "air-fac88b1027e1",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "railways",
+    "banking"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Cricket",
+    "Smriti Mandhana",
+    "Shafali Verma",
+    "India vs South Africa"
+   ],
+   "image_query": "Women's One Day International",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-wins-3-match-odi-series-against-south-africa-3-0/",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "India Women Sweep South Africa 3-0 in ODI Series",
+    "bullets": [
+     "India Women's cricket team defeated South Africa by 154 runs in Bloemfontein to sweep the ODI series 3-0.",
+     "India scored 378/5 in 50 overs, while South Africa were bowled out for 224 runs in 38.3 overs.",
+     "Smriti Mandhana scored 137, equaling Meg Lanning's record for most centuries (15) in women's ODIs.",
+     "Shafali Verma scored 131 runs and was awarded Player of the Match and Player of the Series."
+    ],
+    "angle": "Important for Sports awareness and sports record questions in competitive examinations.",
+    "facts": [
+     {
+      "k": "Series Result",
+      "v": "India won 3-0"
+     },
+     {
+      "k": "Mandhana's ODI Centuries",
+      "v": "15 centuries"
+     },
+     {
+      "k": "Player of the Series",
+      "v": "Shafali Verma"
+     }
+    ],
+    "context": [
+     "India played a three-match Women's ODI series against hosts South Africa in South Africa.",
+     "In the final ODI, India won the toss and opted to bat, setting a target of 379 runs."
+    ]
+   },
+   "hi": {
+    "title": "भारतीय महिला क्रिकेट टीम ने दक्षिण अफ्रीका को वनडे सीरीज में 3-0 से हराया",
+    "bullets": [
+     "भारतीय महिला क्रिकेट टीम ने ब्लोएमफोनटेन में तीसरा वनडे 154 रन से जीतकर सीरीज 3-0 से जीती।",
+     "भारत ने 50 ओवर में 378/5 रन बनाए, जिसके जवाब में दक्षिण अफ्रीका 38.3 ओवर में 224 रन पर आउट हो गया।",
+     "स्मृति मंधाना ने 137 रन बनाकर महिला वनडे में सर्वाधिक 15 शतकों के मेग लैनिंग के रिकॉर्ड की बराबरी की।",
+     "शेफाली वर्मा ने 131 रन बनाए और उन्हें प्लेयर ऑफ द मैच और प्लेयर ऑफ द सीरीज चुना गया।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में खेल संबंधी सामान्य ज्ञान और रिकॉर्ड से जुड़े प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सीरीज परिणाम",
+      "v": "भारत 3-0 से जीता"
+     },
+     {
+      "k": "मंधाना के वनडे शतक",
+      "v": "15 शतक"
+     },
+     {
+      "k": "प्लेयर ऑफ द सीरीज",
+      "v": "शेफाली वर्मा"
+     }
+    ],
+    "context": [
+     "भारतीय महिला टीम ने मेजबान दक्षिण अफ्रीका के खिलाफ तीन मैचों की वनडे सीरीज खेली।",
+     "अंतिम वनडे में भारत ने टॉस जीतकर बल्लेबाजी का फैसला किया और 379 रनों का लक्ष्य रखा।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg/500px-Jawaharlal_Nehru_Stadium_CWG_opening_ceremony.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium,_Delhi"
+   }
+  },
+  {
+   "id": "wiki-96923c1506aa",
+   "category": "science_tech",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "SpaceX",
+    "Starship",
+    "Boca Chica",
+    "Space Technology"
+   ],
+   "image_query": "SpaceX Starship",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+    "published": "2026-12-22",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "SpaceX Starship Completes First Fully Recovered Superheavy Mission",
+    "bullets": [
+     "SpaceX successfully landed Starship Flight 16 at the Boca Chica spaceport in Texas, USA.",
+     "The landing was achieved using a propulsive landing tower catch method.",
+     "This marks the first fully recovered superheavy rocket mission in spaceflight history."
+    ],
+    "angle": "Relevant for Science & Technology papers covering global space technology developments.",
+    "facts": [
+     {
+      "k": "Mission Name",
+      "v": "Starship Flight 16"
+     },
+     {
+      "k": "Location",
+      "v": "Boca Chica, Texas, United States"
+     },
+     {
+      "k": "Key Milestone",
+      "v": "First fully recovered superheavy rocket mission"
+     }
+    ],
+    "context": [
+     "SpaceX has been developing Starship as a fully reusable space vehicle capable of superheavy orbital launches.",
+     "Catching rocket boosters using a launch tower structure is designed to enable rapid turnaround and reusability."
+    ]
+   },
+   "hi": {
+    "title": "स्पेसएक्स स्टारशिप ने पहला पूर्णतः रिकवर हुआ सुपरहैवी रॉकेट मिशन पूरा किया",
+    "bullets": [
+     "स्पेसएक्स ने टेक्सास, अमेरिका के बोका चिका स्पेसपोर्ट पर स्टारशिप फ़्लाइट 16 की सफल लैंडिंग की।",
+     "यह लैंडिंग प्रोपल्सिव लैंडिंग टावर कैच तकनीक का उपयोग करके हासिल की गई।",
+     "यह अंतरिक्ष इतिहास में पहली बार पूरी तरह से रिकवर किए गए सुपरहैवी रॉकेट मिशन को दर्शाता है।"
+    ],
+    "angle": "वैश्विक अंतरिक्ष प्रौद्योगिकी प्रगति से जुड़े विज्ञान और प्रौद्योगिकी अनुभाग के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मिशन नाम",
+      "v": "स्टारशिप फ़्लाइट 16"
+     },
+     {
+      "k": "स्थान",
+      "v": "बोका चिका, टेक्सास, संयुक्त राज्य अमेरिका"
+     },
+     {
+      "k": "प्रमुख मील का पत्थर",
+      "v": "पहला पूर्णतः रिकवर सुपरहैवी रॉकेट मिशन"
+     }
+    ],
+    "context": [
+     "स्पेसएक्स स्टारशिप को सुपरहैवी कक्षीय प्रक्षेपणों के लिए पूरी तरह से पुनरुपयोगी अंतरिक्ष यान के रूप में विकसित कर रहा है।",
+     "लॉन्च टावर के माध्यम से रॉकेट को पकड़ने का उद्देश्य तेजी से पुनः उपयोग को सक्षम बनाना है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/500px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-51c3eb6498e0",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "IMF",
+    "Senegal",
+    "Loan",
+    "Economy"
+   ],
+   "image_query": "International Monetary Fund",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+    "published": "2026-12-22",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "IMF Approves $2 Billion Loan Programme for Senegal",
+    "bullets": [
+     "The International Monetary Fund (IMF) approved a $2 billion, three-year loan programme for Senegal.",
+     "The programme aims to help Senegal address its economic and financial difficulties.",
+     "An initial disbursement of $365.6 million has been authorized by the IMF."
+    ],
+    "angle": "Relevant for GS Paper III (Economy) under international financial institutions and economic support mechanisms.",
+    "facts": [
+     {
+      "k": "Total Loan Amount",
+      "v": "US$ 2 billion"
+     },
+     {
+      "k": "Initial Disbursement",
+      "v": "US$ 365.6 million"
+     }
+    ],
+    "context": [
+     "Senegal has been dealing with severe economic and financial difficulties requiring external stabilization support.",
+     "The IMF provides loan programmes to member countries facing balance of payments problems and economic distress."
+    ]
+   },
+   "hi": {
+    "title": "आईएमएफ ने सेनेगल के लिए 2 अरब डॉलर के ऋण कार्यक्रम को मंजूरी दी",
+    "bullets": [
+     "अंतर्राष्ट्रीय मुद्रा कोष (IMF) ने सेनेगल के लिए 2 अरब डॉलर के तीन वर्षीय ऋण कार्यक्रम को मंजूरी दी है।",
+     "इस कार्यक्रम का उद्देश्य सेनेगल की आर्थिक और वित्तीय कठिनाइयों को दूर करने में मदद करना है।",
+     "आईएमएफ द्वारा $365.6 मिलियन के शुरुआती संवितरण को अधिकृत किया गया है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय वित्तीय संस्थानों और आर्थिक सहायता तंत्र के तहत सामान्य अध्ययन प्रश्नपत्र III (अर्थव्यवस्था) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "कुल ऋण राशि",
+      "v": "2 अरब अमेरिकी डॉलर"
+     },
+     {
+      "k": "शुरुआती संवितरण",
+      "v": "365.6 मिलियन अमेरिकी डॉलर"
+     }
+    ],
+    "context": [
+     "सेनेगल गंभीर आर्थिक और वित्तीय कठिनाइयों से जूझ रहा है, जिसके लिए बाहरी स्थिरता सहायता की आवश्यकता है।",
+     "आईएमएफ भुगतान संतुलन की समस्याओं और आर्थिक संकट का सामना कर रहे सदस्य देशों को ऋण कार्यक्रम प्रदान करता है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/USDnotesNew.png/500px-USDnotesNew.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/US$"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-be4005ef9027",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "UN",
+    "António Guterres",
+    "Humanitarian Aid",
+    "Peace"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1169064",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "UN Chief Urges Global Leaders to Choose Peace and Back $37 Billion Aid Appeal",
+    "bullets": [
+     "UN Secretary-General António Guterres called on warring parties to stop fighting and build momentum toward peace.",
+     "In 2026, the UN and partners provided lifesaving aid to 95 million people, but 31 million missed out due to funding gaps.",
+     "An estimated 234 million people will require humanitarian assistance and protection next year.",
+     "Guterres urged donors to fund the UN's $37 billion humanitarian appeal for next year."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations, UN Agencies and Global Humanitarian Crises).",
+    "facts": [
+     {
+      "k": "People Reached in 2026",
+      "v": "95 million"
+     },
+     {
+      "k": "Unassisted People in 2026",
+      "v": "31 million"
+     },
+     {
+      "k": "People Needing Aid Next Year",
+      "v": "234 million"
+     },
+     {
+      "k": "UN Humanitarian Appeal",
+      "v": "$37 billion"
+     }
+    ],
+    "context": [
+     "Ongoing conflicts in Ukraine, Gaza, Sudan, Yemen, Myanmar, and DRC have significantly elevated civilian suffering and global displacement.",
+     "The United Nations issues annual multilateral funding appeals to mobilize emergency aid resources for severe conflict and crisis zones."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र प्रमुख ने नेताओं से शांति चुनने और $37 अरब सहायता का समर्थन करने की अपील की",
+    "bullets": [
+     "यूएन महासचिव एंटोनियो गुटेरेस ने युद्धरत पक्षों से लड़ाई रोकने और शांति की ओर बढ़ने का आह्वान किया।",
+     "2026 में, यूएन और उसके सहयोगियों ने 95 मिलियन लोगों तक सहायता पहुंचाई, जबकि फंडिंग की कमी से 31 मिलियन लोग वंचित रहे।",
+     "अगले वर्ष अनुमानित 234 मिलियन लोगों को मानवीय सहायता और सुरक्षा की आवश्यकता होगी।",
+     "गुटेरेस ने दानदाताओं से अगले वर्ष के लिए यूएन की 37 अरब डॉलर की मानवीय अपील का समर्थन करने का आग्रह किया।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (अंतर्राष्ट्रीय संबंध, संयुक्त राष्ट्र एजेंसियां और वैश्विक मानवीय संकट) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "2026 में सहायता प्राप्त लोग",
+      "v": "95 मिलियन"
+     },
+     {
+      "k": "2026 में सहायता से वंचित लोग",
+      "v": "31 मिलियन"
+     },
+     {
+      "k": "अगले वर्ष जरूरतमंद लोग",
+      "v": "234 मिलियन"
+     },
+     {
+      "k": "यूएन मानवीय अपील",
+      "v": "37 अरब डॉलर"
+     }
+    ],
+    "context": [
+     "युक्रेन, गाजा, सूडान, यमन, म्यांमार और डीआर कांगो में जारी संघर्षों ने नागरिकों के संकट और विस्थापन को अत्यधिक बढ़ा दिया है।",
+     "संयुक्त राष्ट्र आपातकालीन सहायता संसाधनों को जुटाने के लिए वार्षिक बहुपक्षीय फंडिंग अपील जारी करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-45789d622563-q1",
+   "item": "air-45789d622563",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which regulatory body approved the removal of the Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs)?",
+    "options": [
+     "Securities and Exchange Board of India",
+     "Reserve Bank of India",
+     "Insurance Regulatory and Development Authority of India",
+     "Pension Fund Regulatory and Development Authority"
+    ],
+    "explain": "SEBI approved the removal of the Additional Disclosure Framework (ADF) for FPIs to ease compliance and make Indian markets attractive to foreign investors."
+   },
+   "evidence": "Securities and Exchange Board of India (SEBI) has approved the removal of its Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs), aimed at easing compliance requirements and making Indian markets more attractive to overseas investors.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस नियामक संस्था ने विदेशी पोर्टफोलियो निवेशकों (FPIs) के लिए अतिरिक्त प्रकटीकरण ढांचे (ADF) को हटाने की मंजूरी दी?",
+    "options": [
+     "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)",
+     "भारतीय रिजर्व बैंक (RBI)",
+     "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI)",
+     "पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA)"
+    ],
+    "explain": "सेबी ने विदेशी निवेशकों के लिए अनुपालन को आसान बनाने के उद्देश्य से FPIs के लिए अतिरिक्त प्रकटीकरण ढांचे को समाप्त करने की मंजूरी दी।"
+   }
+  },
+  {
+   "id": "air-d219450ab928-q1",
+   "item": "air-d219450ab928",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the target set by India for installing rooftop solar systems under the PM Surya Ghar – Muft Bijli Yojana by March next year?",
+    "options": [
+     "1 crore households",
+     "50 lakh households",
+     "2 crore households",
+     "75 lakh households"
+    ],
+    "explain": "As stated by Union Minister Pralhad Joshi, India has set a target to install rooftop solar systems in 1 crore households by March next year."
+   },
+   "evidence": "Mr Joshi said, India has set a target to install rooftop solar systems in one crore households by March next year.",
+   "hi": {
+    "q": "अगले साल मार्च तक पीएम सूर्य घर - मुफ्त बिजली योजना के तहत भारत ने कितने घरों में रूफटॉप सोलर सिस्टम लगाने का लक्ष्य रखा है?",
+    "options": [
+     "1 करोड़ घर",
+     "50 लाख घर",
+     "2 करोड़ घर",
+     "75 लाख घर"
+    ],
+    "explain": "केंद्रीय मंत्री प्रल्हाद जोशी के अनुसार, भारत ने अगले साल मार्च तक 1 करोड़ घरों में रूफटॉप सोलर सिस्टम स्थापित करने का लक्ष्य रखा है।"
+   }
+  },
+  {
+   "id": "air-fc937b43d330-q1",
+   "item": "air-fc937b43d330",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which Union Ministry summoned Meta officials after the company reported restricting over 5.4 million posts in the first half of 2026?",
+    "options": [
+     "Ministry of Electronics and Information Technology",
+     "Ministry of Information and Broadcasting",
+     "Ministry of Home Affairs",
+     "Ministry of External Affairs"
+    ],
+    "explain": "The Ministry of Electronics and Information Technology (MeitY) summoned Meta officials seeking an explanation for restricting and blocking over 5.4 million posts on Facebook and Instagram."
+   },
+   "evidence": "Ministry of Electronics and Information Technology (MeitY) said it has taken note of the matter and has called Meta officials to explain the reasons behind the removal and blocking of the posts.",
+   "hi": {
+    "q": "2026 की पहली छमाही में 5.4 मिलियन से अधिक पोस्ट प्रतिबंधित करने पर किस केंद्रीय मंत्रालय ने मेटा अधिकारियों को तलब किया?",
+    "options": [
+     "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय",
+     "सूचना और प्रसारण मंत्रालय",
+     "गृह मंत्रालय",
+     "विदेश मंत्रालय"
+    ],
+    "explain": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने फेसबुक और इंस्टाग्राम पर 5.4 मिलियन से अधिक पोस्ट हटाने और ब्लॉक करने के कारणों का स्पष्टीकरण मांगने के लिए मेटा अधिकारियों को बुलाया।"
+   }
+  },
+  {
+   "id": "wiki-7bb462f59e12-q1",
+   "item": "wiki-7bb462f59e12",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who was confirmed by the Philippine Congress as the Vice President succeeding Sara Duterte?",
+    "options": [
+     "Tito Sotto",
+     "Ferdinand Marcos Jr.",
+     "Rodrigo Duterte",
+     "Leni Robredo"
+    ],
+    "explain": "The Philippine Congress confirmed Senator Tito Sotto as Vice President following the impeachment and removal of Sara Duterte."
+   },
+   "evidence": "The Philippine Congress confirms senator Tito Sotto as vice president , succeeding Sara Duterte who was convicted by impeachment and removed from office.",
+   "hi": {
+    "q": "सारा दुतेर्ते के स्थान पर फ़िलीपींस की संसद द्वारा उपराष्ट्रपति के रूप में किसकी पुष्टि की गई?",
+    "options": [
+     "टीटो सोतो",
+     "फ़र्डिनेंड मार्कोस जूनियर",
+     "रोड्रिगो दुतेर्ते",
+     "लेनी रोब्रेडो"
+    ],
+    "explain": "सारा दुतेर्ते को महाभियोग द्वारा हटाए जाने के बाद फ़िलीपींस की संसद ने सीनेटर टीटो सोतो की उपराष्ट्रपति के रूप में पुष्टि की।"
+   }
+  },
+  {
+   "id": "air-3c5c1e41ec09-q1",
+   "item": "air-3c5c1e41ec09",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Who has been unanimously recommended by the UNSC to serve as Interim Secretary-General from January 1 to February 28, 2027?",
+    "options": [
+     "Catherine Pollard",
+     "Rebeca Grynspan",
+     "Lana Nusseibeh",
+     "Amina J. Mohammed"
+    ],
+    "explain": "Guyanese diplomat Catherine Pollard was unanimously recommended by the UN Security Council to serve as Interim Secretary-General for a two-month period in early 2027."
+   },
+   "evidence": "United Nations Security Council (UNSC) has unanimously recommended Guyanese diplomat Catherine Pollard to serve as Interim Secretary-General from January 1 to February 28, 2027.",
+   "hi": {
+    "q": "1 जनवरी से 28 फरवरी 2027 तक अंतरिम महासचिव के रूप में कार्य करने के लिए यूएनएससी द्वारा किसकी सर्वसम्मति से सिफारिश की गई है?",
+    "options": [
+     "कैथरीन पोलार्ड",
+     "रेबेका ग्रिनस्पैन",
+     "लाना नुसेइबेह",
+     "अमीना जे. मोहम्मद"
+    ],
+    "explain": "गुयाना की राजनयिक कैथरीन पोलार्ड की सिफारिश यूएन सुरक्षा परिषद द्वारा 2027 की शुरुआत में दो महीने के अंतरिम महासचिव पद के लिए सर्वसम्मति से की गई है।"
+   }
+  },
+  {
+   "id": "air-fac88b1027e1-q1",
+   "item": "air-fac88b1027e1",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Whose record of 15 centuries in women's ODIs did Smriti Mandhana equal during the ODI against South Africa?",
+    "options": [
+     "Meg Lanning",
+     "Mithali Raj",
+     "Charlotte Edwards",
+     "Suzie Bates"
+    ],
+    "explain": "Smriti Mandhana equalled former Australian captain Meg Lanning's record for the most centuries in women's ODIs by scoring her 15th hundred."
+   },
+   "evidence": "Smriti Mandhana equalled former Australia skipper Meg Lanning’s record for the most centuries in women’s One-Day Internationals, bringing up her 15th hundred today.",
+   "hi": {
+    "q": "दक्षिण अफ्रीका के खिलाफ वनडे मैच के दौरान स्मृति मंधाना ने महिला वनडे में 15 शतकों के किसके रिकॉर्ड की बराबरी की?",
+    "options": [
+     "मेग लैनिंग",
+     "मिताली राज",
+     "शार्लोट एडवर्ड्स",
+     "सूजी बेट्स"
+    ],
+    "explain": "स्मृति मंधाना ने अपना 15वां शतक बनाकर महिला वनडे में सर्वाधिक शतकों के ऑस्ट्रेलिया की पूर्व कप्तान मेग लैनिंग के रिकॉर्ड की बराबरी की।"
+   }
+  },
+  {
+   "id": "wiki-96923c1506aa-q1",
+   "item": "wiki-96923c1506aa",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which SpaceX flight marked the first fully recovered superheavy rocket mission via a propulsive landing tower catch at Boca Chica?",
+    "options": [
+     "Starship Flight 16",
+     "Starship Flight 5",
+     "Falcon Heavy Demo",
+     "Starship Flight 10"
+    ],
+    "explain": "SpaceX Starship Flight 16 successfully landed at Boca Chica via a tower catch, becoming the first fully recovered superheavy rocket mission."
+   },
+   "evidence": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas , United States , successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
+   "hi": {
+    "q": "बोका चिका में प्रोपल्सिव लैंडिंग टावर कैच के माध्यम से पहला पूर्णतः रिकवर सुपरहैवी रॉकेट मिशन कौन सी फ़्लाइट बनी?",
+    "options": [
+     "स्टारशिप फ़्लाइट 16",
+     "स्टारशिप फ़्लाइट 5",
+     "फाल्कन हैवी डेमो",
+     "स्टारशिप फ़्लाइट 10"
+    ],
+    "explain": "स्पेसएक्स स्टारशिप फ़्लाइट 16 ने बोका चिका में टावर कैच के माध्यम से पहला पूरी तरह रिकवर सुपरहैवी रॉकेट मिशन बनने की उपलब्धि हासिल की।"
+   }
+  },
+  {
+   "id": "wiki-51c3eb6498e0-q1",
+   "item": "wiki-51c3eb6498e0",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, the International Monetary Fund (IMF) approved a three-year loan programme worth how much for Senegal?",
+    "options": [
+     "$1 billion",
+     "$2 billion",
+     "$3 billion",
+     "$4 billion"
+    ],
+    "explain": "The IMF approved a US$ 2 billion, three-year loan programme for Senegal to address its economic and financial difficulties."
+   },
+   "evidence": "The International Monetary Fund approves a US$ 2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+   "hi": {
+    "q": "दिसंबर 2026 में, अंतर्राष्ट्रीय मुद्रा कोष (IMF) ने सेनेगल के लिए कितने मूल्य के तीन वर्षीय ऋण कार्यक्रम को मंजूरी दी?",
+    "options": [
+     "$1 अरब",
+     "$2 अरब",
+     "$3 अरब",
+     "$4 अरब"
+    ],
+    "explain": "आईएमएफ ने सेनेगल की आर्थिक और वित्तीय कठिनाइयों को दूर करने के लिए 2 अरब अमेरिकी डॉलर के तीन वर्षीय ऋण कार्यक्रम को मंजूरी दी।"
+   }
+  },
+  {
+   "id": "un-be4005ef9027-q1",
+   "item": "un-be4005ef9027",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "What is the total amount of the UN's global humanitarian funding appeal for next year announced by Secretary-General António Guterres in December 2026?",
+    "options": [
+     "$27 billion",
+     "$32 billion",
+     "$37 billion",
+     "$42 billion"
+    ],
+    "explain": "UN Secretary-General António Guterres urged international donors to support the UN's $37 billion appeal for the estimated 234 million people needing aid next year."
+   },
+   "evidence": "An estimated 234 million people will need humanitarian assistance and protection next year, Mr. Guterres said, urging donors to back the UN’s $37 billion appeal.",
+   "hi": {
+    "q": "दिसंबर 2026 में महासचिव एंटोनियो गुटेरेस द्वारा घोषित अगले वर्ष के लिए संयुक्त राष्ट्र की वैश्विक मानवीय सहायता अपील की कुल राशि कितनी है?",
+    "options": [
+     "$27 अरब",
+     "$32 अरब",
+     "$37 अरब",
+     "$42 अरब"
+    ],
+    "explain": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने दानदाताओं से अगले वर्ष सहायता की आवश्यकता वाले 234 मिलियन लोगों के लिए यूएन की 37 अरब डॉलर की अपील का समर्थन करने का आग्रह किया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-23T17:52:20+00:00"
+}
