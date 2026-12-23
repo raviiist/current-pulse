@@ -197,7 +197,7 @@ for label, col in (("Daily quiz", (255, 160, 40)), ("Weekly tests", (255, 95, 12
 
 small = ImageFont.truetype(F + "Poppins-Regular.ttf", 18)
 d.text((58, 350), "UPSC · State PSC · SSC · Banking · Railways", font=small, fill=(205, 215, 245))
-d.text((58, 378), "From official Indian sources, every morning", font=small, fill=(160, 178, 230))
+d.text((58, 378), "From AIR, RBI, UN News & Wikipedia, every morning", font=small, fill=(160, 178, 230))
 
 fg.convert("RGB").save(f"{OUT}/feature-graphic-1024x500.png")
 print("ok")

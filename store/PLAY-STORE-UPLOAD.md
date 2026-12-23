@@ -18,7 +18,7 @@ Everything to copy into Play Console, in order. Graphics are in this folder:
 
 ## 2. Store listing
 **Short description (≤80):**
-Daily current affairs in 5 min: official sources, quiz, tests. English & Hindi
+Daily current affairs in 5 min: notes, quiz & tests. English & Hindi
 
 **Full description:**
 ```
