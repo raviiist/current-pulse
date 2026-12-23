@@ -231,7 +231,7 @@ private fun Header(app: CurrentPulseApp, nav: NavController, latest: DayPack?, d
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text(buildAnnotatedString {
-                        withStyle(SpanStyle(color = Color.White)) { append("Current ") }
+                        withStyle(SpanStyle(color = Color.White)) { append("Exam ") }
                         withStyle(SpanStyle(color = Saffron)) { append("Pulse") }
                     }, style = MaterialTheme.typography.displaySmall)
                     Text("$hello! Your daily current affairs", style = MaterialTheme.typography.bodyMedium,

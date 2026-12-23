@@ -57,7 +57,7 @@ class CurrentPulseApp : Application(), SingletonImageLoader.Factory {
             add(OkHttpNetworkFetcherFactory(callFactory = {
                 okhttp3.OkHttpClient.Builder().addInterceptor { chain ->
                     chain.proceed(chain.request().newBuilder()
-                        .header("User-Agent", "CurrentPulse/${BuildConfig.VERSION_NAME} (Android; ${BuildConfig.SUPPORT_EMAIL})").build())
+                        .header("User-Agent", "ExamPulse/${BuildConfig.VERSION_NAME} (Android; ${BuildConfig.SUPPORT_EMAIL})").build())
                 }.build()
             }))
         }

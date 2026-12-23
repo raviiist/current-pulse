@@ -60,7 +60,7 @@ fun SignatureLogo(modifier: Modifier = Modifier) {
                     PulseMotif(Modifier.fillMaxWidth().height(72.dp))
                 }
                 Spacer(Modifier.height(14.dp))
-                Text("Current Pulse", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Exam Pulse", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.height(8.dp))
                 Text(Signature.LINE, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold,
                      textAlign = TextAlign.Center)

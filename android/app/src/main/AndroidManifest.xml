@@ -36,7 +36,7 @@
 
         <receiver android:name=".sync.ActionReceiver" android:exported="false" />
 
-        <receiver android:name=".ui.PulseWidget" android:exported="false" android:label="Current Pulse">
+        <receiver android:name=".ui.PulseWidget" android:exported="false" android:label="Exam Pulse">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

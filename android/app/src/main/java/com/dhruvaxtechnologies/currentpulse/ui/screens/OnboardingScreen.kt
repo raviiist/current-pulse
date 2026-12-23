@@ -83,7 +83,7 @@ fun OnboardingScreen(app: CurrentPulseApp) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(24.dp)) {
             when (step) {
                 0 -> {
-                    Text("Current Pulse", style = MaterialTheme.typography.labelLarge, color = Saffron)
+                    Text("Exam Pulse", style = MaterialTheme.typography.labelLarge, color = Saffron)
                     Text("Daily current affairs in 5 minutes", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.primary)
                     Spacer(Modifier.height(16.dp))
                     listOf(

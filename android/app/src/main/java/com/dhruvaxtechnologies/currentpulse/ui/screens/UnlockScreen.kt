@@ -58,12 +58,12 @@ fun UnlockScreen(app: CurrentPulseApp, nav: NavController) {
     LaunchedEffect(Unit) { app.billing.clearMessage(); app.billing.start() }
     val days = app.billing.trialDaysLeft()
 
-    Page("Current Pulse full version", nav) { pad ->
+    Page("Exam Pulse full version", nav) { pad ->
         Column(Modifier.padding(pad).verticalScroll(rememberScrollState()).padding(20.dp)) {
             if (unlocked || com.dhruvaxtechnologies.currentpulse.BuildConfig.OWNER) {
                 Icon(Icons.Outlined.CheckCircle, null, Modifier.size(48.dp), tint = Ok)
                 Text("Full version unlocked", style = MaterialTheme.typography.titleLarge)
-                Text("Thank you for supporting Current Pulse. Best of luck for your exams!", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Thank you for supporting Exam Pulse. Best of luck for your exams!", color = MaterialTheme.colorScheme.onSurfaceVariant)
                 return@Column
             }
             Text(if (days > 0) "Your free trial: $days day${if (days == 1) "" else "s"} left" else "Your free trial has ended",

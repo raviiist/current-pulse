@@ -1,4 +1,4 @@
-# Where Current Pulse gets its news
+# Where Exam Pulse gets its news
 
 The list the server reads every night is **`server/config/sources.yaml`** (edit it on GitHub to add or
 remove a source; the next nightly run uses it, problems show in Admin › Problems).

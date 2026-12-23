@@ -1,17 +1,17 @@
-# Current Pulse — Play Store upload sheet (v1.3, code 4)
+# Exam Pulse — Play Store upload sheet (v1.3, code 4)
 
 Everything to copy into Play Console, in order. Graphics are in this folder:
 `icon-512.png` (app icon), `feature-graphic-1024x500.png`, `screenshots/` (8 phone screenshots, 1080×1920, real content).
 
 **Package:** `com.dhruvaxtechnologies.currentpulse` · **AAB:** Actions → android → latest run → Artifacts →
-`CurrentPulse-builds` → `CurrentPulse-v1.3.aab` (on a phone: Chrome ⋮ → Desktop site to see Artifacts) (needs the `CP_SIGNING_PASSWORD` secret, see SETUP.md)
+`ExamPulse-builds` → `ExamPulse-v1.3.aab` (on a phone: Chrome ⋮ → Desktop site to see Artifacts) (needs the `CP_SIGNING_PASSWORD` secret, see SETUP.md)
 **Privacy policy URL:** https://raviiist.github.io/current-pulse/privacy.html (live after the first publish)
 **In-app product:** `currentpulse_full_unlock` (one-time) · **Free trial:** 10 days, built into the app
 
 ---
 
 ## 1. Create app
-- App name: **Current Pulse – Daily Current Affairs**
+- App name: **Exam Pulse: Current Affairs** (27 characters; the limit is 30)
 - Default language: English (United Kingdom) — or English (India) if offered
 - App or game: **App** · Free or paid: **Free** (the unlock is an in-app purchase)
 - Declarations: Developer Program Policies ✓, US export laws ✓
@@ -22,7 +22,7 @@ Daily current affairs in 5 min: official sources, quiz, tests. English & Hindi
 
 **Full description:**
 ```
-Current Pulse gives you the day's exam-relevant current affairs in about 5 minutes — short notes, why each news matters for your exam, and a quick quiz to make it stick.
+Exam Pulse gives you the day's exam-relevant current affairs in about 5 minutes — short notes, why each news matters for your exam, and a quick quiz to make it stick.
 
 Made for UPSC, State PSC (KPSC, MPSC, BPSC, UPPSC…), SSC, Banking & Insurance, Railways and Defence exam preparation.
 
@@ -56,7 +56,7 @@ FREE TRIAL
 Everything is free for 10 days. After that the latest day's news stays free; quizzes, archive, revision and tests need a one-time purchase (no subscription).
 
 IMPORTANT
-Current Pulse is an independent app by DhruvaX Technologies. It is NOT a government app and is NOT affiliated with, endorsed by or acting on behalf of the Government of India, Prasar Bharati / All India Radio, the Reserve Bank of India, the United Nations or any other organisation.
+Exam Pulse is an independent app by DhruvaX Technologies. It is NOT a government app and is NOT affiliated with, endorsed by or acting on behalf of the Government of India, Prasar Bharati / All India Radio, the Reserve Bank of India, the United Nations or any other organisation.
 
 Summaries and questions are written with the help of AI from the sources below and checked automatically, but can contain mistakes. Always confirm with the original source — every news item in the app links to it.
 
@@ -101,12 +101,12 @@ Photos: Wikimedia Commons (free licences, credited in the app).
 ## 4. In-app product
 Monetize → Products → **One-time products** → Create:
 - Product ID: `currentpulse_full_unlock` (exactly)
-- Name: Current Pulse full version · Description: Daily quiz, archive, mistakes deck, weekly/monthly tests, search and PDF notes. One-time purchase.
+- Name: Exam Pulse full version · Description: Daily quiz, archive, mistakes deck, weekly/monthly tests, search and PDF notes. One-time purchase.
 - Price: your choice (suggestion ₹149–₹199) → **Activate**
 - Licence testing (Settings → Licence testing): add your Gmail → test Buy / Restore without being charged.
 
 ## 5. Testing track (personal account rule)
-1. Internal testing → upload `CurrentPulse-v1.3.aab` → accept **Play App Signing**. Release name `1.3 (4)`.
+1. Internal testing → upload `ExamPulse-v1.3.aab` → accept **Play App Signing**. Release name `1.3 (4)`.
    Release notes: `Daily exam-relevant current affairs from official sources with photos, background timelines, daily quiz, mistakes revision, weekly/monthly tests and revision tables. English & Hindi.`
 2. After the first upload: Test and release → App integrity → copy the **App signing key SHA-1** → add it to the Firebase Android app (SETUP.md 3.5).
 3. **Closed testing** with at least **12 testers opted in for 14 consecutive days**, then apply for production.

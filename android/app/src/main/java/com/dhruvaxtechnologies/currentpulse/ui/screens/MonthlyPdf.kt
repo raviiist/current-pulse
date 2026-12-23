@@ -35,7 +35,7 @@ object MonthlyPdf {
             page?.let { doc.finishPage(it) }
             pageNo++
             page = doc.startPage(PdfDocument.PageInfo.Builder(W, H, pageNo).create())
-            page!!.canvas.drawText("Current Pulse · ${month.month.name.lowercase().replaceFirstChar { it.uppercase() }} ${month.year}" +
+            page!!.canvas.drawText("Exam Pulse · ${month.month.name.lowercase().replaceFirstChar { it.uppercase() }} ${month.year}" +
                 "   ·   page $pageNo", M.toFloat(), (H - 20).toFloat(), small)
             y = M.toFloat()
         }

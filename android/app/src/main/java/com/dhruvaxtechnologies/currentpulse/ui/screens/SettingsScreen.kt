@@ -92,7 +92,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
         if (uri != null) scope.launch {
             val text = withContext(Dispatchers.IO) { runCatching { ctx.contentResolver.openInputStream(uri)?.use { it.readBytes().decodeToString() } }.getOrNull() }
             val r = text?.let { app.progress.importJson(it) }
-            Toast.makeText(ctx, if (r?.isSuccess == true) "Progress restored and merged" else "This file is not a Current Pulse backup", Toast.LENGTH_LONG).show()
+            Toast.makeText(ctx, if (r?.isSuccess == true) "Progress restored and merged" else "This file is not a Exam Pulse backup", Toast.LENGTH_LONG).show()
         }
     }
 
@@ -169,7 +169,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
             SectionTitle("Reminders")
             ToggleRow("Daily reminder", "Only if the day's Pulse isn't done", s.remindersOn) {
                 if (it && !Notifier.allowed(ctx)) {
-                    Toast.makeText(ctx, "Allow notifications for Current Pulse in phone settings", Toast.LENGTH_LONG).show()
+                    Toast.makeText(ctx, "Allow notifications for Exam Pulse in phone settings", Toast.LENGTH_LONG).show()
                     ctx.startActivity(Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
                         .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, ctx.packageName))
                 }
@@ -216,7 +216,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
             Text("Your progress (streaks, answers, mistakes deck, bookmarks) is kept only on this phone. Save a backup file before changing phones.",
                  style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Row {
-                TextButton({ exportLauncher.launch("CurrentPulse-backup-${LocalDate.now()}.json") }) { Text("Save backup") }
+                TextButton({ exportLauncher.launch("ExamPulse-backup-${LocalDate.now()}.json") }) { Text("Save backup") }
                 TextButton({ importLauncher.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }) { Text("Restore") }
             }
 
@@ -225,7 +225,7 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
                 com.dhruvaxtechnologies.currentpulse.ui.SignatureLogo()
                 Spacer(Modifier.width(12.dp))
                 Column {
-                    Text("Current Pulse", style = MaterialTheme.typography.titleMedium)
+                    Text("Exam Pulse", style = MaterialTheme.typography.titleMedium)
                     Text("Daily current affairs for exam students", style = MaterialTheme.typography.bodySmall,
                          color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
@@ -235,12 +235,12 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
             if (BuildConfig.SUPPORT_EMAIL.isNotBlank()) TextButton({
                 runCatching {
                     ctx.startActivity(Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:${BuildConfig.SUPPORT_EMAIL}"))
-                        .putExtra(Intent.EXTRA_SUBJECT, "Current Pulse ${BuildConfig.VERSION_NAME} feedback"))
+                        .putExtra(Intent.EXTRA_SUBJECT, "Exam Pulse ${BuildConfig.VERSION_NAME} feedback"))
                 }
             }) { Text("Contact / feedback") }
             if (BuildConfig.PLAY_URL.isNotBlank()) TextButton({ ctx.openUrl(BuildConfig.PLAY_URL) }) { Text("Rate the app") }
             // Tap the version line 7 times to show the developer sign-in (hidden from students).
-            Text("Current Pulse ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) · DhruvaX Technologies",
+            Text("Exam Pulse ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) · DhruvaX Technologies",
                  style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                  modifier = Modifier.padding(vertical = 8.dp).clickable(
                      interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() },

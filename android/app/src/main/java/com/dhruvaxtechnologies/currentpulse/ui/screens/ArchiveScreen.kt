@@ -149,7 +149,7 @@ fun ArchiveScreen(app: CurrentPulseApp, nav: NavController) {
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton({
                         if (!full) nav.navigate("unlock")
-                        else pdfLauncher.launch("CurrentPulse-${month}.pdf")
+                        else pdfLauncher.launch("ExamPulse-${month}.pdf")
                     }, Modifier.weight(1f)) {
                         Icon(Icons.Outlined.PictureAsPdf, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text("Month notes PDF")
                     }

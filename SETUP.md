@@ -1,4 +1,4 @@
-# Current Pulse — one-time setup (about 20 minutes, a computer is easier)
+# Exam Pulse — one-time setup (about 20 minutes, a computer is easier)
 
 After this everything runs by itself every night. You never write or copy news by hand.
 
@@ -34,7 +34,7 @@ Optional *variables* (same page, **Variables** tab): `GEMINI_MODEL` (only if Adm
 
 1. Firebase console → **govjob-radar-bc884** → ⚙ Project settings → *Your apps* → **Add app → Android**
    - Package name: `com.dhruvaxtechnologies.currentpulse`
-   - Debug signing SHA-1: `F8:52:96:45:0F:5F:7F:34:18:62:AC:81:3A:A9:70:FE:F4:F1:11:73` (Current Pulse upload key)
+   - Debug signing SHA-1: `F8:52:96:45:0F:5F:7F:34:18:62:AC:81:3A:A9:70:FE:F4:F1:11:73` (Exam Pulse upload key)
    - Register. You do **not** need google-services.json — just copy the **App ID** (`1:234462626564:android:…`).
 2. Put that App ID into `android/app-config.properties` → `FIREBASE_APP_ID=` (GitHub: open file → pencil → Commit),
    or just send it to Claude.
@@ -69,7 +69,7 @@ Until this is done the app still gets news from RBI, UN News and Wikipedia (GitH
 1. Actions → **nightly** → *Run workflow* (leave "Run on the India server" ticked; 5–15 minutes). Then **publish**
    runs automatically.
    Feed: https://raviiist.github.io/current-pulse/feed/v1/meta.json
-2. Actions → **android** → latest run → *Artifacts* → `CurrentPulse-builds.zip` → install the APK.
+2. Actions → **android** → latest run → *Artifacts* → `ExamPulse-builds.zip` → install the APK.
 3. In the app: Settings → **Developer sign-in** → your Gmail → the Admin (shield) icon appears on Today.
 
 ---

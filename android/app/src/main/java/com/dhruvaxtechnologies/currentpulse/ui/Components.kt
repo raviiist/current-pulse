@@ -58,7 +58,7 @@ import java.util.Locale
 object Texts {
     const val DISCLAIMER_SHORT = "Summaries are written with AI from official releases and checked automatically, " +
         "but can still contain mistakes. Always confirm with the official source before relying on it."
-    const val DISCLAIMER_FULL = "Current Pulse is an independent study app by DhruvaX Technologies. It is NOT affiliated " +
+    const val DISCLAIMER_FULL = "Exam Pulse is an independent study app by DhruvaX Technologies. It is NOT affiliated " +
         "with, endorsed by, or acting on behalf of the Government of India, Prasar Bharati / All India Radio, the " +
         "Reserve Bank of India, the United Nations or any other organisation whose public information it summarises.\n\n" +
         "Every item is based on a public official release (sources: All India Radio News – newsonair.gov.in, " +
@@ -85,7 +85,7 @@ fun Context.shareItem(item: Item, lang: String, date: String?) {
         if (b.angle.isNotBlank()) append("\n🎯 ").append(b.angle).append("\n")
         append("\nSource: ").append(item.source.name)
         if (item.source.url.isNotBlank()) append("\n").append(item.source.url)
-        append("\n\nvia Current Pulse – daily current affairs")
+        append("\n\nvia Exam Pulse – Current Affairs")
         if (BuildConfig.PLAY_URL.isNotBlank()) append("\n").append(BuildConfig.PLAY_URL)
     }
     val i = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)

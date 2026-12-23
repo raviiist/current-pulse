@@ -1,4 +1,4 @@
-"""Current Pulse store art: icon-512.png and feature-graphic-1024x500.png."""
+"""Exam Pulse store art: icon-512.png and feature-graphic-1024x500.png."""
 import math, sys
 import cairocffi as cairo
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -173,8 +173,8 @@ ImageDraw.Draw(ring).rounded_rectangle((0, 0, 79, 79), 20, fill=(255, 255, 255, 
 fg.alpha_composite(ring, (56, 70)); fg.paste(tile, (58, 72), m)
 
 title = ImageFont.truetype(F + "Poppins-Bold.ttf", 54)
-d.text((150, 68), "Current", font=title, fill="white")
-tw = d.textlength("Current ", font=title)
+d.text((150, 68), "Exam", font=title, fill="white")
+tw = d.textlength("Exam ", font=title)
 d.text((150 + tw, 68), "Pulse", font=title, fill=(255, 176, 50))
 sub = ImageFont.truetype(F + "Poppins-Medium.ttf", 27)
 d.text((58, 178), "Daily current affairs", font=sub, fill="white")
