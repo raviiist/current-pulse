@@ -1,37 +1,37 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/51328705965
-time: Wed Dec 23 12:12:08 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/51387618841
+time: Wed Dec 23 16:57:48 UTC 2026
 status: success
-....................                                                     [100%]
-20 passed in 0.19s
+.....................                                                    [100%]
+21 passed in 0.24s
 Candidate feeds:
    ERR ConnectionError https://ddnews.gov.in/en/feed/
    ERR ReadTimeout https://ddnews.gov.in/feed/
    403 rss=False 919B https://www.mea.gov.in/rss/press-releases.xml  | 
    404 rss=False 236B https://www.isro.gov.in/rss.xml  | 
-   403 rss=False 384B https://www.niti.gov.in/rss.xml  | 
+   403 rss=False 382B https://www.niti.gov.in/rss.xml  | 
    ERR ConnectTimeout https://sansadtv.nic.in/feed
    ERR ConnectionError https://indiasciencewire.in/feed/
    ERR ConnectionError https://vigyanprasar.gov.in/feed/
-   200 rss=True 14239B https://www.sebi.gov.in/sebirss.xml  | SEBI order for compliance - Release Order dated December 22, 2026 issued under R
+   200 rss=True 15073B https://www.sebi.gov.in/sebirss.xml  | Exemption Order in the matter of Naga Dhunseri Group Limited
    200 rss=False 1279B https://eci.gov.in/rss  | 
    ERR ReadTimeout https://newsonair.gov.in/feed/
-   200 rss=True 45348B https://newsonair.gov.in/rss-feeds/  | Gold and silver prices up
+   200 rss=True 45423B https://newsonair.gov.in/rss-feeds/  | India improves its ranking by climbing nine places to 31st in Travel and Tourism
 PIB probe:
    probe https://www.pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://www.pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
-   probe https://pib.gov.in [bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://www.pib.gov.in [browser+bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
+   probe https://pib.gov.in [bot] -> 403 391 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
    probe https://pib.gov.in [browser+bot] -> 403 393 bytes '<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n '
 
-=== air (All India Radio News (newsonair.gov.in)): 100 items, 2 noise
+=== air (All India Radio News (newsonair.gov.in)): 100 items, 3 noise
    languages: {'en': 100}
-   - [en] Gold and silver prices up
-   - [en] Rupee depreciates by 6 paise against US dollar
-   - [en] Naxal-free India enabled remote tribal areas to benefit from development says VP Radhakrishnan
-   - [en] PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts
-   text air-a8d46b406fc2: 113 chars, published=None, ministry=None
-     | Rupee depreciates by 6 paise against US dollar / Privacy Policy | Copyright © 2026 News On Air. All rights reserved
-   text air-de7f6abd3843: 161 chars, published=None, ministry=None
-     | Naxal-free India enabled remote tribal areas to benefit from development says VP Radhakrishnan / Privacy Policy | Copyright © 2026 News On Air. All rights reserved
+   - [en] India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026
+   - [en] RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code
+   - [en] Ladakh: Administration operates two sorties to airlift stranded people
+   - [en] West Bengal: Rescue and relief operations in full swing at Chinakuri coal mine
+   text air-29697a7b6db0: 170 chars, published=None, ministry=None
+     | India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026 / Privacy Policy | Copyright © 2026 News On Air. All rights reserved
+   text air-a3b1ddf6e55f: 154 chars, published=None, ministry=None
+     | RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code / Privacy Policy | Copyright © 2026 News On Air. All rights reserved
 
 === rbi (Reserve Bank of India): 10 items, 10 noise
    languages: {'en': 10}
@@ -40,27 +40,31 @@ PIB probe:
    - [en] Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026
    - [en] Underwriting Auction for sale of Government Securities for &#8377;33,000 crore on December 24, 2026
 
-=== un (UN News): 12 items, 0 noise
-   languages: {'en': 12}
+=== un (UN News): 15 items, 0 noise
+   languages: {'en': 15}
+   - [en] UN chief: ‘Choose peace’ as millions face war this holiday season
+   - [en] Iran: Repression intensifies a year after protest crackdown
+   - [en] Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs
    - [en] WHO congratulates Kenya on ending Ebola, but upholds need for vigilance
-   - [en] World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola 
-   - [en] Catherine Pollard: A career behind the scenes at the United Nations
-   - [en] Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears
-   text un-cb201eb7d685: 3259 chars, published=2026-12-23, ministry=None
-     | WHO congratulates Kenya on ending Ebola, but upholds need for vigilance / The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid o
-   text un-f26ce2293ff7: 3525 chars, published=2026-12-22, ministry=None
-     | World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted / The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chie
+   text un-be4005ef9027: 3998 chars, published=2026-12-23, ministry=None
+     | UN chief: ‘Choose peace’ as millions face war this holiday season / “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living throu
+   text un-a1b89af4986b: 4317 chars, published=2026-12-23, ministry=None
+     | Iran: Repression intensifies a year after protest crackdown / Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has conti
 
-=== wiki (Wikipedia – Current events (CC BY-SA)): 21 items, 0 noise
-   languages: {'en': 21}
+=== wiki (Wikipedia – Current events (CC BY-SA)): 23 items, 0 noise
+   languages: {'en': 23}
+   - [en] A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Ce
    - [en] The Philippine Congress confirms senator Tito Sotto as vice president , succeeding Sara Duterte who was convic
    - [en] At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa , in the
    - [en] The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the 
-   - [en] Israeli forces detain dozens of Palestinians at the Balata refugee camp near Nablus , West Bank , and separate
+   text wiki-b11d361e1453: 125 chars, published=2026-12-23, ministry=None
+     | A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland .
    text wiki-7bb462f59e12: 153 chars, published=2026-12-23, ministry=None
      | The Philippine Congress confirms senator Tito Sotto as vice president , succeeding Sara Duterte who was convicted by impeachment and removed from office.
-   text wiki-dd1817d97db5: 264 chars, published=2026-12-22, ministry=None
-     | At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa , in the Houthi-controlled territory of Yemen . The Houthis accuse Saudi Arabia of the attack; Yemen 's internationally-recognized government accuses the Hout
+   wiki summary Finnish_Air_Force: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Suomen_Ilmavoimien_tunnus.svg/330px-Suomen_Ilmavoimien_tunnus.svg.png?utm_source=en'
+wiki image lookup failed for McDonnell_Douglas_F/A-18_Hornet: OSError https://en.wikipedia.org/api/rest_v1/page/summary/McDonnell_Douglas_F/A-18_Hornet -> HTTP 400
+   wiki summary Unmanned_aerial_vehicle: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/330px-MQ-9_Reaper_UAV_%28cropped%29.jpg?utm_sourc'
+   photo for ['Finnish_Air_Force', 'McDonnell_Douglas_F/A-18_Hornet', 'Unmanned_aerial_vehicle']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/500px-MQ-9_Reaper_UAV_%28cropped%29.jpg', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle'}
    wiki summary Philippines: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/330px-Flag_of_the_Philippines.svg.png?utm_source=en.wik'
    wiki summary Congress_of_the_Philippines: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Philippine_Senate_composition.svg/330px-Philippine_Senate_composition.svg.png?utm_s'
    wiki summary Senate_of_the_Philippines: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Seal_of_the_Philippine_Senate.svg/330px-Seal_of_the_Philippine_Senate.svg.png?utm_s'
@@ -72,8 +76,5 @@ PIB probe:
    wiki summary Israel: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/330px-Flag_of_Israel.svg.png?utm_source=en.wikipedia.org&utm_cam'
    wiki summary Palestinians: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/330px-Flag_of_Palestine.svg.png?utm_source=en.wikipedia.org&u'
    photo for ['Gaza_Health_Ministry', 'Israel', 'Palestinians']: None
-   wiki summary Israeli_forces: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/330px-Badge_of_the_Israeli_Def'
-   wiki summary Balata_refugee_camp: type=standard thumb='https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Har_Gerizim_042.JPG/330px-Har_Gerizim_042.JPG?utm_source=en.wikipedia.org&utm_campa'
-   photo for ['Israeli_forces', 'Balata_refugee_camp', 'Nablus']: {'url': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Har_Gerizim_042.JPG/500px-Har_Gerizim_042.JPG', 'credit': 'Wikimedia Commons', 'page': 'https://en.wikipedia.org/wiki/Balata_refugee_camp'}
 
 Sources with problems: 2
