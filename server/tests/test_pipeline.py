@@ -124,7 +124,9 @@ def test_helpers():
     assert evidence_found("India is the Chair of IORA for 2025–27", PIB_TEXT)   # en-dash vs hyphen
     assert not evidence_found("India is the Chair of SAARC for 2025-27", PIB_TEXT)
     assert numbers_in("₹1,200 crore and 2.7 billion, 5 items") == {"1200", "2.7"}
-    assert str(pack_date()) <= str(date.today())
+    # The pack day is India's date (minus 4 h); GitHub machines run on UTC, so compare in IST.
+    from cp.util import now_ist
+    assert pack_date() <= now_ist().date()
 
 
 def test_check_item_and_questions():
@@ -374,3 +376,13 @@ def test_links_users_can_open():
     from cp.sources import clean_link
     assert clean_link("https://news.un.org/feed/view/en/story/2026/12/1169005") == "https://news.un.org/en/story/2026/12/1169005"
     assert clean_link("http://newsonair.gov.in/x/") == "https://newsonair.gov.in/x/"
+
+
+def test_good_night_clears_old_alerts(tmp_path):
+    store = LocalStore(tmp_path / "a.json")
+    store.flag("SOURCE_FAILED", "x", ref="pib")
+    store.flag("WORKFLOW_FAILED", "x", origin="workflow", ref="nightly")
+    for sid in load_config(HERE.parent / "config" / "sources.yaml")["retired_sources"]:
+        store.resolve("SOURCE_FAILED", ref=sid)
+    store.resolve("WORKFLOW_FAILED", origin="workflow", ref="nightly")
+    assert all(e["resolved"] for e in store.errors.values())

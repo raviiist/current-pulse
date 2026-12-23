@@ -35,6 +35,9 @@ sources:
     name: Wikipedia – Current events (CC BY-SA)
     kind: wiki_current
 
+# Switched-off sources: their old "source failed" alerts are closed automatically.
+retired_sources: [pib, sebi]
+
 # Switched off (Dec 2026): PIB refuses our server (HTTP 403 every night), and SEBI's feed gave no
 # usable news. The app and Play listing name only sources that really feed it, so if you switch one
 # back on, also add it to the app's Sources list (SettingsScreen.kt) and the Play description.

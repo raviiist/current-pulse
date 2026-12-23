@@ -122,6 +122,9 @@ class Nightly:
                 self.store.resolve("SOURCE_FAILED", ref=src["id"])
             cands += items
         st.collected = len(cands)
+        # Sources switched off in sources.yaml: close their old alerts, or Health would stay red forever.
+        for sid in self.cfg.get("retired_sources", []) or []:
+            self.store.resolve("SOURCE_FAILED", ref=sid)
         if len(st.sources_failed) == len([s for s in self.cfg["sources"] if s.get("enabled") is not False]):
             self.store.flag("ALL_SOURCES_FAILED", "No source could be read tonight (network problem on the "
                             "runner?).", severity="critical", run_url=self.run_url,
@@ -419,6 +422,8 @@ class Nightly:
             self.store.flag("LOW_CONTENT", f"Only {n} item(s) for {st.day}.", severity="warning", ref=st.day,
                             run_url=self.run_url, hint="Normal on holidays. If frequent, check Review.")
         elif ai_ok:
+            # A good night also closes an earlier "job failed" alert: the job clearly works again.
+            self.store.resolve("WORKFLOW_FAILED", origin="workflow", ref="nightly")
             # A good day closes the content warnings of the past week (they were about quiet days).
             for i in range(0, 8):
                 ref = (day - timedelta(days=i)).isoformat()
