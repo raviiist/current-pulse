@@ -32,7 +32,7 @@ WHAT YOU GET EVERY DAY
 • A photo with every news (free Wikimedia Commons pictures, labelled as illustrative)
 • A daily quiz with explanations (5, 10 or 15 questions — you choose)
 • English and Hindi (हिंदी), switch any time
-• Every news links to its official source
+• Every news links to its original source
 
 BUSY DAY? NO PROBLEM
 • Your reminder comes only if the day isn't done — tap Start, "Later" or "Skip today"
@@ -107,7 +107,7 @@ Monetize → Products → **One-time products** → Create:
 
 ## 5. Testing track (personal account rule)
 1. Internal testing → upload `ExamPulse-v1.3.aab` → accept **Play App Signing**. Release name `1.3 (4)`.
-   Release notes: `Daily exam-relevant current affairs from official sources with photos, background timelines, daily quiz, mistakes revision, weekly/monthly tests and revision tables. English & Hindi.`
+   Release notes: `Now called Exam Pulse. Source list corrected (All India Radio, RBI, UN News, Wikipedia) with working links. Daily exam-relevant current affairs with photos, background timelines, daily quiz, mistakes revision, weekly/monthly tests and revision tables. English & Hindi.`
 2. After the first upload: Test and release → App integrity → copy the **App signing key SHA-1** → add it to the Firebase Android app (SETUP.md 3.5).
 3. **Closed testing** with at least **12 testers opted in for 14 consecutive days**, then apply for production.
 
