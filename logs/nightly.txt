@@ -1,5 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/51457465364
-time: Wed Dec 23 22:52:10 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/51636549771
+time: Thu Dec 24 17:48:22 UTC 2026
 status: unknown
-runner: GitHub Actions 1000004659 (github-hosted)
-Already ran 5.0 h ago - skipping this late scheduled run.
+runner: oracle-india-cp (self-hosted)
+collected 145, new 78, noise 7
+triage picks: ['un-8896d5482f4e', 'air-4df3c23ebaf6', 'air-2f88dc3dfa17', 'air-7917ffb67866', 'air-8649e48ad32a', 'air-e7dc58f1a8f2', 'air-10c3eabdae1d', 'air-09ac21829097', 'air-38a3f2712e32', 'air-2e6a5c088188', 'air-3439e8fa60b1', 'air-e27e9f6a1830', 'air-397cabde25b0', 'air-75647e25c841', 'wiki-760602d62743', 'un-4b657bf88b5e', 'wiki-285b77dbff1b', 'air-d1e5207125ce', 'air-37e1ec296bcc', 'air-a0816bd71090']
+{'day': '2026-12-24', 'collected': 145, 'new': 78, 'noise': 7, 'picked': 20, 'written': 7, 'published_items': 5, 'published_questions': 0, 'held_for_review': 2, 'dropped': 0, 'questions_dropped': 7, 'duplicates': 0, 'ai_calls': 7, 'sources_failed': [], 'notes': ['air-2f88dc3dfa17: text too short', 'air-7917ffb67866: text too short', 'air-8649e48ad32a: text too short', 'air-e7dc58f1a8f2: text too short', 'air-10c3eabdae1d: text too short', 'air-2e6a5c088188: text too short', 'air-3439e8fa60b1: text too short', 'air-e27e9f6a1830: text too short', 'air-397cabde25b0: text too short', 'air-75647e25c841: text too short', 'air-d1e5207125ce: text too short', 'air-37e1ec296bcc: text too short', 'air-a0816bd71090: text too short']}
+AI calls by model: {'gemini-flash-latest': 3, 'gemini-flash-lite-latest': 4}
