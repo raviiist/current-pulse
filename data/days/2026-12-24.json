@@ -1,0 +1,418 @@
+{
+ "schema": 1,
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "un-8896d5482f4e",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.95,
+   "tags": [
+    "United Nations",
+    "Catherine Pollard",
+    "Secretary-General",
+    "UN General Assembly"
+   ],
+   "image_query": "United Nations Headquarters",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1169065",
+    "published": "2026-12-23"
+   },
+   "en": {
+    "title": "Catherine Pollard appointed as UN Caretaker Secretary-General",
+    "bullets": [
+     "Catherine Pollard has been appointed as Caretaker Secretary-General of the United Nations for a two-month period starting 1 January 2027.",
+     "She is a national of Guyana and the first woman to lead the United Nations in its history.",
+     "She will serve until 28 February 2027 while the process to select a successor to António Guterres continues.",
+     "Under the terms of the Security Council resolution, she will not be considered for appointment as the next permanent Secretary-General."
+    ],
+    "angle": "Important for International Relations and global governance topics in UPSC Civil Services exams.",
+    "facts": [
+     {
+      "k": "Appointee",
+      "v": "Catherine Pollard"
+     },
+     {
+      "k": "Nationality",
+      "v": "Guyana"
+     },
+     {
+      "k": "Term",
+      "v": "1 January 2027 to 28 February 2027"
+     }
+    ],
+    "context": [
+     "António Guterres served as the UN Secretary-General, with his second five-year term ending on 31 December.",
+     "The UN Security Council adopted a resolution recommending the caretaker appointment on 21 December.",
+     "The 193-member UN General Assembly acted on the recommendation to appoint an interim leader for the first time since 1961."
+    ]
+   },
+   "hi": {
+    "title": "कैथरीन पोलार्ड संयुक्त राष्ट्र की कार्यवाहक महासचिव नियुक्त",
+    "bullets": [
+     "कैथरीन पोलार्ड को 1 जनवरी 2027 से शुरू होने वाली दो महीने की अवधि के लिए संयुक्त राष्ट्र का कार्यवाहक महासचिव नियुक्त किया गया है।",
+     "वह गयाना की नागरिक हैं और संयुक्त राष्ट्र का नेतृत्व करने वाली इतिहास की पहली महिला बन गई हैं।",
+     "वह 28 फरवरी 2027 तक सेवा देंगी, जबकि एंटोनियो गुटेरेस के उत्तराधिकारी को चुनने की प्रक्रिया जारी रहेगी।",
+     "सुरक्षा परिषद के प्रस्ताव की शर्तों के तहत, उन्हें अगले स्थायी महासचिव के रूप में नियुक्ति के लिए नहीं माना जाएगा।"
+    ],
+    "angle": "यूपीएससी सिविल सेवा परीक्षा में अंतर्राष्ट्रीय संबंध और वैश्विक शासन के विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नियुक्त व्यक्ति",
+      "v": "कैथरीन पोलार्ड"
+     },
+     {
+      "k": "राष्ट्रीयता",
+      "v": "गयाना"
+     },
+     {
+      "k": "कार्यकाल",
+      "v": "1 जनवरी 2027 से 28 फरवरी 2027"
+     }
+    ],
+    "context": [
+     "एंटोनियो गुटेरेस का दूसरा पांच साल का कार्यकाल 31 दिसंबर को समाप्त हो रहा है।",
+     "संयुक्त राष्ट्र सुरक्षा परिषद ने 21 दिसंबर को कार्यवाहक नियुक्ति की सिफारिश करते हुए एक प्रस्ताव अपनाया था।",
+     "193 सदस्यीय संयुक्त राष्ट्र महासभा ने 1961 के बाद पहली बार अंतरिम नेता नियुक्त करने की सिफारिश पर कार्रवाई की।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+   }
+  },
+  {
+   "id": "air-09ac21829097",
+   "category": "social",
+   "exams": [
+    "ssc",
+    "banking",
+    "state_psc",
+    "railways"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "National Consumer Day",
+    "Consumer Rights",
+    "Pralhad Joshi",
+    "Consumer Affairs"
+   ],
+   "image_query": "Consumer protection",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/national-consumer-day-being-observed-today/",
+    "published": "2026-12-24"
+   },
+   "en": {
+    "title": "National Consumer Day observed to promote empowered consumer ecosystem",
+    "bullets": [
+     "National Consumer Day is being observed across the country to reinforce a consumer-centric ecosystem.",
+     "Union Minister for Consumer Affairs, Food and Public Distribution Pralhad Joshi reaffirmed the government's commitment to consumer rights.",
+     "The Minister emphasized that an aware consumer is an empowered consumer protected against unfair trade practices."
+    ],
+    "angle": "Important for Governance and Social Welfare topics in UPSC GS Paper II.",
+    "facts": [
+     {
+      "k": "Minister",
+      "v": "Pralhad Joshi"
+     },
+     {
+      "k": "Core Message",
+      "v": "An aware consumer is an empowered consumer"
+     }
+    ],
+    "context": [
+     "National Consumer Day is observed annually to highlight the importance of consumer rights and responsibilities.",
+     "The Indian government implements consumer protection frameworks to safeguard citizens against unfair trade practices and ensure grievance redressal."
+    ]
+   },
+   "hi": {
+    "title": "सशक्त उपभोक्ता पारिस्थितिकी तंत्र को बढ़ावा देने के लिए राष्ट्रीय उपभोक्ता दिवस मनाया गया",
+    "bullets": [
+     "उपभोक्ता-केंद्रित पारिस्थितिकी तंत्र को मजबूत करने के लिए देश भर में राष्ट्रीय उपभोक्ता दिवस मनाया जा रहा है।",
+     "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण केंद्रीय मंत्री प्रल्हाद जोशी ने उपभोक्ता अधिकारों के प्रति सरकार की प्रतिबद्धता दोहराई है।",
+     "मंत्री ने इस बात पर जोर दिया कि एक जागरूक उपभोक्ता ही एक सशक्त उपभोक्ता होता है जिसे अनुचित व्यापार प्रथाओं से सुरक्षा मिलती है।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर II में शासन और सामाजिक कल्याण विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मंत्री",
+      "v": "प्रल्हाद जोशी"
+     },
+     {
+      "k": "मुख्य संदेश",
+      "v": "एक जागरूक उपभोक्ता ही एक सशक्त उपभोक्ता है"
+     }
+    ],
+    "context": [
+     "उपभोक्ता अधिकारों और जिम्मेदारियों के महत्व को उजागर करने के लिए प्रतिवर्ष राष्ट्रीय उपभोक्ता दिवस मनाया जाता है।",
+     "भारतीय सरकार नागरिकों को अनुचित व्यापार प्रथाओं से बचाने और शिकायत निवारण सुनिश्चित करने के लिए उपभोक्ता संरक्षण रूपरेखा लागू करती है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Consultation_des_femmes_et_des_b%C3%A9b%C3%A9s.jpg/500px-Consultation_des_femmes_et_des_b%C3%A9b%C3%A9s.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Primary_health_care"
+   }
+  },
+  {
+   "id": "air-38a3f2712e32",
+   "category": "polity",
+   "exams": [
+    "ssc",
+    "state_psc",
+    "railways"
+   ],
+   "importance": 0.82,
+   "tags": [
+    "Good Governance Day",
+    "Atal Bihari Vajpayee",
+    "Welfare Schemes",
+    "Polity"
+   ],
+   "image_query": "Atal Bihari Vajpayee",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/good-governance-day-commemorates-birth-anniversary-of-former-pm-atal-bihari-vajpayee/",
+    "published": "2026-12-24"
+   },
+   "en": {
+    "title": "Good Governance Day commemorates birth anniversary of Atal Bihari Vajpayee",
+    "bullets": [
+     "Good Governance Day is observed nationwide to commemorate the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+     "The observance aims to promote awareness among citizens about transparency, accountability, and good governance.",
+     "Key government initiatives like Pradhan Mantri Awas Yojana and Ayushman Bharat reflect the focus on inclusive development."
+    ],
+    "angle": "Important for Indian Polity, Governance, and Public Administration topics in UPSC GS Paper II.",
+    "facts": [
+     {
+      "k": "Commemoration",
+      "v": "Birth anniversary of Atal Bihari Vajpayee"
+     },
+     {
+      "k": "Featured Schemes",
+      "v": "PMAY, PM-Kisan, PM Mudra Yojana, Ayushman Bharat"
+     }
+    ],
+    "context": [
+     "Good Governance Day is celebrated annually in India to honour Bharat Ratna Atal Bihari Vajpayee.",
+     "The day highlights administrative transparency, citizen-centric policies, and welfare delivery mechanisms established by various national schemes."
+    ]
+   },
+   "hi": {
+    "title": "सुशासन दिवस पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के स्मरण में मनाया गया",
+    "bullets": [
+     "पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के उपलक्ष्य में देश भर में सुशासन दिवस मनाया जाता है।",
+     "इस दिन का उद्देश्य नागरिकों के बीच पारस्परिकता, पारदर्शिता, जवाबदेही और सुशासन के बारे में जागरूकता को बढ़ावा देना है।",
+     "प्रधानमंत्री आवास योजना और आयुष्मान भारत जैसी प्रमुख पहलें समावेशी विकास के प्रति सरकार के दृष्टिकोण को दर्शाती हैं।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर II में भारतीय राजव्यवस्था, शासन और लोक प्रशासन विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्मरणोत्सव",
+      "v": "अटल बिहारी वाजपेयी की जयंती"
+     },
+     {
+      "k": "प्रमुख योजनाएं",
+      "v": "पीएमएवाई, पीएम-किसान, पीएम मुद्रा योजना, आयुष्मान भारत"
+     }
+    ],
+    "context": [
+     "भारत रत्न अटल बिहारी वाजपेयी के सम्मान में भारत में प्रतिवर्ष सुशासन दिवस मनाया जाता है।",
+     "यह दिन प्रशासनिक पारस्परिकता, नागरिक-केंद्रित नीतियों और विभिन्न राष्ट्रीय योजनाओं द्वारा स्थापित कल्याणकारी वितरण तंत्र को उजागर करता है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Main_Atal_Hoon_poster.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Main_Atal_Hoon"
+   }
+  },
+  {
+   "id": "un-4b657bf88b5e",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "defence"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "UNODC",
+    "Cybercrime",
+    "Treaty",
+    "International Day against Cybe"
+   ],
+   "image_query": "United Nations Office on Drugs and Crime",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1169069",
+    "published": "2026-12-24"
+   },
+   "en": {
+    "title": "UN Urges Ratification of UN Convention against Cybercrime",
+    "bullets": [
+     "The UN Office on Drugs and Crime (UNODC) urged countries to ratify the UN Convention against Cybercrime on the International Day against Cybercrime.",
+     "The treaty, adopted by the UN General Assembly on December 24, 2024, currently has 99 signatories after opening for signature in October 2025.",
+     "UNODC highlighted threats like ransomware, malware, and transnational scam farms used for financial fraud and human trafficking."
+    ],
+    "angle": "Important for International Relations and global cybersecurity frameworks under General Studies Paper II/III.",
+    "facts": [
+     {
+      "k": "Signatories",
+      "v": "99 signatories"
+     },
+     {
+      "k": "Adoption Date",
+      "v": "24 December 2024"
+     },
+     {
+      "k": "International Day",
+      "v": "24 December"
+     }
+    ],
+    "context": [
+     "Global digitalization brought both benefits and severe risks, including malware, ransomware, and transnational scam operations.",
+     "The UN General Assembly adopted the cybercrime convention on December 24, 2024, to establish a universal framework for investigating online offences."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राष्ट्र ने साइबर अपराध के खिलाफ संयुक्त राष्ट्र कन्वेंशन के अनुसमर्थन का आग्रह किया",
+    "bullets": [
+     "संयुक्त राष्ट्र कार्यालय (UNODC) ने साइबर अपराध के खिलाफ अंतर्राष्ट्रीय दिवस पर देशों से साइबर अपराध पर संयुक्त राष्ट्र कन्वेंशन की पुष्टि करने का आग्रह किया।",
+     "24 दिसंबर 2024 को संयुक्त राष्ट्र महासभा द्वारा अपनाई गई इस संधि के अक्टूबर 2025 में हस्ताक्षर के लिए खुलने के बाद वर्तमान में 99 हस्ताक्षरकर्ता हैं।",
+     "UNODC ने वित्तीय धोखाधड़ी और मानव तस्करी के लिए उपयोग किए जाने वाले ransomware, malware और सीमा पार स्कैम फार्म जैसे खतरों पर प्रकाश डाला।"
+    ],
+    "angle": "सामान्य अध्ययन पेपर II/III के तहत अंतर्राष्ट्रीय संबंधों और वैश्विक साइबर सुरक्षा ढांचे के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "हस्ताक्षरकर्ता",
+      "v": "99 हस्ताक्षरकर्ता"
+     },
+     {
+      "k": "अपनाने की तिथि",
+      "v": "24 दिसंबर 2024"
+     },
+     {
+      "k": "अंतर्राष्ट्रीय दिवस",
+      "v": "24 दिसंबर"
+     }
+    ],
+    "context": [
+     "वैश्विक डिजिटलीकरण ने लाभ और गंभीर जोखिम दोनों लाए, जिनमें मैलवेयर, रैंसमवेयर और सीमा पार से चलने वाले घोटाले शामिल हैं।",
+     "संयुक्त राष्ट्र महासभा ने ऑनलाइन अपराधों की जांच के लिए एक सार्वभौमिक ढांचा स्थापित करने के वास्ते 24 दिसंबर 2024 को साइबर अपराध कन्वेंशन को अपनाया।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Austria_august2010_0073.jpg/500px-Austria_august2010_0073.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_Office_on_Drugs_and_Crime"
+   }
+  },
+  {
+   "id": "wiki-285b77dbff1b",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.73,
+   "tags": [
+    "US-China",
+    "Trade truce",
+    "Busan Agreement",
+    "Tariffs"
+   ],
+   "image_query": "White House Washington DC",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+    "published": "2026-12-23",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "US and China Agree to Extend Trade Truce Under Busan Agreement",
+    "bullets": [
+     "U.S. President Donald Trump announced a six-month extension of the trade truce between China and the United States.",
+     "The agreement maintains existing tariff rates until July 10, 2027.",
+     "The extension is conducted under the framework of the Busan Agreement."
+    ],
+    "angle": "Relevant for International Relations and Global Economy under UPSC Prelims and Mains GS Paper II/III.",
+    "facts": [
+     {
+      "k": "Extension Period",
+      "v": "Six months"
+     },
+     {
+      "k": "Target Date",
+      "v": "July 10, 2027"
+     },
+     {
+      "k": "Framework",
+      "v": "Busan Agreement"
+     }
+    ],
+    "context": [
+     "The US and China have experienced trade tensions involving retaliatory tariffs and negotiations.",
+     "Trade truces are periodically negotiated to stabilize economic relations and prevent tariff escalations between the two major economies."
+    ]
+   },
+   "hi": {
+    "title": "अमेरिका और चीन बुसान समझौते के तहत व्यापार युद्ध विराम बढ़ाने पर सहमत हुए",
+    "bullets": [
+     "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ने चीन और अमेरिका के बीच व्यापार युद्ध विराम को छह महीने और बढ़ाने की घोषणा की।",
+     "यह समझौता 10 जुलाई, 2027 तक मौजूदा टैरिफ दरों को बनाए रखता है।",
+     "यह विस्तार बुसान समझौते के ढांचे के तहत किया गया है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक परीक्षा और मुख्य परीक्षा जीएस पेपर II/III के तहत अंतर्राष्ट्रीय संबंधों और वैश्विक अर्थव्यवस्था के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "विस्तार अवधि",
+      "v": "छह महीने"
+     },
+     {
+      "k": "लक्ष्य तिथि",
+      "v": "10 जुलाई, 2027"
+     },
+     {
+      "k": "ढांचा",
+      "v": "बुसान समझौता"
+     }
+    ],
+    "context": [
+     "अमेरिका और चीन के बीच जवाबी टैरिफ और वार्ताओं से जुड़े व्यापारिक तनाव रहे हैं।",
+     "दोनों बड़ी अर्थव्यवस्थाओं के बीच आर्थिक संबंधों को स्थिर करने और टैरिफ वृद्धि को रोकने के लिए समय-समय पर व्यापार युद्ध विराम पर बातचीत की जाती है।"
+    ]
+   },
+   "checks": [
+    "question 1 dropped: answer index missing"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Capture_of_the_city_of_Washington_LCCN2007683564_%28cropped%29.tif/lossy-page1-330px-Capture_of_the_city_of_Washington_LCCN2007683564_%28cropped%29.tif.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Burning_of_Washington"
+   }
+  }
+ ],
+ "questions": [],
+ "generated_at": "2026-12-24T17:48:18+00:00"
+}
