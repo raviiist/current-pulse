@@ -1,0 +1,320 @@
+{
+ "schema": 1,
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "air-5d034492faeb",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "DRDO",
+    "NSTL",
+    "HEAUV",
+    "Underwater Vehicle",
+    "Arabian Sea"
+   ],
+   "image_query": "Autonomous underwater vehicle",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/drdo-successfully-completes-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/",
+    "published": "2026-12-25"
+   },
+   "en": {
+    "title": "DRDO Completes Deep-Dive Trials of High Endurance AUV in Arabian Sea",
+    "bullets": [
+     "DRDO's Naval Science and Technological Laboratory successfully tested the High Endurance Autonomous Underwater Vehicle (HEAUV) over three days in the Arabian Sea.",
+     "The vehicle validated autonomous navigation, guidance, control, and an indigenously developed autopilot system.",
+     "It conducted experiments with indigenous SONARs developed by NPOL, successfully mapping the seabed and detecting underwater targets."
+    ],
+    "angle": "Important for science and technology topics covering indigenous defence capabilities and unmanned naval systems.",
+    "facts": [
+     {
+      "k": "Testing agency",
+      "v": "NSTL (DRDO)"
+     },
+     {
+      "k": "SONAR developer",
+      "v": "NPOL"
+     }
+    ],
+    "context": [
+     "DRDO undertakes indigenous research and development of underwater autonomous systems to boost naval surveillance.",
+     "High-endurance unmanned underwater systems reduce the reliance on manned platforms for deep-sea mapping and reconnaissance."
+    ]
+   },
+   "hi": {
+    "title": "डीआरडीओ ने अरब सागर में हाई एंड्योरेंस एयूवी का डीप-डाइव परीक्षण पूरा किया",
+    "bullets": [
+     "डीआरडीओ की नौसेना विज्ञान और तकनीकी प्रयोगशाला (NSTL) ने अरब सागर में हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल (HEAUV) का तीन दिवसीय परीक्षण पूरा किया।",
+     "इस परीक्षण के दौरान ऑटोनॉमस नेविगेशन, मार्गदर्शन, नियंत्रण और स्वदेशी ऑटोपायलट प्रणाली का सफल प्रदर्शन किया गया।",
+     "वाहन ने एनपीओएल द्वारा विकसित स्वदेशी सोनार का उपयोग कर समुद्र तल का मानचित्रण किया और लक्ष्यों का पता लगाया।"
+    ],
+    "angle": "रक्षा प्रौद्योगिकी, स्वदेशी रक्षा प्रणालियों और मानव रहित नौसैनिक प्लेटफार्मों से संबंधित परीक्षा प्रश्नों के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "परीक्षण प्रयोगशाला",
+      "v": "एनएसटीएल (डीआरडीओ)"
+     },
+     {
+      "k": "सोनार विकासकर्ता",
+      "v": "एनपीओएल"
+     }
+    ],
+    "context": [
+     "डीआरडीओ समुद्री निगरानी बढ़ाने के लिए स्वदेशी मानवरहित पानी के नीचे की प्रणालियों का विकास कर रहा है।",
+     "लंबे समय तक चलने वाले स्वायत्त अंडरवाटर वाहन गहरे समुद्र में निगरानी और मैपिंग के काम को आसान बनाते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Blackghost.jpg/500px-Blackghost.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Autonomous_underwater_vehicle"
+   }
+  },
+  {
+   "id": "air-92d21bc42a97",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "BRICS",
+    "Culture",
+    "Digital Platform",
+    "India BRICS Chairship"
+   ],
+   "image_query": "BRICS summit",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/brics-artists-registry-pilot-initiative-launched-under-indias-brics-chairship-2026/",
+    "published": "2026-12-25"
+   },
+   "en": {
+    "title": "India Launches BRICS Artists’ Registry Pilot Initiative Under 2026 Chairship",
+    "bullets": [
+     "India launched the BRICS Artists’ Registry Pilot Initiative under its BRICS Chairship 2026 via a virtual meeting.",
+     "The initiative provides a common digital platform to showcase artists and cultural organisations across BRICS countries and enhance networking.",
+     "Indonesia, Iran, Russia, South Africa, and the UAE have joined the initiative after consultations.",
+     "The initiative builds on the Bhopal Declaration (11th BRICS Culture Ministers' Meeting) and the New Delhi Declaration from the 18th BRICS Summit."
+    ],
+    "angle": "Relevant for international groupings (BRICS), cultural diplomacy, and multilateral digital platforms in GS Paper II.",
+    "facts": [
+     {
+      "k": "Participating countries",
+      "v": "Indonesia, Iran, Russia, South Africa, UAE"
+     },
+     {
+      "k": "Foundational declaration",
+      "v": "Bhopal Declaration"
+     }
+    ],
+    "context": [
+     "India assumed the BRICS Chairship for the year 2026, hosting ministerial dialogues and launching cooperative initiatives.",
+     "The initiative stems from cultural cooperation agreements outlined at the 11th BRICS Culture Ministers' Meeting and 18th Summit."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने अपनी 2026 ब्रिक्स अध्यक्षता के तहत ब्रिक्स आर्टिस्ट्स रजिस्ट्री पायलट पहल शुरू की",
+    "bullets": [
+     "भारत ने अपनी ब्रिक्स अध्यक्षता 2026 के अंतर्गत वर्चुअल रूप से ब्रिक्स आर्टिस्ट्स रजिस्ट्री पायलट पहल की शुरुआत की।",
+     "यह रजिस्ट्री ब्रिक्स देशों के कलाकारों और सांस्कृतिक संगठनों को प्रदर्शित करने और नेटवर्किंग के लिए एक साझा डिजिटल मंच है।",
+     "इंडोनेशिया, ईरान, रूस, दक्षिण अफ्रीका और संयुक्त अरब अमीरात इस पहल में शामिल हो गए हैं।",
+     "यह पहल 11वीं ब्रिक्स संस्कृति मंत्रियों की बैठक में स्वीकृत भोपाल घोषणापत्र और 18वें ब्रिक्स शिखर सम्मेलन के नई दिल्ली घोषणापत्र पर आधारित है।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध, ब्रिक्स सहयोग और सांस्कृतिक कूटनीति से जुड़े विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "शामिल देश",
+      "v": "इंडोनेशिया, ईरान, रूस, दक्षिण अफ्रीका, यूएई"
+     },
+     {
+      "k": "आधारभूत घोषणापत्र",
+      "v": "भोपाल घोषणापत्र"
+     }
+    ],
+    "context": [
+     "भारत वर्ष 2026 के लिए ब्रिक्स की अध्यक्षता कर रहा है और विभिन्न मंत्रिस्तरीय सहयोग पहलों का नेतृत्व कर रहा है।",
+     "यह डिजिटल प्लेटफॉर्म सदस्य देशों के बीच कलात्मक और सांस्कृतिक आदान-प्रदान को बढ़ावा देने के लिए शुरू किया गया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/18%C2%AA_BRICS_Summit_2026%2C_New_Delhi%2C_India.png/500px-18%C2%AA_BRICS_Summit_2026%2C_New_Delhi%2C_India.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/BRICS"
+   }
+  },
+  {
+   "id": "air-0b284ab61f47",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Viksit Bharat-G RAM G",
+    "Rural Employment",
+    "Drought Relief",
+    "Wage Employment"
+   ],
+   "image_query": "Ministry of Rural Development India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/govt-approves-additional-50-days-of-guaranteed-employment-in-drought-affected-areas-of-5-states/",
+    "published": "2026-12-25"
+   },
+   "en": {
+    "title": "Centre Approves 50 Extra Days of Guaranteed Wage Work in Drought Areas of 5 States",
+    "bullets": [
+     "The Centre approved an additional 50 days of guaranteed wage employment under Viksit Bharat-G RAM G in drought-notified areas across five states.",
+     "The beneficiary states include Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra.",
+     "Rural households in these areas will be eligible for a total of 175 days of guaranteed unskilled wage employment during FY 2026-27.",
+     "Since its commencement, the Viksit Bharat-G RAM G scheme has provided work to about 6 crore workers from over 3.19 crore households."
+    ],
+    "angle": "Directly linked to GS Paper II and III topics on government schemes, poverty alleviation, rural development, and disaster mitigation.",
+    "facts": [
+     {
+      "k": "Total days approved",
+      "v": "175 days"
+     },
+     {
+      "k": "States covered",
+      "v": "Karnataka, Andhra Pradesh, Rajasthan, Telangana, Maharashtra"
+     }
+    ],
+    "context": [
+     "Under wage guarantee employment programs, the central government periodically extends work limits in regions facing natural distress like droughts.",
+     "The measure acts as an economic safety net to prevent rural distress migration and support basic household income."
+    ]
+   },
+   "hi": {
+    "title": "केंद्र ने 5 राज्यों के सूखा प्रभावित क्षेत्रों में 50 दिनों के अतिरिक्त रोजगार को मंजूरी दी",
+    "bullets": [
+     "केंद्र सरकार ने पांच राज्यों के सूखा प्रभावित क्षेत्रों में 'विकसित भारत-जी रैम जी' के तहत 50 दिनों के अतिरिक्त रोजगार को मंजूरी दी।",
+     "इन राज्यों में कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र शामिल हैं।",
+     "इन क्षेत्रों के ग्रामीण परिवार वित्तीय वर्ष 2026-27 के दौरान कुल 175 दिनों के गारंटीकृत अकुशल रोजगार के पात्र होंगे।",
+     "इस योजना के तहत अब तक 3.19 करोड़ से अधिक परिवारों के लगभग 6 करोड़ श्रमिकों को रोजगार उपलब्ध कराया जा चुका है।"
+    ],
+    "angle": "ग्रामीण विकास, कल्याणकारी योजनाओं और सूखा राहत उपायों से जुड़े प्रश्नों के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "कुल रोजगार दिवस",
+      "v": "175 दिन"
+     },
+     {
+      "k": "शामिल राज्य",
+      "v": "कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना, महाराष्ट्र"
+     }
+    ],
+    "context": [
+     "प्राकृतिक आपदाओं या सूखे के समय ग्रामीण आजीविका सुरक्षा बनाए रखने के लिए गारंटीकृत कार्य दिवसों की संख्या बढ़ाई जाती है।",
+     "इस कदम से सूखा प्रभावित ग्रामीण परिवारों को आर्थिक सहायता मिलने के साथ ग्रामीण बुनियादी ढांचे का विकास भी होता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Shivraj_Singh_Chouhan_Press_Conference_of_BJP.jpg/500px-Shivraj_Singh_Chouhan_Press_Conference_of_BJP.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ministry_of_Rural_Development_%28India%29"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-5d034492faeb-q1",
+   "item": "air-5d034492faeb",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which DRDO laboratory developed the indigenous SONARs tested aboard the High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea?",
+    "options": [
+     "Naval Physical and Oceanographic Laboratory (NPOL)",
+     "Naval Science and Technological Laboratory (NSTL)",
+     "Defence Metallurgical Research Laboratory (DMRL)",
+     "Instruments Research and Development Establishment (IRDE)"
+    ],
+    "explain": "The indigenous SONARs used on the HEAUV to detect targets and map the seabed were developed by the Naval Physical and Oceanographic Laboratory (NPOL)."
+   },
+   "evidence": "The Ministry informed that the Vehicle carried out several experiments with its indigenous SONARs developed by the Naval Physical and Oceanographic Laboratory (NPOL), which could successfully detect these targets and map the seabed.",
+   "hi": {
+    "q": "अरब सागर में हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल (HEAUV) पर परीक्षण किए गए स्वदेशी सोनार डीआरडीओ की किस प्रयोगशाला द्वारा विकसित किए गए हैं?",
+    "options": [
+     "नौसेना भौतिक एवं समुद्र विज्ञान प्रयोगशाला (NPOL)",
+     "नौसेना विज्ञान और तकनीकी प्रयोगशाला (NSTL)",
+     "रक्षा धातुकर्म अनुसंधान प्रयोगशाला (DMRL)",
+     "उपकरण अनुसंधान और विकास प्रतिष्ठान (IRDE)"
+    ],
+    "explain": "समुद्र तल के मानचित्रण और लक्ष्यों की पहचान के लिए उपयोग किए गए स्वदेशी सोनार का विकास नौसेना भौतिक एवं समुद्र विज्ञान प्रयोगशाला (NPOL) द्वारा किया गया था।"
+   }
+  },
+  {
+   "id": "air-92d21bc42a97-q1",
+   "item": "air-92d21bc42a97",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "The BRICS Artists’ Registry Pilot Initiative launched under India’s 2026 BRICS Chairship builds upon which declaration adopted at the 11th BRICS Culture Ministers’ Meeting?",
+    "options": [
+     "Bhopal Declaration",
+     "Kazan Declaration",
+     "Johannesburg Declaration",
+     "Brasilia Declaration"
+    ],
+    "explain": "The initiative builds upon the Bhopal Declaration adopted at the 11th BRICS Culture Ministers’ Meeting and the BRICS New Delhi Declaration."
+   },
+   "evidence": "The initiative builds upon the Bhopal Declaration adopted at the 11th BRICS Culture Ministers’ Meeting and the BRICS New Delhi Declaration adopted at the 18th BRICS Summit on 12 September 2026.",
+   "hi": {
+    "q": "भारत की 2026 ब्रिक्स अध्यक्षता के तहत शुरू की गई 'ब्रिक्स आर्टिस्ट्स रजिस्ट्री पायलट पहल' 11वीं ब्रिक्स संस्कृति मंत्रियों की बैठक में अपनाए गए किस घोषणापत्र पर आधारित है?",
+    "options": [
+     "भोपाल घोषणापत्र",
+     "कज़ान घोषणापत्र",
+     "जोहान्सबर्ग घोषणापत्र",
+     "ब्रासीलिया घोषणापत्र"
+    ],
+    "explain": "यह पहल 11वीं ब्रिक्स संस्कृति मंत्रियों की बैठक में अपनाए गए भोपाल घोषणापत्र और 18वें ब्रिक्स शिखर सम्मेलन के नई दिल्ली घोषणापत्र पर आधारित है।"
+   }
+  },
+  {
+   "id": "air-0b284ab61f47-q1",
+   "item": "air-0b284ab61f47",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "With the approval of 50 additional days of employment under Viksit Bharat-G RAM G for drought-affected areas in five states, what is the total guaranteed unskilled wage employment for FY 2026-27?",
+    "options": [
+     "175 days",
+     "150 days",
+     "200 days",
+     "125 days"
+    ],
+    "explain": "The Ministry of Rural Development confirmed that households in notified drought-affected areas of the five states are eligible for a total of 175 days of guaranteed employment during FY 2026-27."
+   },
+   "evidence": "Ministry of Rural Development said that with this decision, rural households in the notified drought-affected areas of these states will be eligible for a total of 175 days of guaranteed unskilled wage employment during the financial year 2026-27.",
+   "hi": {
+    "q": "पांच राज्यों के सूखा प्रभावित क्षेत्रों के लिए 'विकसित भारत-जी रैम जी' के तहत 50 अतिरिक्त दिनों की मंजूरी के बाद, वित्तीय वर्ष 2026-27 में कुल गारंटीकृत अकुशल मजदूरी रोजगार कितने दिन हो गया है?",
+    "options": [
+     "175 दिन",
+     "150 दिन",
+     "200 दिन",
+     "125 दिन"
+    ],
+    "explain": "ग्रामीण विकास मंत्रालय के अनुसार, पांच राज्यों के सूखा प्रभावित क्षेत्रों में ग्रामीण परिवार वित्त वर्ष 2026-27 के दौरान कुल 175 दिनों के गारंटीकृत रोजगार के पात्र होंगे।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-25T17:47:38+00:00"
+}
