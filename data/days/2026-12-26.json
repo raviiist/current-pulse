@@ -1,0 +1,688 @@
+{
+ "schema": 1,
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "air-45645da51bbf",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "tourism",
+    "South Asia",
+    "PRASHAD scheme",
+    "UN Tourism",
+    "e-Visa"
+   ],
+   "image_query": "Dholavira",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+    "published": "2026-12-26"
+   },
+   "en": {
+    "title": "India Rises Nine Places to Lead South Asia in 2026 Global Tourism Rankings",
+    "bullets": [
+     "India jumped nine places to lead South Asia in the 2026 global tourism rankings, with its score rising 4.3 percent.",
+     "International tourist arrivals rose 54.35 percent from 1.31 crore in 2014 to 2.02 crore in 2025, while domestic visits surged 234 percent.",
+     "UN Tourism named Gujarat’s Dholavira as Best Tourism Village 2026, and Ahobilam in Andhra Pradesh was chosen for its Upgrade Programme.",
+     "The Ministry streamlined e-Visa categories from 13 to nine and extended a free 30-day multiple-entry e-Visa to all 11 ASEAN states."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (General Studies Paper III - Economy and Tourism Development).",
+    "facts": [
+     {
+      "k": "Rank Jump",
+      "v": "9 places"
+     },
+     {
+      "k": "Best Tourism Village 2026",
+      "v": "Dholavira, Gujarat"
+     },
+     {
+      "k": "e-Visa Categories",
+      "v": "Reduced from 13 to 9"
+     }
+    ],
+    "context": [
+     "The Ministry of Tourism tracks year-end performance, infrastructure projects, and policy reforms to enhance international and domestic visitor numbers.",
+     "The PRASHAD scheme was previously established to improve pilgrimage infrastructure across various states and Union Territories.",
+     "India has been continuously updating its visa policies, such as e-Visa extensions, to attract tourists from key regional blocs like ASEAN."
+    ]
+   },
+   "hi": {
+    "title": "भारत 2026 की वैश्विक पर्यटन रैंकिंग में नौ स्थान ऊपर चढ़कर दक्षिण एशिया में अग्रणी",
+    "bullets": [
+     "भारत का पर्यटन क्षेत्र 2026 की वैश्विक रैंकिंग में नौ स्थान ऊपर चढ़कर दक्षिण एशिया में शीर्ष पर पहुंच गया है, जिसका स्कोर 4.3 प्रतिशत बढ़ा है।",
+     "अंतर्राष्ट्रीय पर्यटक आगमन 2014 में 1.31 करोड़ से 54.35 प्रतिशत बढ़कर 2025 में 2.02 करोड़ हो गया, जबकि घरेलू यात्राओं में 234 प्रतिशत की वृद्धि हुई।",
+     "यूएन टूरिज्म ने गुजरात के धोलावीरा को बेस्ट टूरिज्म विलेज 2026 नामित किया, और आंध्र प्रदेश के अहॉबिलम को इसके अपग्रेड प्रोग्राम के लिए चुना गया।",
+     "मंत्रालय ने ई-वीज़ा श्रेणियों को 13 से घटाकर नौ कर दिया और सभी 11 आसियान सदस्य देशों को मुफ्त, 30-दिवसीय बहु-प्रवेश ई-वीज़ा सुविधा प्रदान की।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र III - अर्थव्यवस्था और पर्यटन विकास) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "रैंक छलांग",
+      "v": "9 स्थान"
+     },
+     {
+      "k": "सर्वश्रेष्ठ पर्यटन गाँव 2026",
+      "v": "धोलावीरा, गुजरात"
+     },
+     {
+      "k": "ई-वीज़ा श्रेणियां",
+      "v": "13 से घटाकर 9"
+     }
+    ],
+    "context": [
+     "पर्यटन मंत्रालय घरेलू और अंतर्राष्ट्रीय आगंतुकों की संख्या बढ़ाने के लिए बुनियादी ढांचा परियोजनाओं और नीतिगत सुधारों की निगरानी करता है।",
+     "विभिन्न राज्यों और केंद्र शासित प्रदेशों में तीर्थयात्रा के बुनियादी ढांचे को बेहतर बनाने के लिए पहले PRASHAD योजना शुरू की गई थी।",
+     "भारत प्रमुख क्षेत्रीय समूहों जैसे आसियान से पर्यटकों को आकर्षित करने के लिए अपनी वीज़ा नीतियों में लगातार संशोधन कर रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/DHOLAVIRA_SITE_%2824%29.jpg/500px-DHOLAVIRA_SITE_%2824%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Dholavira"
+   }
+  },
+  {
+   "id": "air-13211e0f50fd",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Chief Secretaries Conference",
+    "Viksit Bharat 2047",
+    "cooperative federalism",
+    "governance"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-chairs-6th-national-conference-of-chief-secretaries-in-new-delhi/",
+    "published": "2026-12-26"
+   },
+   "en": {
+    "title": "PM Modi Chairs 6th Chief Secretaries’ Conference in New Delhi",
+    "bullets": [
+     "Prime Minister Narendra Modi chaired the sixth National Conference of Chief Secretaries in New Delhi with participation from States and UTs.",
+     "Four key themes identified for detailed discussions include Viksit Rajya for Viksit Bharat at 2047, Mining for Economic Growth, and Technology in Governance.",
+     "The conference, initiated by Prime Minister Narendra Modi in 2022, serves to strengthen cooperative federalism and collaborative development.",
+     "Special sessions covered Free Trade Agreements, Piped Natural Gas, PM SETU Scheme, fertilizer diversion prevention, and Aatmanirbharta."
+    ],
+    "angle": "Important for UPSC Mains General Studies Paper II (Polity - Federalism and Governance).",
+    "facts": [
+     {
+      "k": "Edition",
+      "v": "6th National Conference"
+     },
+     {
+      "k": "Initiated In",
+      "v": "2022"
+     }
+    ],
+    "context": [
+     "The National Conference of Chief Secretaries was first initiated by the Prime Minister in 2022 to build a common platform for Centre-State coordination.",
+     "Previous iterations focused on structural reforms, administrative best practices, and grassroots implementation of national schemes.",
+     "The conferences align state administrative machinery with long-term national growth objectives like Viksit Bharat 2047."
+    ]
+   },
+   "hi": {
+    "title": "पीएम मोदी ने नई दिल्ली में छठे मुख्य सचिवों के सम्मेलन की अध्यक्षता की",
+    "bullets": [
+     "प्रधान मंत्री नरेंद्र मोदी ने नई दिल्ली में राज्यों और केंद्र शासित प्रदेशों की भागीदारी के साथ मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन की अध्यक्षता की।",
+     "विस्तृत चर्चा के लिए पहचाने गए चार प्रमुख विषयों में 2047 तक विकसित भारत के लिए विकसित राज्य, आर्थिक विकास के लिए खनन और शासन में प्रौद्योगिकी शामिल हैं।",
+     "प्रधान मंत्री नरेंद्र मोदी द्वारा 2022 में शुरू किया गया यह सम्मेलन सहकारी संघवाद और सहयोगात्मक विकास को मजबूत करता है।",
+     "विशेष सत्रों में मुक्त व्यापार समझौतों, पाइप्ड प्राकृतिक गैस, पीएम सेतु योजना, उर्वरक डायवर्जन की रोकथाम और आत्मनिर्भरता पर चर्चा की गई।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र II (राजव्यवस्था - संघवाद और शासन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "संस्करण",
+      "v": "छठा राष्ट्रीय सम्मेलन"
+     },
+     {
+      "k": "शुरुआत",
+      "v": "वर्ष 2022"
+     }
+    ],
+    "context": [
+     "केंद्र-राज्य समन्वय के लिए एक साझा मंच बनाने के लिए मुख्य सचिवों के राष्ट्रीय सम्मेलन की शुरुआत पहली बार प्रधानमंत्री द्वारा 2022 में की गई थी।",
+     "पिछले सम्मेलनों में संरचनात्मक सुधारों, प्रशासनिक सर्वोत्तम प्रथाओं और राष्ट्रीय योजनाओं के जमीनी स्तर पर कार्यान्वयन पर ध्यान केंद्रित किया गया था।",
+     "ये सम्मेलन राज्य की प्रशासनिक मशीनरी को विकसित भारत 2047 जैसे दीर्घकालिक राष्ट्रीय विकास उद्देश्यों के साथ संरेखित करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "wiki-2033a60dcade",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Meghalaya",
+    "coal mine",
+    "East Jaintia Hills",
+    "accident"
+   ],
+   "image_query": "Meghalaya",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
+    "published": "2026-12-25",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Explosion at Illicit Rat-Hole Coal Mine in Meghalaya's East Jaintia Hills Kills Eight",
+    "bullets": [
+     "At least eight workers were killed following an explosion at an illicit rat-hole coal mine in Meghalaya.",
+     "Several other individuals are feared trapped inside the mine following the incident.",
+     "The tragedy occurred in the East Jaintia Hills district of Meghalaya, India."
+    ],
+    "angle": "Important for Current Affairs and General Studies Paper III (Disaster Management and Internal Security).",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "East Jaintia Hills district, Meghalaya"
+     },
+     {
+      "k": "Casualties",
+      "v": "At least eight workers killed"
+     }
+    ],
+    "context": [
+     "Rat-hole coal mining in Meghalaya has historically faced strict environmental and safety scrutiny due to illegal operations and associated hazards.",
+     "The National Green Tribunal (NGT) banned rat-hole mining in Meghalaya in 2014 over environmental concerns and lack of safety standards for workers.",
+     "Despite bans, illicit rat-hole mining activities have continued in remote parts of the state, frequently leading to fatal accidents."
+    ]
+   },
+   "hi": {
+    "title": "मेघालय के पूर्वी जयंतिया हिल्स में अवैध रैट-होल कोयला खदान में विस्फोट से आठ की मौत",
+    "bullets": [
+     "मेघालय में एक अवैध रैट-होल कोयला खदान में हुए विस्फोट के बाद कम से कम आठ मजदूरों की मौत हो गई।",
+     "इस घटना के बाद खदान के अंदर कई अन्य लोगों के फंसे होने की आशंका है।",
+     "यह दुर्घटना भारत के मेघालय के पूर्वी जयंतिया हिल्स जिले में हुई।"
+    ],
+    "angle": "समसामयिक मामलों और सामान्य अध्ययन प्रश्नपत्र III (आपदा प्रबंधन और आंतरिक सुरक्षा) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "पूर्वी जयंतिया हिल्स जिला, मेघालय"
+     },
+     {
+      "k": "हताहत",
+      "v": "कम से कम आठ श्रमिक मृत"
+     }
+    ],
+    "context": [
+     "अवैध संचालन और संबंधित खतरों के कारण मेघालय में रैट-होल कोयला खनन को ऐतिहासिक रूप से कड़े पर्यावरणीय और सुरक्षा नियमों का सामना करना पड़ा है।",
+     "नेशनल ग्रीन ट्रिब्यूनल (NGT) ने पर्यावरण संबंधी चिंताओं और श्रमिकों के लिए सुरक्षा मानकों की कमी के कारण 2014 में मेघालय में रैट-होल माइनिंग पर प्रतिबंध लगा दिया था।",
+     "प्रतिबंधों के बावजूद, राज्य के दूरदराज के हिस्सों में अवैध रैट-होल खनन गतिविधियां जारी हैं, जिसके परिणामस्वरूप अक्सर घातक दुर्घटनाएं होती हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/WomanFactory1940s.jpg/500px-WomanFactory1940s.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Laborer"
+   },
+   "checks": []
+  },
+  {
+   "id": "air-c54bbe07dbda",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "ssc",
+    "railways",
+    "banking"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Vande Bharat Sleeper",
+    "Ashwini Vaishnaw",
+    "Indian Railways",
+    "manufacturing"
+   ],
+   "image_query": "Vande Bharat Express",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/railways-minister-ashwini-vaishnaw-says-vande-bharat-sleeper-trains-will-be-manufactured-in-large-numbers-in-country/",
+    "published": "2026-12-26"
+   },
+   "en": {
+    "title": "Vande Bharat Sleeper Trains to Be Manufactured in Large Numbers: Ashwini Vaishnaw",
+    "bullets": [
+     "Union Railways Minister Ashwini Vaishnaw announced that Vande Bharat Sleeper trains will be manufactured in large numbers in India.",
+     "The train timings are planned so passengers can board in the evening and reach another city the following morning.",
+     "The Railways Minister noted the Prime Minister's guidance to operate Indian Railways keeping middle-class and poor families in mind."
+    ],
+    "angle": "Important for UPSC Prelims and Mains General Studies Paper III (Infrastructure and Transport).",
+    "facts": [
+     {
+      "k": "Announcement By",
+      "v": "Railways Minister Ashwini Vaishnaw"
+     },
+     {
+      "k": "Train Type",
+      "v": "Vande Bharat Sleeper"
+     }
+    ],
+    "context": [
+     "The Vande Bharat project was launched to upgrade India's passenger rail network with modern, indigenous, semi-high-speed trainsets.",
+     "While initial Vande Bharat rollouts focused on chair-car services for daytime intercity travel, sleeper variants are designed for overnight journeys.",
+     "Indian Railways has been scaling up indigenous production capacity to replace older overnight express trains with modern sleeper rakes."
+    ]
+   },
+   "hi": {
+    "title": "वंदे भारत स्लीपर ट्रेनों का देश में बड़े पैमाने पर निर्माण किया जाएगा: अश्विनी वैष्णव",
+    "bullets": [
+     "केंद्रीय रेल मंत्री अश्विनी वैष्णव ने घोषणा की कि देश में वंदे भारत स्लीपर ट्रेनों का बड़े पैमाने पर निर्माण किया जाएगा।",
+     "ट्रेन के समय की योजना इस तरह बनाई गई है कि यात्री शाम को एक गंतव्य पर सवार हो सकें और अगली सुबह दूसरे शहर पहुंच सकें।",
+     "रेल मंत्री ने मध्यम वर्ग और गरीब परिवारों को ध्यान में रखते हुए भारतीय रेलवे का संचालन करने के प्रधानमंत्री के मार्गदर्शन का उल्लेख किया।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक और मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र III (बुनियादी ढांचा और परिवहन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "घोषणाकर्ता",
+      "v": "रेल मंत्री अश्विनी वैष्णव"
+     },
+     {
+      "k": "ट्रेन का प्रकार",
+      "v": "वंदे भारत स्लीपर"
+     }
+    ],
+    "context": [
+     "आधुनिक, स्वदेशी, अर्ध-हाई-स्पीड ट्रेनसेट के साथ भारत के यात्री रेल नेटवर्क को उन्नत करने के लिए वंदे भारत परियोजना शुरू की गई थी।",
+     "जबकि शुरुआती वंदे भारत रोलआउट दिन की यात्रा के लिए चेयर-कार सेवाओं पर केंद्रित थे, स्लीपर वेरिएंट रात भर की यात्रा के लिए डिज़ाइन किए गए हैं।",
+     "भारतीय रेलवे पुरानी ओवरनाइट एक्सप्रेस ट्रेनों को आधुनिक स्लीपर रेक से बदलने के लिए स्वदेशी उत्पादन क्षमता को बढ़ा रहा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vande_Bharat_Express_around_Mumbai.jpg/500px-Vande_Bharat_Express_around_Mumbai.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Vande_Bharat_Express"
+   }
+  },
+  {
+   "id": "air-064637cee500",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "Female Labour Force",
+    "Jan Dhan Yojana",
+    "Finance Commission",
+    "Women Empowerment"
+   ],
+   "image_query": "Pradhan Mantri Jan Dhan Yojana",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/finance-minister-sitharaman-says-nari-shakti-vandan-adhiniyam-to-transform-indias-democratic-economic-landscape/",
+    "published": "2026-12-26"
+   },
+   "en": {
+    "title": "FM Sitharaman highlights rise in women workforce participation & 16th FC rural grants",
+    "bullets": [
+     "Female Labour Force Participation Rate increased from 22.3% in 2017-18 to 41.7% in 2023-24.",
+     "Nearly 33 crore women have opened bank accounts under the Pradhan Mantri Jan Dhan Yojana.",
+     "16th Finance Commission recommended ₹4.35 lakh crore in grants for rural local bodies (2026-31), an 84% increase.",
+     "Implementation of Nari Shakti Vandan Adhiniyam will significantly enhance women's representation in legislative assemblies."
+    ],
+    "angle": "Relevant for UPSC CSE GS Paper II (Governance, Panchayati Raj) and GS Paper III (Indian Economy, Employment).",
+    "facts": [
+     {
+      "k": "FLFPR Increase",
+      "v": "22.3% (2017-18) to 41.7% (2023-24)"
+     },
+     {
+      "k": "PMJDY Women Accounts",
+      "v": "Nearly 33 crore women"
+     },
+     {
+      "k": "16th FC Rural Grants",
+      "v": "₹4.35 lakh crore (2026-31)"
+     }
+    ],
+    "context": [
+     "Pradhan Mantri Jan Dhan Yojana was launched in 2014 to ensure universal access to financial services and promote inclusion.",
+     "The Nari Shakti Vandan Adhiniyam (106th Constitutional Amendment Act) reserves one-third of seats in Lok Sabha and State Assemblies for women.",
+     "The Finance Commission is constituted under Article 280 to recommend tax distribution and grants for local government bodies."
+    ]
+   },
+   "hi": {
+    "title": "भारत में महिला श्रम बल भागीदारी और 16वें वित्त आयोग के ग्रामीण अनुदान में वृद्धि",
+    "bullets": [
+     "महिला श्रम बल भागीदारी दर 2017-18 में 22.3% से बढ़कर 2023-24 में 41.7% हो गई है।",
+     "प्रधानमंत्री जन धन योजना के तहत लगभग 33 करोड़ महिलाओं ने बैंक खाते खोले हैं।",
+     "16वें वित्त आयोग ने 2026-31 के दौरान ग्रामीण स्थानीय निकायों के लिए ₹4.35 लाख करोड़ के अनुदान की सिफारिश की है, जो 84% अधिक है।",
+     "नारी शक्ति वंदन अधिनियम के कार्यान्वयन से विधानसभाओं में महिलाओं का प्रतिनिधित्व उल्लेखनीय रूप से बढ़ेगा।"
+    ],
+    "angle": "यह संघ लोक सेवा आयोग (UPSC) की परीक्षा के सामान्य अध्ययन प्रश्नपत्र 2 (शासन, पंचायती राज) और प्रश्नपत्र 3 (भारतीय अर्थव्यवस्था) के लिए उपयोगी है।",
+    "facts": [
+     {
+      "k": "FLFPR में वृद्धि",
+      "v": "22.3% (2017-18) से 41.7% (2023-24)"
+     },
+     {
+      "k": "PMJDY महिला खाते",
+      "v": "लगभग 33 करोड़"
+     },
+     {
+      "k": "16वें वित्त आयोग का ग्रामीण अनुदान",
+      "v": "₹4.35 लाख करोड़ (2026-31)"
+     }
+    ],
+    "context": [
+     "प्रधानमंत्री जन धन योजना 2014 में वित्तीय समावेशन को बढ़ावा देने और बैंकिंग पहुंच प्रदान करने के लिए शुरू की गई थी।",
+     "नारी शक्ति वंदन अधिनियम (106वां संविधान संशोधन) लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई सीटें आरक्षित करता है।",
+     "वित्त आयोग अनुच्छेद 280 के तहत गठित एक संवैधानिक निकाय है, जो राज्यों और स्थानीय निकायों को हस्तांतरण की सिफारिश करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-d6c2c458026c",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "India-Israel",
+    "Academic Partnership",
+    "IIT Madras",
+    "Higher Education"
+   ],
+   "image_query": "Indian Institute of Technology Madras",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-and-israel-to-expand-academic-scientific-partnerships-in-2027/",
+    "published": "2026-12-26"
+   },
+   "en": {
+    "title": "India and Israel to Expand Academic and Scientific Partnerships in 2027",
+    "bullets": [
+     "India and Israel are set to significantly expand academic and scientific research partnerships in 2027.",
+     "The collaboration will be led by higher education institutions from both nations.",
+     "Israel's Ben-Gurion University of the Negev is collaborating with IIT Madras, IIT Hyderabad, and IIT Dharwad."
+    ],
+    "angle": "This topic is relevant for GS Paper II (International Relations - Bilateral Agreements) and GS Paper III (Science & Technology).",
+    "facts": [
+     {
+      "k": "Ambassador-designate",
+      "v": "Sharon Bar-li"
+     },
+     {
+      "k": "Israeli Institution",
+      "v": "Ben-Gurion University of the Negev (BGU)"
+     },
+     {
+      "k": "Indian Partners",
+      "v": "IIT Madras, IIT Hyderabad, IIT Dharwad"
+     }
+    ],
+    "context": [
+     "India and Israel established full diplomatic relations in 1992, which have grown to encompass strategic, technological, and agricultural partnerships.",
+     "Bilateral cooperation in science, technology, and higher education has been reinforced through joint research programmes and academic exchanges."
+    ]
+   },
+   "hi": {
+    "title": "2027 में अकादमिक और वैज्ञानिक साझेदारी का विस्तार करेंगे भारत और इजराइल",
+    "bullets": [
+     "भारत और इजराइल 2027 में अपनी अकादमिक और वैज्ञानिक अनुसंधान साझेदारियों का महत्वपूर्ण विस्तार करने जा रहे हैं।",
+     "यह द्विपक्षीय शोध सहयोग दोनों देशों के उच्च शिक्षण संस्थानों द्वारा संचालित किया जाएगा।",
+     "इजराइल की बेन-गुरियन यूनिवर्सिटी ऑफ द नेगेव भारत के आईआईटी मद्रास, आईआईटी हैदराबाद और आईआईटी धारवाड़ के साथ सहयोग कर रही है।"
+    ],
+    "angle": "यह विषय जीएस पेपर II (अंतरराष्ट्रीय संबंध - द्विपक्षीय समझौते) और जीएस पेपर III (विज्ञान एवं प्रौद्योगिकी) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "इजराइल की नामजद राजदूत",
+      "v": "शैरॉन बार-ली"
+     },
+     {
+      "k": "इजराइली संस्थान",
+      "v": "बेन-गुरियन यूनिवर्सिटी ऑफ द नेगेव (BGU)"
+     },
+     {
+      "k": "भारतीय भागीदार संस्थान",
+      "v": "आईआईटी मद्रास, आईआईटी हैदराबाद, आईआईटी धारवाड़"
+     }
+    ],
+    "context": [
+     "भारत और इजराइल ने 1992 में पूर्ण राजनयिक संबंध स्थापित किए थे, जो रणनीतिक, तकनीकी और कृषि साझेदारी के रूप में विस्तारित हुए हैं।",
+     "संयुक्त अनुसंधान कार्यक्रमों और अकादमिक आदान-प्रदान के माध्यम से विज्ञान, प्रौद्योगिकी और उच्च शिक्षा में द्विपक्षीय सहयोग को बढ़ावा मिला है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Guinea_schoolgirls.jpg/500px-Guinea_schoolgirls.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Female_education"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-45645da51bbf-q1",
+   "item": "air-45645da51bbf",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which village in Gujarat was named the Best Tourism Village 2026 by UN Tourism, as per the Ministry of Tourism report?",
+    "options": [
+     "Modhera",
+     "Dholavira",
+     "Champaner",
+     "Lothal"
+    ],
+    "explain": "UN Tourism named Gujarat’s Dholavira as the Best Tourism Village 2026."
+   },
+   "evidence": "In international recognition, UN Tourism named Gujarat’s Dholavira as the Best Tourism Village 2026, while Ahobilam in Andhra Pradesh was selected for its Upgrade Programme.",
+   "hi": {
+    "q": "पर्यटन मंत्रालय की रिपोर्ट के अनुसार, यूएन टूरिज्म द्वारा किस गाँव को बेस्ट टूरिज्म विलेज 2026 नामित किया गया था?",
+    "options": [
+     "मोढेरा",
+     "धोलावीरा",
+     "चंपानेर",
+     "लोथल"
+    ],
+    "explain": "यूएन टूरिज्म ने गुजरात के धोलावीरा को बेस्ट टूरिज्म विलेज 2026 नामित किया।"
+   }
+  },
+  {
+   "id": "air-45645da51bbf-q2",
+   "item": "air-45645da51bbf",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "To how many categories were the e-Visa categories streamlined by the Ministry of Tourism?",
+    "options": [
+     "Seven",
+     "Eight",
+     "Nine",
+     "Eleven"
+    ],
+    "explain": "The Ministry streamlined e-Visa categories from 13 to nine."
+   },
+   "evidence": "On the policy front, the Ministry streamlined e-Visa categories from 13 to nine and extended a free, 30-day multiple-entry e-Visa facility to all 11 ASEAN member states.",
+   "hi": {
+    "q": "पर्यटन मंत्रालय द्वारा ई-वीज़ा श्रेणियों को कितने तक सुव्यवस्थित किया गया था?",
+    "options": [
+     "सात",
+     "आठ",
+     "नौ",
+     "ग्यारह"
+    ],
+    "explain": "मंत्रालय ने ई-वीज़ा श्रेणियों को 13 से घटाकर नौ कर दिया।"
+   }
+  },
+  {
+   "id": "air-13211e0f50fd-q1",
+   "item": "air-13211e0f50fd",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which year was the National Conference of Chief Secretaries initiated by Prime Minister Narendra Modi?",
+    "options": [
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "explain": "The National Conference of Chief Secretaries was initiated by Prime Minister Narendra Modi in 2022."
+   },
+   "evidence": "The National Conference of Chief Secretaries was initiated by Prime Minister Narendra Modi in 2022, with the vision of strengthening cooperative federalism.",
+   "hi": {
+    "q": "प्रधान मंत्री नरेंद्र मोदी द्वारा मुख्य सचिवों के राष्ट्रीय सम्मेलन की शुरुआत किस वर्ष की गई थी?",
+    "options": [
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "explain": "The National Conference of Chief Secretaries was initiated by Prime Minister Narendra Modi in 2022."
+   }
+  },
+  {
+   "id": "wiki-2033a60dcade-q1",
+   "item": "wiki-2033a60dcade",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which district of Meghalaya did the explosion at the illicit rat-hole coal mine occur?",
+    "options": [
+     "West Khasi Hills",
+     "East Jaintia Hills",
+     "Ri Bhoi",
+     "South Garo Hills"
+    ],
+    "explain": "The explosion took place at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya."
+   },
+   "evidence": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district , Meghalaya , India .",
+   "hi": {
+    "q": "मेघालय के किस जिले में अवैध रैट-होल कोयला खदान में विस्फोट हुआ?",
+    "options": [
+     "पश्चिम खासी हिल्स",
+     "पूर्वी जयंतिया हिल्स",
+     "री भोई",
+     "दक्षिण गारो हिल्स"
+    ],
+    "explain": "यह विस्फोट मेघालय के पूर्वी जयंतिया हिल्स जिले में एक अवैध रैट-होल कोयला खदान में हुआ।"
+   }
+  },
+  {
+   "id": "air-c54bbe07dbda-q1",
+   "item": "air-c54bbe07dbda",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which type of trains did Railways Minister Ashwini Vaishnaw state will be manufactured in large numbers in the country?",
+    "options": [
+     "Tejas Express",
+     "Vande Bharat Sleeper",
+     "Amrit Bharat",
+     "Gatimaan Express"
+    ],
+    "explain": "Union Railways Minister Ashwini Vaishnaw stated that Vande Bharat Sleeper trains will be manufactured in large numbers in the country."
+   },
+   "evidence": "Union Railways Minister Ashwini Vaishnaw today said that Vande Bharat Sleeper trains will be manufactured in large numbers in the country.",
+   "hi": {
+    "q": "रेल मंत्री अश्विनी वैष्णव ने किस प्रकार की ट्रेनों के देश में बड़े पैमाने पर निर्माण किए जाने की बात कही?",
+    "options": [
+     "तेजस एक्सप्रेस",
+     "वंदे भारत स्लीपर",
+     "अमृत भारत",
+     "गतिमान एक्सप्रेस"
+    ],
+    "explain": "केंद्रीय रेल मंत्री अश्विनी वैष्णव ने कहा कि देश में वंदे भारत स्लीपर ट्रेनों का बड़े पैमाने पर निर्माण किया जाएगा।"
+   }
+  },
+  {
+   "id": "air-064637cee500-q1",
+   "item": "air-064637cee500",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to Union Finance Minister Nirmala Sitharaman, what grant amount has the 16th Finance Commission recommended for rural local bodies during 2026-31?",
+    "options": [
+     "4.35 lakh crore rupees",
+     "2.50 lakh crore rupees",
+     "5.10 lakh crore rupees",
+     "3.80 lakh crore rupees"
+    ],
+    "explain": "The 16th Finance Commission recommended grants of 4.35 lakh crore rupees for rural local bodies during 2026-31, reflecting an 84 per cent increase over the previous recommendation."
+   },
+   "evidence": "She also said the 16th Finance Commission has recommended grants of 4.35 lakh crore rupees for rural local bodies during 2026-31, an increase of 84 per cent over the previous Commission’s recommendation.",
+   "hi": {
+    "q": "केंद्रीय वित्त मंत्री निर्मला सीतारमण के अनुसार, 16वें वित्त आयोग ने 2026-31 के दौरान ग्रामीण स्थानीय निकायों के लिए कितनी अनुदान राशि की सिफारिश की है?",
+    "options": [
+     "4.35 लाख करोड़ रुपये",
+     "2.50 लाख करोड़ रुपये",
+     "5.10 लाख करोड़ रुपये",
+     "3.80 लाख करोड़ रुपये"
+    ],
+    "explain": "16वें वित्त आयोग ने 2026-31 के दौरान ग्रामीण स्थानीय निकायों के लिए 4.35 लाख करोड़ रुपये के अनुदान की सिफारिश की है, जो पिछली सिफारिश से 84 प्रतिशत अधिक है।"
+   }
+  },
+  {
+   "id": "air-d6c2c458026c-q1",
+   "item": "air-d6c2c458026c",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which Israeli higher education institution is collaborating with IIT Madras, IIT Hyderabad, and IIT Dharwad to expand academic partnerships in 2027?",
+    "options": [
+     "Ben-Gurion University of the Negev",
+     "Hebrew University of Jerusalem",
+     "Tel Aviv University",
+     "Technion – Israel Institute of Technology"
+    ],
+    "explain": "Israel's Ambassador-designate Sharon Bar-li highlighted the collaboration involving Ben-Gurion University of the Negev (BGU) and Indian institutions like IIT Madras, IIT Hyderabad, and IIT Dharwad."
+   },
+   "evidence": "She referred to a recent event with Israel’s Ben-Gurion University of the Negev (BGU), led by its President, Prof Daniel Chamovitz and its Indian partners, including the Indian Institute of Technology Madras, IIT Hyderabad, and IIT Dharwad.",
+   "hi": {
+    "q": "2027 में अकादमिक साझेदारी के विस्तार के लिए आईआईटी मद्रास, आईआईटी हैदराबाद और आईआईटी धारवाड़ के साथ कौन सा इजराइली उच्च शिक्षण संस्थान सहयोग कर रहा है?",
+    "options": [
+     "नेगेव की बेन-गुरियन यूनिवर्सिटी",
+     "यरूशलम की हिब्रू यूनिवर्सिटी",
+     "तेल अवीव यूनिवर्सिटी",
+     "टेक्नियोन – इजराइल इंस्टीट्यूट ऑफ टेक्नोलॉजी"
+    ],
+    "explain": "इजराइल की नामजद राजदूत शैरॉन बार-ली ने बेन-गुरियन यूनिवर्सिटी ऑफ द नेगेव (BGU) तथा भारतीय संस्थानों आईआईटी मद्रास, आईआईटी हैदराबाद और आईआईटी धारवाड़ के बीच साझेदारी का उल्लेख किया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-26T17:48:19+00:00"
+}
