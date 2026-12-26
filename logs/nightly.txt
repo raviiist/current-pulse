@@ -1,5 +1,8 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/51859673079
-time: Fri Dec 25 22:47:55 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/51984147152
+time: Sat Dec 26 17:48:22 UTC 2026
 status: unknown
-runner: GitHub Actions 1000005028 (github-hosted)
-Already ran 5.0 h ago - skipping this late scheduled run.
+runner: oracle-india-cp (self-hosted)
+collected 139, new 84, noise 0
+triage picks: ['air-818a3788a2fc', 'air-0eee8966954b', 'air-45645da51bbf', 'air-13211e0f50fd', 'wiki-2033a60dcade', 'air-c54bbe07dbda', 'air-064637cee500', 'air-f01e67bf3bdb', 'air-20091d141178', 'air-8dbb7cba7b04', 'air-6a4ba2b9e3f6', 'air-d6c2c458026c', 'wiki-87c1be1f9bfb', 'wiki-f1117d3ee526', 'wiki-9ec3f29ca9f8', 'wiki-ab30b9ecf452']
+{'day': '2026-12-26', 'collected': 139, 'new': 84, 'noise': 0, 'picked': 16, 'written': 13, 'published_items': 6, 'published_questions': 7, 'held_for_review': 0, 'dropped': 7, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': [], 'notes': ['air-818a3788a2fc: text too short', 'air-0eee8966954b: text too short', 'air-6a4ba2b9e3f6: text too short']}
+AI calls by model: {'gemini-flash-latest': 2, 'gemini-flash-lite-latest': 5, 'gemini-3.5-flash': 6}
