@@ -1,0 +1,713 @@
+{
+ "schema": 1,
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "air-2c75dca9a66b",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "National Water Awards",
+    "Water Conservation",
+    "Droupadi Murmu"
+   ],
+   "image_query": "Rashtrapati Bhavan",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/president-murmu-to-confer-7th-national-water-awards-2025-tomorrow/",
+    "published": "2026-12-27"
+   },
+   "en": {
+    "title": "President Murmu to confer 7th National Water Awards 2025",
+    "bullets": [
+     "President Droupadi Murmu will confer the 7th National Water Awards for 2025 in New Delhi.",
+     "The ceremony will honour 69 winners across multiple categories for work in water conservation and management.",
+     "Awards span four main categories including Best State, Best District, Best Urban Local Body, and Best Implemented Project on Dam Safety."
+    ],
+    "angle": "Important for UPSC Prelims and Mains regarding government initiatives and awards in water conservation and management (GS Paper III / Governance).",
+    "facts": [
+     {
+      "k": "Award Edition",
+      "v": "7th National Water Awards 2025"
+     },
+     {
+      "k": "Total Winners",
+      "v": "69 winners"
+     }
+    ],
+    "context": [
+     "National Water Awards are given by the government to recognize and encourage exemplary work and efforts made in water resource management and conservation in India.",
+     "These awards help create awareness among people about the importance of water and motivate them to adopt best water usage practices."
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति मुर्मू कल प्रदान करेंगी 7वें राष्ट्रीय जल पुरस्कार 2025",
+    "bullets": [
+     "राष्ट्रपति द्रौपदी मुर्मू कल नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार 2025 प्रदान करेंगी।",
+     "यह समारोह जल संरक्षण और प्रबंधन के क्षेत्र में उत्कृष्ट कार्य करने वाले विभिन्न श्रेणियों के 69 विजेताओं को सम्मानित करेगा।",
+     "इन पुरस्कारों में सर्वश्रेष्ठ राज्य, सर्वश्रेष्ठ जिला, सर्वश्रेष्ठ शहरी स्थानीय निकाय और बांध सुरक्षा पर सर्वश्रेष्ठ क्रियान्वित परियोजना शामिल हैं।"
+    ],
+    "angle": "जल संरक्षण और प्रबंधन से जुड़ी सरकारी पहलों और पुरस्कारों के संबंध में यूपीएससी प्रारंभिक और मुख्य परीक्षा (जीएस पेपर III / शासन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "पुरस्कार संस्करण",
+      "v": "7वां राष्ट्रीय जल पुरस्कार 2025"
+     },
+     {
+      "k": "कुल विजेता",
+      "v": "69 विजेता"
+     }
+    ],
+    "context": [
+     "राष्ट्रीय जल पुरस्कार भारत में जल संसाधन प्रबंधन और संरक्षण में किए गए अनुकरणीय कार्यों को मान्यता देने और प्रोत्साहित करने के लिए दिए जाते हैं।",
+     "ये पुरस्कार लोगों के बीच पानी के महत्व के बारे में जागरूकता पैदा करने में मदद करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Rashtrapati_Nilayam.jpg/500px-Rashtrapati_Nilayam.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Rashtrapati_Nilayam"
+   }
+  },
+  {
+   "id": "air-092edc05d927",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "UGC-NET",
+    "NTA",
+    "Answer Key"
+   ],
+   "image_query": "National Testing Agency",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/nta-releases-provisional-answer-keys-for-ugc-net-december-2026/",
+    "published": "2026-12-27"
+   },
+   "en": {
+    "title": "NTA releases provisional answer keys for UGC-NET December 2026",
+    "bullets": [
+     "The National Testing Agency (NTA) has released provisional answer keys for the UGC-NET December 2026 examination.",
+     "Candidates can access provisional answer keys, question papers, and recorded responses on the official UGC-NET portal.",
+     "The answer key challenge window remains open until the 29th of the month."
+    ],
+    "angle": "Important for awareness regarding national-level higher education examinations and recruitment tests conducted by NTA for Junior Research Fellowship and Assistant Professor eligibility.",
+    "facts": [
+     {
+      "k": "Exam Name",
+      "v": "UGC-NET December 2026"
+     },
+     {
+      "k": "Deadline",
+      "v": "29th of this month"
+     }
+    ],
+    "context": [
+     "The National Testing Agency (NTA) conducts the UGC-NET examination to determine the eligibility of Indian nationals for Assistant Professor and Junior Research Fellowship and Assistant Professor in In",
+     "Provisional answer keys are routinely released by NTA to allow candidates to raise objections or challenges before the final results are computed."
+    ]
+   },
+   "hi": {
+    "title": "एनटीए ने यूजीसी-नेट दिसंबर 2026 के लिए अनंतिम उत्तर कुंजी जारी की",
+    "bullets": [
+     "राष्ट्रीय परीक्षण एजेंसी (NTA) ने यूजीसी-नेट दिसंबर 2026 परीक्षा के लिए अनंतिम उत्तर कुंजी जारी कर दी है।",
+     "उम्मीदवार आधिकारिक यूजीसी-नेट पोर्टल पर जाकर अनंतिम उत्तर कुंजी, प्रश्न पत्र और दर्ज प्रतिक्रियाएं देख सकते हैं।",
+     "उत्तर कुंजी चुनौती देने की विंडो इस महीने की 29 तारीख तक खुली रहेगी।"
+    ],
+    "angle": "एनटीए द्वारा आयोजित राष्ट्रीय स्तर की उच्च शिक्षा परीक्षाओं और सहायक प्रोफेसर पात्रता से संबंधित जागरूकता के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परीक्षा का नाम",
+      "v": "यूजीसी-नेट दिसंबर 2026"
+     },
+     {
+      "k": "अंतिम तिथि",
+      "v": "इस महीने की 29 तारीख"
+     }
+    ],
+    "context": [
+     "राष्ट्रीय परीक्षण एजेंसी (NTA) भारतीय विश्वविद्यालयों और कॉलेजों में सहायक प्रोफेसर और जूनियर रिसर्च फेलोशिप के लिए पात्रता निर्धारित करने हेतु यूजीसी-नेट परीक्षा आयोजित करती है।",
+     "अंतिम परिणाम तैयार होने से पहले उम्मीदवारों को आपत्तियां उठाने की अनुमति देने के लिए एनटीए द्वारा अनंतिम उत्तर कुंजी जारी की जाती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Woman_harvesting_wheat%2C_Raisen_district%2C_Madhya_Pradesh%2C_India_ggia_version.jpg/500px-Woman_harvesting_wheat%2C_Raisen_district%2C_Madhya_Pradesh%2C_India_ggia_version.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Women_in_India"
+   }
+  },
+  {
+   "id": "wiki-c4ffce22bbc5",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "Bangladesh",
+    "Sheikh Hasina",
+    "Aminul Islam"
+   ],
+   "image_query": "Sheikh Hasina",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+    "published": "2026-12-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Bangladesh authorities to arrest former PM Sheikh Hasina if she returns",
+    "bullets": [
+     "Bangladeshi chief prosecutor Aminul Islam stated authorities will arrest former prime minister Sheikh Hasina if she returns from exile.",
+     "Sheikh Hasina is currently in exile in India.",
+     "She received a death sentence in absentia for crimes against humanity in 2025."
+    ],
+    "angle": "Important for International Relations and India-Bangladesh diplomatic developments (GS Paper II).",
+    "facts": [
+     {
+      "k": "Chief Prosecutor",
+      "v": "Aminul Islam"
+     },
+     {
+      "k": "Sentence",
+      "v": "Death sentence in absentia for crimes against humanity"
+     }
+    ],
+    "context": [
+     "Sheikh Hasina fled Bangladesh and sought refuge in India following political upheaval.",
+     "Bilateral relations between India and Bangladesh faced diplomatic strain following the political transition and subsequent legal proceedings in Dhaka."
+    ]
+   },
+   "hi": {
+    "title": "बांग्लादेशी अधिकारी पूर्व पीएम शेख हसीना के लौटने पर उन्हें गिरफ्तार करेंगे",
+    "bullets": [
+     "बांग्लादेशी मुख्य अभियोजक अमीनुल इस्लाम ने कहा कि यदि पूर्व प्रधानमंत्री शेख हसीना भारत से निर्वासन से लौटती हैं तो अधिकारी उन्हें गिरफ्तार करेंगे।",
+     "शेख हसीना वर्तमान में भारत में निर्वासन में हैं।",
+     "उन्हें 2025 में मानवता के खिलाफ अपराधों के लिए अनुपस्थिति में मौत की सजा सुनाई गई थी।"
+    ],
+    "angle": "अंतर्राष्ट्रीय संबंध और भारत-बांग्लादेश कूटनीतिक विकास (जीएस पेपर II) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "मुख्य अभियोजक",
+      "v": "अमीनुल इस्लाम"
+     },
+     {
+      "k": "सज़ा",
+      "v": "मानवता के खिलाफ अपराध के लिए अनुपस्थिति में मौत की सजा"
+     }
+    ],
+    "context": [
+     "राजनीतिक उथल-पुथल के बाद शेख हसीना बांग्लादेश छोड़कर भारत में शरण लेने आई थीं।",
+     "राजनीतिक परिवर्तन और उसके बाद ढाका में शुरू हुई कानूनी कार्यवाही के बाद भारत और बांग्लादेश के बीच द्विपक्षीय संबंधों में कूटनीतिक तनाव आया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_trial_of_Sheikh_Hasina%2C_Live_telecast_in_TSC%2C_Dhaka%2C_Bangladesh.jpg/500px-The_trial_of_Sheikh_Hasina%2C_Live_telecast_in_TSC%2C_Dhaka%2C_Bangladesh.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina"
+   }
+  },
+  {
+   "id": "air-3b237c49a76c",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "Punjab and Haryana High Court",
+    "CBI probe",
+    "Punjab Civil Services"
+   ],
+   "image_query": "Punjab and Haryana High Court",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/punjab-and-haryana-high-court-directs-cbi-probe-into-punjab-civil-services-recruitment/",
+    "published": "2026-12-27"
+   },
+   "en": {
+    "title": "Punjab and Haryana HC directs CBI probe into PCS recruitment",
+    "bullets": [
+     "The Punjab and Haryana High Court directed the CBI to conduct a preliminary inquiry into irregularities in the 2025 Punjab Civil Services recruitment.",
+     "Justice Sandeep Moudgil asked the agency to examine original records in court custody and submit a sealed report by December 31.",
+     "The court stayed the recruitment on November 19 after the Mains results on November 4 and dissolved an earlier advocates' committee."
+    ],
+    "angle": "Important for Indian Polity and governance regarding judicial oversight, public service examinations, and CBI probes (GS Paper II).",
+    "facts": [
+     {
+      "k": "Recruitment Year",
+      "v": "2025 Punjab Civil Services"
+     },
+     {
+      "k": "Report Deadline",
+      "v": "December 31"
+     }
+    ],
+    "context": [
+     "The Punjab Civil Services Mains results were declared on November 4, following which allegations of irregularities arose.",
+     "The High Court intervened and stayed the recruitment process on November 19 before ordering the CBI preliminary inquiry."
+    ]
+   },
+   "hi": {
+    "title": "पंजाब और हरियाणा हाईकोर्ट ने पीसीएस भर्ती की सीबीआई जांच के दिए निर्देश",
+    "bullets": [
+     "पंजाब और हरियाणा उच्च न्यायालय ने 2025 की पंजाब सिविल सेवा भर्ती प्रक्रिया में कथित अनियमितताओं की प्रारंभिक जांच सीबीआई को सौंप दी है।",
+     "न्यायमूर्ति संदीप मौदगिल ने एजेंसी से अदालत की हिरासत में मौजूद मूल रिकॉर्ड की जांच करने और 31 दिसंबर तक सीलबंद लिफाफे में रिपोर्ट सौंपने को कहा है।",
+     "अदालत ने 4 नवंबर को मुख्य परीक्षा के परिणामों के बाद 19 नवंबर को भर्ती पर रोक लगा दी थी और वकीलों की समिति को भंग कर दिया था।"
+    ],
+    "angle": "न्यायिक निगरानी, लोक सेवा परीक्षाओं और सीबीआई जांच से संबंधित भारतीय राजव्यवस्था और शासन (जीएस पेपर II) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "भर्ती वर्ष",
+      "v": "2025 पंजाब सिविल सेवा"
+     },
+     {
+      "k": "रिपोर्ट की समय सीमा",
+      "v": "31 दिसंबर"
+     }
+    ],
+    "context": [
+     "पंजाब सिविल सेवा मुख्य परीक्षा के परिणाम 4 नवंबर को घोषित किए गए थे, जिसके बाद अनियमितताओं के आरोप उठे।",
+     "उच्च न्यायालय ने हस्तक्षेप किया और सीबीआई प्रारंभिक जांच का आदेश देने से पहले 19 नवंबर को भर्ती प्रक्रिया पर रोक लगा दी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/PNB_Head_Office.jpg/500px-PNB_Head_Office.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Punjab_National_Bank"
+   }
+  },
+  {
+   "id": "wiki-c511f855bad4",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Israel",
+    "Hezbollah",
+    "Lebanon",
+    "Airstrike"
+   ],
+   "image_query": "Israeli Air Force",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26",
+    "published": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Israeli Air Force airstrike kills Hezbollah chief of staff",
+    "bullets": [
+     "An Israeli Air Force airstrike took place just south of Beirut, Lebanon.",
+     "The strike resulted in the death of Mohammad Ali Sharf, who served as Hezbollah's chief of staff."
+    ],
+    "angle": "This event is important for international relations and current global conflicts, relevant to General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Target",
+      "v": "Mohammad Ali Sharf"
+     },
+     {
+      "k": "Location",
+      "v": "South of Beirut, Lebanon"
+     }
+    ],
+    "context": [
+     "Tensions between Israel and Hezbollah in Lebanon have been a major security concern in the Middle East.",
+     "Military actions and airstrikes frequently occur across the region amid ongoing hostilities."
+    ]
+   },
+   "hi": {
+    "title": "इजरायली वायु सेना के हवाई हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ की मौत",
+    "bullets": [
+     "लेबनान के बेरूत के ठीक दक्षिण में इजरायली वायु सेना ने एक हवाई हमला किया।",
+     "इस हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ मोहम्मद अली शर्फ मारे गए।"
+    ],
+    "angle": "यह घटना अंतर्राष्ट्रीय संबंधों और वैश्विक संघर्षों के दृष्टिकोण से महत्वपूर्ण है, जो सामान्य अध्ययन प्रश्न पत्र II के अंतर्गत आती है।",
+    "facts": [
+     {
+      "k": "लक्ष्य",
+      "v": "मोहम्मद अली शर्फ"
+     },
+     {
+      "k": "स्थान",
+      "v": "बेरूत के दक्षिण, लेबनान"
+     }
+    ],
+    "context": [
+     "इजरायल और लेबनान स्थित हिजबुल्लाह के बीच तनाव मध्य पूर्व में एक प्रमुख सुरक्षा चिंता का विषय रहा है।",
+     "चल रहे संघर्षों के बीच इस क्षेत्र में अक्सर सैन्य कार्रवाई और हवाई हमले होते रहते हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg/500px-Bombardement_du_Grand_B%C3%A9_par_des_B-24_Liberators_de_la_8th_Air_Force_am%C3%A9ricaine_en_ao%C3%BBt_1944..jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Airstrike"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-8c3c707d8131",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Serbia",
+    "Presidential election",
+    "Radomir Saičić",
+    "Ivica Dačić"
+   ],
+   "image_query": "National Assembly of Serbia",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+    "published": "2026-12-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Serbians vote in presidential election with three candidates",
+    "bullets": [
+     "Citizens of Serbia went to the polls to elect a president.",
+     "There are three candidates competing in the presidential election.",
+     "The candidates include Student List candidate Radomir Saičić, Socialist leader Ivica Dačić, and Strength of Serbia leader Bogoljub Karić."
+    ],
+    "angle": "Important for understanding international democratic processes and global political affairs for civil services exams.",
+    "facts": [
+     {
+      "k": "Candidates",
+      "v": "Three candidates"
+     },
+     {
+      "k": "Country",
+      "v": "Serbia"
+     }
+    ],
+    "context": [
+     "Serbia operates as a parliamentary republic where the president serves as head of state.",
+     "Political parties and movements regularly contest national elections to shape the country's governance."
+    ]
+   },
+   "hi": {
+    "title": "सर्बियाई नागरिकों ने राष्ट्रपति चुनाव के लिए मतदान किया",
+    "bullets": [
+     "सर्बिया के नागरिकों ने राष्ट्रपति चुनने के लिए मतदान किया।",
+     "इस चुनाव में कुल तीन उम्मीदवार मैदान में हैं।",
+     "उम्मीदवारों में स्टूडेंट लिस्ट के रादोमिर साइčić, सोशलिस्ट पार्टी के नेता इविका दाčić और स्ट्रेंथ ऑफ सर्बिया के नेता बोगोलजुब कारिक शामिल हैं।"
+    ],
+    "angle": "यह सिविल सेवा परीक्षा के लिए अंतर्राष्ट्रीय लोकतांत्रिक प्रक्रियाओं और वैश्विक राजनीतिक मामलों को समझने के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "उम्मीदवार",
+      "v": "तीन उम्मीदवार"
+     },
+     {
+      "k": "देश",
+      "v": "सर्बिया"
+     }
+    ],
+    "context": [
+     "सर्बिया एक संसदीय गणराज्य के रूप में संचालित होता है जहाँ राष्ट्रपति राज्य का प्रमुख होता है।",
+     "देश की शासन व्यवस्था को आकार देने के लिए राजनीतिक दल नियमित रूप से राष्ट्रीय चुनावों में प्रतिस्पर्धा करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/500px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/United_Nations_headquarters"
+   }
+  },
+  {
+   "id": "wiki-e4855740f737",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.6,
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Airstrikes",
+    "Ceasefire"
+   ],
+   "image_query": "Kyiv",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26",
+    "published": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Renewed Russian attacks across Ukrainian cities kill five after ceasefire",
+    "bullets": [
+     "Renewed Russian attacks across Ukrainian cities resulted in five deaths and more than 20 injuries.",
+     "The affected cities include Kyiv, Sloviansk, and Zaporizhzhia.",
+     "The attacks followed the expiration of a United States-mediated Christmas ceasefire."
+    ],
+    "angle": "Important for understanding current geopolitical conflicts and international relations under General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Casualties",
+      "v": "5 killed, over 20 injured"
+     },
+     {
+      "k": "Affected Cities",
+      "v": "Kyiv, Sloviansk, and Zaporizhzhia"
+     }
+    ],
+    "context": [
+     "The ongoing Russia-Ukraine war has involved extensive military conflict across various Ukrainian regions.",
+     "Temporary ceasefires, such as the U.S.-mediated Christmas ceasefire, have occasionally been attempted to halt hostilities."
+    ]
+   },
+   "hi": {
+    "title": "युद्धविराम समाप्त होने के बाद यूक्रेनी शहरों पर रूसी हमलों में पाँच लोगों की मौत",
+    "bullets": [
+     "यूक्रेनी शहरों पर हुए नए रूसी हमलों में पाँच लोगों की मौत हो गई और 20 से अधिक लोग घायल हो गए।",
+     "प्रभावित शहरों में कीव, स्लोवियांस्क और जापोरिझिया शामिल हैं।",
+     "ये हमले संयुक्त राष्ट्र या अमेरिका मध्यस्थता वाले क्रिसमस युद्धविराम की समाप्ति के बाद हुए।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्न पत्र II के तहत वर्तमान भू-राजनीतिक संघर्षों और अंतर्राष्ट्रीय संबंधों को समझने के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "हताहत",
+      "v": "5 की मौत, 20 से अधिक घायल"
+     },
+     {
+      "k": "प्रभावित शहर",
+      "v": "कीव, स्लोवियांस्क और जापोरिझिया"
+     }
+    ],
+    "context": [
+     "चल रहे रूस-यूक्रेन युद्ध में यूक्रेन के विभिन्न क्षेत्रों में व्यापक सैन्य संघर्ष शामिल रहा है।",
+     "शत्रुता को रोकने के लिए कभी-कभार अस्थायी युद्धविराम, जैसे कि अमेरिकी मध्यस्थता वाला क्रिसमस युद्धविराम, का प्रयास किया गया है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/17-07-02-Maidan_Nezalezhnosti_RR74377-PANORAMA.jpg/500px-17-07-02-Maidan_Nezalezhnosti_RR74377-PANORAMA.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kyiv"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-2c75dca9a66b-q1",
+   "item": "air-2c75dca9a66b",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "How many winners are to be honoured at the 7th National Water Awards 2025?",
+    "options": [
+     "59 winners",
+     "69 winners",
+     "79 winners",
+     "89 winners"
+    ],
+    "explain": "The document states that the ceremony will honour 69 winners across multiple categories."
+   },
+   "evidence": "The ceremony will honour 69 winners across multiple categories for work in water conservation and management.",
+   "hi": {
+    "q": "7वें राष्ट्रीय जल पुरस्कार 2025 में कितने विजेताओं को सम्मानित किया जाना है?",
+    "options": [
+     "59 विजेता",
+     "69 विजेता",
+     "79 विजेता",
+     "89 विजेता"
+    ],
+    "explain": "दस्तावेज़ में कहा गया है कि यह समारोह विभिन्न श्रेणियों में 69 विजेताओं को सम्मानित करेगा।"
+   }
+  },
+  {
+   "id": "air-092edc05d927-q1",
+   "item": "air-092edc05d927",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Until which date is the answer key challenge window open for the UGC-NET December 2026 examination according to NTA?",
+    "options": [
+     "27th of the month",
+     "29th of the month",
+     "31st of the month",
+     "1st of next month"
+    ],
+    "explain": "The document specifies that the answer key challenge window will remain open till 29th of this month."
+   },
+   "evidence": "According to the NTA, the answer key challenge window will remain open till 29th of this month.",
+   "hi": {
+    "q": "एनटीए के अनुसार यूजीसी-नेट दिसंबर 2026 परीक्षा के लिए उत्तर कुंजी चुनौती विंडो किस तारीख तक खुली है?",
+    "options": [
+     "महीने की 27 तारीख",
+     "महीने की 29 तारीख",
+     "महीने की 31 तारीख",
+     "अगले महीने की 1 तारीख"
+    ],
+    "explain": "दस्तावेज़ में निर्दिष्ट किया गया है कि उत्तर कुंजी चुनौती विंडो इस महीने की 29 तारीख तक खुली रहेगी।"
+   }
+  },
+  {
+   "id": "wiki-c4ffce22bbc5-q1",
+   "item": "wiki-c4ffce22bbc5",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which official stated that Bangladesh authorities will arrest former prime minister Sheikh Hasina if she returns from exile?",
+    "options": [
+     "Aminul Islam",
+     "Muhammad Yunus",
+     "Anisul Huq",
+     "Tarique Rahman"
+    ],
+    "explain": "The document states that Bangladeshi chief prosecutor Aminul Islam made this statement."
+   },
+   "evidence": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India .",
+   "hi": {
+    "q": "किस अधिकारी ने कहा कि यदि पूर्व प्रधानमंत्री शेख हसीना निर्वासन से लौटती हैं तो बांग्लादेशी अधिकारी उन्हें गिरफ्तार करेंगे?",
+    "options": [
+     "अमीनुल इस्लाम",
+     "मोहम्मद यूनुस",
+     "अनिुल हक",
+     "तारिक रहमान"
+    ],
+    "explain": "दस्तावेज़ में कहा गया है कि बांग्लादेशी मुख्य अभियोजक अमीनुल इस्लाम ने यह बयान दिया।"
+   }
+  },
+  {
+   "id": "air-3b237c49a76c-q1",
+   "item": "air-3b237c49a76c",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "By which date has the Punjab and Haryana High Court directed the CBI to submit its report on the PCS recruitment inquiry?",
+    "options": [
+     "December 25",
+     "December 31",
+     "January 15",
+     "January 31"
+    ],
+    "explain": "The document states that Justice Sandeep Moudgil asked the agency to submit a report in a sealed cover by December 31."
+   },
+   "evidence": "Justice Sandeep Moudgil asked the agency to examine the original records currently in the court’s custody and submit a report in a sealed cover by December 31.",
+   "hi": {
+    "q": "पंजाब और हरियाणा उच्च न्यायालय ने सीबीआई को पीसीएस भर्ती जांच पर अपनी रिपोर्ट किस तारीख तक प्रस्तुत करने का निर्देश दिया है?",
+    "options": [
+     "25 दिसंबर",
+     "31 दिसंबर",
+     "15 जनवरी",
+     "31 जनवरी"
+    ],
+    "explain": "दस्तावेज़ में कहा गया है कि न्यायमूर्ति संदीप मौदगिल ने एजेंसी को 31 दिसंबर तक सीलबंद लिफाफे में रिपोर्ट सौंपने को कहा है।"
+   }
+  },
+  {
+   "id": "wiki-c511f855bad4-q1",
+   "item": "wiki-c511f855bad4",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which Hezbollah official was killed in an Israeli Air Force airstrike south of Beirut?",
+    "options": [
+     "Mohammad Ali Sharf",
+     "Radomir Saičić",
+     "Ivica Dačić",
+     "Bogoljub Karić"
+    ],
+    "explain": "An Israeli Air Force airstrike south of Beirut killed Hezbollah's chief of staff, Mohammad Ali Sharf."
+   },
+   "evidence": "An Israeli Air Force airstrike just south of Beirut , Lebanon , kills Mohammad Ali Sharf , Hezbollah 's chief of staff.",
+   "hi": {
+    "q": "दिसंबर 2026 में, बेरूत के दक्षिण में इजरायली वायु सेना के हवाई हमले में किस हिजबुल्लाह अधिकारी की मौत हो गई?",
+    "options": [
+     "मोहम्मद अली शर्फ",
+     "रादोमिर साइčić",
+     "इविका दाčić",
+     "बोगोलजुब कारिक"
+    ],
+    "explain": "बेरूत के दक्षिण में इजरायली वायु सेना के हवाई हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ मोहम्मद अली शर्फ मारे गए।"
+   }
+  },
+  {
+   "id": "wiki-8c3c707d8131-q1",
+   "item": "wiki-8c3c707d8131",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, how many candidates were on the ballot for the presidential election in Serbia?",
+    "options": [
+     "Three",
+     "Two",
+     "Four",
+     "Five"
+    ],
+    "explain": "There are three candidates on the ballot in the Serbian presidential election."
+   },
+   "evidence": "Serbians vote to elect a president . There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić .",
+   "hi": {
+    "q": "दिसंबर 2026 में, सर्बिया में राष्ट्रपति चुनाव के लिए मतपत्र पर कितने उम्मीदवार थे?",
+    "options": [
+     "तीन",
+     "दो",
+     "चार",
+     "पाँच"
+    ],
+    "explain": "सर्बिया के राष्ट्रपति चुनाव में मतपत्र पर तीन उम्मीदवार थे।"
+   }
+  },
+  {
+   "id": "wiki-e4855740f737-q1",
+   "item": "wiki-e4855740f737",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, renewed Russian attacks across which Ukrainian cities followed the expiration of a U.S.-mediated Christmas ceasefire?",
+    "options": [
+     "Kyiv, Sloviansk, and Zaporizhzhia",
+     "Lviv, Odesa, and Kharkiv",
+     "Dnipro, Mariupol, and Chernihiv",
+     "Donetsk, Luhansk, and Sumy"
+    ],
+    "explain": "Renewed Russian attacks occurred across Kyiv, Sloviansk, and Zaporizhzhia after a U.S.-mediated Christmas ceasefire expired."
+   },
+   "evidence": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv , Sloviansk , and Zaporizhzhia , following the expiration of a United States - mediated Christmas ceasefire .",
+   "hi": {
+    "q": "दिसंबर 2026 में, अमेरिकी मध्यस्थता वाले क्रिसमस युद्धविराम की समाप्ति के बाद किन यूक्रेनी शहरों पर नए रूसी हमले हुए?",
+    "options": [
+     "कीव, स्लोवियांस्क और जापोरिझिया",
+     "लवीव, ओडेसा और खार्किव",
+     "डनिप्रो, मारियुपोल और चेर्निहाइव",
+     "डोनेट्स्क, लुहान्स्क और सुमी"
+    ],
+    "explain": "अमेरिकी मध्यस्थता वाले क्रिसमस युद्धविराम की समाप्ति के बाद कीव, स्लोवियांस्क और जापोरिझिया में नए रूसी हमले हुए।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-27T17:43:46+00:00"
+}
