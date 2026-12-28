@@ -1,5 +1,9 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/52179066057
-time: Sun Dec 27 22:10:24 UTC 2026
+run: https://github.com/raviiist/current-pulse/actions/runs/52349918579
+time: Mon Dec 28 17:51:50 UTC 2026
 status: unknown
-runner: GitHub Actions 1000005381 (github-hosted)
-Already ran 4.4 h ago - skipping this late scheduled run.
+runner: oracle-india-cp (self-hosted)
+collected 141, new 81, noise 8
+triage picks: ['air-e3767c624e2a', 'air-329d986a5467', 'air-29d91a0d6c78', 'rbi-2d2fc5907db9', 'air-25d326fbbb39', 'wiki-37ad658392fc', 'air-107b69e09712', 'air-b24a529713d8', 'air-030b5d0520aa', 'wiki-c48946609586', 'air-6b2b3d638e0e', 'wiki-4ba188df3c28', 'un-cfbd8db5233e', 'air-4cfe66a5ae2a', 'air-bc546e81c54b', 'wiki-09132c7dbb06', 'rbi-f0cb4ee7b325', 'air-f769294bd95f']
+wiki image lookup failed for Rural_India: OSError https://en.wikipedia.org/api/rest_v1/page/summary/Rural_India -> HTTP 404
+{'day': '2026-12-28', 'collected': 141, 'new': 81, 'noise': 8, 'picked': 18, 'written': 12, 'published_items': 11, 'published_questions': 11, 'held_for_review': 1, 'dropped': 0, 'questions_dropped': 0, 'duplicates': 0, 'ai_calls': 13, 'sources_failed': [], 'notes': ['air-e3767c624e2a: text too short', 'air-329d986a5467: text too short', 'air-29d91a0d6c78: text too short', 'air-107b69e09712: text too short', 'air-030b5d0520aa: text too short', 'air-4cfe66a5ae2a: text too short']}
+AI calls by model: {'gemini-flash-latest': 5, 'gemini-flash-lite-latest': 6, 'gemini-3.5-flash': 2}
