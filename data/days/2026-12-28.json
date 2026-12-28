@@ -1,0 +1,1179 @@
+{
+ "schema": 1,
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "rbi-2d2fc5907db9",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "banking",
+    "state_psc"
+   ],
+   "importance": 0.89,
+   "tags": [
+    "RBI",
+    "Banking",
+    "GNPA",
+    "CRAR",
+    "NBFC"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+    "published": "2026-12-28"
+   },
+   "en": {
+    "title": "RBI Releases Report on Trend and Progress of Banking in India 2025-26",
+    "bullets": [
+     "Released under Section 36(2) of Banking Regulation Act, 1949, covering commercial banks, co-operative banks, and NBFCs.",
+     "GNPA ratio of scheduled commercial banks dropped to a multi-decadal low of 1.7% in March 2026 and 1.5% in September 2026.",
+     "Capital to risk-weighted assets ratio (CRAR) of SCBs stood at 17.7% in March 2026 and 17.6% in September 2026.",
+     "Scheduled commercial banks recorded Return on Assets of 1.4% and Return on Equity of 13.2% during 2025-26."
+    ],
+    "angle": "Important for UPSC GS-III and banking exams covering Indian banking health, asset quality, and statutory RBI reports.",
+    "facts": [
+     {
+      "k": "Statutory basis",
+      "v": "Section 36(2) of Banking Regulation Act, 1949"
+     },
+     {
+      "k": "GNPA ratio (Sept 2026)",
+      "v": "1.5%"
+     },
+     {
+      "k": "SCB CRAR (March 2026)",
+      "v": "17.7%"
+     }
+    ],
+    "context": [
+     "The Report on Trend and Progress of Banking in India is an annual statutory publication of the Reserve Bank of India.",
+     "It assesses the health, stability, and regulatory compliance of India's banking and financial institutions."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने 'भारत में बैंकिंग की प्रवृत्ति और प्रगति रिपोर्ट 2025-26' जारी की",
+    "bullets": [
+     "बैंकिंग विनियमन अधिनियम, 1949 की धारा 36(2) के तहत वाणिज्यिक बैंकों, सहकारी बैंकों और NBFC के प्रदर्शन पर रिपोर्ट जारी।",
+     "अनुसूचित वाणिज्यिक बैंकों (SCBs) का सकल एनपीए (GNPA) अनुपात सितंबर 2026 तक घटकर 1.5% के बहु-दशकीय निचले स्तर पर पहुंचा।",
+     "अनुसूचित वाणिज्यिक बैंकों का जोखिम-भारित परिसंपत्ति अनुपात (CRAR) मार्च 2026 में 17.7% और सितंबर 2026 में 17.6% रहा।",
+     "वर्ष 2025-26 में वाणिज्यिक बैंकों का रिटर्न ऑन एसेट्स (RoA) 1.4% और रिटर्न ऑन इक्विटी (RoE) 13.2% दर्ज किया गया।"
+    ],
+    "angle": "यूपीएससी जीएस-III और बैंकिंग परीक्षाओं के लिए भारतीय बैंकिंग प्रणाली के स्वास्थ्य और एनपीए रुझानों से संबंधित।",
+    "facts": [
+     {
+      "k": "वैधानिक आधार",
+      "v": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 36(2)"
+     },
+     {
+      "k": "GNPA अनुपात (सितंबर 2026)",
+      "v": "1.5%"
+     },
+     {
+      "k": "SCB CRAR (मार्च 2026)",
+      "v": "17.7%"
+     }
+    ],
+    "context": [
+     "भारत में बैंकिंग की प्रवृत्ति और प्रगति रिपोर्ट भारतीय रिज़र्व बैंक का एक वार्षिक वैधानिक प्रकाशन है।",
+     "यह रिपोर्ट देश के वित्तीय क्षेत्र, परिसंपत्ति गुणवत्ता और पूंजीगत बफ़र्स का विस्तृत विश्लेषण प्रस्तुत करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-25d326fbbb39",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "National Water Awards",
+    "Jal Shakti",
+    "Jal Jeevan Mission",
+    "Uttar Pradesh"
+   ],
+   "image_query": "Vigyan Bhawan",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/",
+    "published": "2026-12-28"
+   },
+   "en": {
+    "title": "President Confers 7th National Water Awards for 2025",
+    "bullets": [
+     "President Droupadi Murmu presented 7th National Water Awards to 69 winners across multiple categories in New Delhi.",
+     "Uttar Pradesh secured first place in the Best State category for Water Resource Management, followed by Haryana and Gujarat.",
+     "Tamil Nadu ranked first in Best State under Jal Jeevan Mission, while Andhra Pradesh topped Jal Sanchay Jan Bhagidari category.",
+     "Union Minister C R Paatil stated Jal Jeevan Mission 2.0 aims to provide clean tap water to every rural household by 2028."
+    ],
+    "angle": "Key for UPSC Prelims and State PSCs on national awards, water conservation policies, and Jal Jeevan Mission targets.",
+    "facts": [
+     {
+      "k": "Best State in Water Resource Management",
+      "v": "Uttar Pradesh"
+     },
+     {
+      "k": "JJM Best State winner",
+      "v": "Tamil Nadu"
+     },
+     {
+      "k": "JJM 2.0 rural tap water target",
+      "v": "By 2028"
+     }
+    ],
+    "context": [
+     "The National Water Awards were instituted to encourage good practices in water conservation and sustainable management.",
+     "India houses significant global population but possesses only about 4% of the world's freshwater resources."
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति ने वर्ष 2025 के लिए 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
+    "bullets": [
+     "राष्ट्रपति द्रौपदी मुर्मु ने नई दिल्ली में विभिन्न श्रेणियों में 69 विजेताओं को 7वें राष्ट्रीय जल पुरस्कार प्रदान किए।",
+     "जल संसाधन प्रबंधन में सर्वश्रेष्ठ राज्य श्रेणी में उत्तर प्रदेश ने पहला, हरियाणा ने दूसरा और गुजरात ने तीसरा स्थान प्राप्त किया।",
+     "जल जीवन मिशन श्रेणी में तमिलनाडु और 'जल संचय जन भागीदारी' श्रेणी में आंध्र प्रदेश शीर्ष राज्य रहे।",
+     "जल शक्ति मंत्री सी आर पाटिल ने बताया कि जल जीवन मिशन 2.0 के तहत 2028 तक सभी ग्रामीण घरों में नल से जल का लक्ष्य रखा गया है।"
+    ],
+    "angle": "यूपीएससी प्रारंभिक परीक्षा और राज्य सेवा परीक्षाओं के लिए राष्ट्रीय पुरस्कारों और जल संरक्षण नीतियों के तहत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सर्वश्रेष्ठ राज्य (जल संसाधन प्रबंधन)",
+      "v": "उत्तर प्रदेश"
+     },
+     {
+      "k": "जल जीवन मिशन शीर्ष राज्य",
+      "v": "तमिलनाडु"
+     },
+     {
+      "k": "जल जीवन मिशन 2.0 लक्ष्य वर्ष",
+      "v": "2028"
+     }
+    ],
+    "context": [
+     "राष्ट्रीय जल पुरस्कार जल संरक्षण और कुशल जल प्रबंधन में उत्कृष्ट प्रयासों को प्रोत्साहित करने के लिए दिए जाते हैं।",
+     "भारत में वैश्विक आबादी का बड़ा हिस्सा है, लेकिन इसके पास दुनिया के ताजे जल संसाधनों का केवल लगभग 4 प्रतिशत हिस्सा है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vigyan_Bhawan_Delhi_P_20170403_093253.jpg/500px-Vigyan_Bhawan_Delhi_P_20170403_093253.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Vigyan_Bhawan"
+   }
+  },
+  {
+   "id": "wiki-37ad658392fc",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.86,
+   "tags": [
+    "United States",
+    "Cuba",
+    "Havana Harbor",
+    "Military Strike"
+   ],
+   "image_query": "Havana Harbor",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+    "published": "2026-12-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "US Launches Military Strike on Havana Harbor in Cuba",
+    "bullets": [
+     "The United States conducted a military strike targeting Havana Harbor in Havana, Cuba.",
+     "U.S. President Donald Trump claimed the strike destroyed Cuban offensive missile and drone programs.",
+     "One person was reported injured in the military operation."
+    ],
+    "angle": "Relates to UPSC GS-II International Relations and geopolitics of the Americas.",
+    "facts": [
+     {
+      "k": "Target location",
+      "v": "Havana Harbor, Cuba"
+     },
+     {
+      "k": "Reported casualties",
+      "v": "One person injured"
+     }
+    ],
+    "context": [
+     "Havana is the capital city and main port of Cuba.",
+     "Relations between the United States and Cuba have witnessed long-standing geopolitical tensions."
+    ]
+   },
+   "hi": {
+    "title": "अमेरिका ने क्यूबा के हवाना हार्बर पर सैन्य हमला किया",
+    "bullets": [
+     "संयुक्त राज्य अमेरिका ने क्यूबा के हवाना स्थित हवाना हार्बर पर एक सैन्य हमला किया।",
+     "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने दावा किया कि इस हमले ने क्यूबा के आक्रामक ड्रोन और मिसाइल कार्यक्रमों को नष्ट कर दिया।",
+     "इस सैन्य कार्रवाई में एक व्यक्ति के घायल होने की सूचना है।"
+    ],
+    "angle": "यूपीएससी जीएस-II अंतरराष्ट्रीय संबंध और लैटिन अमेरिकी भू-राजनीति के दृष्टिकोण से प्रासंगिक।",
+    "facts": [
+     {
+      "k": "हमले का स्थान",
+      "v": "हवाना हार्बर, क्यूबा"
+     },
+     {
+      "k": "घायल संख्या",
+      "v": "एक व्यक्ति"
+     }
+    ],
+    "context": [
+     "हवाना क्यूबा की राजधानी और प्रमुख बंदरगाह शहर है।",
+     "संयुक्त राज्य अमेरिका और क्यूबा के बीच दशकों से भू-राजनीतिक तनाव बना हुआ है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/La_Habana_Nasa.jpg/500px-La_Habana_Nasa.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Havana_Harbor"
+   },
+   "checks": []
+  },
+  {
+   "id": "air-b24a529713d8",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.83,
+   "tags": [
+    "PM Vishwakarma Scheme",
+    "MSME",
+    "Artisans",
+    "Skill Training"
+   ],
+   "image_query": "Ministry of Micro Small and Medium Enterprises",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/25-lakh-applications-approved-for-assistance-under-pm-vishwakarma-scheme-since-its-launch/",
+    "published": "2026-12-28"
+   },
+   "en": {
+    "title": "25 Lakh Applications Approved Under PM Vishwakarma Scheme",
+    "bullets": [
+     "Since launch in September 2023, 25 lakh applications have been approved under PM Vishwakarma Scheme.",
+     "Around 20 lakh beneficiaries have received toolkits under the scheme, which covers 18 traditional trades.",
+     "Target set to benefit 30 lakh traditional artisans and craftspeople by March 2028.",
+     "Offers collateral-free loans at concessional 5% interest: 1st tranche up to ₹1 lakh (18 months) and 2nd up to ₹2 lakh (30 months)."
+    ],
+    "angle": "Important for UPSC GS-II & GS-III government schemes, artisan welfare, and financial inclusion policies.",
+    "facts": [
+     {
+      "k": "Launch date",
+      "v": "September 2023"
+     },
+     {
+      "k": "Approved applications",
+      "v": "25 lakh"
+     },
+     {
+      "k": "Trades covered",
+      "v": "18 traditional trades"
+     },
+     {
+      "k": "Loan interest rate",
+      "v": "5 per cent"
+     }
+    ],
+    "context": [
+     "The PM Vishwakarma Scheme was launched in September 2023 to provide end-to-end support to artisans and craftspeople.",
+     "It offers skill training, modern toolkit incentive, credit support, and market linkage without requiring state-wise quotas."
+    ]
+   },
+   "hi": {
+    "title": "पीएम विश्वकर्मा योजना के तहत 25 लाख आवेदन स्वीकृत",
+    "bullets": [
+     "सितंबर 2023 में शुरुआत के बाद से पीएम विश्वकर्मा योजना के तहत 25 लाख आवेदनों को स्वीकृति दी जा चुकी है।",
+     "योजना के तहत अब तक लगभग 20 लाख लाभार्थियों को टूलकिट प्रदान किए गए हैं; यह 18 पारंपरिक शिल्पों को कवर करती है।",
+     "मार्च 2028 तक 30 लाख पारंपरिक कारीगरों और शिल्पकारों को लाभान्वित करने का लक्ष्य रखा गया है।",
+     "5% रियायती ब्याज दर पर संपार्श्विक-मुक्त ऋण: पहली किस्त ₹1 लाख (18 महीने) और दूसरी ₹2 लाख (30 महीने) तक।"
+    ],
+    "angle": "यूपीएससी जीएस-II और जीएस-III के तहत सरकारी योजनाओं, कारीगर कल्याण और वित्तीय समावेशन के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "शुरुआत तिथि",
+      "v": "सितंबर 2023"
+     },
+     {
+      "k": "स्वीकृत आवेदन",
+      "v": "25 लाख"
+     },
+     {
+      "k": "कवर किए गए व्यवसाय",
+      "v": "18 पारंपरिक व्यवसाय"
+     },
+     {
+      "k": "रियायती ब्याज दर",
+      "v": "5 प्रतिशत"
+     }
+    ],
+    "context": [
+     "पीएम विश्वकर्मा योजना सितंबर 2023 में पारंपरिक कारीगरों और शिल्पकारों को समग्र सहायता प्रदान करने हेतु शुरू की गई थी।",
+     "योजना कौशल प्रशिक्षण, टूलकिट प्रोत्साहन और संपार्श्विक-मुक्त रियायती ऋण सहायता प्रदान करती है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Woman_harvesting_wheat%2C_Raisen_district%2C_Madhya_Pradesh%2C_India_ggia_version.jpg/500px-Woman_harvesting_wheat%2C_Raisen_district%2C_Madhya_Pradesh%2C_India_ggia_version.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Women_in_India"
+   }
+  },
+  {
+   "id": "wiki-c48946609586",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "defence"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Sheikh Hasina",
+    "Bangladesh",
+    "Petrapole",
+    "West Bengal"
+   ],
+   "image_query": "Petrapole",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+    "published": "2026-12-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Sheikh Hasina Arrives at Petrapole Border and Announces Return to New Delhi",
+    "bullets": [
+     "Former Bangladeshi prime minister Sheikh Hasina arrived at the Petrapole border crossing in West Bengal, India.",
+     "She addressed the media for the first time since her 2024 ousting and faced denial of entry into Bangladesh.",
+     "After waiting at the immigration check post, she announced that she will return to New Delhi."
+    ],
+    "angle": "Important for international relations and India-Bangladesh diplomatic developments in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Petrapole border crossing"
+     },
+     {
+      "k": "Destination",
+      "v": "New Delhi"
+     }
+    ],
+    "context": [
+     "Sheikh Hasina was ousted from power in Bangladesh in 2024 following massive protests and political upheaval.",
+     "She subsequently faced legal cases and a death sentence related to her role in the July massacre.",
+     "She sought refuge and has been staying in India, leading to high-profile geopolitical developments between New Delhi and Dhaka."
+    ]
+   },
+   "hi": {
+    "title": "शेक हसीना ने पेटrapole सीमा पर पहुंचकर नई दिल्ली लौटने की घोषणा की",
+    "bullets": [
+     "बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना भारत के पश्चिम बंगाल में पेट्रापोल सीमा चौकी पर पहुंचीं।",
+     "उन्होंने 2024 में सत्ता से बेदखल होने के बाद पहली बार मीडिया को संबोधित किया और उन्हें बांग्लादेश में प्रवेश से रोक दिया गया।",
+     "इमिग्रेशन चेक पोस्ट पर इंतजार करने के बाद उन्होंने घोषणा की कि वह नई दिल्ली लौटेंगी।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II के तहत भारत-बांग्लादेश संबंधों और कूटनीति के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "पेट्रापोल सीमा चौकी"
+     },
+     {
+      "k": "गंतव्य",
+      "v": "नई दिल्ली"
+     }
+    ],
+    "context": [
+     "वर्ष 2024 में बड़े पैमाने पर विरोध प्रदर्शनों और राजनीतिक उथल-पुथल के बाद शेख हसीना को बांग्लादेश की सत्ता से बेदखल कर दिया गया था।",
+     "इसके बाद उन्हें जुलाई नरसंहार में उनकी भूमिका से जुड़े कानूनी मामलों और मौत की सजा का सामना करना पड़ा।",
+     "उन्होंने भारत में शरण ली, जिससे नई दिल्ली और ढाका के बीच भू-राजनीतिक संबंध चर्चा में रहे हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1329.JPG/500px-Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1329.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Petrapole"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-4ba188df3c28",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.76,
+   "tags": [
+    "Lancang-Mekong",
+    "Guilin",
+    "China",
+    "Leaders Meeting"
+   ],
+   "image_query": "Guilin",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+    "published": "2026-12-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "5th Lancang–Mekong Cooperation Leaders' Meeting Held in Guilin, China",
+    "bullets": [
+     "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China.",
+     "The summit brings together leaders from countries along the Lancang-Mekong river basin.",
+     "Discussions focus on regional economic cooperation, connectivity, and sustainable development."
+    ],
+    "angle": "Important for international relations and regional groupings in General Studies Paper II.",
+    "facts": [
+     {
+      "k": "Event",
+      "v": "5th Lancang–Mekong Cooperation Leaders' Meeting"
+     },
+     {
+      "k": "Venue",
+      "v": "Guilin, China"
+     }
+    ],
+    "context": [
+     "The Lancang-Mekong Cooperation (LMC) is a multilateral cooperation mechanism involving China, Myanmar, Thailand, Laos, Cambodia, and Vietnam.",
+     "It focuses on water resources, agriculture, poverty reduction, and cross-border connectivity along the Mekong River basin."
+    ]
+   },
+   "hi": {
+    "title": "चीन के गुइलिं में 5वीं लांगसांग-मेकांग सहयोग नेताओं की बैठक आयोजित",
+    "bullets": [
+     "5वीं लांगसांग-मेकांग सहयोग नेताओं की बैठक चीन के गुइलिं में हो रही है।",
+     "इस शिखर सम्मेलन में लांगसांग-मेकांग नदी बेसिन के देशों के नेता शामिल हो रहे हैं।",
+     "चर्चा का मुख्य केंद्र क्षेत्रीय आर्थिक सहयोग, संपर्क और सतत विकास पर है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II के तहत अंतर्राष्ट्रीय संबंधों और क्षेत्रीय समूहों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "आयोजन",
+      "v": "5वीं लांगसांग-मेकांग सहयोग नेताओं की बैठक"
+     },
+     {
+      "k": "स्थान",
+      "v": "गुइलिं, चीन"
+     }
+    ],
+    "context": [
+     "लांगसांग-मेकांग सहयोग (LMC) चीन, म्यांमार, थाईलैंड, लाओस, कंबोडिया और वियतनाम से जुड़ा एक बहुपक्षीय सहयोग तंत्र है।",
+     "यह मेकांग नदी बेसिन के साथ जल संसाधनों, कृषि, गरीबी उन्मूलन और सीमा पार संपर्क पर ध्यान केंद्रित करता है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg/500px-Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Guilin"
+   },
+   "checks": []
+  },
+  {
+   "id": "un-cfbd8db5233e",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.74,
+   "tags": [
+    "Ecuador",
+    "El Nino",
+    "Oil spill",
+    "Floods"
+   ],
+   "image_query": "Ecuador",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1169077",
+    "published": "2026-12-27"
+   },
+   "en": {
+    "title": "El Niño Rains Leave Over 100 Dead and Trigger Oil Spill in Ecuador",
+    "bullets": [
+     "Intense El Niño-associated rains have left over 100 dead, 90 injured, and affected more than 373,000 people in Ecuador.",
+     "Heavy downpours triggered an oil spill at the Esmeraldas refinery, contaminating the Teaone and Esmeraldas rivers and reaching homes.",
+     "The Ecuadorian government declared a national state of emergency on December 13 for 90 days as UN agencies mobilise emergency aid."
+    ],
+    "angle": "Important for environmental disasters, climate phenomena, and international humanitarian response in General Studies Paper I and III.",
+    "facts": [
+     {
+      "k": "Death Toll",
+      "v": "Over 100 dead"
+     },
+     {
+      "k": "Emergency Declaration Date",
+      "v": "13 December"
+     }
+    ],
+    "context": [
+     "Ecuador has been experiencing severe weather and intense rainfall linked to the El Niño phenomenon since the end of August.",
+     "The heavy Christmas holiday rainfall severely impacted provinces like Esmeraldas and Manabí, causing severe flooding and landslides.",
+     "UN agencies including UNHCR, UNFPA, and WFP have stepped in to coordinate humanitarian response, deliver supplies, and deploy medical brigades."
+    ]
+   },
+   "checks": [
+    "Hindi version has numbers not in the source (shown in English only)"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Vladimir_Putin_with_victims_of_Nord-Ost_terrorism.jpg/500px-Vladimir_Putin_with_victims_of_Nord-Ost_terrorism.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/2002"
+   }
+  },
+  {
+   "id": "air-bc546e81c54b",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.7,
+   "tags": [
+    "Meghalaya",
+    "Coal Mine",
+    "East Jaintia Hills",
+    "Assam"
+   ],
+   "image_query": "East Jaintia Hills district",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/meghalaya-police-arrests-3-in-coal-mine-blast-incident-at-thlangmoui-forest-in-east-jaintia-hills/",
+    "published": "2026-12-28"
+   },
+   "en": {
+    "title": "8 Dead in Suspected Coal Mine Blast in Meghalaya's East Jaintia Hills",
+    "bullets": [
+     "Eight persons were reported dead in a suspected coal mine blast at Thlangmoui in East Jaintia Hills, Meghalaya.",
+     "Five of the deceased were residents of Darrang district in Assam.",
+     "The remaining three victims belonged to Dhubri district in Assam.",
+     "The details were confirmed by the Deputy Commissioner's Office at Khliehriat based on information from the Superintendent of Police."
+    ],
+    "angle": "Relevant for GS Paper III (Disaster Management and Mining Regulations) and State-specific General Knowledge.",
+    "facts": [
+     {
+      "k": "Location of blast",
+      "v": "Thlangmoui, East Jaintia Hills, Meghalaya"
+     },
+     {
+      "k": "Fatalities count",
+      "v": "8 persons"
+     },
+     {
+      "k": "Origin of victims",
+      "v": "5 from Darrang and 3 from Dhubri (Assam)"
+     }
+    ],
+    "context": [
+     "Coal mining in Meghalaya, particularly in the Jaintia Hills region, has historically raised major environmental and safety concerns.",
+     "Unscientific practices such as rat-hole mining led the National Green Tribunal (NGT) to ban unscientific coal mining in the state in 2014.",
+     "Despite regulatory bans, unsafe mining incidents and illegal operations have periodically resulted in fatal accidents in the region."
+    ]
+   },
+   "hi": {
+    "title": "मेघालय के ईस्ट जयंतिया हिल्स में संदिग्ध खदान विस्फोट में 8 की मौत",
+    "bullets": [
+     "मेघालय के ईस्ट जयंतिया हिल्स जिले के थलांगमुई में एक संदिग्ध कोयला खदान विस्फोट में आठ लोगों की मौत की पुष्टि की गई है।",
+     "मृतकों में से पांच की पहचान असम के दर्रांग जिले के निवासियों के रूप में हुई है।",
+     "शेष तीन मृतक असम के धुबरी जिले के रहने वाले थे।",
+     "ख्लिहरियाट स्थित उपायुक्त कार्यालय ने पुलिस अधीक्षक से प्राप्त सूचना के आधार पर इस घटना की पुष्टि की।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र-III (आपदा प्रबंधन और खनन नियमन) और राज्य-विशेष सामान्य ज्ञान के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "विस्फोट का स्थान",
+      "v": "थलांगमुई, ईस्ट जयंतिया हिल्स, मेघालय"
+     },
+     {
+      "k": "मृतकों की संख्या",
+      "v": "8 व्यक्ति"
+     },
+     {
+      "k": "पीड़ितों का मूल निवास",
+      "v": "असम के दर्रांग से 5 और धुबरी से 3"
+     }
+    ],
+    "context": [
+     "मेघालय, विशेष रूप से जयंतिया हिल्स क्षेत्र में कोयला खनन ऐतिहासिक रूप से गंभीर पर्यावरण और सुरक्षा चिंताओं का विषय रहा है।",
+     "रेट-होल माइनिंग जैसी अवैज्ञानिकी प्रथाओं के कारण राष्ट्रीय हरित अधिकरण (NGT) ने 2014 में राज्य में अवैज्ञानिक कोयला खनन पर रोक लगा दी थी।",
+     "नियामक प्रतिबंधों के बावजूद, असुरक्षित खनन गतिविधियों और दुर्घटनाओं के कारण क्षेत्र में समय-समय पर जानलेवा हादसे होते रहे हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Lukha_River_The_Green_Reflection_%28187603153%29.jpeg/500px-Lukha_River_The_Green_Reflection_%28187603153%29.jpeg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/East_Jaintia_Hills_district"
+   }
+  },
+  {
+   "id": "wiki-09132c7dbb06",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.69,
+   "tags": [
+    "Sudan",
+    "Ethiopia",
+    "Rapid Support Forces",
+    "Border Conflict"
+   ],
+   "image_query": "Metemma",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+    "published": "2026-12-27",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Sudan Declares Ethiopia as an Aggressor State Over Border Attacks",
+    "bullets": [
+     "Sudan has officially declared neighboring Ethiopia as an aggressor state.",
+     "The declaration follows attacks launched by Rapid Support Forces (RSF) units at the Gallabat–Metemma border.",
+     "Sudan stated that the paramilitary forces launched these attacks directly from Ethiopian territory."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations and Bilateral Conflict Dynamics).",
+    "facts": [
+     {
+      "k": "Declaration by Sudan",
+      "v": "Declared Ethiopia as an aggressor state"
+     },
+     {
+      "k": "Border area involved",
+      "v": "Gallabat – Metemma border"
+     }
+    ],
+    "context": [
+     "Sudan has been engaged in a major internal conflict between the Sudanese Armed Forces and the paramilitary Rapid Support Forces (RSF).",
+     "The border region between Sudan and Ethiopia near Gallabat and Metemma has historically been a flashpoint for cross-border skirmishes.",
+     "Escalation at the border threatens to regionalize the Sudanese domestic conflict, pulling neighbor states into broader hostilities."
+    ]
+   },
+   "hi": {
+    "title": "सीमा पर हमलों के बाद सूडान ने इथियोपिया को आक्रामक देश घोषित किया",
+    "bullets": [
+     "सूडान ने आधिकारिक तौर पर पड़ोसी देश इथियोपिया को एक आक्रामक (Aggressor) राज्य घोषित किया है।",
+     "यह घोषणा गल्लाबात-मतेम्मा सीमा पर रैपिड सपोर्ट फोर्सेस (RSF) की इकाइयों द्वारा किए गए हमलों के बाद की गई।",
+     "सूडान का कहना है कि अर्धसैनिक बलों ने ये हमले इथियोपियाई क्षेत्र के अंदर से संचालित किए।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र-II (अंतर्राष्ट्रीय संबंध एवं द्विपक्षीय सीमा विवाद) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "सूडान की घोषणा",
+      "v": "इथियोपिया को आक्रामक राज्य घोषित किया"
+     },
+     {
+      "k": "संबंधित सीमा क्षेत्र",
+      "v": "गल्लाबात - मतेम्मा सीमा"
+     }
+    ],
+    "context": [
+     "सूडान में सूडानी सशस्त्र बलों और अर्धसैनिक रैपिड सपोर्ट फोर्सेस (RSF) के बीच गंभीर आंतरिक संघर्ष चल रहा है।",
+     "गल्लाबात और मतेम्मा के पास सूडान और इथियोपिया की सीमा ऐतिहासिक रूप से सीमा पार झड़पों का केंद्र रही है।",
+     "सीमा पर यह तनाव सूडान के आंतरिक संघर्ष को व्यापक क्षेत्रीय सैन्य संघर्ष में बदलने का जोखिम पैदा करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/MahdistsvsEthiopians.png/500px-MahdistsvsEthiopians.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Battle_of_Gallabat"
+   }
+  },
+  {
+   "id": "rbi-f0cb4ee7b325",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc"
+   ],
+   "importance": 0.68,
+   "tags": [
+    "RBI",
+    "Banking Sector",
+    "Statistical Tables",
+    "Commercial Banks"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+    "published": "2026-12-28"
+   },
+   "en": {
+    "title": "RBI Releases Annual Publication 'Statistical Tables Relating to Banks in India: 2025-26'",
+    "bullets": [
+     "The Reserve Bank of India released its annual web publication titled 'Statistical Tables Relating to Banks in India: 2025-26'.",
+     "It presents entity-wise details of assets, liabilities, income, expenses, CRARs, NPA movements, and employee counts of scheduled commercial banks.",
+     "The publication excludes Regional Rural Banks (RRBs) for commercial bank metrics but includes state-wise data for rural co-operative banks.",
+     "Key findings are released simultaneously alongside the 'Report on Trend and Progress of Banking in India 2025-26'."
+    ],
+    "angle": "Relevant for GS Paper III (Indian Economy, Banking Sector and RBI Publications).",
+    "facts": [
+     {
+      "k": "Publication Title",
+      "v": "Statistical Tables Relating to Banks in India: 2025-26"
+     },
+     {
+      "k": "Excluded from SCB details",
+      "v": "Regional Rural Banks (RRBs)"
+     },
+     {
+      "k": "Simultaneous report",
+      "v": "Report on Trend and Progress of Banking in India 2025-26"
+     }
+    ],
+    "context": [
+     "The Reserve Bank of India (RBI) regularly publishes statistical data to maintain transparency in the Indian financial system.",
+     "The Database on Indian Economy (DBIE) portal serves as RBI's primary repository for time series data on banking and macroeconomic indicators.",
+     "These publications help policymakers and researchers analyze bank health, credit growth, and non-performing assets."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने 'भारत में बैंकों से संबंधित सांख्यिकी सारणी: 2025-26' जारी की",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने अपनी वार्षिक वेब प्रकाशन 'भारत में बैंकों से संबंधित सांख्यिकी सारणी: 2025-26' जारी की।",
+     "इसमें अनुसूचित वाणिज्यिक बैंकों की संपत्ति, देनदारियों, आय, व्यय, सीआरएआर, और एनपीए उतार-चढ़ाव की संस्था-वार जानकारी शामिल है।",
+     "यह प्रकाशन वाणिज्यिक बैंकों के मुख्य आंकड़ों से क्षेत्रीय ग्रामीण बैंकों (RRBs) को बाहर रखता है, लेकिन ग्रामीण सहकारी बैंकों के राज्य-वार आंकड़े प्रस्तुत करता है।",
+     "इसके मुख्य बिंदु 'भारत में बैंकिंग की प्रवृत्ति और प्रगति की रिपोर्ट 2025-26' में भी एक साथ जारी किए गए हैं।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र-III (भारतीय अर्थव्यवस्था, बैंकिंग क्षेत्र और आरबीआई प्रकाशन) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "प्रकाशन का शीर्षक",
+      "v": "भारत में बैंकों से संबंधित सांख्यिकी सारणी: 2025-26"
+     },
+     {
+      "k": "वाणिज्यिक बैंक विवरण से बाहर",
+      "v": "क्षेत्रीय ग्रामीण बैंक (RRBs)"
+     },
+     {
+      "k": "साथ में जारी रिपोर्ट",
+      "v": "भारत में बैंकिंग की प्रवृत्ति और प्रगति की रिपोर्ट 2025-26"
+     }
+    ],
+    "context": [
+     "भारतीय रिजर्व बैंक (आरबीआई) भारतीय वित्तीय प्रणाली में पारदर्शिता बनाए रखने के लिए नियमित रूप से सांख्यिकीय आंकड़े प्रकाशित करता है।",
+     "भारतीय अर्थव्यवस्था का डेटाबेस (DBIE) पोर्टल बैंकिंग और व्यापक आर्थिक संकेतकों पर आंकड़े उपलब्ध कराता है।",
+     "ये प्रकाशन नीति निर्माताओं और शोधकर्ताओं को बैंकों के स्वास्थ्य और एनपीए का विश्लेषण करने में मदद करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-f769294bd95f",
+   "category": "sports",
+   "exams": [
+    "ssc",
+    "state_psc",
+    "railways"
+   ],
+   "importance": 0.65,
+   "tags": [
+    "Hockey India",
+    "Senior Women National Champion",
+    "Punjab",
+    "Kolkata"
+   ],
+   "image_query": "Field hockey",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+    "published": "2026-12-28"
+   },
+   "en": {
+    "title": "Punjab Wins 16th Hockey India Senior Women National Championship 2026",
+    "bullets": [
+     "Hockey Punjab emerged champions of the 16th Hockey India Senior Women National Championship 2026.",
+     "Punjab defeated the Hockey Association of Odisha 1-0 in the final match played at Salt Lake, Kolkata.",
+     "Hockey Maharashtra secured the bronze medal by defeating Hockey Madhya Pradesh 3-0."
+    ],
+    "angle": "Relevant for State PCS and Sports-related General Awareness examinations.",
+    "facts": [
+     {
+      "k": "Tournament Winner",
+      "v": "Hockey Punjab"
+     },
+     {
+      "k": "Runner-up",
+      "v": "Hockey Association of Odisha"
+     },
+     {
+      "k": "Bronze Medal Winner",
+      "v": "Hockey Maharashtra"
+     }
+    ],
+    "context": [
+     "The Hockey India Senior Women National Championship is India's premier domestic field hockey tournament for women.",
+     "The tournament provides a platform for national team selectors to identify talent for international competitions.",
+     "The 16th edition of the championship concluded at Salt Lake in Kolkata, West Bengal."
+    ]
+   },
+   "hi": {
+    "title": "पंजाब ने 16वीं हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप 2026 जीती",
+    "bullets": [
+     "हॉकी पंजाब ने 16वीं हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप 2026 का खिताब जीत लिया।",
+     "पंजाब ने कोलकाता के साल्ट लेक में खेले गए फाइनल मुकाबले में हॉकी एसोसिएशन ऑफ ओडिशा को 1-0 से हराया।",
+     "हॉकी महाराष्ट्र ने हॉकी मध्य प्रदेश को 3-0 से हराकर कांस्य पदक हासिल किया।"
+    ],
+    "angle": "यह राज्य पीसीएस और खेल-संबंधित सामान्य जागरूकता परीक्षाओं के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "टूर्नामेंट विजेता",
+      "v": "हॉकी पंजाब"
+     },
+     {
+      "k": "उपविजेता",
+      "v": "हॉकी एसोसिएशन ऑफ ओडिशा"
+     },
+     {
+      "k": "कांस्य पदक विजेता",
+      "v": "हॉकी महाराष्ट्र"
+     }
+    ],
+    "context": [
+     "हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप महिलाओं के लिए भारत की प्रमुख घरेलू फ़ील्ड हॉकी प्रतियोगिता है।",
+     "यह टूर्नामेंट राष्ट्रीय टीम के चयनकर्ताओं को अंतर्राष्ट्रीय प्रतियोगिताओं के लिए प्रतिभाओं की पहचान करने का मंच प्रदान करता है।",
+     "चैंपियनशिप का 16वां संस्करण पश्चिम बंगाल के कोलकाता स्थित साल्ट लेक में संपन्न हुआ।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg/500px-Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Field_hockey"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "rbi-2d2fc5907db9-q1",
+   "item": "rbi-2d2fc5907db9",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "According to the RBI's Report on Trend and Progress of Banking in India 2025-26, what was the gross non-performing assets (GNPA) ratio of scheduled commercial banks at the end of September 2026?",
+    "options": [
+     "1.5%",
+     "1.7%",
+     "2.1%",
+     "2.4%"
+    ],
+    "explain": "The report notes that the GNPA ratio of scheduled commercial banks declined to a multi-decadal low of 1.7% at end-March 2026 and further to 1.5% at end-September 2026."
+   },
+   "evidence": "Asset quality of the SCBs strengthened further, with gross non-performing assets (GNPA) ratio declining to a multi-decadal low of 1.7 per cent at end-March 2026 and 1.5 per cent at end-September 2026.",
+   "hi": {
+    "q": "आरबीआई की 'भारत में बैंकिंग की प्रवृत्ति और प्रगति रिपोर्ट 2025-26' के अनुसार, सितंबर 2026 के अंत में अनुसूचित वाणिज्यिक बैंकों का सकल एनपीए (GNPA) अनुपात कितना था?",
+    "options": [
+     "1.5%",
+     "1.7%",
+     "2.1%",
+     "2.4%"
+    ],
+    "explain": "रिपोर्ट के अनुसार, अनुसूचित वाणिज्यिक बैंकों का GNPA अनुपात मार्च 2026 में 1.7% और सितंबर 2026 के अंत तक घटकर 1.5% हो गया।"
+   }
+  },
+  {
+   "id": "air-25d326fbbb39-q1",
+   "item": "air-25d326fbbb39",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which state secured the first position in the Best State category for Water Resource Management at the 7th National Water Awards for 2025?",
+    "options": [
+     "Uttar Pradesh",
+     "Tamil Nadu",
+     "Andhra Pradesh",
+     "Gujarat"
+    ],
+    "explain": "At the 7th National Water Awards for 2025, Uttar Pradesh secured the first position in the Best State category for Water Resource Management, followed by Haryana and Gujarat."
+   },
+   "evidence": "According to the ranking, Uttar Pradesh has secured the first position in the Best State category for Water Resource Management, followed by Haryana and Gujarat.",
+   "hi": {
+    "q": "वर्ष 2025 के 7वें राष्ट्रीय जल पुरस्कारों में जल संसाधन प्रबंधन के लिए सर्वश्रेष्ठ राज्य श्रेणी में किस राज्य ने पहला स्थान प्राप्त किया?",
+    "options": [
+     "उत्तर प्रदेश",
+     "तमिलनाडु",
+     "आंध्र प्रदेश",
+     "गुजरात"
+    ],
+    "explain": "7वें राष्ट्रीय जल पुरस्कारों में जल संसाधन प्रबंधन हेतु सर्वश्रेष्ठ राज्य श्रेणी में उत्तर प्रदेश पहले, हरियाणा दूसरे और गुजरात तीसरे स्थान पर रहा।"
+   }
+  },
+  {
+   "id": "wiki-37ad658392fc-q1",
+   "item": "wiki-37ad658392fc",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, the United States conducted a military strike targeting which location in Cuba?",
+    "options": [
+     "Havana Harbor",
+     "Santiago de Cuba",
+     "Guantanamo Bay",
+     "Cienfuegos Bay"
+    ],
+    "explain": "The United States launched a military strike on Havana Harbor in Havana, Cuba, claiming to target Cuban drone and missile programs."
+   },
+   "evidence": "The United States launches a military strike on the Havana Harbor in Havana , Cuba , with U.S. president Donald Trump claiming the operation destroyed Cuban offensive drone and missile programs.",
+   "hi": {
+    "q": "दिसंबर 2026 में, संयुक्त राज्य अमेरिका ने क्यूबा के किस स्थान को निशाना बनाकर सैन्य हमला किया?",
+    "options": [
+     "हवाना हार्बर",
+     "सैंटियागो डे क्यूबा",
+     "ग्वांतानामो बे",
+     "सिएनफ्यूगोस बे"
+    ],
+    "explain": "अमेरिका ने क्यूबा की राजधानी हवाना में स्थित हवाना हार्बर पर सैन्य हमला किया।"
+   }
+  },
+  {
+   "id": "air-b24a529713d8-q1",
+   "item": "air-b24a529713d8",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the PM Vishwakarma Scheme, at what concessional interest rate are collateral-free loans provided to eligible artisans?",
+    "options": [
+     "5 per cent",
+     "7 per cent",
+     "9 per cent",
+     "11 per cent"
+    ],
+    "explain": "Under the PM Vishwakarma Scheme, collateral-free loans are offered at a concessional interest rate of 5%, compared to prevailing commercial bank rates."
+   },
+   "evidence": "Mr Manji said that under the scheme, the loans are offered at a concessional interest rate of five per cent, compared to the prevailing bank rate of around 13 per cent.",
+   "hi": {
+    "q": "पीएम विश्वकर्मा योजना के तहत पात्र कारीगरों को किस रियायती ब्याज दर पर संपार्श्विक-मुक्त (कोलेटरल-फ्री) ऋण प्रदान किया जाता है?",
+    "options": [
+     "5 प्रतिशत",
+     "7 प्रतिशत",
+     "9 प्रतिशत",
+     "11 प्रतिशत"
+    ],
+    "explain": "पीएम विश्वकर्मा योजना के तहत कारीगरों को 5 प्रतिशत की रियायती ब्याज दर पर ऋण उपलब्ध कराया जाता है।"
+   }
+  },
+  {
+   "id": "wiki-c48946609586-q1",
+   "item": "wiki-c48946609586",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "At which border crossing in West Bengal did former Bangladeshi prime minister Sheikh Hasina arrive after her 2024 ousting?",
+    "options": [
+     "Petrapole",
+     "Gozadanga",
+     "Hilli",
+     "Changrabandha"
+    ],
+    "explain": "The document notes that Sheikh Hasina arrived at the Petrapole border crossing in West Bengal."
+   },
+   "evidence": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal , India , addresses the media for the first time since her 2024 ousting , and is denied entry into Bangladesh after waiting at the immigration check post , despite facing a death sentence for her role in the July massacre , and announces she will return to New Delhi .",
+   "hi": {
+    "q": "2024 में सत्ता से बेदखल होने के बाद बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना पश्चिम बंगाल में किस सीमा चौकी पर पहुँचीं?",
+    "options": [
+     "पेट्रापोल",
+     "गोज़ाडंगा",
+     "हिली",
+     "चांगराबंदा"
+    ],
+    "explain": "दस्तावेज़ के अनुसार शेख हसीना पश्चिम बंगाल के पेट्रापोल सीमा चौकी पर पहुँचीं।"
+   }
+  },
+  {
+   "id": "wiki-4ba188df3c28-q1",
+   "item": "wiki-4ba188df3c28",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which city is the 5th Lancang–Mekong Cooperation Leaders' Meeting taking place?",
+    "options": [
+     "Guilin",
+     "Beijing",
+     "Shanghai",
+     "Kunming"
+    ],
+    "explain": "The document states that the 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China."
+   },
+   "evidence": "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin , China .",
+   "hi": {
+    "q": "5वीं लांगसांग-मेकांग सहयोग नेताओं की बैठक किस शहर में आयोजित की जा रही है?",
+    "options": [
+     "गुइलिं",
+     "बीजिंग",
+     "शंघाई",
+     "कुनमिंग"
+    ],
+    "explain": "दस्तावेज़ के अनुसार 5वीं लांगसांग-मेकांग सहयोग नेताओं की बैठक चीन के गुइलिं में हो रही है।"
+   }
+  },
+  {
+   "id": "un-cfbd8db5233e-q1",
+   "item": "un-cfbd8db5233e",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "On which date did the Ecuadorian government declare a national state of emergency due to the severe weather conditions?",
+    "options": [
+     "13 December",
+     "20 December",
+     "25 December",
+     "30 November"
+    ],
+    "explain": "The document specifies that the government had declared a national state of emergency on 13 December for a period of 90 days."
+   },
+   "evidence": "The government had declared a national state of emergency on 13 December for a period of 90 days.",
+   "hi": {
+    "q": "खराब मौसम की स्थिति के कारण इक्वाडोर की सरकार ने किस तारीख को राष्ट्रीय आपातकाल की घोषणा की थी?",
+    "options": [
+     "13 दिसंबर",
+     "20 दिसंबर",
+     "25 दिसंबर",
+     "30 नवंबर"
+    ],
+    "explain": "दस्तावेज़ के अनुसार सरकार ने 13 दिसंबर को 90 दिनों की अवधि के लिए राष्ट्रीय आपातकाल की घोषणा की थी।"
+   }
+  },
+  {
+   "id": "air-bc546e81c54b-q1",
+   "item": "air-bc546e81c54b",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, a suspected coal mine blast resulted in eight fatalities at Thlangmoui in which state?",
+    "options": [
+     "Meghalaya",
+     "Assam",
+     "Jharkhand",
+     "Chhattisgarh"
+    ],
+    "explain": "The Deputy Commissioner’s Office of East Jaintia Hills district in Meghalaya confirmed that eight persons died in a suspected coal mine blast at Thlangmoui."
+   },
+   "evidence": "In Meghalaya, the Deputy Commissioner’s Office of East Jaintia Hills district has confirmed that eight persons have been reported dead in connection with a suspected coal mine blast at Thlangmoui in the district.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस राज्य के थलांगमुई में संदिग्ध कोयला खदान विस्फोट के कारण आठ लोगों की मौत हो गई?",
+    "options": [
+     "मेघालय",
+     "असम",
+     "झारखंड",
+     "छत्तीसगढ़"
+    ],
+    "explain": "मेघालय के ईस्ट जयंतिया हिल्स जिले के उपायुक्त कार्यालय ने थलांगमुई में संदिग्ध कोयला खदान विस्फोट में आठ लोगों की मौत की पुष्टि की।"
+   }
+  },
+  {
+   "id": "wiki-09132c7dbb06-q1",
+   "item": "wiki-09132c7dbb06",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "At which border region were attacks conducted leading Sudan to declare Ethiopia an aggressor state in December 2026?",
+    "options": [
+     "Gallabat – Metemma border",
+     "Al Fashaga border",
+     "Wadi Halfa border",
+     "Kassala border"
+    ],
+    "explain": "Sudan declared Ethiopia an aggressor state after Rapid Support Forces conducted attacks at the Gallabat – Metemma border from Ethiopian territory."
+   },
+   "evidence": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat – Metemma border from Ethiopian territory.",
+   "hi": {
+    "q": "दिसंबर 2026 में किस सीमा क्षेत्र में हुए हमलों के बाद सूडान ने इथियोपिया को आक्रामक राज्य घोषित किया?",
+    "options": [
+     "गल्लाबात – मतेम्मा सीमा",
+     "अल फशागा सीमा",
+     "वादी हाल्फा सीमा",
+     "कसाला सीमा"
+    ],
+    "explain": "सूडान ने इथियोपियाई क्षेत्र से गल्लाबात - मतेम्मा सीमा पर रैपिड सपोर्ट फोर्सेस के हमलों के बाद इथियोपिया को आक्रामक राज्य घोषित किया।"
+   }
+  },
+  {
+   "id": "rbi-f0cb4ee7b325-q1",
+   "item": "rbi-f0cb4ee7b325",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which category of banks is explicitly excluded from entity-wise financial details of scheduled commercial banks in RBI's 'Statistical Tables Relating to Banks in India: 2025-26'?",
+    "options": [
+     "Regional Rural Banks",
+     "Small Finance Banks",
+     "Payment Banks",
+     "Foreign Banks"
+    ],
+    "explain": "The RBI report presents entity-wise information on liabilities, assets, CRARs, and NPAs of scheduled commercial banks, excluding regional rural banks."
+   },
+   "evidence": "The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; movement of non-performing assets (NPAs); exposure to sensitive sectors and contingent liabilities of scheduled commercial banks (excluding regional rural banks).",
+   "hi": {
+    "q": "आरबीआई के 'भारत में बैंकों से संबंधित सांख्यिकी सारणी: 2025-26' में अनुसूचित वाणिज्यिक बैंकों के संस्था-वार वित्तीय विवरणों में से किस प्रकार के बैंक को बाहर रखा गया है?",
+    "options": [
+     "क्षेत्रीय ग्रामीण बैंक",
+     "स्मॉल फाइनेंस बैंक",
+     "पेमेंट्स बैंक",
+     "विदेशी बैंक"
+    ],
+    "explain": "आरबीआई की रिपोर्ट क्षेत्रीय ग्रामीण बैंकों को छोड़कर अनुसूचित वाणिज्यिक बैंकों के देनदारियों, संपत्तियों, सीआरएआर और एनपीए पर संस्था-वार जानकारी प्रस्तुत करती है।"
+   }
+  },
+  {
+   "id": "air-f769294bd95f-q1",
+   "item": "air-f769294bd95f",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which team won the 16th Hockey India Senior Women National Championship 2026?",
+    "options": [
+     "Hockey Punjab",
+     "Hockey Association of Odisha",
+     "Hockey Maharashtra",
+     "Hockey Madhya Pradesh"
+    ],
+    "explain": "Hockey Punjab won the 16th Hockey India Senior Women National Championship 2026 after defeating Hockey Association of Odisha 1-0 in the final."
+   },
+   "evidence": "Hockey Punjab were crowned champions of the 16th Hockey India Senior Women National Championship 2026 after a 1-0 win over Hockey Association of Odisha in the final at Salt Lake in Kolkata yesterday.",
+   "hi": {
+    "q": "16वीं हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप 2026 का खिताब किस टीम ने जीता?",
+    "options": [
+     "हॉकी पंजाब",
+     "हॉकी एसोसिएशन ऑफ ओडिशा",
+     "हॉकी महाराष्ट्र",
+     "हॉकी मध्य प्रदेश"
+    ],
+    "explain": "हॉकी पंजाब ने फाइनल में हॉकी एसोसिएशन ऑफ ओडिशा को 1-0 से हराकर 16वीं हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप 2026 का खिताब जीता।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-28T17:51:47+00:00"
+}
