@@ -1,0 +1,817 @@
+{
+ "schema": 1,
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "wiki-c76fdbc0226d",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "railways",
+    "ssc"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "Jammu and Kashmir",
+    "snowfall",
+    "avalanches",
+    "disaster"
+   ],
+   "image_query": "Jammu and Kashmir",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+    "published": "2026-12-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Continuous Snowfall and Avalanches Cause 23 Deaths in Jammu and Kashmir",
+    "bullets": [
+     "A record-breaking 75-hour continuous snowfall hit Jammu and Kashmir, India.",
+     "The intense snowfall triggered multiple snow avalanches and a rockslide.",
+     "At least 23 people were killed as a result of these natural disasters."
+    ],
+    "angle": "Relevant for GS Paper I (Geography - Natural Hazards) and GS Paper III (Disaster Management).",
+    "facts": [
+     {
+      "k": "Snowfall Duration",
+      "v": "75 hours"
+     },
+     {
+      "k": "Location",
+      "v": "Jammu and Kashmir, India"
+     },
+     {
+      "k": "Fatalities",
+      "v": "At least 23"
+     }
+    ],
+    "context": [
+     "Jammu and Kashmir frequently experiences intense winter weather leading to avalanches.",
+     "Prolonged continuous precipitation weakens snowpack stability, increasing avalanche risks."
+    ]
+   },
+   "hi": {
+    "title": "जम्मू और कश्मीर में लगातार हिमपात और हिमस्खलन से 23 लोगों की मौत",
+    "bullets": [
+     "जम्मू और कश्मीर में 75 घंटे के रिकॉर्ड तोड़ लगातार हिमपात हुआ।",
+     "इस भारी हिमपात के कारण कई हिमस्खलन और एक चट्टान खिसकने की घटना हुई।",
+     "इन प्राकृतिक आपदाओं के कारण कम से कम 23 लोगों की जान चली गई।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र I (भूगोल - प्राकृतिक आपदाएँ) और प्रश्नपत्र III (आपदा प्रबंधन) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "हिमपात की अवधि",
+      "v": "75 घंटे"
+     },
+     {
+      "k": "स्थान",
+      "v": "जम्मू और कश्मीर, भारत"
+     },
+     {
+      "k": "मृतकों की संख्या",
+      "v": "कम से कम 23"
+     }
+    ],
+    "context": [
+     "जम्मू और कश्मीर में सर्दियों के मौसम में भारी बर्फबारी और हिमस्खलन की घटनाएँ होती रहती हैं।",
+     "लगातार बर्फबारी से बर्फ की परतें अस्थिर हो जाती हैं जिससे हिमस्खलन और भूस्खलन का खतरा बढ़ जाता है।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Winter_Storm_Jonas_2016_NYC_Pershing_Square.jpg/500px-Winter_Storm_Jonas_2016_NYC_Pershing_Square.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Winter_storm"
+   },
+   "checks": [
+    "question 1 dropped: correct option '75 hours' not supported by the source text"
+   ]
+  },
+  {
+   "id": "wiki-44379ef278a3",
+   "category": "states",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Tamil Nadu",
+    "drought",
+    "state of emergency",
+    "relief fund"
+   ],
+   "image_query": "Tamil Nadu",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+    "published": "2026-12-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Tamil Nadu Declares State of Emergency Across All 38 Districts Due to Drought",
+    "bullets": [
+     "The Tamil Nadu government declared a state of emergency across all 38 districts due to severe drought.",
+     "An amount of Rs 6,000 crore (US$ 640.7 million) has been allocated for drought relief efforts.",
+     "Tamil Nadu has a total recorded population of 77.6 million people."
+    ],
+    "angle": "Important for GS Paper II (State Governance) and GS Paper III (Disaster Management & Agriculture).",
+    "facts": [
+     {
+      "k": "Districts Covered",
+      "v": "All 38 districts"
+     },
+     {
+      "k": "Relief Allocation",
+      "v": "Rs 6,000 crore (US$ 640.7 million)"
+     },
+     {
+      "k": "State Population",
+      "v": "77.6 million"
+     }
+    ],
+    "context": [
+     "Deficit monsoon rains often lead to widespread agricultural and drinking water stress across states.",
+     "State governments declare emergencies to mobilize financial resources and mitigate drought impacts."
+    ]
+   },
+   "hi": {
+    "title": "तमिलनाडु ने सूखे के कारण सभी 38 जिलों में आपातकाल की घोषणा की",
+    "bullets": [
+     "तमिलनाडु सरकार ने व्यापक सूखे के कारण राज्य के सभी 38 जिलों में आपातकाल घोषित किया।",
+     "राहत कार्यों के लिए 6,000 करोड़ रुपये (640.7 मिलियन अमेरिकी डॉलर) आवंटित किए गए हैं।",
+     "तमिलनाडु की कुल जनसंख्या 77.6 मिलियन दर्ज है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (राज्य शासन) और प्रश्नपत्र III (आपदा प्रबंधन और कृषि) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रभावित जिले",
+      "v": "सभी 38 जिले"
+     },
+     {
+      "k": "राहत राशि",
+      "v": "6,000 करोड़ रुपये (640.7 मिलियन डॉलर)"
+     },
+     {
+      "k": "राज्य की जनसंख्या",
+      "v": "77.6 मिलियन"
+     }
+    ],
+    "context": [
+     "मानसून की कमी से अक्सर राज्यों में कृषि और पेयजल का संकट पैदा हो जाता है।",
+     "सूखे के प्रभावों से निपटने और वित्तीय संसाधन जुटाने के लिए राज्य सरकारें आपातकाल की घोषणा करती हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mamallapuram_view.jpg/500px-Mamallapuram_view.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Tamil_Nadu"
+   },
+   "checks": []
+  },
+  {
+   "id": "wiki-23219bebb7eb",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "United States",
+    "Cuba",
+    "Havana Harbor",
+    "conflict"
+   ],
+   "image_query": "Havana Harbor",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+    "published": "2026-12-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "United States Attacks Havana Harbor in Cuba Triggering Global Concern",
+    "bullets": [
+     "The United States launched a military strike on Havana Harbor located in Havana, Cuba.",
+     "The attack triggered widespread international concern and global condemnation.",
+     "One person was reported injured as a result of the strikes."
+    ],
+    "angle": "Relevant for GS Paper II (International Relations & Global Geopolitics).",
+    "facts": [
+     {
+      "k": "Target Location",
+      "v": "Havana Harbor, Havana, Cuba"
+     },
+     {
+      "k": "Attacking Country",
+      "v": "United States"
+     },
+     {
+      "k": "Casualties",
+      "v": "1 person injured"
+     }
+    ],
+    "context": [
+     "Havana Harbor is a key port city location in Cuba.",
+     "Military actions targeting sovereign ports lead to diplomatic friction and global geopolitical concerns."
+    ]
+   },
+   "hi": {
+    "title": "संयुक्त राज्य अमेरिका ने क्यूबा के हवाना हार्बर पर हमला किया",
+    "bullets": [
+     "संयुक्त राज्य अमेरिका ने क्यूबा के हवाना स्थित हवाना हार्बर पर हमला किया।",
+     "इस हमले ने व्यापक अंतरराष्ट्रीय चिंता और निंदा को जन्म दिया है।",
+     "इन हमलों में एक व्यक्ति के घायल होने की सूचना है।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र II (अंतरराष्ट्रीय संबंध और वैश्विक भू-राजनीति) के लिए उपयोगी।",
+    "facts": [
+     {
+      "k": "लक्ष्य स्थान",
+      "v": "हवाना हार्बर, हवाना, क्यूबा"
+     },
+     {
+      "k": "हमलावर देश",
+      "v": "संयुक्त राज्य अमेरिका"
+     },
+     {
+      "k": "हताहत",
+      "v": "1 व्यक्ति घायल"
+     }
+    ],
+    "context": [
+     "हवाना हार्बर क्यूबा का एक प्रमुख बंदरगाह क्षेत्र है।",
+     "संप्रभु बंदरगाहों पर सैन्य कार्रवाइयों से कूटनीतिक तनाव और वैश्विक भू-राजनीतिक चिंताएँ उत्पन्न होती हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/La_Habana_Nasa.jpg/500px-La_Habana_Nasa.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Havana_Harbor"
+   },
+   "checks": []
+  },
+  {
+   "id": "rbi-76a5e98c2ddf",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Reserve Bank of India",
+    "NBFC",
+    "banking regulation",
+    "branch authorisation"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+    "published": "2026-12-29"
+   },
+   "en": {
+    "title": "RBI Invites Comments on Draft NBFC Branch Authorisation Second Amendment Directions 2026",
+    "bullets": [
+     "RBI published draft directions amending regulations on the closure of branches by NBFCs.",
+     "The amendments aim to enhance operational flexibility and ease of doing business for NBFCs.",
+     "Public comments from Regulated Entities and stakeholders are invited until January 19, 2027.",
+     "Master Directions on NBFC Branch Authorisation were originally issued on November 28, 2025."
+    ],
+    "angle": "Important for GS Paper III (Indian Economy, Banking Regulations, and Financial Sector Reforms).",
+    "facts": [
+     {
+      "k": "Draft Regulations",
+      "v": "NBFC Branch Authorisation Second Amendment Directions, 2026"
+     },
+     {
+      "k": "Feedback Deadline",
+      "v": "January 19, 2027"
+     },
+     {
+      "k": "Master Directions Issued Date",
+      "v": "November 28, 2025"
+     }
+    ],
+    "context": [
+     "RBI issued Master Directions on NBFC Branch Authorisation on November 28, 2025, updated on April 15, 2026.",
+     "The framework regulates the opening and closure of branches of Non-Banking Financial Companies (NBFCs).",
+     "RBI periodically updates branch closure norms to improve operational flexibility for financial entities."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने एनबीएफसी शाखा प्राधिकरण द्वितीय संशोधन निर्देशों के प्रारूप पर सुझाव मांगे",
+    "bullets": [
+     "आरबीआई ने एनबीएफसी द्वारा शाखाएं बंद करने के नियमों में संशोधन का प्रारूप जारी किया।",
+     "इन संशोधनों का उद्देश्य एनबीएफसी के लिए परिचालन लचीलापन और सुगम व्यवसाय को बढ़ावा देना है।",
+     "विनियमित संस्थाओं और हितधारकों से 19 जनवरी 2027 तक प्रतिक्रियाएं आमंत्रित की गई हैं।",
+     "एनबीएफसी शाखा प्राधिकरण पर मुख्य निर्देश मूल रूप से 28 नवंबर 2025 को जारी किए गए थे।"
+    ],
+    "angle": "सामान्य अध्ययन प्रश्नपत्र III (भारतीय अर्थव्यवस्था, बैंकिंग विनियमन और वित्तीय क्षेत्र के सुधार) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रारूप विनियमन",
+      "v": "एनबीएफसी शाखा प्राधिकरण द्वितीय संशोधन निर्देश, 2026"
+     },
+     {
+      "k": "प्रतिक्रिया की अंतिम तिथि",
+      "v": "19 जनवरी 2027"
+     },
+     {
+      "k": "मुख्य निर्देश जारी होने की तिथि",
+      "v": "28 नवंबर 2025"
+     }
+    ],
+    "context": [
+     "आरबीआई ने 28 नवंबर 2025 को एनबीएफसी शाखा प्राधिकरण पर मास्टर निर्देश जारी किए थे, जिसे 15 अप्रैल 2026 को अपडेट किया गया था।",
+     "यह ढांचा गैर-बैंकिंग वित्तीय कंपनियों (एनबीएफसी) की शाखाओं को खोलने और बंद करने को विनियमित करता है।",
+     "वित्तीय संस्थाओं के लिए परिचालन सुगमता बढ़ाने हेतु आरबीआई समय-समय पर नियमों में संशोधन करता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "wiki-a421439a79f0",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.84,
+   "tags": [
+    "Bangladesh",
+    "India Bangladesh Relations",
+    "Petrapole"
+   ],
+   "image_query": "Petrapole",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+    "published": "2026-12-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Sheikh Hasina Denied Entry to Bangladesh at Petrapole Border Crossing",
+    "bullets": [
+     "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the Petrapole border crossing in West Bengal, India.",
+     "She addressed the media for the first time since her ousting in 2024.",
+     "She was denied entry into Bangladesh after waiting at the immigration check post.",
+     "Sheikh Hasina announced that she will return to New Delhi."
+    ],
+    "angle": "Relevant for UPSC GS Paper II (International Relations - India and its Neighbourhood).",
+    "facts": [
+     {
+      "k": "Border Location",
+      "v": "Petrapole, West Bengal"
+     }
+    ],
+    "context": [
+     "Sheikh Hasina was ousted from power in Bangladesh in 2024 following massive anti-government protests.",
+     "She has been residing in India since her resignation and departure from Bangladesh."
+    ]
+   },
+   "hi": {
+    "title": "पेट्रापोल सीमा पर शेख हसीना को बांग्लादेश में प्रवेश से रोका गया",
+    "bullets": [
+     "बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना भारत के पश्चिम बंगाल में पेट्रापोल सीमा पर पहुंचीं।",
+     "2024 में बेदखल किए जाने के बाद उन्होंने पहली बार मीडिया को संबोधित किया।",
+     "इमिग्रेशन चेक पोस्ट पर इंतजार करने के बाद उन्हें बांग्लादेश में प्रवेश से मना कर दिया गया।",
+     "शेख हसीना ने घोषणा की कि वह नई दिल्ली वापस लौटेंगी।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर II (अंतर्राष्ट्रीय संबंध - भारत और उसके पड़ोसी) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सीमा स्थल",
+      "v": "पेट्रापोल, पश्चिम बंगाल"
+     }
+    ],
+    "context": [
+     "2024 में व्यापक विरोध प्रदर्शनों के बाद शेख हसीना को बांग्लादेश में सत्ता से बेदखल कर दिया गया था।",
+     "बांग्लादेश छोड़ने के बाद से वह भारत में रह रही हैं।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1329.JPG/500px-Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1329.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Petrapole"
+   },
+   "checks": []
+  },
+  {
+   "id": "rbi-26c3ffab5e1f",
+   "category": "economy",
+   "exams": [
+    "banking",
+    "upsc",
+    "ssc"
+   ],
+   "importance": 0.8,
+   "tags": [
+    "Reserve Bank of India",
+    "Digital Banking",
+    "Banking Regulations"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+    "published": "2026-12-29"
+   },
+   "en": {
+    "title": "RBI Issues Amendment Directions for Digital Banking Channels Authorisation",
+    "bullets": [
+     "RBI updated instructions regarding digital channels for providing banking services across various regulated entities.",
+     "Chapter III, Para 8 of the instructions was updated following consolidated guidelines from the Department of Supervision.",
+     "Amendment Directions, 2026 cover Commercial Banks, Small Finance Banks, and Payments Banks.",
+     "They also apply to Local Area Banks, RRBs, Urban Co-operative Banks, and Rural Co-operative Banks."
+    ],
+    "angle": "Important for UPSC GS Paper III (Economy and Banking Regulation).",
+    "facts": [
+     {
+      "k": "Regulatory Authority",
+      "v": "Reserve Bank of India"
+     }
+    ],
+    "context": [
+     "The Reserve Bank of India regulates digital banking channel authorisations across various types of banks in India.",
+     "Consolidated technological guidelines issued by the Department of Supervision necessitated updates to existing regulatory instructions."
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने डिजिटल बैंकिंग चैनल प्राधिकरण के लिए संशोधन निर्देश जारी किए",
+    "bullets": [
+     "आरबीआई ने विभिन्न विनियमित संस्थाओं के लिए डिजिटल बैंकिंग सेवाओं के निर्देशों को अपडेट किया।",
+     "पर्यवेक्षण विभाग के समेकित दिशानिर्देशों के बाद अध्याय III, पैरा 8 को अपडेट किया गया।",
+     "संशोधन निर्देश, 2026 वाणिज्यिक बैंकों, स्मॉल फाइनेंस बैंकों और पेमेंट्स बैंकों को कवर करते हैं।",
+     "ये स्थानीय क्षेत्र बैंकों, आरआरबी और सहकारी बैंकों पर भी लागू होते हैं।"
+    ],
+    "angle": "यूपीएससी जीएस पेपर III (अर्थव्यवस्था और बैंकिंग विनियमन) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नियामक प्राधिकरण",
+      "v": "भारतीय रिज़र्व बैंक"
+     }
+    ],
+    "context": [
+     "भारतीय रिज़र्व बैंक भारत में विभिन्न प्रकार के बैंकों में डिजिटल बैंकिंग चैनल प्राधिकरणों को नियंत्रित करता है।",
+     "पर्यवेक्षण विभाग द्वारा जारी समेकित तकनीकी दिशानिर्देशों के कारण मौजूदा निर्देशों को अपडेट करना आवश्यक हो गया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "wiki-799324608edb",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.79,
+   "tags": [
+    "Ivory Coast",
+    "Haiti",
+    "United Nations"
+   ],
+   "image_query": "Haiti",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+    "published": "2026-12-29",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Ivory Coast Deploys 750 Military Personnel to UN Force in Haiti",
+    "bullets": [
+     "Ivory Coast deployed 750 military personnel to Haiti.",
+     "The troops were sent to join the United Nations Gang Suppression Force.",
+     "This is the Ivory Coast's first military deployment outside of the African continent."
+    ],
+    "angle": "Relevant for GS Paper II (International Peacekeeping and Global Security).",
+    "facts": [
+     {
+      "k": "Troop Count",
+      "v": "750 military personnel"
+     },
+     {
+      "k": "Destination Country",
+      "v": "Haiti"
+     }
+    ],
+    "context": [
+     "Haiti has experienced extreme security instability due to widespread gang violence and lawlessness.",
+     "The United Nations established a Gang Suppression Force to assist Haitian authorities in restoring peace and order."
+    ]
+   },
+   "hi": {
+    "title": "आइवरी कोस्ट ने हैती में संयुक्त राष्ट्र बल में 750 सैन्यकर्मी तैनात किए",
+    "bullets": [
+     "आइवरी कोस्ट ने हैती में 750 सैन्यकर्मियों को तैनात किया।",
+     "सैनिकों को संयुक्त राष्ट्र गिरोह दमन बल (Gang Suppression Force) में शामिल होने के लिए भेजा गया।",
+     "यह अफ्रीका के बाहर आइवरी कोस्ट की पहली सैन्य तैनाती है।"
+    ],
+    "angle": "जीएस पेपर II (अंतर्राष्ट्रीय शांति स्थापना और वैश्विक सुरक्षा) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सैन्यकर्मियों की संख्या",
+      "v": "750 सैन्यकर्मी"
+     },
+     {
+      "k": "डेस्टिनेशन देश",
+      "v": "हैती"
+     }
+    ],
+    "context": [
+     "व्यापक गिरोह हिंसा और अराजकता के कारण हैती में गंभीर सुरक्षा अस्थिरता बनी हुई है।",
+     "शांति और व्यवस्था बहाल करने में मदद के लिए संयुक्त राष्ट्र ने गिरोह दमन बल का गठन किया।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Abidjan_de_nuit.jpg/500px-Abidjan_de_nuit.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Economy_of_Ivory_Coast"
+   }
+  },
+  {
+   "id": "wiki-cbd8e40828ba",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "Libya",
+    "Saddam Haftar",
+    "Government of National Stabili"
+   ],
+   "image_query": "Libya",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+    "published": "2026-12-28",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "Saddam Haftar Sworn In as Commander-in-Chief of Libyan Arab Armed Forces",
+    "bullets": [
+     "Saddam Haftar took oath as the commander-in-chief of the Libyan Arab Armed Forces.",
+     "He succeeded his father, Khalifa Haftar, in the leadership role.",
+     "He has become the de facto leader of the Government of National Stability."
+    ],
+    "angle": "Relevant for GS Paper II (International News & World Politics).",
+    "facts": [
+     {
+      "k": "New Commander-in-Chief",
+      "v": "Saddam Haftar"
+     },
+     {
+      "k": "Predecessor",
+      "v": "Khalifa Haftar"
+     }
+    ],
+    "context": [
+     "Libya has been divided politically and militarily between opposing administrations.",
+     "General Khalifa Haftar previously headed the eastern-based Libyan Arab Armed Forces and held de facto power in that region."
+    ]
+   },
+   "hi": {
+    "title": "सद्दाम हफ़्तार ने लीबियाई अरब सशस्त्र बलों के कमांडर-इन-चीफ के रूप में शपथ ली",
+    "bullets": [
+     "सद्दाम हफ़्तार ने लीबियाई अरब सशस्त्र बलों के कमांडर-इन-चीफ के रूप में शपथ ली।",
+     "उन्होंने अपने पिता खलीफा हफ़्तार का स्थान लिया।",
+     "वह राष्ट्रीय स्थिरता सरकार (Government of National Stability) के वास्तविक (de facto) नेता बन गए हैं।"
+    ],
+    "angle": "जीएस पेपर II (अंतर्राष्ट्रीय समाचार और वैश्विक राजनीति) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "नए कमांडर-इन-चीफ",
+      "v": "सद्दाम हफ़्तार"
+     },
+     {
+      "k": "पूर्वाधिकारी",
+      "v": "खलीफा हफ़्तार"
+     }
+    ],
+    "context": [
+     "लीबिया विरोधी प्रशासनों के बीच राजनीतिक और सैन्य रूप से विभाजित रहा है।",
+     "जनरल खलीफा हफ़्तार पहले पूर्वी लीबिया स्थित सशस्त्र बलों के प्रमुख थे।"
+    ]
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Libyan_COA_used_by_Haftar.png/500px-Libyan_COA_used_by_Haftar.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Libyan_Arab_Armed_Forces"
+   },
+   "checks": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "wiki-44379ef278a3-q1",
+   "item": "wiki-44379ef278a3",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which Indian state declared a state of emergency across all its 38 districts due to widespread drought and allocated Rs 6,000 crore for relief?",
+    "options": [
+     "Karnataka",
+     "Tamil Nadu",
+     "Andhra Pradesh",
+     "Telangana"
+    ],
+    "explain": "The government of Tamil Nadu declared a state of emergency across all 38 districts due to widespread drought and allocated Rs 6,000 crore for relief."
+   },
+   "evidence": "The government of Tamil Nadu , India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought , and allocates Rs 6,000 crore ( US$ 640.7 million) for relief efforts.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस भारतीय राज्य ने व्यापक सूखे के कारण अपने सभी 38 जिलों में आपातकाल की घोषणा की और राहत के लिए 6,000 करोड़ रुपये आवंटित किए?",
+    "options": [
+     "कर्नाटक",
+     "तमिलनाडु",
+     "आंध्र प्रदेश",
+     "तेलंगाना"
+    ],
+    "explain": "तमिलनाडु सरकार ने व्यापक सूखे के कारण अपने सभी 38 जिलों में आपातकाल घोषित किया और राहत कार्यों के लिए 6,000 करोड़ रुपये आवंटित किए।"
+   }
+  },
+  {
+   "id": "wiki-23219bebb7eb-q1",
+   "item": "wiki-23219bebb7eb",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, the United States launched an attack on Havana Harbor located in which country?",
+    "options": [
+     "Venezuela",
+     "Cuba",
+     "Haiti",
+     "Panama"
+    ],
+    "explain": "The United States launched an attack on Havana Harbor in Havana, Cuba, injuring one person and drawing international concern."
+   },
+   "evidence": "The United States launches an attack on Havana Harbor in Havana , Cuba , triggering widespread international concern and condemnation.",
+   "hi": {
+    "q": "दिसंबर 2026 में, संयुक्त राज्य अमेरिका ने किस देश में स्थित हवाना हार्बर पर हमला किया?",
+    "options": [
+     "वेनेजुएला",
+     "क्यूबा",
+     "हैती",
+     "पनामा"
+    ],
+    "explain": "संयुक्त राज्य अमेरिका ने क्यूबा के हवाना में स्थित हवाना हार्बर पर हमला किया, जिसमें एक व्यक्ति घायल हो गया।"
+   }
+  },
+  {
+   "id": "rbi-76a5e98c2ddf-q1",
+   "item": "rbi-76a5e98c2ddf",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Until which date has the Reserve Bank of India invited comments from stakeholders on the draft NBFC Branch Authorisation Second Amendment Directions, 2026?",
+    "options": [
+     "December 31, 2026",
+     "January 19, 2027",
+     "February 15, 2027",
+     "March 31, 2027"
+    ],
+    "explain": "The Reserve Bank of India has invited public comments on the draft NBFC Branch Authorisation Second Amendment Directions till January 19, 2027."
+   },
+   "evidence": "The comments on the draft Amendment Directions are invited from the Regulated Entities, and other interested parties till January 19, 2027 .",
+   "hi": {
+    "q": "भारतीय रिजर्व बैंक ने प्रारूप एनबीएफसी शाखा प्राधिकरण द्वितीय संशोधन निर्देश, 2026 पर हितधारकों से किस तिथि तक सुझाव आमंत्रित किए हैं?",
+    "options": [
+     "31 दिसंबर 2026",
+     "19 जनवरी 2027",
+     "15 फरवरी 2027",
+     "31 मार्च 2027"
+    ],
+    "explain": "भारतीय रिजर्व बैंक ने प्रारूप एनबीएफसी शाखा प्राधिकरण द्वितीय संशोधन निर्देशों पर 19 जनवरी 2027 तक सुझाव आमंत्रित किए हैं।"
+   }
+  },
+  {
+   "id": "wiki-a421439a79f0-q1",
+   "item": "wiki-a421439a79f0",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, former Bangladeshi Prime Minister Sheikh Hasina addressed the media at which land border crossing in West Bengal, India?",
+    "options": [
+     "Petrapole border crossing",
+     "Benapole border crossing",
+     "Hili border crossing",
+     "Changrabandha border crossing"
+    ],
+    "explain": "Sheikh Hasina arrived at the Petrapole border crossing in West Bengal, India, where she addressed the media before being denied entry into Bangladesh."
+   },
+   "evidence": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal , India , addresses the media for the first time since her 2024 ousting , and is denied entry into Bangladesh after waiting at the immigration check post , despite facing a death sentence for her role in the July massacre , and announces she will return to New Delhi .",
+   "hi": {
+    "q": "दिसंबर 2026 में, बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने भारत के पश्चिम बंगाल में किस भूमि सीमा क्रॉसिंग पर मीडिया को संबोधित किया?",
+    "options": [
+     "पेट्रापोल सीमा क्रॉसिंग",
+     "बेनापोल सीमा क्रॉसिंग",
+     "हिली सीमा क्रॉसिंग",
+     "चांगराबांधा सीमा क्रॉसिंग"
+    ],
+    "explain": "शेख हसीना पश्चिम बंगाल के पेट्रापोल सीमा क्रॉसिंग पर पहुंचीं, जहां उन्होंने मीडिया को संबोधित किया।"
+   }
+  },
+  {
+   "id": "rbi-26c3ffab5e1f-q1",
+   "item": "rbi-26c3ffab5e1f",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, which regulatory body issued the Digital Banking Channels Authorisation Amendment Directions for entity-wise banking institutions?",
+    "options": [
+     "Reserve Bank of India",
+     "Securities and Exchange Board of India",
+     "Insurance Regulatory and Development Authority",
+     "National Payments Corporation of India"
+    ],
+    "explain": "The Reserve Bank of India issued the entity-wise Digital Banking Channels Authorisation Amendment Directions, 2026."
+   },
+   "evidence": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services.",
+   "hi": {
+    "q": "दिसंबर 2026 में, किस संस्था ने संस्था-वार बैंकिंग संस्थानों के लिए डिजिटल बैंकिंग चैनल प्राधिकरण संशोधन निर्देश जारी किए?",
+    "options": [
+     "भारतीय रिज़र्व बैंक",
+     "भारतीय प्रतिभूति और विनिमय बोर्ड",
+     "बीमा नियामक और विकास प्राधिकरण",
+     "भारतीय राष्ट्रीय भुगतान निगम"
+    ],
+    "explain": "भारतीय रिज़र्व बैंक ने संस्था-वार डिजिटल बैंकिंग चैनल प्राधिकरण संशोधन निर्देश, 2026 जारी किए।"
+   }
+  },
+  {
+   "id": "wiki-799324608edb-q1",
+   "item": "wiki-799324608edb",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, Ivory Coast deployed 750 military personnel to which country, marking its first military deployment outside Africa?",
+    "options": [
+     "Haiti",
+     "Lebanon",
+     "Sudan",
+     "Cyprus"
+    ],
+    "explain": "Ivory Coast deployed 750 military personnel to Haiti to join the UN Gang Suppression Force, marking its first military deployment outside Africa."
+   },
+   "evidence": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force , marking the country's first military deployment outside of Africa .",
+   "hi": {
+    "q": "दिसंबर 2026 में, आइवरी कोस्ट ने किस देश में 750 सैन्यकर्मी तैनात किए, जो अफ्रीका के बाहर उसकी पहली सैन्य तैनाती है?",
+    "options": [
+     "हैती",
+     "लेबनान",
+     "सूडान",
+     "साइप्रस"
+    ],
+    "explain": "आइवरी कोस्ट ने संयुक्त राष्ट्र गिरोह दमन बल में शामिल होने के लिए हैती में 750 सैन्यकर्मी तैनात किए।"
+   }
+  },
+  {
+   "id": "wiki-cbd8e40828ba-q1",
+   "item": "wiki-cbd8e40828ba",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "In December 2026, who succeeded Khalifa Haftar as the commander-in-chief of the Libyan Arab Armed Forces?",
+    "options": [
+     "Saddam Haftar",
+     "Abdul Hamid Dbeibeh",
+     "Fathi Bashagha",
+     "Mohamed al-Menfi"
+    ],
+    "explain": "Saddam Haftar succeeded his father Khalifa Haftar as the commander-in-chief of the Libyan Arab Armed Forces."
+   },
+   "evidence": "Saddam Haftar is sworn in as the commander-in-chief of the Libyan Arab Armed Forces , succeeding his father Khalifa Haftar to become the de facto leader of the Government of National Stability .",
+   "hi": {
+    "q": "दिसंबर 2026 में, लीबियाई अरब सशस्त्र बलों के कमांडर-इन-चीफ के रूप में खलीफा हफ़्तार का स्थान किसने लिया?",
+    "options": [
+     "सद्दाम हफ़्तार",
+     "अब्दुल हमीद दबीबा",
+     "फथी बाशाघा",
+     "मोहम्मद अल-मनफी"
+    ],
+    "explain": "सद्दाम हफ़्तार ने लीबियाई अरब सशस्त्र बलों के कमांडर-इन-चीफ के रूप में अपने पिता खलीफा हफ़्तार का स्थान लिया।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-29T17:49:46+00:00"
+}
