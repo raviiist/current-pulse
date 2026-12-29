@@ -21,8 +21,8 @@ android {
         applicationId = "com.dhruvaxtechnologies.currentpulse"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.3.1"
 
         buildConfigField("String", "FEED_BASE_URL", cfgStr("FEED_BASE_URL"))
         // Owner edition (only for Ravi, never published): full access, no trial. Built with -Pcp.owner=true.

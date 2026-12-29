@@ -233,11 +233,13 @@ fun SettingsScreen(app: CurrentPulseApp, nav: NavController) {
             TextButton({ showDisclaimer = true }) { Text("Disclaimer & sources") }
             TextButton({ ctx.openUrl(PRIVACY_URL) }) { Text("Privacy policy") }
             if (BuildConfig.SUPPORT_EMAIL.isNotBlank()) TextButton({
-                runCatching {
-                    ctx.startActivity(Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:${BuildConfig.SUPPORT_EMAIL}"))
-                        .putExtra(Intent.EXTRA_SUBJECT, "Exam Pulse ${BuildConfig.VERSION_NAME} feedback"))
+                com.dhruvaxtechnologies.currentpulse.ui.contactDeveloper(ctx, BuildConfig.SUPPORT_EMAIL, "Exam Pulse ${BuildConfig.VERSION_NAME} feedback")
+            }) {
+                Column {
+                    Text("Contact the developer")
+                    Text(BuildConfig.SUPPORT_EMAIL, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
-            }) { Text("Contact / feedback") }
+            }
             if (BuildConfig.PLAY_URL.isNotBlank()) TextButton({ ctx.openUrl(BuildConfig.PLAY_URL) }) { Text("Rate the app") }
             // Tap the version line 7 times to show the developer sign-in (hidden from students).
             Text("Exam Pulse ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) · DhruvaX Technologies",

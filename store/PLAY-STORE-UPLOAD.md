@@ -70,7 +70,7 @@ Photos: Wikimedia Commons (free licences, credited in the app).
 - App icon: `icon-512.png` · Feature graphic: `feature-graphic-1024x500.png`
 - Phone screenshots: the 8 in `screenshots/`, in file-name order
 - Category: **Education** · Tags: Education, Exam preparation, Study
-- Contact email: sherlockadbone@gmail.com (or your support address) · Website: https://raviiist.github.io/current-pulse/
+- Contact email: experimentxcosmo@gmail.com · Website: https://raviiist.github.io/current-pulse/
 
 ## 3. App content (Policy → App content)
 | Item | Answer |
