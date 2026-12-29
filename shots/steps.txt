@@ -30,12 +30,12 @@
 == shot 15-session-end
 == tap 'Start the quiz' at 540 1007
 == shot 16-quiz
-== tap 'A' at 121 826
+== tap 'A' at 121 964
 == shot 17-quiz-answered
 == tap 'Next question' at 540 1699
-== tap 'B' at 121 931
+== tap 'B' at 121 1000
 == tap 'Next question' at 540 1699
-== tap 'B' at 121 1138
+== tap 'B' at 121 931
 == tap 'Next question' at 540 1699
 == tap 'B' at 121 1000
 == tap 'Next question' at 540 1699
