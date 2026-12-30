@@ -1,0 +1,987 @@
+{
+ "schema": 1,
+ "date": "2026-12-30",
+ "items": [
+  {
+   "id": "air-3f7e2281efce",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "defence",
+    "banking",
+    "railways"
+   ],
+   "importance": 0.92,
+   "tags": [
+    "DRDO",
+    "Pinaka",
+    "Guided Rocket",
+    "Odisha",
+    "ITR Chandipur"
+   ],
+   "image_query": "Pinaka multi-barrel rocket launcher",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket/",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "DRDO Successfully Flight-Tests Advanced Pinaka Long-Range Guided Rocket",
+    "bullets": [
+     "DRDO tested the advanced Pinaka Long Range Guided Rocket (LRGR) to its maximum intended range at ITR Chandipur, Odisha.",
+     "The test satisfied the Indian Army's Provisional Staff Qualitative Requirements.",
+     "The rocket was fired from an in-service launcher, proving the launcher's ability to fire different variants of varying ranges.",
+     "The trial was jointly coordinated by the Integrated Test Range (ITR) and the Proof and Experimental Establishment."
+    ],
+    "angle": "Important for defence and science & technology sections (indigenous artillery and missile systems).",
+    "facts": [
+     {
+      "k": "Testing Site",
+      "v": "ITR, Chandipur, Odisha"
+     },
+     {
+      "k": "Developer",
+      "v": "DRDO"
+     }
+    ],
+    "context": [
+     "Pinaka is an indigenous multi-barrel rocket launcher system developed by DRDO to replace older Grad systems.",
+     "Pinaka Mark-I was extensively and effectively used during the Kargil War in 1999.",
+     "DRDO later developed extended-range and guided variants to increase accuracy and operational range."
+    ]
+   },
+   "hi": {
+    "title": "DRDO ने उन्नत पिनाका लॉन्ग-रेंज गाइडेड रॉकेट का सफल उड़ान परीक्षण किया",
+    "bullets": [
+     "DRDO ने ओडिशा के चांदीपुर स्थित एकीकृत परीक्षण रेंज (ITR) से उन्नत पिनाका लॉन्ग रेंज गाइडेड रॉकेट का सफल परीक्षण किया।",
+     "यह परीक्षण भारतीय सेना की प्रोविजनल स्टाफ क्वालिटेटिव रिक्वायरमेंट्स (PSQR) के अनुरूप रहा।",
+     "रॉकेट को सेवारत लॉन्चर से दागा गया, जिससे एक ही लॉन्चर से विभिन्न रेंज के पिनाका रॉकेट दागने की क्षमता साबित हुई।",
+     "उड़ान परीक्षण ITR और प्रूफ एंड एक्सपेरिमेंटल एस्टेब्लिशमेंट द्वारा समन्वित किया गया था।"
+    ],
+    "angle": "रक्षा और विज्ञान एवं प्रौद्योगिकी पाठ्यक्रम (स्वदेशी मिसाइल एवं रॉकेट प्रणालियां) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "परीक्षण स्थल",
+      "v": "ITR, चांदीपुर, ओडिशा"
+     },
+     {
+      "k": "विकासकर्ता",
+      "v": "DRDO"
+     }
+    ],
+    "context": [
+     "पिनाका एक स्वदेशी मल्टी-बैरल रॉकेट लॉन्चर प्रणाली है जिसे DRDO द्वारा विकसित किया गया है।",
+     "पिनाका मार्क-I का 1999 के कारगिल युद्ध के दौरान बड़े पैमाने पर उपयोग किया गया था।",
+     "सटीकता और स्ट्राइक रेंज बढ़ाने के लिए DRDO द्वारा गाइडेड पिनाका संस्करण विकसित किए गए हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/DRDO_successfully_test_fired_the_Guided_PINAKA_on_March_11%2C_2019.jpg/500px-DRDO_successfully_test_fired_the_Guided_PINAKA_on_March_11%2C_2019.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Pinaka_multi-barrel_rocket_launcher"
+   }
+  },
+  {
+   "id": "rbi-fec06db45737",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking"
+   ],
+   "importance": 0.9,
+   "tags": [
+    "RBI",
+    "FSR",
+    "FSDC",
+    "Financial Stability Report",
+    "Banking"
+   ],
+   "image_query": "Reserve Bank of India",
+   "source": {
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "RBI Releases December 2026 Financial Stability Report",
+    "bullets": [
+     "The Reserve Bank of India released the biannual Financial Stability Report (FSR) for December 2026.",
+     "The report reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC).",
+     "Indian macro stress tests showed aggregate bank capital ratios remain well above regulatory minimums even under hypothetical shocks.",
+     "The report flagged emerging operational and stability risks linked to AI financing, elevated public debt, and cyber-attacks."
+    ],
+    "angle": "Crucial for economy papers covering financial regulators, banking health, and macroprudential stability.",
+    "facts": [
+     {
+      "k": "Report Name",
+      "v": "Financial Stability Report (FSR)"
+     },
+     {
+      "k": "Assessing Body",
+      "v": "Sub-Committee of the FSDC"
+     }
+    ],
+    "context": [
+     "The Financial Stability Report is published biannually (typically in June and December) by the RBI.",
+     "The Financial Stability and Development Council (FSDC) was set up in 2010 to strengthen macroprudential oversight and regulatory coordination.",
+     "The Sub-Committee of FSDC is chaired by the Governor of the Reserve Bank of India."
+    ]
+   },
+   "hi": {
+    "title": "RBI ने दिसंबर 2026 की वित्तीय स्थिरता रिपोर्ट (FSR) जारी की",
+    "bullets": [
+     "भारतीय रिजर्व बैंक ने दिसंबर 2026 संस्करण की वित्तीय स्थिरता रिपोर्ट (FSR) जारी की।",
+     "यह रिपोर्ट वित्तीय स्थिरता और विकास परिषद (FSDC) की उप-समिति के सामूहिक आकलन को दर्शाती है।",
+     "मैक्रो स्ट्रेस टेस्ट से पता चला कि प्रतिकूल काल्पनिक परिदृश्यों में भी बैंकों का पूंजी अनुपात नियामक न्यूनतम स्तर से ऊपर बना हुआ है।",
+     "रिपोर्ट में उच्च वैश्विक सार्वजनिक ऋण, साइबर हमलों और AI-संबंधित जोखिमों को वित्तीय स्थिरता के लिए संभावित जोखिम बताया गया।"
+    ],
+    "angle": "भारतीय अर्थव्यवस्था और बैंकिंग प्रणाली की स्थिति से जुड़े प्रश्नों के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "रिपोर्ट का नाम",
+      "v": "वित्तीय स्थिरता रिपोर्ट (FSR)"
+     },
+     {
+      "k": "मूल्यांकन निकाय",
+      "v": "FSDC की उप-समिति"
+     }
+    ],
+    "context": [
+     "वित्तीय स्थिरता रिपोर्ट (FSR) भारतीय रिजर्व बैंक द्वारा साल में दो बार (जून और दिसंबर) प्रकाशित की जाती है।",
+     "वित्तीय स्थिरता और विकास परिषद (FSDC) का गठन 2010 में वित्तीय स्थिरता निगरानी और अंतर-नियामक समन्वय के लिए किया गया था।",
+     "FSDC की उप-समिति की अध्यक्षता भारतीय रिजर्व बैंक के गवर्नर करते हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Banknote_of_india.png/500px-Banknote_of_india.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  },
+  {
+   "id": "air-fc3cd2329599",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.88,
+   "tags": [
+    "Atal Pension Yojana",
+    "APY",
+    "Pension",
+    "Ministry of Finance",
+    "Social Security"
+   ],
+   "image_query": "Ministry of Finance New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/atal-pension-yojana-crosses-10-crore-enrolments-records-fastest-ever-addition-of-one-crore-subscribers-in-2026-27/",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "Atal Pension Yojana Surpasses 10 Crore Total Enrolments",
+    "bullets": [
+     "Atal Pension Yojana (APY) crossed the milestone of 10 crore gross enrolments as of 16th December 2026.",
+     "The scheme recorded its fastest-ever addition of one crore subscribers during the financial year 2026-27.",
+     "Women accounted for 55.35% of total gross enrolments in FY 2026-27.",
+     "APY was launched on 9th May 2015 and is open to Indian citizens aged 18 to 40 years, barring income-tax payers."
+    ],
+    "angle": "Important for government welfare schemes and financial inclusion questions in General Studies.",
+    "facts": [
+     {
+      "k": "Gross Enrolment Milestone",
+      "v": "Over 10 crore"
+     },
+     {
+      "k": "Female Share (2026-27)",
+      "v": "55.35%"
+     },
+     {
+      "k": "Launch Date",
+      "v": "9th May 2015"
+     },
+     {
+      "k": "Eligible Age Group",
+      "v": "18 to 40 years"
+     }
+    ],
+    "context": [
+     "Atal Pension Yojana was launched in May 2015 along with PMJJBY and PMSBY to create a social security net.",
+     "It specifically targets unorganised sector workers to provide guaranteed monthly pensions after the age of 60.",
+     "From October 2022, income-tax payers were barred from opening new APY accounts to focus benefits on low-income groups."
+    ]
+   },
+   "hi": {
+    "title": "अटल पेंशन योजना ने 10 करोड़ नामांकन का आंकड़ा पार किया",
+    "bullets": [
+     "अटल पेंशन योजना (APY) ने 16 दिसंबर तक 10 करोड़ सकल नामांकनों का ऐतिहासिक आंकड़ा पार कर लिया।",
+     "योजना ने वित्त वर्ष 2026-27 में अपनी स्थापना के बाद से सबसे तेजी से एक करोड़ ग्राहक जोड़ने का रिकॉर्ड बनाया।",
+     "वित्त वर्ष 2026-27 के कुल सकल नामांकनों में महिलाओं की हिस्सेदारी 55.35 प्रतिशत रही।",
+     "यह योजना 9 मई 2015 को शुरू की गई थी और यह 18 से 40 वर्ष के गैर-आयकरदाता नागरिकों के लिए खुली है।"
+    ],
+    "angle": "सरकारी योजनाओं, वित्तीय समावेशन और सामाजिक सुरक्षा से जुड़े प्रश्नों के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "सकल नामांकन आंकड़ा",
+      "v": "10 करोड़ से अधिक"
+     },
+     {
+      "k": "महिला भागीदारी (2026-27)",
+      "v": "55.35%"
+     },
+     {
+      "k": "शुरुआत की तारीख",
+      "v": "9 मई 2015"
+     },
+     {
+      "k": "पात्र आयु वर्ग",
+      "v": "18 से 40 वर्ष"
+     }
+    ],
+    "context": [
+     "अटल पेंशन योजना 9 मई 2015 को असंगठित क्षेत्र के कामगारों को वृद्धावस्था सुरक्षा प्रदान करने हेतु शुरू की गई थी।",
+     "यह योजना 60 वर्ष की आयु के बाद 1,000 से 5,000 रुपये तक की न्यूनतम गारंटीकृत मासिक पेंशन प्रदान करती है।",
+     "अक्टूबर 2022 से आयकरदाताओं को इस योजना में नया खाता खोलने से बाहर रखा गया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Delhi_India_Government.jpg/500px-Delhi_India_Government.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Secretariat_Building%2C_New_Delhi"
+   }
+  },
+  {
+   "id": "air-026cb862d002",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "banking",
+    "ssc"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "agriculture",
+    "foodgrain production",
+    "crop production",
+    "Indian economy"
+   ],
+   "image_query": "Wheat field India",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-records-highest-ever-foodgrain-production-of-3785-lakh-tonnes-in-2025-26/",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "India Achieves Record 3,785 Lakh Tonnes Foodgrain Output in 2025-26",
+    "bullets": [
+     "India recorded its highest-ever foodgrain production of over 3,785 lakh tonnes in 2025-26.",
+     "Annual production growth stood at 84 lakh tonnes between 2014 and 2026, surpassing the Green Revolution rate of 41 lakh tonnes.",
+     "Agricultural growth rate increased from 3.42% during 2005-2014 to 4.45% after 2015.",
+     "India is the world's largest producer of rice, pulses, jute, millets, spices, and milk, and ranks second in wheat, cotton, groundnut, and sugarcane."
+    ],
+    "angle": "Important for UPSC GS Paper 3 (Agriculture, Food Security, Agricultural Growth Rates and Major Crops).",
+    "facts": [
+     {
+      "k": "Total Foodgrain Production (2025-26)",
+      "v": "Over 3,785 lakh tonnes"
+     },
+     {
+      "k": "Annual Increase (2014-2026)",
+      "v": "84 lakh tonnes"
+     },
+     {
+      "k": "Agricultural Growth Rate post-2015",
+      "v": "4.45 per cent"
+     }
+    ],
+    "context": [
+     "The Green Revolution in the late 1960s boosted India's food production via high-yielding variety seeds and irrigation.",
+     "Between 2005 and 2014, India's agricultural growth rate averaged 3.42 per cent."
+    ]
+   },
+   "hi": {
+    "title": "भारत ने 2025-26 में 3,785 लाख टन का रिकॉर्ड खाद्यान्न उत्पादन दर्ज किया",
+    "bullets": [
+     "भारत ने 2025-26 में 3,785 लाख टन से अधिक का अब तक का सर्वाधिक खाद्यान्न उत्पादन हासिल किया।",
+     "2014 से 2026 के बीच वार्षिक खाद्यान्न वृद्धि 84 लाख टन रही, जो हरित क्रांति काल के 41 लाख टन से अधिक है।",
+     "कृषि विकास दर 2005-2014 के 3.42 प्रतिशत से बढ़कर 2015 के बाद 4.45 प्रतिशत हो गई।",
+     "भारत चावल, दलहन, जूट, मोटे अनाज, मसाले और दूध का दुनिया में सबसे बड़ा उत्पादक देश है।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा जीएस पेपर 3 (कृषि, खाद्य सुरक्षा एवं फसल उत्पादन पैटर्न) के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "कुल खाद्यान्न उत्पादन (2025-26)",
+      "v": "3,785 लाख टन से अधिक"
+     },
+     {
+      "k": "वार्षिक उत्पादन वृद्धि (2014-2026)",
+      "v": "84 लाख टन"
+     },
+     {
+      "k": "2015 के बाद कृषि विकास दर",
+      "v": "4.45 प्रतिशत"
+     }
+    ],
+    "context": [
+     "1960 के दशक की हरित क्रांति ने उन्नत बीजों और सिंचाई के माध्यम से देश को खाद्यान्न में आत्मनिर्भर बनाया था।",
+     "2005 से 2014 के दौरान भारत की औसत कृषि विकास दर 3.42 प्रतिशत रही थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vehn%C3%A4pelto_6.jpg/500px-Vehn%C3%A4pelto_6.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Wheat"
+   }
+  },
+  {
+   "id": "wiki-b69627d2d23b",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "European Union",
+    "EUDR",
+    "deforestation",
+    "trade regulations"
+   ],
+   "image_query": "European Parliament",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+    "published": "2026-12-30",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "EU Deforestation Regulation Enters Into Force for Large and Medium Firms",
+    "bullets": [
+     "The European Union's regulation on deforestation has officially taken effect for large and medium-sized companies.",
+     "It prohibits trade in specified commodities sourced from land deforested after December 31, 2020.",
+     "The move aims to curb global deforestation driven by agricultural commodity consumption within the EU bloc."
+    ],
+    "angle": "Important for UPSC GS Paper 3 (Environment, Climate Change, Global Environmental Governance, International Trade).",
+    "facts": [
+     {
+      "k": "Cut-off Date for Deforestation",
+      "v": "December 31, 2020"
+     }
+    ],
+    "context": [
+     "The EU formulated the Deforestation Regulation (EUDR) to ensure consumer goods sold in the EU market do not contribute to deforestation worldwide.",
+     "Global trade in products such as coffee, cocoa, palm oil, soya, and cattle are among the primary commodities impacted by the deforestation rules."
+    ]
+   },
+   "hi": {
+    "title": "बड़ी और मध्यम कंपनियों के लिए यूरोपीय संघ का वनों की कटाई रोधी नियम लागू",
+    "bullets": [
+     "यूरोपीय संघ का वनों की कटाई (डिफॉरेस्टेशन) संबंधी नियम बड़ी और मध्यम आकार की कंपनियों के लिए लागू हो गया है।",
+     "यह नियम 31 दिसंबर 2020 के बाद वनों की कटाई कर तैयार की गई भूमि से प्राप्त विशिष्ट वस्तुओं के व्यापार पर रोक लगाता है।",
+     "इसका उद्देश्य यूरोपीय संघ में उपभोग की जाने वाली कृषि व अन्य वस्तुओं से होने वाले वैश्विक वन विनाश को रोकना है।"
+    ],
+    "angle": "यूपीएससी मुख्य परीक्षा जीएस पेपर 3 (पर्यावरण संरक्षण, अंतर्राष्ट्रीय व्यापार एवं जलवायु परिवर्तन) के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "कट-ऑफ तिथि",
+      "v": "31 दिसंबर 2020"
+     }
+    ],
+    "context": [
+     "यूरोपीय संघ ने यूरोपीय बाजार में बिकने वाली वस्तुओं के कारण विश्व भर में होने वाले वनोन्मूलन को रोकने के लिए EUDR नियम बनाया है।",
+     "कॉफी, कोको, पाम तेल, सोया और पशु उत्पादों जैसे प्रमुख वैश्विक व्यापारिक जिंसों पर इस नियम का व्यापक प्रभाव पड़ेगा।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/AnaimudiPeak_DSC_4834.jpg/500px-AnaimudiPeak_DSC_4834.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Western_Ghats"
+   }
+  },
+  {
+   "id": "air-6fbdbeb86b21",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.72,
+   "tags": [
+    "NHAI",
+    "toll",
+    "MLFF",
+    "National Highway 44"
+   ],
+   "image_query": "National Highway 44",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/nhai-launches-mlff-tolling-system-at-badarpur-toll-plaza/",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "NHAI Launches MLFF Tolling System at Badarpur Toll Plaza on NH-44",
+    "bullets": [
+     "The National Highways Authority of India launched a Multi-Lane Free Flow tolling system at Badarpur Toll Plaza.",
+     "It is located on the Delhi-Agra section of National Highway-44 at the Delhi-Haryana border.",
+     "This marks the 10th MLFF-enabled toll plaza successfully launched across the country by NHAI.",
+     "The barrier-less system enables vehicles traveling between Delhi and Faridabad to pass without stopping."
+    ],
+    "angle": "Important for current affairs relating to national infrastructure development and transport policies under GS Paper III.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Badarpur Toll Plaza, Delhi-Haryana border"
+     },
+     {
+      "k": "Milestone",
+      "v": "10th MLFF toll plaza in country"
+     }
+    ],
+    "context": [
+     "NHAI has been working on implementing electronic and barrier-less toll collection systems on national highways to reduce congestion.",
+     "Before this launch, NHAI successfully rolled out MLFF-based tolling at nine other locations across various states.",
+     "The previous locations include sites in Gujarat, Rajasthan, Delhi-NCR, Haryana, and Tamil Nadu."
+    ]
+   },
+   "hi": {
+    "title": "एनएचएआई ने एनएच-44 पर बदरपुर टोल प्लाजा पर एमएलएफएफ टोलिंग प्रणाली शुरू की",
+    "bullets": [
+     "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (एनएचएआई) ने बदरपुर टोल प्लाजा पर मल्टी-लेन फ्री फ्लो टोलिंग प्रणाली शुरू की है।",
+     "यह दिल्ली-हरियाणा सीमा पर राष्ट्रीय राजमार्ग-44 के दिल्ली-आगरा खंड पर स्थित है।",
+     "यह देश में शुरू किया गया 10वां एमएलएफएफ-सक्षम टोल प्लाजा है।",
+     "यह बैरियर-मुक्त प्रणाली दिल्ली और फरीदाबाद के बीच यात्रा करने वाले वाहनों को बिना रुके गुजरने में सक्षम बनाती है।"
+    ],
+    "angle": "जीएस पेपर III के तहत राष्ट्रीय बुनियादी ढांचा विकास और परिवहन नीतियों से संबंधित करंट अफेयर्स के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "बदरपुर टोल प्लाजा, दिल्ली-हरियाणा सीमा"
+     },
+     {
+      "k": "मील का पत्थर",
+      "v": "देश में 10वां एमएलएफएफ टोल प्लाजा"
+     }
+    ],
+    "context": [
+     "एनएचएआई भीड़भाड़ को कम करने के लिए राष्ट्रीय राजमार्गों पर इलेक्ट्रॉनिक और बैरियर-मुक्त टोल संग्रह प्रणालियों को लागू करने पर काम कर रहा है।",
+     "इस शुरुआत से पहले, एनएचएआई ने देश भर के नौ अन्य स्थानों पर सफलतापूर्वक एमएलएफएफ-आधारित टोलिंग शुरू की थी।",
+     "पिछले स्थानों में गुजरात, राजस्थान, दिल्ली-एनसीआर, हरियाणा और तमिलनाडु के स्थल शामिल हैं।"
+    ]
+   },
+   "checks": [
+    "unknown category 'infrastructure' (set to 'polity')"
+   ],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jammu_Srinagar_Highway.jpg/500px-Jammu_Srinagar_Highway.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/National_Highway_44_%28India%29"
+   }
+  },
+  {
+   "id": "air-2b44c1e927cc",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.71,
+   "tags": [
+    "Royal Bengal Tiger",
+    "Purulia",
+    "West Bengal",
+    "wildlife"
+   ],
+   "image_query": "Royal Bengal Tiger",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/camera-trap-confirms-royal-bengal-tiger-in-purulia-forest-in-west-bengal/",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "Camera Trap Confirms Royal Bengal Tiger Presence in West Bengal's Purulia",
+    "bullets": [
+     "A camera trap confirmed a Royal Bengal Tiger inside the Baghmundi forest range of Adhya Hills in Purulia.",
+     "Authorities noted that the tiger has reportedly killed cattle in the area.",
+     "Local residents had earlier spotted pug marks belonging to the tiger near Gandhudi village.",
+     "The district forest authorities are taking preventive measures to ensure safety of local residents."
+    ],
+    "angle": "Important for environmental studies, wildlife conservation, and biodiversity under GS Paper III.",
+    "facts": [
+     {
+      "k": "Location",
+      "v": "Baghmundi forest range, Purulia"
+     },
+     {
+      "k": "DFO Purulia",
+      "v": "Anjan Guha"
+     }
+    ],
+    "context": [
+     "Forest departments regularly install camera traps in wildlife habitats to monitor endangered species and track wildlife movement.",
+     "Locals had earlier raised alert after spotting pug marks near Gandhudi village.",
+     "Authorities stepped up monitoring following reports of cattle kills attributed to the tiger."
+    ]
+   },
+   "hi": {
+    "title": "कैमरा ट्रैप ने पश्चिम बंगाल के पुरुलिया में रॉयल बंगाल टाइगर की उपस्थिति की पुष्टि की",
+    "bullets": [
+     "एक कैमरा ट्रैप ने पुरुलिया की आध्या पहाड़ियों के बागमंडी वन क्षेत्र के भीतर एक रॉयल बंगाल टाइगर की पुष्टि की है।",
+     "अधिकारियों ने बताया कि इस बाघ ने कथित तौर पर क्षेत्र में मवेशियों को मारा है।",
+     "स्थानीय निवासियों ने इससे पहले गांधीूड़ी गांव के पास बाघ के पग चिह्न देखे थे।",
+     "जिला वन अधिकारी स्थानीय निवासियों की सुरक्षा सुनिश्चित करने के लिए निवारक उपाय कर रहे हैं।"
+    ],
+    "angle": "जीएस पेपर III के तहत पर्यावरण अध्ययन, वन्यजीव संरक्षण और जैव विविधता के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थान",
+      "v": "बागमंडी वन रेंज, पुरुलिया"
+     },
+     {
+      "k": "डीएफओ पुरुलिया",
+      "v": "अंजन गुहा"
+     }
+    ],
+    "context": [
+     "लुप्तप्राय प्रजातियों की निगरानी और वन्यजीवों की आवाजाही को ट्रैक करने के लिए वन विभाग नियमित रूप से वन्यजीव आवासों में कैमरा ट्रैप लगाते हैं।",
+     "गांधीूड़ी गांव के पास पग चिह्न देखे जाने के बाद स्थानीय लोगों ने पहले ही सतर्कता बढ़ा दी थी।",
+     "बाघ द्वारा मवेशी मारे जाने की रिपोर्ट के बाद अधिकारियों ने निगरानी बढ़ा दी है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/500px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Bengal_tiger"
+   }
+  },
+  {
+   "id": "un-1627b754ec7f",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.68,
+   "tags": [
+    "Ebola",
+    "DR Congo",
+    "WHO",
+    "health"
+   ],
+   "image_query": "World Health Organization",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1169090",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "DR Congo Ebola Outbreak Crosses 14,000 Cases and 7,000 Deaths",
+    "bullets": [
+     "The ongoing Ebola outbreak in DR Congo has surpassed 14,000 confirmed cases and 7,184 deaths across eight provinces.",
+     "Frontline health workers have been infected by the Bundibugyo strain of the virus since the current outbreak started in April.",
+     "Ituri province remains the epicentre, while WHO reports certain provinces have reached the 42-day Ebola-free threshold.",
+     "Response operations face major hurdles including conflict-related violence, community mistrust, and healthcare strikes."
+    ],
+    "angle": "Important for international health issues, global epidemics, and health governance under GS Paper II and General Science.",
+    "facts": [
+     {
+      "k": "Total Deaths",
+      "v": "7,184 deaths"
+     },
+     {
+      "k": "Viral Strain",
+      "v": "Bundibugyo strain"
+     },
+     {
+      "k": "Epicentre",
+      "v": "Ituri province"
+     }
+    ],
+    "context": [
+     "The latest Ebola outbreak in the Democratic Republic of the Congo began in April of the current year.",
+     "The World Health Organization (WHO) and local health authorities have deployed rapid response teams to contain transmission and manage treatment.",
+     "Some provinces like South Kivu, Nord-Ubangi, Sud-Ubangi, and Bas-Uélé met the required 42-day threshold to be declared Ebola-free."
+    ]
+   },
+   "hi": {
+    "title": "डीआर कांगो में इबोला का प्रकोप 14,000 मामलों और 7,000 मौतों के पार पहुंचा",
+    "bullets": [
+     "डीआर कांगो में चल रहे इबोला प्रकोप से आठ प्रांतों में 14,000 से अधिक पुष्ट मामले और 7,184 मौतें दर्ज की गई हैं।",
+     "इस साल अप्रैल में प्रकोप शुरू होने के बाद से फ्रंटलाइन स्वास्थ्यकर्मी वायरस के बुन्डिबुग्यो स्ट्रेन से संक्रमित हुए हैं।",
+     "इतुरी प्रांत इसका केंद्र बना हुआ है, जबकि डब्ल्यूएचओ के अनुसार कुछ प्रांतों ने 42 दिन के इबोला-मुक्त मानक को पूरा कर लिया है।",
+     "प्रतिक्रिया अभियानों को संघर्ष संबंधी हिंसा, सामुदायिक अविश्वास और स्वास्थ्य सेवा की हड़तालों जैसी बड़ी बाधाओं का सामना करना पड़ रहा है।"
+    ],
+    "angle": "जीएस पेपर II और सामान्य विज्ञान के तहत अंतरराष्ट्रीय स्वास्थ्य मुद्दों, वैश्विक महामारियों और स्वास्थ्य प्रशासन के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "कुल मौतें",
+      "v": "7,184 मौतें"
+     },
+     {
+      "k": "वायरल स्ट्रेन",
+      "v": "बुन्डिबुग्यो स्ट्रेन"
+     },
+     {
+      "k": "महामारी का केंद्र",
+      "v": "इतुरी प्रांत"
+     }
+    ],
+    "context": [
+     "कांगो लोकतांत्रिक गणराज्य में नवीनतम इबोला प्रकोप चालू वर्ष के अप्रैल में शुरू हुआ था।",
+     "विश्व स्वास्थ्य संगठन (डब्ल्यूएचओ) और स्थानीय स्वास्थ्य अधिकारियों ने संचरण को रोकने और उपचार का प्रबंधन करने के लिए त्वरित प्रतिक्रिया दल तैनात किए हैं।",
+     "दक्षिण किवू, नॉर्ड-उबांगुइ, सुद-उबांगुइ और बास-उएले जैसे कुछ प्रांतों ने इबोला-मुक्त घोषित किए जाने के लिए आवश्यक 42 दिन की सीमा को पूरा कर लिया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/500px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/World_Health_Organization"
+   }
+  },
+  {
+   "id": "air-488883d95eab",
+   "category": "states",
+   "exams": [
+    "state_psc",
+    "upsc"
+   ],
+   "importance": 0.67,
+   "tags": [
+    "Rajasthan",
+    "Social Security Code",
+    "gig workers",
+    "unorganised sector"
+   ],
+   "image_query": "Jaipur",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/rajasthan-cabinet-approves-social-security-code-other-measures/",
+    "published": "2026-12-30"
+   },
+   "en": {
+    "title": "Rajasthan Cabinet approves Social Security Code for gig and unorganised workers",
+    "bullets": [
+     "The Rajasthan state cabinet approved the Social Security Code to benefit unorganised sector and gig workers.",
+     "The code provides social security benefits similar to those available to workers in the organised sector.",
+     "It facilitates the registration of workers associated with online platforms and delivery services.",
+     "The cabinet meeting was chaired by Chief Minister Bhajan Lal Sharma in Jaipur."
+    ],
+    "angle": "This is important for General Studies Paper II (Governance and State-level policies concerning labour rights and social security in India).",
+    "facts": [
+     {
+      "k": "State",
+      "v": "Rajasthan"
+     },
+     {
+      "k": "Chief Minister",
+      "v": "Bhajan Lal Sharma"
+     },
+     {
+      "k": "Beneficiaries",
+      "v": "Unorganised sector and gig workers"
+     }
+    ],
+    "context": [
+     "Gig and platform workers across India have increasingly demanded formal legal recognition and social security benefits.",
+     "State governments have been introducing measures to bring delivery personnel and online platform workers under welfare frameworks."
+    ]
+   },
+   "hi": {
+    "title": "राजस्थान मंत्रिमंडल ने गिग और असंगठित श्रमिकों के लिए सामाजिक सुरक्षा संहिता को मंजूरी दी",
+    "bullets": [
+     "राजस्थान राज्य मंत्रिमंडल ने असंगठित क्षेत्र और गिग श्रमिकों को लाभ पहुंचाने के लिए सामाजिक सुरक्षा संहिता को मंजूरी दी।",
+     "इस संहिता से असंगठित क्षेत्र के श्रमिकों को संगठित क्षेत्र के समान सामाजिक सुरक्षा लाभ मिल सकेंगे।",
+     "यह ऑनलाइन प्लेटफॉर्म और डिलीवरी सेवाओं से जुड़े श्रमिकों के पंजीकरण को आसान बनाता है।",
+     "मंत्रिमंडल की बैठक की अध्यक्षता जयपुर में मुख्यमंत्री भजन लाल शर्मा ने की।"
+    ],
+    "angle": "यह सामान्य अध्ययन प्रश्नपत्र II (शासन और श्रम अधिकारों से संबंधित राज्य-स्तरीय नीतियां) के लिए महत्वपूर्ण है।",
+    "facts": [
+     {
+      "k": "राज्य",
+      "v": "राजस्थान"
+     },
+     {
+      "k": "मुख्यमंत्री",
+      "v": "भजन लाल शर्मा"
+     },
+     {
+      "k": "लाभार्थी",
+      "v": "असंगठित क्षेत्र और गिग श्रमिक"
+     }
+    ],
+    "context": [
+     "देश भर में गिग और प्लेटफॉर्म श्रमिकों द्वारा औपचारिक कानूनी मान्यता और सामाजिक सुरक्षा लाभों की मांग की जाती रही है.",
+     "राज्य सरकारें डिलीवरी कर्मियों और ऑनलाइन प्लेटफॉर्म श्रमिकों को कल्याणकारी ढांचे के दायरे में लाने के लिए उपाय पेश कर रही हैं।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/500px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Jaipur"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-3f7e2281efce-q1",
+   "item": "air-3f7e2281efce",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "From which test facility did the DRDO successfully flight-test the advanced Pinaka Long Range Guided Rocket (LRGR)?",
+    "options": [
+     "Integrated Test Range (ITR), Chandipur, Odisha",
+     "Dr APJ Abdul Kalam Island, Odisha",
+     "Satish Dhawan Space Centre, Sriharikota, Andhra Pradesh",
+     "Pokhran Test Range, Rajasthan"
+    ],
+    "explain": "The DRDO successfully flight-tested the advanced Pinaka Long Range Guided Rocket at the Integrated Test Range (ITR), Chandipur, Odisha."
+   },
+   "evidence": "The Defence Research and Development Organisation (DRDO) has successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) for its maximum intended range at the Integrated Test Range (ITR), Chandipur, Odisha.",
+   "hi": {
+    "q": "DRDO ने उन्नत पिनाका लॉन्ग रेंज गाइडेड रॉकेट (LRGR) का सफल परीक्षण किस परीक्षण स्थल से किया?",
+    "options": [
+     "एकीकृत परीक्षण रेंज (ITR), चांदीपुर, ओडिशा",
+     "डॉ. एपीजे अब्दुल कलाम द्वीप, ओडिशा",
+     "सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा, आंध्र प्रदेश",
+     "पोखरण परीक्षण रेंज, राजस्थान"
+    ],
+    "explain": "DRDO ने उन्नत पिनाका लॉन्ग रेंज गाइडेड रॉकेट का सफल उड़ान परीक्षण ओडिशा के चांदीपुर स्थित एकीकृत परीक्षण रेंज (ITR) से किया।"
+   }
+  },
+  {
+   "id": "rbi-fec06db45737-q1",
+   "item": "rbi-fec06db45737",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "The Financial Stability Report (FSR) published by the RBI reflects the collective assessment of which of the following bodies?",
+    "options": [
+     "Sub-Committee of the Financial Stability and Development Council (FSDC)",
+     "Monetary Policy Committee (MPC)",
+     "Board for Financial Supervision (BFS)",
+     "Insolvency and Bankruptcy Board of India (IBBI)"
+    ],
+    "explain": "The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on financial stability and resilience."
+   },
+   "evidence": "The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability.",
+   "hi": {
+    "q": "RBI द्वारा जारी वित्तीय स्थिरता रिपोर्ट (FSR) निम्नलिखित में से किस निकाय के सामूहिक आकलन को दर्शाती है?",
+    "options": [
+     "वित्तीय स्थिरता और विकास परिषद (FSDC) की उप-समिति",
+     "मौद्रिक नीति समिति (MPC)",
+     "वित्तीय पर्यवेक्षण बोर्ड (BFS)",
+     "भारतीय दिवाला और शोधन अक्षमता बोर्ड (IBBI)"
+    ],
+    "explain": "FSR भारतीय वित्तीय प्रणाली के लचीलेपन और स्थिरता पर FSDC की उप-समिति के सामूहिक मूल्यांकन को दर्शाती है।"
+   }
+  },
+  {
+   "id": "air-fc3cd2329599-q1",
+   "item": "air-fc3cd2329599",
+   "answer": 0,
+   "difficulty": "easy",
+   "en": {
+    "q": "What is the eligible entry age criteria for Indian citizens subscribing to the Atal Pension Yojana (APY)?",
+    "options": [
+     "18 to 40 years",
+     "18 to 50 years",
+     "21 to 45 years",
+     "15 to 35 years"
+    ],
+    "explain": "Atal Pension Yojana is open to all Indian citizens aged between 18 and 40 years, excluding income tax payers."
+   },
+   "evidence": "The scheme is open to all Indian citizens aged between 18 and 40 years, except those who are or have been income tax payers.",
+   "hi": {
+    "q": "अटल पेंशन योजना (APY) के तहत सदस्यता लेने के लिए भारतीय नागरिकों की निर्धारित प्रवेश आयु क्या है?",
+    "options": [
+     "18 से 40 वर्ष",
+     "18 से 50 वर्ष",
+     "21 से 45 वर्ष",
+     "15 से 35 वर्ष"
+    ],
+    "explain": "अटल पेंशन योजना 18 से 40 वर्ष की आयु के सभी भारतीय नागरिकों के लिए खुली है (आयकरदाताओं को छोड़कर)।"
+   }
+  },
+  {
+   "id": "air-026cb862d002-q1",
+   "item": "air-026cb862d002",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "What was the total foodgrain production recorded by India in the year 2025-26?",
+    "options": [
+     "Over 3,125 lakh tonnes",
+     "Over 3,450 lakh tonnes",
+     "Over 3,785 lakh tonnes",
+     "Over 4,100 lakh tonnes"
+    ],
+    "explain": "According to the Union Agriculture Minister, India recorded its highest-ever foodgrain production of over 3,785 lakh tonnes in 2025-26."
+   },
+   "evidence": "Union Agriculture and Farmers’ Welfare Minister Shivraj Singh Chouhan said that India recorded its highest-ever foodgrain production of over 3,785 lakh tonnes in 2025-26, marking an unprecedented achievement in the agriculture sector.",
+   "hi": {
+    "q": "वर्ष 2025-26 में भारत ने कुल कितना खाद्यान्न उत्पादन दर्ज किया?",
+    "options": [
+     "3,125 लाख टन से अधिक",
+     "3,450 लाख टन से अधिक",
+     "3,785 लाख टन से अधिक",
+     "4,100 लाख टन से अधिक"
+    ],
+    "explain": "केंद्रीय कृषि मंत्री के अनुसार भारत ने वर्ष 2025-26 में 3,785 लाख टन से अधिक का रिकॉर्ड खाद्यान्न उत्पादन दर्ज किया।"
+   }
+  },
+  {
+   "id": "wiki-b69627d2d23b-q1",
+   "item": "wiki-b69627d2d23b",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the European Union's deforestation regulation for large and medium-sized companies, goods sourced from land deforested after which cut-off date are prohibited from trade?",
+    "options": [
+     "December 31, 2015",
+     "December 31, 2018",
+     "December 31, 2020",
+     "December 31, 2022"
+    ],
+    "explain": "The EU regulation bans trade in specified commodities sourced from land that was deforested after December 31, 2020."
+   },
+   "evidence": "The European Union 's regulation on deforestation takes effect for large and medium-sized companies , prohibiting trade in specified commodities sourced from land deforested after December 31, 2020.",
+   "hi": {
+    "q": "बड़ी और मध्यम कंपनियों के लिए यूरोपीय संघ के वनों की कटाई रोधी नियम के तहत, किस कट-ऑफ तारीख के बाद काटे गए वनों की भूमि से प्राप्त वस्तुओं के व्यापार पर प्रतिबंध लगाया गया है?",
+    "options": [
+     "31 दिसंबर, 2015",
+     "31 दिसंबर, 2018",
+     "31 दिसंबर, 2020",
+     "31 दिसंबर, 2022"
+    ],
+    "explain": "यूरोपीय संघ का नियम 31 दिसंबर 2020 के बाद वनों की कटाई वाली भूमि से उत्पादित विनिर्दिष्ट वस्तुओं के व्यापार पर प्रतिबंध लगाता है।"
+   }
+  },
+  {
+   "id": "air-6fbdbeb86b21-q1",
+   "item": "air-6fbdbeb86b21",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "In December 2026, NHAI launched the Multi-Lane Free Flow (MLFF) tolling system at the Badarpur Toll Plaza on which National Highway?",
+    "options": [
+     "National Highway-8",
+     "National Highway-27",
+     "National Highway-44",
+     "National Highway-48"
+    ],
+    "explain": "The MLFF tolling system was launched at Badarpur Toll Plaza on the Delhi-Agra section of National Highway-44."
+   },
+   "evidence": "National Highways Authority of India (NHAI) has successfully launched Multi-Lane Free Flow (MLFF) based tolling system at the Badarpur Toll Plaza on Delhi-Agra section of National Highway-44 at the Delhi- Haryana border.",
+   "hi": {
+    "q": "दिसंबर 2026 में, एनएचएआई ने किस राष्ट्रीय राजमार्ग पर बदरपुर टोल प्लाजा पर मल्टी-लेन फ्री फ्लो (MLFF) टोलिंग प्रणाली शुरू की?",
+    "options": [
+     "राष्ट्रीय राजमार्ग-8",
+     "राष्ट्रीय राजमार्ग-27",
+     "राष्ट्रीय राजमार्ग-44",
+     "राष्ट्रीय राजमार्ग-48"
+    ],
+    "explain": "एमएलएफएफ टोलिंग प्रणाली राष्ट्रीय राजमार्ग-44 के दिल्ली-आगरा खंड पर बदरपुर टोल प्लाजा पर शुरू की गई थी।"
+   }
+  },
+  {
+   "id": "air-2b44c1e927cc-q1",
+   "item": "air-2b44c1e927cc",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which district of West Bengal did a camera trap confirm the presence of a Royal Bengal Tiger in December 2026?",
+    "options": [
+     "Bankura",
+     "Purulia",
+     "Alipurduar",
+     "Darjeeling"
+    ],
+    "explain": "The camera trap confirmed the tiger inside the Baghmundi forest range in the Purulia district of West Bengal."
+   },
+   "evidence": "The camera trap has confirmed the presence of a Royal Bengal Tiger inside the Baghmundi forest range of the Adhya Hills of Purulia district of West Bengal.",
+   "hi": {
+    "q": "दिसंबर 2026 में पश्चिम बंगाल के किस जिले में एक कैमरा ट्रैप ने रॉयल बंगाल टाइगर की उपस्थिति की पुष्टि की?",
+    "options": [
+     "बांकुरा",
+     "पुरुलिया",
+     "अलीपुरद्वार",
+     "दार्जिलिंग"
+    ],
+    "explain": "कैमरा ट्रैप ने पश्चिम बंगाल के पुरुलिया जिले में बागमंडी वन रेंज के भीतर बाघ की पुष्टि की।"
+   }
+  },
+  {
+   "id": "un-1627b754ec7f-q1",
+   "item": "un-1627b754ec7f",
+   "answer": 2,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which province remains the epicentre of the Ebola outbreak in the Democratic Republic of the Congo as of late December 2026?",
+    "options": [
+     "North Kivu",
+     "South Kivu",
+     "Ituri",
+     "Bas-Uélé"
+    ],
+    "explain": "According to the report, Ituri remains the epicentre of the outbreak with 8,870 cases and 4,261 deaths."
+   },
+   "evidence": "At the provincial level, Ituri remains the epicentre of the outbreak.",
+   "hi": {
+    "q": "दिसंबर 2026 के अंत तक कांगो लोकतांत्रिक गणराज्य में इबोला प्रकोप का केंद्र कौन सा प्रांत बना हुआ है?",
+    "options": [
+     "उत्तर किवू",
+     "दक्षिण किवू",
+     "इतुरी",
+     "बास-उएले"
+    ],
+    "explain": "रिपोर्ट के अनुसार, 8,870 मामलों और 4,261 मौतों के साथ इतुरी प्रकोप का केंद्र बना हुआ है।"
+   }
+  },
+  {
+   "id": "air-488883d95eab-q1",
+   "item": "air-488883d95eab",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which state cabinet approved the Social Security Code to benefit gig workers and unorganised sector workers?",
+    "options": [
+     "Madhya Pradesh",
+     "Rajasthan",
+     "Uttar Pradesh",
+     "Gujarat"
+    ],
+    "explain": "The Rajasthan state cabinet approved the new Social Security Code to bring gig workers and unorganised workers within the ambit of social security benefits."
+   },
+   "evidence": "Rajasthan state cabinet today approved the Social Security Code, along with several other important decisions.",
+   "hi": {
+    "q": "किस राज्य के मंत्रिमंडल ने गिग श्रमिकों और असंगठित क्षेत्र के श्रमिकों को लाभान्वित करने के लिए सामाजिक सुरक्षा संहिता को मंजूरी दी?",
+    "options": [
+     "मध्य प्रदेश",
+     "राजस्थान",
+     "उत्तर प्रदेश",
+     "गुजरात"
+    ],
+    "explain": "राजस्थान राज्य मंत्रिमंडल ने गिग श्रमिकों और असंगठित श्रमिकों को सामाजिक सुरक्षा लाभ के दायरे में लाने के लिए नई सामाजिक सुरक्षा संहिता को मंजूरी दी।"
+   }
+  }
+ ],
+ "generated_at": "2026-12-30T17:51:18+00:00"
+}
