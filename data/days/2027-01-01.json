@@ -1,0 +1,637 @@
+{
+ "schema": 1,
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "air-a27040ebe900",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.98,
+   "tags": [
+    "Carbon Credit Trading Scheme",
+    "Iron and Steel Sector",
+    "Decarbonisation",
+    "Indian Carbon Market"
+   ],
+   "image_query": "Steel mill",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/india-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-to-accelerate-decarbonisation-of-most-emission-intensive-industries/",
+    "published": "2027-01-01"
+   },
+   "en": {
+    "title": "Iron and steel sector included under Carbon Credit Trading Scheme",
+    "bullets": [
+     "The Government has notified greenhouse gas emission intensity targets for the iron and steel sector under the Carbon Credit Trading Scheme.",
+     "The notification brings 255 obligated entities in the sector under the compliance mechanism of the Indian Carbon Market.",
+     "With this addition, the compliance mechanism now covers a total of 745 obligated entities across emission-intensive industries.",
+     "The move aims to encourage reduced emissions per unit of output and align industrial growth with India's net-zero pathway."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (Environment, Climate Change, and Sustainable Development).",
+    "facts": [
+     {
+      "k": "Obligated entities in steel",
+      "v": "255"
+     },
+     {
+      "k": "Total obligated entities",
+      "v": "745"
+     }
+    ],
+    "context": [
+     "India is actively implementing market-based mechanisms to meet its international climate commitments and long-term net-zero goals.",
+     "The Indian Carbon Market was conceptualised to establish a compliance framework for emission-intensive sectors to drive down greenhouse gas emissions."
+    ]
+   },
+   "hi": {
+    "title": "लोहा और इस्पात क्षेत्र कार्बन क्रेडिट ट्रेडिंग स्कीम के तहत शामिल",
+    "bullets": [
+     "सरकार ने कार्बन क्रेडिट ट्रेडिंग स्कीम के तहत आयरन और स्टील सेक्टर के लिए ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्यों को अधिसूचित किया है।",
+     "इस अधिसूचना से इस क्षेत्र की 255 बाध्यकारी इकाइयां भारतीय कार्बन बाजार के अनुपालन तंत्र के दायरे में आ गई हैं।",
+     "इस समावेश के साथ, भारतीय कार्बन बाजार का अनुपालन तंत्र अब देश भर के सबसे अधिक उत्सर्जन वाले उद्योगों में कुल 745 बाध्यकारी इकाइयों को कवर करता है।",
+     "इसका उद्देश्य प्रति यूनिट उत्पादन उत्सर्जन को कम करना और औद्योगिक विकास को भारत के दीर्घकालिक जलवायु लक्ष्यों के साथ संरेखित करना है।"
+    ],
+    "angle": "पर्यावरण, जलवायु परिवर्तन और सतत विकास से जुड़े विषयों के लिए अत्यंत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "इस्पात क्षेत्र में बाध्यकारी इकाइयां",
+      "v": "255"
+     },
+     {
+      "k": "कुल बाध्यकारी इकाइयां",
+      "v": "745"
+     }
+    ],
+    "context": [
+     "भारत अपने अंतरराष्ट्रीय जलवायु commitments और दीर्घकालिक नेट-जीरो लक्ष्यों को पूरा करने के लिए बाजार-आधारित तंत्र लागू कर रहा है।",
+     "भारतीय कार्बन बाजार की परिकल्पना उत्सर्जन-सघन क्षेत्रों के लिए एक अनुपालन ढांचा स्थापित करने के वास्ते की गई थी।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hoogovens.JPG/500px-Hoogovens.JPG",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Steel_mill"
+   }
+  },
+  {
+   "id": "air-ee278682923d",
+   "category": "appointments",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc",
+    "banking"
+   ],
+   "importance": 0.94,
+   "tags": [
+    "Sunil Kumar Singh",
+    "CBDT Chairman",
+    "IRS",
+    "Central Board of Direct Taxes"
+   ],
+   "image_query": "New Delhi",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/1991-batch-irs-officer-sunil-kumar-singh-appointed-cbdt-chairman/",
+    "published": "2027-01-01"
+   },
+   "en": {
+    "title": "Sunil Kumar Singh assumes charge as Chairman of CBDT",
+    "bullets": [
+     "Sunil Kumar Singh, a 1991-batch IRS officer, has taken charge as the chairman of the Central Board of Direct Taxes (CBDT) in New Delhi.",
+     "Prior to this appointment, he served as Member (Systems & Faceless Scheme) and held additional charge as Member (Income Tax) of CBDT.",
+     "His extensive career includes serving as Director General of Income Tax (Investigation) Ahmedabad and Principal Director of Income Tax (Investigation) Delhi."
+    ],
+    "angle": "Important for exams tracking senior bureaucratic appointments and governance structures (Polity / Economy).",
+    "facts": [
+     {
+      "k": "Batch and Service",
+      "v": "1991-batch IRS officer"
+     },
+     {
+      "k": "Appointed as",
+      "v": "CBDT Chairman"
+     }
+    ],
+    "context": [
+     "The Central Board of Direct Taxes is a statutory body functioning under the Central Board of Revenue Act, 1963.",
+     "CBDT provides inputs for policy and planning of direct taxes in India and is responsible for the administration of direct tax laws through the Income Tax Department."
+    ]
+   },
+   "hi": {
+    "title": "सुनील कुमार सिंह ने सीबीटीडी के अध्यक्ष के रूप में पदभार संभाला",
+    "bullets": [
+     "1991 बैच के भारतीय राजस्व सेवा (IRS) अधिकारी सुनील कुमार सिंह ने नई दिल्ली में केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के अध्यक्ष के रूप में कार्यभार संभाल लिया है।",
+     "इस नियुक्ति से पहले वह सीबीडीटी में सदस्य (सिस्टम्स एंड फेसलेस स्कीम) के पद पर थे और सदस्य (आयकर) का अतिरिक्त प्रभार भी संभाल रहे थे।",
+     "अपने करियर के दौरान उन्होंने महानिदेशक आयकर (अन्वेषण) अहमदाबाद और प्रधान निदेशक आयकर (अन्वेषण) दिल्ली के रूप में भी सेवाएं दी हैं।"
+    ],
+    "angle": "वरिष्ठ प्रशासनिक नियुक्तियों और शासन से जुड़े प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "बैच और सेवा",
+      "v": "1991 बैच के IRS अधिकारी"
+     },
+     {
+      "k": "पद",
+      "v": "सीबीडीटी अध्यक्ष"
+     }
+    ],
+    "context": [
+     "केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) केंद्रीय राजस्व बोर्ड अधिनियम, 1963 के तहत काम करने वाला एक सांविधिक निकाय है।",
+     "यह भारत में प्रत्यक्ष करों की नीति और योजना के लिए इनपुट प्रदान करता है और आयकर विभाग के माध्यम से प्रत्यक्ष कर कानूनों के प्रशासन के लिए जिम्मेदार है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/500px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/New_Delhi"
+   }
+  },
+  {
+   "id": "air-9f2cc9eb94a0",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "defence",
+    "ssc"
+   ],
+   "importance": 0.87,
+   "tags": [
+    "DRDO",
+    "Foundation Day",
+    "Indigenous Defence",
+    "Ministry of Defence"
+   ],
+   "image_query": "Defence Research and Development Organisation",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/drdo-celebrates-its-69th-foundation-day-today/",
+    "published": "2027-01-01"
+   },
+   "en": {
+    "title": "DRDO marks its 69th Foundation Day, spearheading indigenous defence tech",
+    "bullets": [
+     "The Defence Research and Development Organisation (DRDO) celebrated its 69th Foundation Day.",
+     "Established in 1958, DRDO works as the R&D wing of the Ministry of Defence to achieve self-reliance in defence manufacturing.",
+     "DRDO has developed strategic systems like the Agni and Prithvi missile series, Pinaka rocket launcher, and Akash air defence system.",
+     "Defence Minister Rajnath Singh emphasized that DRDO is advancing self-reliance through future-ready technologies and industry collaboration."
+    ],
+    "angle": "Important for UPSC Prelims and Mains (Defence technology, indigenous R&D, and national security).",
+    "facts": [
+     {
+      "k": "Foundation Year",
+      "v": "1958"
+     },
+     {
+      "k": "Milestone celebrated",
+      "v": "69th Foundation Day"
+     }
+    ],
+    "context": [
+     "DRDO was formed by amalgamating the Technical Development Establishment and the Directorate of Technical Development & Production with the Defence Science Organisation.",
+     "It plays a central role in designing and developing critical weapons and platforms to reduce India's historical dependence on foreign defence imports."
+    ]
+   },
+   "hi": {
+    "title": "डीआरडीओ ने अपना 69वां स्थापना दिवस मनाया, स्वदेशी रक्षा तकनीक पर जोर",
+    "bullets": [
+     "रक्षा अनुसंधान और विकास संगठन (DRDO) ने अपना 69वां स्थापना दिवस मनाया।",
+     "रक्षा विनिर्माण क्षेत्र में भारत को आत्मनिर्भर बनाने के लिए 1958 में रक्षा मंत्रालय के अनुसंधान और विकास विंग के रूप में डीआरडीओ की स्थापना की गई थी।",
+     "डीआरडीओ ने अग्नि और पृथ्वी मिसाइल श्रृंखला, पिनाका मल्टी-बैरल रॉकेट लॉन्चर और आकाश वायु रक्षा प्रणाली जैसी रणनीतिक प्रणालियों का विकास किया है।",
+     "रक्षा मंत्री राजनाथ सिंह ने कहा कि डीआरडीओ भविष्य के लिए तैयार तकनीकों और उद्योग सहयोग के माध्यम से रक्षा आत्मनिर्भरता को आगे बढ़ा रहा है।"
+    ],
+    "angle": "रक्षा प्रौद्योगिकी, स्वदेशी अनुसंधान एवं विकास तथा राष्ट्रीय सुरक्षा से जुड़े विषयों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "स्थापना वर्ष",
+      "v": "1958"
+     },
+     {
+      "k": "मनाया गया मील का पत्थर",
+      "v": "69वां स्थापना दिवस"
+     }
+    ],
+    "context": [
+     "डीआरडीओ का गठन तकनीकी विकास प्रतिष्ठान और तकनीकी विकास एवं उत्पादन निदेशालय को रक्षा विज्ञान संगठन के साथ मिलाकर किया गया था।",
+     "यह भारत की विदेशी रक्षा आयातों पर निर्भरता को कम करने के लिए महत्वपूर्ण हथियार प्रणालियों के डिजाइन और विकास में केंद्रीय भूमिका निभाता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Autonomous_Flying_wing_Tech.jpg/500px-Autonomous_Flying_wing_Tech.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/DRDO_Ghatak"
+   }
+  },
+  {
+   "id": "air-b229bc496c9e",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "ssc",
+    "railways"
+   ],
+   "importance": 0.85,
+   "tags": [
+    "Central Motor Vehicles Rules",
+    "VAHAN portal",
+    "Vehicle Ownership",
+    "Ministry of Road Transport"
+   ],
+   "image_query": "Ministry of Road Transport and Highways",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/central-motor-vehicles-18th-amendment-rules-2026-comes-into-effect-to-strengthen-safeguards-for-vehicle-owners-and-prospective-buyers/",
+    "published": "2027-01-01"
+   },
+   "en": {
+    "title": "Central Motor Vehicles (18th Amendment) Rules, 2026 comes into effect",
+    "bullets": [
+     "The Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 have come into effect to strengthen safeguards for vehicle owners and buyers.",
+     "The changes streamline documentation and registration processes through the VAHAN portal to bring greater transparency in used-vehicle transactions.",
+     "Vehicle owners handing vehicles to an authorised dealer have 10 days from Form 29 C submission to take back their vehicles without ownership transfer.",
+     "If a vehicle handed to a dealer remains unsold and unregistered for six months, ownership automatically transfers to the holding dealer."
+    ],
+    "angle": "Important for Polity and Governance exams covering amendments to subordinate legislations and citizen-centric digital portals.",
+    "facts": [
+     {
+      "k": "Time to take back vehicle",
+      "v": "10 days"
+     },
+     {
+      "k": "Automatic transfer period",
+      "v": "Six months"
+     }
+    ],
+    "context": [
+     "The VAHAN portal serves as the national database for vehicle registration across India under the Ministry of Road Transport and Highways.",
+     "Used-vehicle transactions previously faced disputes regarding liability, documentation delays, and ambiguity over intermediary responsibilities."
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मोटर वाहन (18वां संशोधन) नियम, 2026 लागू हुआ",
+    "bullets": [
+     "वाहन मालिकों और खरीदारों के लिए सुरक्षा उपायों को मजबूत करने हेतु केंद्रीय मोटर वाहन (अठारहवां संशोधन) नियम, 2026 लागू हो गए हैं।",
+     "ये संशोधित नियम वाहन पोर्टल के माध्यम से दस्तावेजीकरण और पंजीकरण प्रक्रिया को सुव्यवस्थित करते हैं।",
+     "डीलर को वाहन सौंपने वाले मालिकों के पास फॉर्म 29 सी जमा करने के 10 दिनों के भीतर अपना वाहन वापस लेने का समय होगा।",
+     "यदि डीलर को सौंपा गया वाहन छह महीने के भीतर नहीं बिकता है, तो उसका स्वामित्व स्वचालित रूप से संबंधित अधिकृत डीलर को हस्तांतरित हो जाएगा।"
+    ],
+    "angle": "अधीनस्थ कानून और डिजिटल नागरिक-केंद्रित पोर्टलों से जुड़े शासन के प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "वाहन वापस लेने की अवधि",
+      "v": "10 दिन"
+     },
+     {
+      "k": "स्वचालित स्वामित्व हस्तांतरण अवधि",
+      "v": "छह महीने"
+     }
+    ],
+    "context": [
+     "वाहन (VAHAN) पोर्टल सड़क परिवहन और राजमार्ग मंत्रालय के तहत पूरे भारत में वाहन पंजीकरण के लिए राष्ट्रीय डेटाबेस के रूप में कार्य करता है।",
+     "पुरानी गाड़ियों के लेन-देन में पहले देयता और कागजी कार्रवाई को लेकर विवाद होते थे, जिनका समाधान इस नियम से किया गया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Shri_Nitin_Gadkari_on_March_3%2C_2023_%28cropped%29.jpg/500px-Shri_Nitin_Gadkari_on_March_3%2C_2023_%28cropped%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Minister_of_Road_Transport_and_Highways"
+   }
+  },
+  {
+   "id": "wiki-483c81320bda",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.78,
+   "tags": [
+    "Tobacco Act",
+    "United Kingdom",
+    "Smoking Ban",
+    "Public Health"
+   ],
+   "image_query": "United Kingdom",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+    "published": "2027-01-01",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "UK Tobacco and Vapes Act 2026 Enters Into Force",
+    "bullets": [
+     "The Tobacco and Vapes Act 2026 has officially entered into force in the United Kingdom.",
+     "The new law bans the sale of cigarettes and tobacco products to anyone born on or after January 1, 2009."
+    ],
+    "angle": "Important for international current affairs and global public health policies tested in competitive exams.",
+    "facts": [
+     {
+      "k": "Legislation",
+      "v": "Tobacco and Vapes Act 2026"
+     },
+     {
+      "k": "Country",
+      "v": "United Kingdom"
+     },
+     {
+      "k": "Target Group",
+      "v": "Born in 2009 or later"
+     }
+    ],
+    "context": [
+     "Governments worldwide have been tightening regulations on tobacco and e-cigarettes to curb youth addiction.",
+     "The UK introduced progressive legislation aimed at creating a smoke-free generation by phasing out tobacco sales legally."
+    ]
+   },
+   "hi": {
+    "title": "यूके तंबाकू और वेप्स अधिनियम 2026 लागू",
+    "bullets": [
+     "यूनाइटेड किंगडम में तंबाकू और वेप्स अधिनियम 2026 आधिकारिक तौर पर लागू हो गया है।",
+     "यह नया कानून 2009 या उसके बाद पैदा हुए किसी भी व्यक्ति को सिगरेट और तंबाकू उत्पादों की बिक्री पर प्रतिबंध लगाता है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में अंतरराष्ट्रीय समसामयिक मामलों के अंतर्गत महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "कानून",
+      "v": "तंबाकू और वेप्स अधिनियम 2026"
+     },
+     {
+      "k": "देश",
+      "v": "यूनाइटेड किंगडम"
+     },
+     {
+      "k": "लक्षित समूह",
+      "v": "2009 या उसके बाद जन्मे"
+     }
+    ],
+    "context": [
+     "दुनिया भर की सरकारें युवाओं की लत को रोकने के लिए तंबाकू और ई-सिगरेट पर कड़े नियम लागू कर रही हैं।",
+     "यूके ने तंबाकू मुक्त पीढ़ी बनाने के उद्देश्य से यह प्रगतिशील कानून पेश किया है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/King_Charles_III_%28July_2023%29.jpg/500px-King_Charles_III_%28July_2023%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom"
+   }
+  },
+  {
+   "id": "wiki-e41bdf14589a",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "banking"
+   ],
+   "importance": 0.75,
+   "tags": [
+    "AGOA",
+    "Trade Benefits",
+    "Rwanda",
+    "South Africa",
+    "United States"
+   ],
+   "image_query": "White House",
+   "source": {
+    "name": "Wikipedia – Current events (CC BY-SA)",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+    "published": "2026-12-31",
+    "license": "CC BY-SA 4.0"
+   },
+   "en": {
+    "title": "US Terminates Trade Benefits for Rwanda and South Africa",
+    "bullets": [
+     "U.S. President Trump issued a proclamation terminating preferential trade benefits for Rwanda and South Africa.",
+     "The termination falls under the African Growth and Opportunity Act (AGOA) and becomes effective on January 1, 2027.",
+     "The decision cites their alleged failure to meet the program's eligibility requirements."
+    ],
+    "angle": "Important for international trade relations and global economic agreements in competitive examinations.",
+    "facts": [
+     {
+      "k": "Countries Affected",
+      "v": "Rwanda and South Africa"
+     },
+     {
+      "k": "Trade Program",
+      "v": "African Growth and Opportunity Act"
+     },
+     {
+      "k": "Effective Date",
+      "v": "January 1, 2027"
+     }
+    ],
+    "context": [
+     "The African Growth and Opportunity Act (AGOA) is a US trade pact offering duty-free access to eligible sub-Saharan African nations.",
+     "Beneficiary countries must continuously meet specific statutory eligibility requirements, including human rights and economic policies."
+    ]
+   },
+   "hi": {
+    "title": "अमेरिका ने रवांडा और दक्षिण अफ्रीका के लिए व्यापार लाभ समाप्त किए",
+    "bullets": [
+     "अमेरिकी राष्ट्रपति ट्रम्प ने रवांडा और दक्षिण अफ्रीका के तरजीही व्यापार लाभों को समाप्त करने की घोषणा की है।",
+     "यह समाप्ति अफ्रीकन ग्रोथ एंड अपॉर्चुनिटी एक्ट (AGOA) के तहत है और 1 जनवरी 2027 से प्रभावी होगी।",
+     "इस निर्णय का कारण कार्यक्रम की पात्रता आवश्यकताओं को पूरा करने में उनकी कथित विफलता है।"
+    ],
+    "angle": "प्रतियोगी परीक्षाओं में अंतरराष्ट्रीय व्यापार संबंधों के अध्ययन के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "प्रभावित देश",
+      "v": "रवांडा और दक्षिण अफ्रीका"
+     },
+     {
+      "k": "व्यापार कार्यक्रम",
+      "v": "African Growth and Opportunity Act"
+     },
+     {
+      "k": "प्रभावी तिथि",
+      "v": "1 जनवरी 2027"
+     }
+    ],
+    "context": [
+     "अफ्रीकन ग्रोथ एंड अपॉर्चुनिटी एक्ट (AGOA) एक अमेरिकी व्यापार समझौता है जो पात्र उप-सहारा अफ्रीकी देशों को शुल्क-मुक्त पहुंच प्रदान करता है।",
+     "लाभार्थी देशों को मानवाधिकारों और आर्थिक नीतियों सहित विशिष्ट वैधानिक पात्रता आवश्यकताओं को लगातार पूरा करना होता है।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/White_House_Down_poster_with_billing_block.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/White_House_Down"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-a27040ebe900-q1",
+   "item": "air-a27040ebe900",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "How many obligated entities in the iron and steel sector have been brought under the compliance mechanism of the Indian Carbon Market?",
+    "options": [
+     "155",
+     "255",
+     "500",
+     "745"
+    ],
+    "explain": "The notification brings 255 obligated entities in the iron and steel sector under the compliance mechanism of the Indian Carbon Market."
+   },
+   "evidence": "The notification, issued on 29th December last year, brings 255 obligated entities in the sector under the compliance mechanism of the Indian Carbon Market.",
+   "hi": {
+    "q": "भारतीय कार्बन बाजार के अनुपालन तंत्र के तहत आयरन और स्टील सेक्टर की कितनी बाध्यकारी इकाइयों को लाया गया है?",
+    "options": [
+     "155",
+     "255",
+     "500",
+     "745"
+    ],
+    "explain": "अधिसूचना ने इस क्षेत्र की 255 बाध्यकारी इकाइयों को भारतीय कार्बन बाजार के अनुपालन तंत्र के तहत शामिल किया है।"
+   }
+  },
+  {
+   "id": "air-ee278682923d-q1",
+   "item": "air-ee278682923d",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Sunil Kumar Singh, who recently took charge as the Chairman of CBDT, belongs to which batch of the IRS?",
+    "options": [
+     "1988 batch",
+     "1991 batch",
+     "1994 batch",
+     "1997 batch"
+    ],
+    "explain": "Sunil Kumar Singh is a 1991-batch IRS officer who took charge as the chairman of the Central Board of Direct Taxes (CBDT)."
+   },
+   "evidence": "Sunil Kumar Singh, a 1991-batch IRS officer, took charge as the chairman of the Central Board of Direct Taxes (CBDT) in New Delhi today.",
+   "hi": {
+    "q": "हाल ही में CBDT के अध्यक्ष के रूप में कार्यभार संभालने वाले सुनील कुमार सिंह किस बैच के IRS अधिकारी हैं?",
+    "options": [
+     "1988 बैच",
+     "1991 बैच",
+     "1994 बैच",
+     "1997 बैच"
+    ],
+    "explain": "सुनील कुमार सिंह 1991 बैच के IRS अधिकारी हैं जिन्होंने केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के अध्यक्ष के रूप में कार्यभार संभाला है।"
+   }
+  },
+  {
+   "id": "air-9f2cc9eb94a0-q1",
+   "item": "air-9f2cc9eb94a0",
+   "answer": 2,
+   "difficulty": "easy",
+   "en": {
+    "q": "In which year was the Defence Research and Development Organisation (DRDO) established?",
+    "options": [
+     "1947",
+     "1950",
+     "1958",
+     "1965"
+    ],
+    "explain": "DRDO was established in 1958 as the Research and Development wing of the Ministry of Defence."
+   },
+   "evidence": "DRDO was established in 1958 as the Research and Development wing of the Ministry of Defence to make India self-reliant in the defence manufacturing sector.",
+   "hi": {
+    "q": "रक्षा अनुसंधान और विकास संगठन (DRDO) की स्थापना किस वर्ष की गई थी?",
+    "options": [
+     "1947",
+     "1950",
+     "1958",
+     "1965"
+    ],
+    "explain": "रक्षा मंत्रालय के अनुसंधान और विकास विंग के रूप में डीआरडीओ की स्थापना 1958 में की गई थी।"
+   }
+  },
+  {
+   "id": "air-b229bc496c9e-q1",
+   "item": "air-b229bc496c9e",
+   "answer": 1,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under the Central Motor Vehicles (18th Amendment) Rules, 2026, within how many days can an owner take back their vehicle after submitting Form 29 C to an authorised dealer?",
+    "options": [
+     "7 days",
+     "10 days",
+     "15 days",
+     "30 days"
+    ],
+    "explain": "Vehicle owners handing over their vehicles to an authorised dealer will have 10 days from the submission of Form 29 C to take back their vehicles."
+   },
+   "evidence": "Under the revised rules, vehicle owners handing over their vehicles to an authorised dealer will now have 10 days from the submission of Form 29 C to take back their vehicles.",
+   "hi": {
+    "q": "केंद्रीय मोटर वाहन (18वां संशोधन) नियम, 2026 के तहत, अधिकृत डीलर को फॉर्म 29 सी जमा करने के कितने दिनों के भीतर मालिक अपना वाहन वापस ले सकता है?",
+    "options": [
+     "7 दिन",
+     "10 दिन",
+     "15 दिन",
+     "30 दिन"
+    ],
+    "explain": "वाहन मालिकों के पास फॉर्म 29 सी जमा करने के 10 दिनों के भीतर अपने वाहन को वापस लेने का प्रावधान है।"
+   }
+  },
+  {
+   "id": "wiki-483c81320bda-q1",
+   "item": "wiki-483c81320bda",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Which country implemented the Tobacco and Vapes Act 2026 to ban cigarette sales to those born in 2009 or later?",
+    "options": [
+     "United States",
+     "United Kingdom",
+     "Canada",
+     "Australia"
+    ],
+    "explain": "The Tobacco and Vapes Act 2026 entered into force in the United Kingdom."
+   },
+   "evidence": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom , banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+   "hi": {
+    "q": "किस देश ने 2009 या उसके बाद जन्मे लोगों को सिगरेट की बिक्री पर प्रतिबंध लगाने के लिए तंबाकू और वेप्स अधिनियम 2026 लागू किया?",
+    "options": [
+     "संयुक्त राज्य अमेरिका",
+     "यूनाइटेड किंगडम",
+     "कनाडा",
+     "ऑस्ट्रेलिया"
+    ],
+    "explain": "तंबाकू और वेप्स अधिनियम 2026 यूनाइटेड किंगडम में लागू हुआ।"
+   }
+  },
+  {
+   "id": "wiki-e41bdf14589a-q1",
+   "item": "wiki-e41bdf14589a",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Under which trade act did the US terminate preferential trade benefits for Rwanda and South Africa?",
+    "options": [
+     "African Growth and Opportunity Act",
+     "US-Africa Free Trade Agreement",
+     "African Continental Free Trade Area",
+     "Generalized System of Preferences"
+    ],
+    "explain": "The termination was issued under the African Growth and Opportunity Act."
+   },
+   "evidence": "U.S. president Trump issues a proclamation terminating Rwanda 's and South Africa 's preferential trade benefits under the African Growth and Opportunity Act , effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
+   "hi": {
+    "q": "किस व्यापार अधिनियम के तहत अमेरिका ने रवांडा और दक्षिण अफ्रीका के लिए तरजीही व्यापार लाभ समाप्त किए?",
+    "options": [
+     "African Growth and Opportunity Act",
+     "US-Africa Free Trade Agreement",
+     "African Continental Free Trade Area",
+     "Generalized System of Preferences"
+    ],
+    "explain": "यह समाप्ति अफ्रीकन ग्रोथ एंड अपॉर्चुनिटी एक्ट के तहत जारी की गई थी।"
+   }
+  }
+ ],
+ "generated_at": "2027-01-01T17:43:14+00:00"
+}
