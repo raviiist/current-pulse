@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "air-eda6db82159f",
+   "category": "culture",
+   "exams": [
+    "upsc",
+    "state_psc",
+    "ssc"
+   ],
+   "importance": 0.77,
+   "tags": [
+    "Mannathu Padmanabhan",
+    "Kerala",
+    "Social Reformers",
+    "History"
+   ],
+   "image_query": "Kerala",
+   "source": {
+    "name": "All India Radio News (newsonair.gov.in)",
+    "url": "https://newsonair.gov.in/pm-modi-pays-tribute-to-social-reformer-mannathu-padmanabhan-on-his-birth-anniversary-today/",
+    "published": "2027-01-02"
+   },
+   "en": {
+    "title": "Tributes Paid to Social Reformer Mannathu Padmanabhan",
+    "bullets": [
+     "The Vice President and Prime Minister paid tributes to Mannathu Padmanabhan on his birth anniversary.",
+     "He played a significant role in shaping the social and educational landscape of Keralam.",
+     "His key contributions include eradication of social evils, healthcare, and women's empowerment."
+    ],
+    "angle": "Relevant for Modern Indian History and Social Reform Movements in South India.",
+    "facts": [
+     {
+      "k": "Reformer",
+      "v": "Mannathu Padmanabhan"
+     },
+     {
+      "k": "State associated",
+      "v": "Keralam"
+     },
+     {
+      "k": "Key areas of work",
+      "v": "Education, healthcare, and women empowerment"
+     }
+    ],
+    "context": [
+     "Mannathu Padmanabhan was a pioneering social reformer who fought against rigid caste customs and social evils.",
+     "He worked extensively to expand modern educational institutions and uplift underprivileged communities in Kerala."
+    ]
+   },
+   "hi": {
+    "title": "समाज सुधारक मन्नथु पद्मनाभन की जयंती पर श्रद्धांजलि अर्पित",
+    "bullets": [
+     "उपराष्ट्रपति और प्रधानमंत्री ने समाज सुधारक मन्नथु पद्मनाभन की जयंती पर उन्हें श्रद्धांजलि दी।",
+     "उन्होंने केरल के सामाजिक और शैक्षिक परिदृश्य को आकार देने में महत्वपूर्ण भूमिका निभाई थी।",
+     "उनके प्रमुख योगदानों में सामाजिक बुराइयों का उन्मूलन, स्वास्थ्य सेवा और महिला सशक्तिकरण शामिल हैं।"
+    ],
+    "angle": "आधुनिक भारतीय इतिहास और सामाजिक सुधार आंदोलनों के लिए प्रासंगिक।",
+    "facts": [
+     {
+      "k": "समाज सुधारक",
+      "v": "मन्नथु पद्मनाभन"
+     },
+     {
+      "k": "संबंधित राज्य",
+      "v": "केरल (केरलम)"
+     },
+     {
+      "k": "प्रमुख कार्य क्षेत्र",
+      "v": "शिक्षा, स्वास्थ्य और महिला सशक्तिकरण"
+     }
+    ],
+    "context": []
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Boathouse_%287063399547%29.jpg/500px-Boathouse_%287063399547%29.jpg",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kerala"
+   }
+  },
+  {
+   "id": "un-3a418b03e363",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "state_psc"
+   ],
+   "importance": 0.67,
+   "tags": [
+    "DR Congo",
+    "United Nations",
+    "MONUSCO",
+    "Humanitarian Truce"
+   ],
+   "image_query": "MONUSCO",
+   "source": {
+    "name": "UN News",
+    "url": "https://news.un.org/en/story/2027/01/1169099",
+    "published": "2027-01-01"
+   },
+   "en": {
+    "title": "DR Congo: UN Welcomes One-Month Humanitarian Truce Between Government and FRN",
+    "bullets": [
+     "The Congolese Government and rebel alliance Front for the Refoundation of the Nation (FRN) agreed to a one-month humanitarian pause.",
+     "The ceasefire deal was facilitated with support from Qatar, the United States, the African Union, and other diplomatic partners.",
+     "Over 600,000 people are displaced in South Kivu alone, and an Ebola outbreak has claimed 7,184 lives across eight provinces.",
+     "UN peacekeeping mission MONUSCO stands ready to support the ceasefire verification mechanism established under the Doha process."
+    ],
+    "angle": "Important for International Relations and Current Affairs regarding UN peacekeeping missions and humanitarian conflict resolutions in Africa.",
+    "facts": [
+     {
+      "k": "Truce duration",
+      "v": "One month"
+     },
+     {
+      "k": "Displaced in South Kivu",
+      "v": "More than 600,000"
+     },
+     {
+      "k": "Ebola death toll",
+      "v": "7,184 deaths"
+     }
+    ],
+    "context": [
+     "The rebel alliance FRN took over from the AFC-M23 coalition in October.",
+     "Fighting renewed in South Kivu from 19 December, leading to civilian casualties and mass displacement.",
+     "The WHO chief had earlier sought a six-month truce to allow health workers to contain the Ebola epidemic centered in Ituri and North Kivu."
+    ]
+   },
+   "hi": {
+    "title": "डीआर कांगो: सरकार और विद्रोही समूह FRN के बीच एक महीने के मानवीय युद्धविराम का यूएन ने स्वागत किया",
+    "bullets": [
+     "कांगो सरकार और विद्रोही गठबंधन 'फ्रंट फॉर द रिफाउंडेशन ऑफ द नेशन' (FRN) एक महीने के मानवीय युद्धविराम पर सहमत हुए।",
+     "इस समझौते को कतर, संयुक्त राज्य अमेरिका और अफ्रीकी संघ सहित अन्य राजनयिक साझेदारों के सहयोग से सुगम बनाया गया।",
+     "दक्षिण किवू में 6 लाख से अधिक लोग विस्थापित हैं, जबकि आठ प्रांतों में इबोला महामारी से 7,184 लोगों की मौत हो चुकी है।",
+     "संयुक्त राष्ट्र शांति मिशन (MONUSCO) दोहा प्रक्रिया के तहत स्थापित युद्धविराम सत्यापन तंत्र का समर्थन करने के लिए तैयार है।"
+    ],
+    "angle": "अंतरराष्ट्रीय संबंध और संयुक्त राष्ट्र शांति अभियानों से जुड़े प्रश्नों के लिए महत्वपूर्ण।",
+    "facts": [
+     {
+      "k": "युद्धविराम अवधि",
+      "v": "एक महीना"
+     },
+     {
+      "k": "दक्षिण किवू में विस्थापित",
+      "v": "600,000 से अधिक"
+     },
+     {
+      "k": "इबोला से मौतें",
+      "v": "7,184 मौतें"
+     }
+    ],
+    "context": [
+     "विद्रोही गठबंधन FRN ने अक्टूबर में AFC-M23 गठबंधन की जगह ली थी।",
+     "दक्षिण किवू में 19 दिसंबर से फिर से शुरू हुई झड़पों के कारण नागरिक हताहत हुए और बड़े पैमाने पर विस्थापन हुआ।",
+     "डब्ल्यूएचओ प्रमुख ने इतुरी और उत्तरी किवू में केंद्रित इबोला महामारी को नियंत्रित करने के लिए छह महीने के युद्धविराम का अनुरोध किया था।"
+    ]
+   },
+   "checks": [],
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Anti-MONUSCO_protests_in_Goma_in_July_2022.png/500px-Anti-MONUSCO_protests_in_Goma_in_July_2022.png",
+    "credit": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Anti-MONUSCO_protests"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-eda6db82159f-q1",
+   "item": "air-eda6db82159f",
+   "answer": 1,
+   "difficulty": "easy",
+   "en": {
+    "q": "Social reformer Mannathu Padmanabhan, recently commemorated on his birth anniversary, is primarily known for his contributions to the social and educational landscape of which Indian state?",
+    "options": [
+     "Tamil Nadu",
+     "Keralam",
+     "Karnataka",
+     "Andhra Pradesh"
+    ],
+    "explain": "Mannathu Padmanabhan was a prominent social reformer who played a major role in the social and educational transformation of Keralam."
+   },
+   "evidence": "In a social media post, the Vice President said that he played a significant role in shaping the social and educational landscape of Keralam.",
+   "hi": {
+    "q": "हाल ही में जयंती पर स्मरण किए गए समाज सुधारक मन्नथु पद्मनाभन मुख्य रूप से किस भारतीय राज्य के सामाजिक और शैक्षिक परिदृश्य में योगदान के लिए जाने जाते हैं?",
+    "options": [
+     "तमिलनाडु",
+     "केरलम",
+     "कर्नाटक",
+     "आंध्र प्रदेश"
+    ],
+    "explain": "मन्नथु पद्मनाभन एक प्रमुख समाज सुधारक थे जिन्होंने केरलम (केरल) के सामाजिक और शैक्षिक बदलाव में अहम योगदान दिया।"
+   }
+  },
+  {
+   "id": "un-3a418b03e363-q1",
+   "item": "un-3a418b03e363",
+   "answer": 0,
+   "difficulty": "medium",
+   "en": {
+    "q": "Which rebel alliance agreed to a one-month humanitarian pause with the Congolese Government in January 2027?",
+    "options": [
+     "Front for the Refoundation of the Nation (FRN)",
+     "Lord's Resistance Army (LRA)",
+     "Allied Democratic Forces (ADF)",
+     "National Liberation Front (FLN)"
+    ],
+    "explain": "The Congolese Government reached an agreement for a one-month humanitarian pause with the Front for the Refoundation of the Nation (FRN)."
+   },
+   "evidence": "The agreement between the Congolese Government and the Front for the Refoundation of the Nation (FRN) was reached on Thursday and took effect at 10pm local time.",
+   "hi": {
+    "q": "जनवरी 2027 में कांगो सरकार के साथ एक महीने के मानवीय युद्धविराम पर किस विद्रोही गठबंधन ने सहमति व्यक्त की?",
+    "options": [
+     "फ्रंट फॉर द रिफाउंडेशन ऑफ द नेशन (FRN)",
+     "लॉर्ड्स रेसिस्टेंस आर्मी (LRA)",
+     "एलाइड डेमोक्रेटिक फोर्सेस (ADF)",
+     "नेशनल लिबरेशन फ्रंट (FLN)"
+    ],
+    "explain": "कांगो सरकार ने 'फ्रंट फॉर द रिफाउंडेशन ऑफ द नेशन' (FRN) के साथ एक महीने के मानवीय युद्धविराम पर सहमति बनाई।"
+   }
+  }
+ ],
+ "generated_at": "2027-01-02T17:47:48+00:00"
+}
