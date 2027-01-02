@@ -1,5 +1,10 @@
-run: https://github.com/raviiist/current-pulse/actions/runs/53216691705
-time: Fri Jan  1 23:32:04 UTC 2027
+run: https://github.com/raviiist/current-pulse/actions/runs/53333561555
+time: Sat Jan  2 17:47:51 UTC 2027
 status: unknown
-runner: GitHub Actions 1000006317 (github-hosted)
-Already ran 5.8 h ago - skipping this late scheduled run.
+runner: oracle-india-cp (self-hosted)
+[ERROR] SOURCE_FAILED (rbi): Reserve Bank of India: ParseError: not well-formed (invalid token): line 1, column 54 (2 nights in a row)
+collected 136, new 65, noise 0
+triage picks: ['wiki-87bacf5e3889', 'air-e49108e2cbd0', 'air-309491709257', 'air-d0789b90d7cd', 'wiki-b9f8825ed223', 'air-b6cea5dcb7c1', 'air-fd05864972f4', 'air-eda6db82159f', 'air-73e824a19956', 'air-4b186d7ef8c8', 'air-1b248ac9ce75', 'air-61dfb7352755', 'un-3a418b03e363', 'air-f46ed5c25972', 'wiki-d036298c244c']
+[WARNING] LOW_CONTENT (2027-01-02): Only 2 item(s) for 2027-01-02.
+{'day': '2027-01-02', 'collected': 136, 'new': 65, 'noise': 0, 'picked': 15, 'written': 6, 'published_items': 2, 'published_questions': 2, 'held_for_review': 0, 'dropped': 3, 'questions_dropped': 0, 'duplicates': 1, 'ai_calls': 6, 'sources_failed': ['rbi'], 'notes': ['air-e49108e2cbd0: text too short', 'air-309491709257: text too short', 'air-d0789b90d7cd: text too short', 'air-b6cea5dcb7c1: text too short', 'air-fd05864972f4: text too short', 'air-73e824a19956: text too short', 'air-1b248ac9ce75: text too short', 'air-61dfb7352755: text too short', 'air-f46ed5c25972: text too short']}
+AI calls by model: {'gemini-flash-latest': 4, 'gemini-flash-lite-latest': 2}
